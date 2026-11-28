@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T14:33:39.801Z",
-  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T21:54:14.830Z",
+  "date": "2026-11-29",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
@@ -9,7 +9,7 @@
       {
         "text": "Embodied AI & Robotics: Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.",
         "articleIds": [
-          "a11"
+          "a23"
         ],
         "subCategory": "embodied-ai-robotics"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-27T18:06:02.000Z",
-      "fetchedAt": "2026-11-28T14:33:32.405Z",
+      "fetchedAt": "2026-11-28T21:54:08.126Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "embodied-ai-robotics",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.",
-      "id": "a11"
+      "id": "a23"
     }
   ]
 }

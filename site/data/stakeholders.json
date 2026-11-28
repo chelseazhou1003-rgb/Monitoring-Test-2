@@ -1,31 +1,24 @@
 {
-  "generatedAt": "2026-11-28T14:33:39.801Z",
-  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T21:54:14.830Z",
+  "date": "2026-11-29",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Foundries (1 article), Customers & Partners (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Geopolitics & Export Controls: The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZT",
         "articleIds": [
-          "a3"
+          "a14"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Foundries: Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s bus",
         "articleIds": [
-          "a18"
+          "a26"
         ],
         "subCategory": "foundry"
-      },
-      {
-        "text": "Customers & Partners: After losing a key partnership with Apple, U.S. chipmaker Qualcomm is shifting its focus to data centers and laptops. Its CMO, Don McGuire, is reshaping the company’s marketing strategy to support the",
-        "articleIds": [
-          "a31"
-        ],
-        "subCategory": "customers-partners"
       }
     ]
   },
@@ -38,7 +31,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-11-28T09:17:54.000Z",
-      "fetchedAt": "2026-11-28T14:33:37.972Z",
+      "fetchedAt": "2026-11-28T21:54:12.675Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -49,7 +42,7 @@
         "oem"
       ],
       "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-      "id": "a3"
+      "id": "a14"
     },
     {
       "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple",
@@ -59,7 +52,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-27T13:40:36.000Z",
-      "fetchedAt": "2026-11-28T14:33:32.405Z",
+      "fetchedAt": "2026-11-28T21:54:08.126Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "foundry",
@@ -70,27 +63,7 @@
         "foundry"
       ],
       "summary": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-      "id": "a18"
-    },
-    {
-      "title": "How Qualcomm’s CMO is reshaping his team for its post-Apple era",
-      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-cmo-reshaping-team-post-160155309.html?.tsrc=rss",
-      "description": "After losing a key partnership with Apple, U.S. chipmaker Qualcomm is shifting its focus to data centers and laptops. Its CMO, Don McGuire, is reshaping the company’s marketing strategy to support the transition.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-25T16:01:55.000Z",
-      "fetchedAt": "2026-11-28T14:33:32.406Z",
-      "fetchStrategy": "rss",
-      "section": "macro-environment",
-      "subCategory": "customers-partners",
-      "subLabel": "Customers & Partners",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "After losing a key partnership with Apple, U.S. chipmaker Qualcomm is shifting its focus to data centers and laptops. Its CMO, Don McGuire, is reshaping the company’s marketing strategy to support the transition.",
-      "id": "a31"
+      "id": "a26"
     }
   ]
 }
