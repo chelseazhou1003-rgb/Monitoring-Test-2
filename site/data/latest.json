@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T12:40:32.881Z",
-  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T20:57:38.457Z",
+  "date": "2026-11-30",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 3,
-      "topHeadline": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
-      "topHeadlineId": "a20",
+      "topHeadline": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "topHeadlineId": "a4",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO",
-      "topHeadlineId": "a29",
+      "topHeadlineId": "a34",
       "briefingSummary": "One article today covering Embodied AI & Robotics. Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first "
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 33,
-      "topHeadline": "Nvidia CEO Jensen Huang to Face Congressional Grillings Over China AI Chip Smuggling Allegations - Pragativadi",
+      "articleCount": 35,
+      "topHeadline": "Sen. Van Hollen Says Congress Needs to Investigate Huang’s Role in Shaping the Trump Admin’s Chip Export Policy Toward China - Howl.Link",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (26 articles), market-performance (6 articles), Customers & Partners (1 article). A total of 33 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (28 articles), market-performance (6 articles), Customers & Partners (1 article). A total of 35 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 2,
-      "topHeadline": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
-      "topHeadlineId": "a26",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 2 articles were aggregated from monitored sources."
+      "articleCount": 3,
+      "topHeadline": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "topHeadlineId": "a4",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 3 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 39
+  "totalArticles": 42
 }
