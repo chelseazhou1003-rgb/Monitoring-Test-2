@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:18:57.967Z",
+  "generatedAt": "2026-11-29T12:40:32.880Z",
   "date": "2026-11-29",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,14 +9,14 @@
       {
         "text": "Geopolitics & Export Controls: The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZT",
         "articleIds": [
-          "a13"
+          "a26"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Foundries: Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s bus",
         "articleIds": [
-          "a22"
+          "a32"
         ],
         "subCategory": "foundry"
       }
@@ -31,7 +31,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-11-28T09:17:54.000Z",
-      "fetchedAt": "2026-11-29T03:18:56.415Z",
+      "fetchedAt": "2026-11-29T12:40:31.151Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,7 +42,7 @@
         "oem"
       ],
       "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-      "id": "a13"
+      "id": "a26"
     },
     {
       "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple",
@@ -52,7 +52,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-27T13:40:36.000Z",
-      "fetchedAt": "2026-11-29T03:18:50.924Z",
+      "fetchedAt": "2026-11-29T12:40:26.700Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "foundry",
@@ -63,7 +63,7 @@
         "foundry"
       ],
       "summary": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-      "id": "a22"
+      "id": "a32"
     }
   ]
 }
