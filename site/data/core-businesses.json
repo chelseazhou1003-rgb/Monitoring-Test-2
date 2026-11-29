@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:54:14.830Z",
+  "generatedAt": "2026-11-29T03:18:57.967Z",
   "date": "2026-11-29",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,14 +9,14 @@
       {
         "text": "Mobile Chips: Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
         "articleIds": [
-          "a3"
+          "a6"
         ],
         "subCategory": "mobile-chips"
       },
       {
         "text": "Semiconductors: Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
         "articleIds": [
-          "a27"
+          "a23"
         ],
         "subCategory": "semiconductors"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-28T16:27:08.000Z",
-      "fetchedAt": "2026-11-28T21:54:08.126Z",
+      "fetchedAt": "2026-11-29T03:18:50.924Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
-      "id": "a3"
+      "id": "a6"
     },
     {
       "title": "Does Qualcomm Stock Have A Future?",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-27T12:45:29.000Z",
-      "fetchedAt": "2026-11-28T21:54:08.126Z",
+      "fetchedAt": "2026-11-29T03:18:50.924Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-      "id": "a27"
+      "id": "a23"
     },
     {
       "title": "What Is Qualcomm (QCOM) Worth Watching In Automotive AI Right Now?",
@@ -67,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-26T17:10:07.000Z",
-      "fetchedAt": "2026-11-28T21:54:08.126Z",
+      "fetchedAt": "2026-11-29T03:18:50.924Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -75,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm (NasdaqGS:QCOM) is deepening its role in autonomous driving as carmakers push new AI-powered driver-assistance features into upcoming models. Automakers are signaling a greater willingness to pay premiums for higher performance automotive processors that can run more advanced AI workloads in vehicles. Rival chip and software suppliers are competing for the same driver-assistance design wins, sharpening the contest for future automotive AI contracts. The focus on Qualcomm's evolving...",
-      "id": "a31"
+      "id": "a27"
     }
   ]
 }

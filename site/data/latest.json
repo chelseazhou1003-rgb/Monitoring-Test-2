@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T21:54:14.832Z",
+  "generatedAt": "2026-11-29T03:18:57.969Z",
   "date": "2026-11-29",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 3,
       "topHeadline": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
-      "topHeadlineId": "a3",
+      "topHeadlineId": "a6",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO",
-      "topHeadlineId": "a23",
+      "topHeadlineId": "a19",
       "briefingSummary": "One article today covering Embodied AI & Robotics. Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first "
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 27,
-      "topHeadline": "China Exploits U.S. Loopholes to Access AI Chips - Wisevoter",
+      "articleCount": 23,
+      "topHeadline": "Congress Questions Nvidia CEO Huang Over China Chip Security - SuaraGarut.ID",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (22 articles), market-performance (4 articles), Customers & Partners (1 article). A total of 27 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (18 articles), market-performance (4 articles), Customers & Partners (1 article). A total of 23 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 2,
       "topHeadline": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
-      "topHeadlineId": "a14",
+      "topHeadlineId": "a13",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 2 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 33
+  "totalArticles": 29
 }
