@@ -1,55 +1,96 @@
 {
-  "generatedAt": "2026-11-30T02:58:56.952Z",
+  "generatedAt": "2026-11-30T14:32:21.541Z",
   "date": "2026-11-30",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive",
+        "text": "market-performance: Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
         "articleIds": [
-          "a14"
+          "a2"
         ],
-        "subCategory": "semiconductors"
+        "subCategory": "market-performance"
       },
       {
-        "text": "Geopolitics & Export Controls: The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZT",
+        "text": "Geopolitics & Export Controls: Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at Th",
         "articleIds": [
-          "a32"
+          "a7"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
-        "text": "Foundries: Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s bus",
+        "text": "Semiconductors: A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
         "articleIds": [
-          "a38"
+          "a9"
         ],
-        "subCategory": "foundry"
+        "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
     {
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "description": "The base model Dell XPS 13 is just $500 right now. | Photo: Antonio G. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief. If your current computer is working well for you, good. Happy for you. But if you’re in the market for something more powerful, bigger, smaller, thinner, etc. — and you prefer new over used — you can save some decent dough on MacBooks, Windows notebooks, and gaming laptops. The biggest savings are typically reserved for more expensive laptops, like models running Nvidia’s new RTX Spark platform — which are getting their first major discounts. There are some decent deals on cheaper laptops too, though, including the MacBook Neo. The current $100 discount on Apple’s budget laptop might seem like small potatoes considering it’s just a return to its original price, but it’s the best you can do for now (if you can’t hold out for a rumored new one in 2027). Dell’s latest XPS 13 is the strongest competitor to the Neo yet, and it’s also an exceptional value right now — discounted to just $500 ($300 off). It’s limited to 8GB of RAM at that price, but I was pleasantly surprised how well it performed during my time reviewing it. As always, the deals below are for laptops we’ve reviewed or tested firsthand in some way at The Verge — either that exact model or a similar one we expect to be equally good. There are many laptops out there and myriad deals running now through Cyber Monday, but if any of these fit your needs, you can’t go wrong. Dell XPS 13 (2026) The best XPS 13 in years. It doesn’t have a headphone jack and starts with only 8GB of RAM, but it’s an excellent thin-and-light with a great screen, a solid Intel chip, and speedy storage. Where to Buy: $799.99 $499.99 at Best Buy (8GB / 512GB) $1799.99 $1249.99 at Dell (16GB / 1TB) $999.99 at Best Buy (16GB / 512GB) MacBook Neo Apple’s most affordable laptop uses the same A18 Pro chip found in the iPhone 16 Pro. It features a vibrant 13-inch display, surprisingly good speakers, and 8GB of RAM, making it a solid option for students and anyone who needs a laptop for everyday tasks. Read our review. Where to Buy: $799 $699 at Amazon (512GB, Touch ID) $699 $649 at Best Buy (256GB) $699 $599 at Amazon (256GB) Microsoft Surface Laptop 13-inch (8GB, 2026) The latest 13-inch Surface Laptop has lower starting specs than the 2025 model, with 8GB of RAM, but it’s still a well-put-together laptop that now feels better to use after some notable Windows 11 updates. Read our review. Where to Buy: $949.99 $599.99 at Best Buy $949.99 $849.99 at Microsoft Apple MacBook Air 13 (M5) Apple’s latest MacBook Air features an M5 chip and starts with 512GB of storage, with significantly faster performance than prior generations. It’s still an excellent machine despite the higher base price, especially given the battery life and speakers. Read our review. Where to Buy: $1299 $1134 at Amazon (512GB) $1299 $999 at Best Buy (512GB) $1599 $1199 at Amazon (1TB) Apple MacBook Pro 14 (2026, M6) Apple gave its base model MacBook Pro an upgrade to a 12-core M6 chip for 2026, and not a whole lot else. Read our review. Where to Buy: $1999 $1749 at Amazon $1999 $1849 at Best Buy Apple MacBook Pro (M5 Pro / Max, 2026) The non-OLED M5 Pro and M5 Max versions of the MacBook Pro deliver exceptional power and speed, making them ideal for creative work while offering best-in-class battery life. Read our review. Where to Buy: $2499 $2199 at Amazon (14-inch M5 Pro, 1TB SSD, 24GB RAM) $2499 $2249 at Best Buy (14-inch M5 Pro, 1TB SSD, 24GB RAM) $2999 $2699 at Amazon (16-inch M5 Pro, 1TB SSD, 24GB RAM) Apple MacBook Pro with PROLED XDR Display Apple’s latest (and priciest) MacBook Pro is its first with a touchscreen. The new PROLED models pack familiar M5 Pro and M5 Max chips into a thinner and lighter chassis. Read our review. Where to Buy: $3399 $3249 at Best Buy (16-inch, M5 Pro, 24GB, 1TB) Dell XPS 14 (2026) An incredibly nice-feeling laptop with great battery life and a love-it-or-hate-it latticeless keyboard. Read our review. Where to Buy: $2249.99 $1499.99 at Dell (IPS, Intel 325, 16GB, 512GB) $2469.99 at Dell (OLED, Intel 358H, 32GB, 1TB) Lenovo IdeaPad Slim 3x The IdeaPad Slim 3x offers a 15.3-inch touchscreen and a comfortable keyboard. It runs a base Snapdragon X chip, making it well suited for the basics. The real highlights are battery life and port selection. The speakers, however, are terrible. Read our review. Where to Buy: $749.99 $499.99 at Best Buy Lenovo IdeaPad Slim 3i (2026) One of Lenovo’s new alternatives to the MacBook Neo, with an Intel Wildcat Lake chip, 8GB of RAM, and plenty of ports. Where to Buy: $729.99 $399.99 at Best Buy (Intel Core 5, 8GB, 256GB) Acer Chromebook Plus Spin 514 (2025) A great convertible Chromebook with fantastic battery life. Read our review. Where to Buy: $999 $499 at Best Buy Asus Zenbook A16 A 16-inch laptop that’s as light as a 13-inch MacBook Air, packing a powerful Snapdragon X2 Elite Extreme chip and 48GB of RAM. Where to Buy: $1999.99 $1699.99 at Best Buy $2199.99 $1699.99 at Asus Asus Zenbook A14 Asus’s Zenbook A14 is a bit of a MacBook Air wannabe, but it’s a compelling alternative if you value a superlight Windows laptop with long battery life. The 2025 model sports an Arm-based Qualcomm Snapdragon X Plus chip, a nice 14-inch OLED display, and a sleek textured beige finish. Where to Buy: $1599.99 $1199.99 at Best Buy (Snapdragon X, 32GB, 1TB) Asus Zenbook Duo (2026) An expensive but excellent dual-screen laptop with a powerful Intel Panther Lake chip. The only thing better than a lovely OLED display is having two of them. Read our review. Where to Buy: $2699.99 $2399.99 at Best Buy HyperX Omen 15 (2026) The Omen 15 isn’t as affordable as its previous generations, but its upgrade to an RTX 50-series GPU means access to Nvidia’s latest DLSS game enhancements. Read our review. Where to Buy: $1769.99 $1349.99 at Amazon (Intel Ultra 7 365H, RTX 5050, 16GB, 1TB) $1609 $1199 at Walmart (Intel Core 5 210H, RTX 5050, 16GB, 512GB) $1899 $1199 at Walmart (AMD Ryzen 7 8745HX, RTX 5060, 16GB, 1TB) Asus ROG Zephyrus G14 (2026, Intel) Our favorite do-it-all gaming laptop for everyday use and portability got a nice upgrade for 2026: a faster Intel chip, better battery life, and a full-size SD card slot. It also got much more expensive than its previous generation. Read our review. Where to Buy: $3199.99 $2679.99 at Best Buy (RTX 5070 Ti, 16GB, 1TB) HP OmniBook 5 14 (2025, Snapdragon X Plus) A nice OLED, 16GB of RAM, and marathon battery life in a travel-friendly laptop with an affordable price. Build quality is only okay. Read our review. Where to Buy: $1299.99 $649.99 at HP Acer Swift Go 16 AI One of Acer’s most affordable 16-inch laptops can be had with either Intel or AMD chips. The large display isn’t particularly bright or high resolution, but it’s got a smooth 120Hz refresh. Where to Buy: $1549.99 $1299.99 at Best Buy (Intel Core Ultra 7, 32GB, 1TB) Lenovo Yoga Pro 9n Lenovo’s Yoga Pro 9n with an 18-core RTX Spark chip has a high quality 15.3-inch OLED display and comes with a stylus you can use on either its screen or trackpad. Read our initial Nvidia RTX Spark hands-on. Where to Buy: $3299.99 $2829 at Best Buy (RTX Spark 18-core, 32GB, 1TB) Update, November 29th: Updated to reflect current pricing / availability.",
+      "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
+      "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g&.tsrc=rss",
+      "description": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U. S.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-11-30T14:08:31.000Z",
+      "fetchedAt": "2026-11-30T14:32:12.708Z",
+      "fetchStrategy": "rss",
+      "section": "macro-environment",
+      "subCategory": "market-performance",
+      "subLabel": "market-performance",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
+      "id": "a2"
+    },
+    {
+      "title": "The Verge’s guide to Cyber Monday 2026",
+      "url": "https://www.theverge.com/gadgets/1027765/black-friday-cyber-monday-guide-2026",
+      "description": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money. The contents of this page will be updated regularly throughout the remainder of the shopping holiday, too, so you can keep up with the latest deals and discounts. Category Deals The best Cyber Monday deals we’ve found so far Here are our favorite deals from REI’s giant Holiday Sale Here are the Apple deals actually worth picking up ahead of Black Friday Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday Dreame and Eufy are offering nearly 60 percent off robovacs for Black Friday These Cyber Monday deals help take some of the sting out of buying a laptop Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday Our favorite headphones and earbuds are cheaper than ever for Black Friday Here are the best Black Friday deals you can still grab for $30 or less The best Cyber Monday deals on our favorite smart home gear The best robot vacuums we’ve tested are up to 60 percent off for Black Friday Many of our favorite Blu-ray movies are over 50 percent off for Black Friday The 25 best gaming deals we’ve found so far for Black Friday These are some of our favorite Cyber Monday deals under $100 Here’s what other Verge readers bought during Black Friday A tech girlie’s Black Friday guide to fabulous nails The OLED gaming monitor deals are plentiful during Cyber Monday These early Cyber Monday gaming laptop deals offer the most GPU for the least money Breakout Tech Deals The Apple Watch Series 12 is cheaper than ever ahead of Black Friday HBO Max is offering one of the best Black Friday deals we’ve seen this year Peacock subscriptions are up to 66 percent off for Black Friday My trusty 27-inch Alienware QD-OLED gaming monitor is just $280 Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday Nintendo’s Switch 2 console is $50 off for Black Friday Amazon’s first digital photo frame is up to 50 percent off for Black Friday Some of our favorite Switch 2 games are cheaper through Black Friday Eufy’s Omni C28 is 53 percent off ahead of Black Friday Our go-to earbuds for taking calls have fallen to their lowest price to date Sony’s WH-1000XM5 are cheaper than ever for Black Friday Multiplying your Switch 2’s storage costs less than usual right now Amazon’s last-gen Kindle Paperwhite hasn’t been this cheap since June Sonos is taking up to 30 percent off speakers and soundbars right now You can grab two months of Paramount Plus for just $2.99 for Black Friday Sony’s impressive Bravia 8 II OLED hits a new low price ahead of Black Friday The MacBook Neo is receiving a rare $100 discount for Black Friday JBL’s headphones that are great for in-flight entertainment are 67 percent off Scoop up three great 4K Blu-ray movies for $33 Some of our favorite PlayStation games are steeply discounted for Black Friday Sony’s PlayStation 5 accessories are cheaper ahead of Black Friday The Fire TV Stick 4K Plus is on sale for less than Amazon’s entry-level streamer CMF’s milk carton-shaped Bluetooth speaker is down to a new low price Fanttik’s S1 Pro electric screwdriver is $40 off in the run-up to Black Friday LG’s budget-friendly B6E OLED TV is up to 50 percent off this weekend Here’s where you can save (a little) on the Ocarina of Time remake The Fairphone 6 Plus is modular, repairable, and $100 off right now Amazon is knocking almost $50 off six months of Apple TV Harman Kardon’s classic, see-through SoundSticks 4 are half off You can lock in Hulu and Disney Plus for as low as $5 per month for a year Xteink’s pocketable X4 Classic e-reader is down to just $55 for Black Friday The Garmin Forerunner 265S is down to $300, its best price of the year The Oura Ring 5 just got its biggest discount ever for Black Friday The SE 3 is the Apple Watch most people should buy on Black Friday You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24 Anker’s 100W universal travel charger is down to $60, its lowest price yet Sony’s 1000XM4C headphones are a Black Friday bargain at $198 Apple’s latest AirTags have dropped to just $18 a pop for Black Friday The new iPad Mini is getting its first major discount for Black Friday Nothing’s ANC-equipped earbuds are on sale for less than $20 for Black Friday The M5 MacBook Air just got its biggest discount since Apple raised the price Kodak’s adorable Charmera keychain camera is on sale for just $30 Govee’s smart outdoor lights are 30 percent off just in time for the holidays Birdbuddy’s latest smart feeders are still at their low Black Friday prices You can get a Pixel 11 Pro for what flagship phones used to cost You can save $20 on Nimble’s splittable 10,000mAh power bank right now My Frame TV died on Black Friday, so I bought a Hisense instead Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday The tech blogger’s portable espresso grinder of choice is on sale The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son L’Oreal’s fancy hairdryer is 25 percent off for Cyber Monday The very fun Nex Playground is 30 percent off during Cyber Monday Apple’s trusty USB-C EarPods are half off during Cyber Monday News and Tips How The Verge is picking which Black Friday deals to share Here are the shipping and return policies for all the big-name retailers How to shop like a pro during Black Friday and Cyber Monday Here’s when the Black Friday sales start at Walmart, Target, and other retailers We’re giving away a bag filled with almost $900 worth of tech for Black Friday Here are the price-matching policies for Best Buy, Walmart, and others",
       "source": "The Verge",
       "sourceId": "the-verge",
       "sourceGroup": "tech",
-      "publishedAt": "2026-11-29T17:53:06.000Z",
-      "fetchedAt": "2026-11-30T02:58:49.966Z",
+      "publishedAt": "2026-11-30T13:30:00.000Z",
+      "fetchedAt": "2026-11-30T14:32:13.244Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "oem",
+        "platform-partner"
+      ],
+      "summary": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money.",
+      "id": "a7"
+    },
+    {
+      "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
+      "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "description": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-11-30T13:00:04.000Z",
+      "fetchedAt": "2026-11-30T14:32:12.708Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
       "subLabel": "Semiconductors",
       "competitors": [],
       "stakeholders": [
-        "oem",
-        "platform-partner"
+        "oem"
       ],
-      "summary": "The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief.",
-      "id": "a14"
+      "summary": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
+      "id": "a9"
     },
     {
       "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
@@ -59,7 +100,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-11-28T09:17:54.000Z",
-      "fetchedAt": "2026-11-30T02:58:54.241Z",
+      "fetchedAt": "2026-11-30T14:32:18.709Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -70,28 +111,7 @@
         "oem"
       ],
       "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-      "id": "a32"
-    },
-    {
-      "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple",
-      "url": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple?ref=yahoofinance&tlnk=yf-261127-wff3mmwm&.tsrc=rss",
-      "description": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-27T13:40:36.000Z",
-      "fetchedAt": "2026-11-30T02:58:49.126Z",
-      "fetchStrategy": "rss",
-      "section": "stakeholders",
-      "subCategory": "foundry",
-      "subLabel": "Foundries",
-      "competitors": [],
-      "stakeholders": [
-        "oem",
-        "foundry"
-      ],
-      "summary": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-      "id": "a38"
+      "id": "a36"
     }
   ]
 }

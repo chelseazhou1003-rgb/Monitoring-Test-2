@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T02:58:56.953Z",
+  "generatedAt": "2026-11-30T14:32:21.542Z",
   "date": "2026-11-30",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 3,
-      "topHeadline": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "topHeadlineId": "a14",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources."
+      "topHeadline": "Sonatus Collaborates with Qualcomm on New Categories of In-Vehicle AI Use Cases on the Snapdragon Cockpit Elite Platform",
+      "topHeadlineId": "a3",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Mobile Chips (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO",
-      "topHeadlineId": "a35",
+      "topHeadlineId": "a39",
       "briefingSummary": "One article today covering Embodied AI & Robotics. Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first "
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 36,
-      "topHeadline": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+      "articleCount": 37,
+      "topHeadline": "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (29 articles), market-performance (6 articles), Customers & Partners (1 article). A total of 36 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (29 articles), market-performance (7 articles), Customers & Partners (1 article). A total of 37 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 3,
-      "topHeadline": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "topHeadlineId": "a14",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 3 articles were aggregated from monitored sources."
+      "articleCount": 4,
+      "topHeadline": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
+      "topHeadlineId": "a2",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 43
+  "totalArticles": 45
 }

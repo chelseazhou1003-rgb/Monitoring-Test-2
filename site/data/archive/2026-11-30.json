@@ -1,52 +1,69 @@
 {
-  "generatedAt": "2026-11-30T02:58:56.953Z",
+  "generatedAt": "2026-11-30T14:32:21.542Z",
   "date": "2026-11-30",
   "sections": {
     "core-businesses": {
-      "generatedAt": "2026-11-30T02:58:56.952Z",
+      "generatedAt": "2026-11-30T14:32:21.541Z",
       "date": "2026-11-30",
       "section": "core-businesses",
       "sectionTitle": "Core Businesses",
       "briefing": {
-        "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources.",
+        "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources.",
         "keyTakeaways": [
           {
-            "text": "Semiconductors: The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive",
+            "text": "Mobile Chips: SUNNYVALE, Calif., November 30, 2026--Sonatus is collaborating with Qualcomm to give automakers a faster, lower-cost way to create, deploy, and refine AI-based solutions.",
             "articleIds": [
-              "a14"
-            ],
-            "subCategory": "semiconductors"
-          },
-          {
-            "text": "Mobile Chips: Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
-            "articleIds": [
-              "a29"
+              "a3"
             ],
             "subCategory": "mobile-chips"
+          },
+          {
+            "text": "Semiconductors: A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
+            "articleIds": [
+              "a9"
+            ],
+            "subCategory": "semiconductors"
           }
         ]
       },
       "articles": [
         {
-          "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-          "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-          "description": "The base model Dell XPS 13 is just $500 right now. | Photo: Antonio G. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief. If your current computer is working well for you, good. Happy for you. But if you’re in the market for something more powerful, bigger, smaller, thinner, etc. — and you prefer new over used — you can save some decent dough on MacBooks, Windows notebooks, and gaming laptops. The biggest savings are typically reserved for more expensive laptops, like models running Nvidia’s new RTX Spark platform — which are getting their first major discounts. There are some decent deals on cheaper laptops too, though, including the MacBook Neo. The current $100 discount on Apple’s budget laptop might seem like small potatoes considering it’s just a return to its original price, but it’s the best you can do for now (if you can’t hold out for a rumored new one in 2027). Dell’s latest XPS 13 is the strongest competitor to the Neo yet, and it’s also an exceptional value right now — discounted to just $500 ($300 off). It’s limited to 8GB of RAM at that price, but I was pleasantly surprised how well it performed during my time reviewing it. As always, the deals below are for laptops we’ve reviewed or tested firsthand in some way at The Verge — either that exact model or a similar one we expect to be equally good. There are many laptops out there and myriad deals running now through Cyber Monday, but if any of these fit your needs, you can’t go wrong. Dell XPS 13 (2026) The best XPS 13 in years. It doesn’t have a headphone jack and starts with only 8GB of RAM, but it’s an excellent thin-and-light with a great screen, a solid Intel chip, and speedy storage. Where to Buy: $799.99 $499.99 at Best Buy (8GB / 512GB) $1799.99 $1249.99 at Dell (16GB / 1TB) $999.99 at Best Buy (16GB / 512GB) MacBook Neo Apple’s most affordable laptop uses the same A18 Pro chip found in the iPhone 16 Pro. It features a vibrant 13-inch display, surprisingly good speakers, and 8GB of RAM, making it a solid option for students and anyone who needs a laptop for everyday tasks. Read our review. Where to Buy: $799 $699 at Amazon (512GB, Touch ID) $699 $649 at Best Buy (256GB) $699 $599 at Amazon (256GB) Microsoft Surface Laptop 13-inch (8GB, 2026) The latest 13-inch Surface Laptop has lower starting specs than the 2025 model, with 8GB of RAM, but it’s still a well-put-together laptop that now feels better to use after some notable Windows 11 updates. Read our review. Where to Buy: $949.99 $599.99 at Best Buy $949.99 $849.99 at Microsoft Apple MacBook Air 13 (M5) Apple’s latest MacBook Air features an M5 chip and starts with 512GB of storage, with significantly faster performance than prior generations. It’s still an excellent machine despite the higher base price, especially given the battery life and speakers. Read our review. Where to Buy: $1299 $1134 at Amazon (512GB) $1299 $999 at Best Buy (512GB) $1599 $1199 at Amazon (1TB) Apple MacBook Pro 14 (2026, M6) Apple gave its base model MacBook Pro an upgrade to a 12-core M6 chip for 2026, and not a whole lot else. Read our review. Where to Buy: $1999 $1749 at Amazon $1999 $1849 at Best Buy Apple MacBook Pro (M5 Pro / Max, 2026) The non-OLED M5 Pro and M5 Max versions of the MacBook Pro deliver exceptional power and speed, making them ideal for creative work while offering best-in-class battery life. Read our review. Where to Buy: $2499 $2199 at Amazon (14-inch M5 Pro, 1TB SSD, 24GB RAM) $2499 $2249 at Best Buy (14-inch M5 Pro, 1TB SSD, 24GB RAM) $2999 $2699 at Amazon (16-inch M5 Pro, 1TB SSD, 24GB RAM) Apple MacBook Pro with PROLED XDR Display Apple’s latest (and priciest) MacBook Pro is its first with a touchscreen. The new PROLED models pack familiar M5 Pro and M5 Max chips into a thinner and lighter chassis. Read our review. Where to Buy: $3399 $3249 at Best Buy (16-inch, M5 Pro, 24GB, 1TB) Dell XPS 14 (2026) An incredibly nice-feeling laptop with great battery life and a love-it-or-hate-it latticeless keyboard. Read our review. Where to Buy: $2249.99 $1499.99 at Dell (IPS, Intel 325, 16GB, 512GB) $2469.99 at Dell (OLED, Intel 358H, 32GB, 1TB) Lenovo IdeaPad Slim 3x The IdeaPad Slim 3x offers a 15.3-inch touchscreen and a comfortable keyboard. It runs a base Snapdragon X chip, making it well suited for the basics. The real highlights are battery life and port selection. The speakers, however, are terrible. Read our review. Where to Buy: $749.99 $499.99 at Best Buy Lenovo IdeaPad Slim 3i (2026) One of Lenovo’s new alternatives to the MacBook Neo, with an Intel Wildcat Lake chip, 8GB of RAM, and plenty of ports. Where to Buy: $729.99 $399.99 at Best Buy (Intel Core 5, 8GB, 256GB) Acer Chromebook Plus Spin 514 (2025) A great convertible Chromebook with fantastic battery life. Read our review. Where to Buy: $999 $499 at Best Buy Asus Zenbook A16 A 16-inch laptop that’s as light as a 13-inch MacBook Air, packing a powerful Snapdragon X2 Elite Extreme chip and 48GB of RAM. Where to Buy: $1999.99 $1699.99 at Best Buy $2199.99 $1699.99 at Asus Asus Zenbook A14 Asus’s Zenbook A14 is a bit of a MacBook Air wannabe, but it’s a compelling alternative if you value a superlight Windows laptop with long battery life. The 2025 model sports an Arm-based Qualcomm Snapdragon X Plus chip, a nice 14-inch OLED display, and a sleek textured beige finish. Where to Buy: $1599.99 $1199.99 at Best Buy (Snapdragon X, 32GB, 1TB) Asus Zenbook Duo (2026) An expensive but excellent dual-screen laptop with a powerful Intel Panther Lake chip. The only thing better than a lovely OLED display is having two of them. Read our review. Where to Buy: $2699.99 $2399.99 at Best Buy HyperX Omen 15 (2026) The Omen 15 isn’t as affordable as its previous generations, but its upgrade to an RTX 50-series GPU means access to Nvidia’s latest DLSS game enhancements. Read our review. Where to Buy: $1769.99 $1349.99 at Amazon (Intel Ultra 7 365H, RTX 5050, 16GB, 1TB) $1609 $1199 at Walmart (Intel Core 5 210H, RTX 5050, 16GB, 512GB) $1899 $1199 at Walmart (AMD Ryzen 7 8745HX, RTX 5060, 16GB, 1TB) Asus ROG Zephyrus G14 (2026, Intel) Our favorite do-it-all gaming laptop for everyday use and portability got a nice upgrade for 2026: a faster Intel chip, better battery life, and a full-size SD card slot. It also got much more expensive than its previous generation. Read our review. Where to Buy: $3199.99 $2679.99 at Best Buy (RTX 5070 Ti, 16GB, 1TB) HP OmniBook 5 14 (2025, Snapdragon X Plus) A nice OLED, 16GB of RAM, and marathon battery life in a travel-friendly laptop with an affordable price. Build quality is only okay. Read our review. Where to Buy: $1299.99 $649.99 at HP Acer Swift Go 16 AI One of Acer’s most affordable 16-inch laptops can be had with either Intel or AMD chips. The large display isn’t particularly bright or high resolution, but it’s got a smooth 120Hz refresh. Where to Buy: $1549.99 $1299.99 at Best Buy (Intel Core Ultra 7, 32GB, 1TB) Lenovo Yoga Pro 9n Lenovo’s Yoga Pro 9n with an 18-core RTX Spark chip has a high quality 15.3-inch OLED display and comes with a stylus you can use on either its screen or trackpad. Read our initial Nvidia RTX Spark hands-on. Where to Buy: $3299.99 $2829 at Best Buy (RTX Spark 18-core, 32GB, 1TB) Update, November 29th: Updated to reflect current pricing / availability.",
-          "source": "The Verge",
-          "sourceId": "the-verge",
-          "sourceGroup": "tech",
-          "publishedAt": "2026-11-29T17:53:06.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.966Z",
+          "title": "Sonatus Collaborates with Qualcomm on New Categories of In-Vehicle AI Use Cases on the Snapdragon Cockpit Elite Platform",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sonatus-collaborates-qualcomm-categories-vehicle-140000071.html?.tsrc=rss",
+          "description": "SUNNYVALE, Calif., November 30, 2026--Sonatus is collaborating with Qualcomm to give automakers a faster, lower-cost way to create, deploy, and refine AI-based solutions.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T14:00:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "mobile-chips",
+          "subLabel": "Mobile Chips",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "SUNNYVALE, Calif., November 30, 2026--Sonatus is collaborating with Qualcomm to give automakers a faster, lower-cost way to create, deploy, and refine AI-based solutions.",
+          "id": "a3"
+        },
+        {
+          "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
+          "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+          "description": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T13:00:04.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
           "subLabel": "Semiconductors",
           "competitors": [],
           "stakeholders": [
-            "oem",
-            "platform-partner"
+            "oem"
           ],
-          "summary": "The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief.",
-          "id": "a14"
+          "summary": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
+          "id": "a9"
         },
         {
           "title": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
@@ -56,7 +73,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-28T16:27:08.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "mobile-chips",
@@ -64,30 +81,12 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
-          "id": "a29"
-        },
-        {
-          "title": "Does Qualcomm Stock Have A Future?",
-          "url": "https://www.trefis.com/stock/qcom/articles/629363/does-qualcomm-stock-have-a-future/2026-11-27?.tsrc=rss",
-          "description": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-          "source": "Yahoo Finance",
-          "sourceId": "yahoo-finance",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-27T12:45:29.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
-          "fetchStrategy": "rss",
-          "section": "core-businesses",
-          "subCategory": "semiconductors",
-          "subLabel": "Semiconductors",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-          "id": "a39"
+          "id": "a33"
         }
       ]
     },
     "ip-legal": {
-      "generatedAt": "2026-11-30T02:58:56.952Z",
+      "generatedAt": "2026-11-30T14:32:21.541Z",
       "date": "2026-11-30",
       "section": "ip-legal",
       "sectionTitle": "IP & Legal",
@@ -98,7 +97,7 @@
       "articles": []
     },
     "growth-areas": {
-      "generatedAt": "2026-11-30T02:58:56.952Z",
+      "generatedAt": "2026-11-30T14:32:21.541Z",
       "date": "2026-11-30",
       "section": "growth-areas",
       "sectionTitle": "Growth Areas",
@@ -108,7 +107,7 @@
           {
             "text": "Embodied AI & Robotics: Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.",
             "articleIds": [
-              "a35"
+              "a39"
             ],
             "subCategory": "embodied-ai-robotics"
           }
@@ -123,7 +122,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-27T18:06:02.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "growth-areas",
           "subCategory": "embodied-ai-robotics",
@@ -131,36 +130,36 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.",
-          "id": "a35"
+          "id": "a39"
         }
       ]
     },
     "macro-environment": {
-      "generatedAt": "2026-11-30T02:58:56.952Z",
+      "generatedAt": "2026-11-30T14:32:21.541Z",
       "date": "2026-11-30",
       "section": "macro-environment",
       "sectionTitle": "Macro",
       "briefing": {
-        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (29 articles), market-performance (6 articles), Customers & Partners (1 article). A total of 36 articles were aggregated from monitored sources.",
+        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (29 articles), market-performance (7 articles), Customers & Partners (1 article). A total of 37 articles were aggregated from monitored sources.",
         "keyTakeaways": [
           {
-            "text": "Geopolitics & Export Controls: North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+            "text": "market-performance: Key TakeawaysBridgewater, the hedge fund Ray Dalio founded, added to Petrobras, Shell and Qualcomm in the third quarter. All three are among its 20 largest US stock positions.",
             "articleIds": [
               "a1"
-            ],
-            "subCategory": "geopolitics-export-controls"
-          },
-          {
-            "text": "market-performance: 3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand Yahoo Finance",
-            "articleIds": [
-              "a22"
             ],
             "subCategory": "market-performance"
           },
           {
+            "text": "Geopolitics & Export Controls: NVIDIA Announces Expanded National Security and Export Controls Compliance Programs Yahoo Finance",
+            "articleIds": [
+              "a4"
+            ],
+            "subCategory": "geopolitics-export-controls"
+          },
+          {
             "text": "Customers & Partners: Handsets are shrinking, the stock just whipsawed double digits, and Wall Street analysts mostly shrug. Yet one fast-growing business, limited by supply instead of demand, may be quietly rewriting Qual",
             "articleIds": [
-              "a37"
+              "a41"
             ],
             "subCategory": "customers-partners"
           }
@@ -168,14 +167,365 @@
       },
       "articles": [
         {
+          "title": "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings",
+          "url": "https://www.tikr.com/blog/the-3-highest-yielding-dividend-stocks-in-bridgewaters-top-holdings?ref=yahoofinancedividend&tlnk=yf-261130-3gp3mv5w&.tsrc=rss",
+          "description": "Key TakeawaysBridgewater, the hedge fund Ray Dalio founded, added to Petrobras, Shell and Qualcomm in the third quarter. All three are among its 20 largest US stock positions.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T14:21:30.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
+          "fetchStrategy": "rss",
+          "section": "macro-environment",
+          "subCategory": "market-performance",
+          "subLabel": "market-performance",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Key TakeawaysBridgewater, the hedge fund Ray Dalio founded, added to Petrobras, Shell and Qualcomm in the third quarter. All three are among its 20 largest US stock positions.",
+          "id": "a1"
+        },
+        {
+          "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
+          "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g&.tsrc=rss",
+          "description": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U. S.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T14:08:31.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
+          "fetchStrategy": "rss",
+          "section": "macro-environment",
+          "subCategory": "market-performance",
+          "subLabel": "market-performance",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
+          "id": "a2"
+        },
+        {
+          "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0x2ZkpjOUVETjB4MW9GZ1pTWkhTbmI4R05yaUgzYUNOVmNZSGh2ZDE2NGZaZkJua0RZMVdMY0VyV29JY1l5X0MzNzEzY1Q5Nk1LcC1oc2xxNEdKUmNxcVRuR2hqU1B0SG1XTzRNbVBueFpBNUNiWHBueGRtRDNLb1B3RUVvNjRlWDZ2X04tdDdzaE1qWjNyUHVyRTkwYk9kMWpIQzFuRQ?oc=5",
+          "description": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs Yahoo Finance",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T14:00:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Yahoo Finance",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs Yahoo Finance",
+          "id": "a4"
+        },
+        {
+          "title": "Nvidia's Huang Faces Congress Tuesday. Lawmakers Have Three Big Questions About China and AI Chip Smuggling. - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTHQ0MWFoSmk2QUowXzVRTDFKSng5bWRicnlBUDcyTUZWUmJ3UEZWTERxOWNsVjdHemQ0d1I2bXVrYXhOeDFZX2lfN1pHZV9lZ09zTTY5NXd5RF8wOUxmNnZLT3NYQnpVaXdESFNFa2ZkUFdocnNQQVJyTHlDSFFQSUx1QlNFeHA4djB1RktR?oc=5",
+          "description": "Nvidia's Huang Faces Congress Tuesday. Lawmakers Have Three Big Questions About China and AI Chip Smuggling. International Business Times",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T13:51:41.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "International Business Times",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Nvidia's Huang Faces Congress Tuesday. Lawmakers Have Three Big Questions About China and AI Chip Smuggling. International Business Times",
+          "id": "a5"
+        },
+        {
+          "title": "What Could Lift Qualcomm Stock Back Up?",
+          "url": "https://www.trefis.com/stock/qcom/articles/629699/what-could-lift-qualcomm-stock-back-up/2026-11-30?.tsrc=rss",
+          "description": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T13:48:39.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
+          "fetchStrategy": "rss",
+          "section": "macro-environment",
+          "subCategory": "market-performance",
+          "subLabel": "market-performance",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "id": "a6"
+        },
+        {
+          "title": "The Verge’s guide to Cyber Monday 2026",
+          "url": "https://www.theverge.com/gadgets/1027765/black-friday-cyber-monday-guide-2026",
+          "description": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money. The contents of this page will be updated regularly throughout the remainder of the shopping holiday, too, so you can keep up with the latest deals and discounts. Category Deals The best Cyber Monday deals we’ve found so far Here are our favorite deals from REI’s giant Holiday Sale Here are the Apple deals actually worth picking up ahead of Black Friday Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday Dreame and Eufy are offering nearly 60 percent off robovacs for Black Friday These Cyber Monday deals help take some of the sting out of buying a laptop Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday Our favorite headphones and earbuds are cheaper than ever for Black Friday Here are the best Black Friday deals you can still grab for $30 or less The best Cyber Monday deals on our favorite smart home gear The best robot vacuums we’ve tested are up to 60 percent off for Black Friday Many of our favorite Blu-ray movies are over 50 percent off for Black Friday The 25 best gaming deals we’ve found so far for Black Friday These are some of our favorite Cyber Monday deals under $100 Here’s what other Verge readers bought during Black Friday A tech girlie’s Black Friday guide to fabulous nails The OLED gaming monitor deals are plentiful during Cyber Monday These early Cyber Monday gaming laptop deals offer the most GPU for the least money Breakout Tech Deals The Apple Watch Series 12 is cheaper than ever ahead of Black Friday HBO Max is offering one of the best Black Friday deals we’ve seen this year Peacock subscriptions are up to 66 percent off for Black Friday My trusty 27-inch Alienware QD-OLED gaming monitor is just $280 Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday Nintendo’s Switch 2 console is $50 off for Black Friday Amazon’s first digital photo frame is up to 50 percent off for Black Friday Some of our favorite Switch 2 games are cheaper through Black Friday Eufy’s Omni C28 is 53 percent off ahead of Black Friday Our go-to earbuds for taking calls have fallen to their lowest price to date Sony’s WH-1000XM5 are cheaper than ever for Black Friday Multiplying your Switch 2’s storage costs less than usual right now Amazon’s last-gen Kindle Paperwhite hasn’t been this cheap since June Sonos is taking up to 30 percent off speakers and soundbars right now You can grab two months of Paramount Plus for just $2.99 for Black Friday Sony’s impressive Bravia 8 II OLED hits a new low price ahead of Black Friday The MacBook Neo is receiving a rare $100 discount for Black Friday JBL’s headphones that are great for in-flight entertainment are 67 percent off Scoop up three great 4K Blu-ray movies for $33 Some of our favorite PlayStation games are steeply discounted for Black Friday Sony’s PlayStation 5 accessories are cheaper ahead of Black Friday The Fire TV Stick 4K Plus is on sale for less than Amazon’s entry-level streamer CMF’s milk carton-shaped Bluetooth speaker is down to a new low price Fanttik’s S1 Pro electric screwdriver is $40 off in the run-up to Black Friday LG’s budget-friendly B6E OLED TV is up to 50 percent off this weekend Here’s where you can save (a little) on the Ocarina of Time remake The Fairphone 6 Plus is modular, repairable, and $100 off right now Amazon is knocking almost $50 off six months of Apple TV Harman Kardon’s classic, see-through SoundSticks 4 are half off You can lock in Hulu and Disney Plus for as low as $5 per month for a year Xteink’s pocketable X4 Classic e-reader is down to just $55 for Black Friday The Garmin Forerunner 265S is down to $300, its best price of the year The Oura Ring 5 just got its biggest discount ever for Black Friday The SE 3 is the Apple Watch most people should buy on Black Friday You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24 Anker’s 100W universal travel charger is down to $60, its lowest price yet Sony’s 1000XM4C headphones are a Black Friday bargain at $198 Apple’s latest AirTags have dropped to just $18 a pop for Black Friday The new iPad Mini is getting its first major discount for Black Friday Nothing’s ANC-equipped earbuds are on sale for less than $20 for Black Friday The M5 MacBook Air just got its biggest discount since Apple raised the price Kodak’s adorable Charmera keychain camera is on sale for just $30 Govee’s smart outdoor lights are 30 percent off just in time for the holidays Birdbuddy’s latest smart feeders are still at their low Black Friday prices You can get a Pixel 11 Pro for what flagship phones used to cost You can save $20 on Nimble’s splittable 10,000mAh power bank right now My Frame TV died on Black Friday, so I bought a Hisense instead Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday The tech blogger’s portable espresso grinder of choice is on sale The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son L’Oreal’s fancy hairdryer is 25 percent off for Cyber Monday The very fun Nex Playground is 30 percent off during Cyber Monday Apple’s trusty USB-C EarPods are half off during Cyber Monday News and Tips How The Verge is picking which Black Friday deals to share Here are the shipping and return policies for all the big-name retailers How to shop like a pro during Black Friday and Cyber Monday Here’s when the Black Friday sales start at Walmart, Target, and other retailers We’re giving away a bag filled with almost $900 worth of tech for Black Friday Here are the price-matching policies for Best Buy, Walmart, and others",
+          "source": "The Verge",
+          "sourceId": "the-verge",
+          "sourceGroup": "tech",
+          "publishedAt": "2026-11-30T13:30:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:13.244Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "oem",
+            "platform-partner"
+          ],
+          "summary": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money.",
+          "id": "a7"
+        },
+        {
+          "title": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
+          "description": "China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security.",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T13:06:25.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.782Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security.",
+          "id": "a8"
+        },
+        {
+          "title": "ASML 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says",
+          "description": "ASML Holding NV revenue in 2028 could be around 10% lower than projected if proposed US restrictions on exporting chipmaking equipment to China come into effect, according to analysts at JPMorgan Chase & Co.",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T11:01:22.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.782Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "ASML Holding NV revenue in 2028 could be around 10% lower than projected if proposed US restrictions on exporting chipmaking equipment to China come into effect, according to analysts at JPMorgan Chase & Co.",
+          "id": "a10"
+        },
+        {
+          "title": "Nvidia’s Huang heads to Washington facing tough questions",
+          "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+          "description": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
+          "source": "Financial Times",
+          "sourceId": "ft",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T11:00:04.000Z",
+          "fetchedAt": "2026-11-30T14:32:13.069Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
+          "id": "a11"
+        },
+        {
+          "title": "Nvidia's Huang Faces Closed-Door National Security Grilling - The Tech Buzz",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2JtMERFYkdRdjVHUFRaYjc4c2VuZGRkOFdGMkZWSFpPZHVRNUFkZGR5OEUyeV9aQW1kNDVwV2x2UHZrMXFZLXpXc0U4VTE5TFhrTHRIVVNvYlVlOWFhazI3eXQ5eGFxWVhOendnU0ZLYlp2M3VfZ0ZvdXdhZ21xYUhlRllPQUVadEFNZm9KdWVTZHZVOXRZ?oc=5",
+          "description": "Nvidia's Huang Faces Closed-Door National Security Grilling The Tech Buzz",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T10:41:15.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "The Tech Buzz",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Nvidia's Huang Faces Closed-Door National Security Grilling The Tech Buzz",
+          "id": "a12"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang to Face Congress This Week Over Suspected AI Chip Smuggling to China - FinanceFeeds",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDFlYjdoZDlHdmw3UnBCTFloaXk4NUFpcXZVdk9Va19BeU9BMzdlQVI4T3lkVEpqVFlFMnhHbjJzNHJDLTNBSGpobXIxaWtuTk16T0xUUnl0Y295WlVPRHFVYXp0d0U2bkFBcFZHWGlDMjJhQkxMeE91VVNDeGRHTkVPbk1CMmMzYzBoLVl1NW9tdnpneW1VclBNcXR4eVp4MXZ0ZVdPTmF6MjREU0w2Qm1vM1k2QTFzckE?oc=5",
+          "description": "Nvidia CEO Jensen Huang to Face Congress This Week Over Suspected AI Chip Smuggling to China FinanceFeeds",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T09:40:50.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.504Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "FinanceFeeds",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Nvidia CEO Jensen Huang to Face Congress This Week Over Suspected AI Chip Smuggling to China FinanceFeeds",
+          "id": "a13"
+        },
+        {
+          "title": "Louis-Vincent Gave on the New State of US-China Relations",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/louis-vincent-gave-on-a-new-state-of-us-china-relations-video",
+          "description": "Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. That no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement poses no national security risk” and President Trump has repeatedly downplayed Huang's affair with an alleged Chinese intelligence asset. Will Nvidia have to change how it operates in Asia? Is Jensen too big to fail? And did the President's wading into the Nvidia saga fundamentally change the government's relationship with corporate America? Louis-Vincent Gave, co-founder and CEO of Gavekal, knows the dynamics of the US-China rivalry better than just about anyone. Today, we speak to him about why, after the Jensen saga, the US and China have started to resemble each other, China's own K-shaped economy, the implications of Trump bailing out the stock market, and the growing divide on China emerging within the US government. (Source: Bloomberg)",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T09:13:46.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.783Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. That no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement poses no national security risk” and President Trump has repeatedly downplayed Huang's affair with an alleged Chinese intelligence asset. Will Nvidia have to change how it operates in Asia? Is Jensen too big to fail? And did the President's wading into the Nvidia saga fundamentally change the government's relationship with corporate America?",
+          "id": "a14"
+        },
+        {
+          "title": "China: determining substantial similarity in software copyright cases and lessons from leading infringement decisions",
+          "url": "https://www.iam-media.com/guide/the-guide-copyright/2027/article/china-determining-substantial-similarity-in-software-copyright-cases-and-lessons-leading-infringement-decisions",
+          "description": "When it comes to determining substantial similarity in software copyright cases in China, three core issues exist, particularly in light of legal provisions and leading cases: the scope of protection of computer software copyright, the test and comparison methods for establishing substantial similarity and the allocation of the burden of proof on substantial similarity together with the applicatio...",
+          "source": "IAM",
+          "sourceId": "iam",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:14.979Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "When it comes to determining substantial similarity in software copyright cases in China, three core issues exist, particularly in light of legal provisions and leading cases: the scope of protection of computer software copyright, the test and comparison methods for establishing substantial similarity and the allocation of the burden of proof on substantial similarity together with the applicatio...",
+          "id": "a15"
+        },
+        {
+          "title": "China: SEPs and FRAND – litigation, policy and latest developments",
+          "url": "https://www.iam-media.com/hub/sepfrand-hub/2026/article/china-seps-and-frand-litigation-policy-and-latest-developments",
+          "description": "Over the past 18 months, China’s SEP/FRAND practice has sharpened three questions: which forum to choose, what remedies it can grant and what evidence is needed to obtain them. For a party weighing enforcement or defence, the practical question is no longer simply whether a route is available, but what relief it can provide, on what evidence and with what consequences for parallel proceedings.",
+          "source": "IAM",
+          "sourceId": "iam",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:14.979Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Over the past 18 months, China’s SEP/FRAND practice has sharpened three questions: which forum to choose, what remedies it can grant and what evidence is needed to obtain them. For a party weighing enforcement or defence, the practical question is no longer simply whether a route is available, but what relief it can provide, on what evidence and with what consequences for parallel proceedings.",
+          "id": "a16"
+        },
+        {
+          "title": "AI-assisted software and copyright registration in China",
+          "url": "https://www.iam-media.com/guide/the-guide-copyright/2027/article/ai-assisted-software-and-copyright-registration-in-china",
+          "description": "For businesses developing software in China, three questions should be kept separate, whether: (1) copyright subsists; (2) the company owns the relevant rights; and (3) it can truthfully complete the registration process. It is thus essential to be aware of registration developments reported in 2026, the limits of the emerging authorship case law and additional exposure where registrations support...",
+          "source": "IAM",
+          "sourceId": "iam",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:14.979Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "For businesses developing software in China, three questions should be kept separate, whether: (1) copyright subsists; (2) the company owns the relevant rights; and (3) it can truthfully complete the registration process. It is thus essential to be aware of registration developments reported in 2026, the limits of the emerging authorship case law and additional exposure where registrations support...",
+          "id": "a17"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang faces Congress over China AI chip smuggling - The News International",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWxfWFZ4SHJiakJCRGJCR3NDTGw4Z2RycEJyU3J4NzQwVlp5Z0xOWHV2MVl2azVsdVQxMzJpNlNHYXJIN2FzWW5VS3psSmhiR3cyNm01Q1VheEFkODhQWHE4TmNjQ01xc1ZjLXJva3ZZWXE4Y1VtUVRYVHp3VjNyaEw4bVZQcExWTjdTbVZucXhYcDBGdXlqRUQ2alRyZ0hvSFhLVEZoNWxSaW1xT2fSAaoBQVVfeXFMUDlJQXY2Y3RzdGdaSGZCOHdpQm8zWnJJQW1NN3lSN2RaZ0VLdS11SmlfUElKMmtqX3VyLVBfTFUtQ2VfOEh0R2VaVmhReUFjbFIxV21VakpuLUpxWUloc2NKNGgwYkdQRURoMVRIN2d2Vk9yeFdvZUNSbno4VG1YbzZoWjBWRmQ4QVpEd0ZnU1UzZGJRRDNnaWFoV3Y3NTFKMTNzMzljRzZXZHc?oc=5",
+          "description": "Nvidia CEO Jensen Huang faces Congress over China AI chip smuggling The News International",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T08:39:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "The News International",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Nvidia CEO Jensen Huang faces Congress over China AI chip smuggling The News International",
+          "id": "a18"
+        },
+        {
+          "title": "Congress Questions Nvidia CEO Over China and National Security - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84Zl9EVEdUSVgta0FHR2NaemlzdDltTUxoMmtGd3QzeEd6V082ckFHWGN4TVZSR25ULXVxSGhQd25NQ3NpZTFVVTdBRWRkWE56TEZTVVBOUUZUaHhCT0pmLVpRN29YblJJc0dN?oc=5",
+          "description": "Congress Questions Nvidia CEO Over China and National Security Demokratis.co.id",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T08:32:26.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Demokratis.co.id",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Congress Questions Nvidia CEO Over China and National Security Demokratis.co.id",
+          "id": "a19"
+        },
+        {
+          "title": "Europe's Chip Production Has Expertise, Needs Industrial Scale - Bisinfotech",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1lJMXlac3BBSDJCZ011ekc3d3dSdURCNFRLUUhTNUIyQzh4blRGLUJDbXlmakxfNkIxVzZKakZILUFNclM3cExKSGV3VlRfMTV1OUZfT013R2IxaVdVaGlWTHU2ZVRjbDRWR3hyQXE0NmktM0FCSGJRblpIT3kyVS0xRDJmU3BYVlZKTVY2RUo5SU5xTVlsOGNRSWFvODBHLXhIbGtPZFpQemItR0pDbG1B?oc=5",
+          "description": "Europe's Chip Production Has Expertise, Needs Industrial Scale Bisinfotech",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T05:49:58.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Bisinfotech",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Europe's Chip Production Has Expertise, Needs Industrial Scale Bisinfotech",
+          "id": "a20"
+        },
+        {
           "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
           "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
           "description": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
           "source": "CNBC",
           "sourceId": "cnbc",
           "sourceGroup": "finance",
-          "publishedAt": "2026-11-30T02:49:12.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.103Z",
+          "publishedAt": "2026-11-30T05:28:42.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.621Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -184,7 +534,46 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
-          "id": "a1"
+          "id": "a21"
+        },
+        {
+          "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+          "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+          "description": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T05:11:28.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.621Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
+          "id": "a22"
+        },
+        {
+          "title": "When you’re a star they let you compromise national security - The Star",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzE1R3BwR2RSUVZKZkwtRWNhWjYzZ1NvbjFZZVF0SzFYLXhNdVdVZ3Vtd0ludmx0YnQta3B1Sk1EQllYQXJrd00xSjI2WF8xWHc2aGxmaloxMVJXQ1BBRHh0aDlNZDdoWXJBckNOODJTNlJwMlJpcVdkVU9mbTdCcFQ0TDRQNE5JcGNzMjdQV3RWTUtDblZUcjdBWEUyU2VBU0hscXVBdE5HYjZy?oc=5",
+          "description": "When you’re a star they let you compromise national security The Star",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T04:49:19.000Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "The Star",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "When you’re a star they let you compromise national security The Star",
+          "id": "a23"
         },
         {
           "title": "China's factory activity contracts for a second month in November as economy falters",
@@ -194,7 +583,7 @@
           "sourceId": "cnbc",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-30T02:47:28.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.103Z",
+          "fetchedAt": "2026-11-30T14:32:12.621Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -203,7 +592,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
-          "id": "a2"
+          "id": "a24"
         },
         {
           "title": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over 'chip smuggling' to China: What are the allegations? - Livemint",
@@ -213,7 +602,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-30T02:25:08.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
+          "fetchedAt": "2026-11-30T14:32:21.504Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Livemint",
           "geopoliticalBypass": true,
@@ -223,7 +612,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over 'chip smuggling' to China: What are the allegations?",
-          "id": "a3"
+          "id": "a25"
         },
         {
           "title": "Nikki Haley Calls for Stock Trading Restrictions to Extend Beyond Congress to President Trump Amid National Security Questions Surrounding Nvidia — “Anybody That Serves, You Need to Divest” - NewsBreak: Local News & Alerts",
@@ -233,7 +622,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-30T01:49:23.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
+          "fetchedAt": "2026-11-30T14:32:21.504Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
           "geopoliticalBypass": true,
@@ -243,7 +632,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Nikki Haley Calls for Stock Trading Restrictions to Extend Beyond Congress to President Trump Amid National Security Questions Surrounding Nvidia — “Anybody That Serves, You Need to Divest” NewsBreak: Local News & Alerts",
-          "id": "a4"
+          "id": "a26"
         },
         {
           "title": "Nvidia Blackwell Servers Reach China, Raising Export-Control Risks - Seoul Economic Daily",
@@ -253,7 +642,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-30T01:29:19.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Seoul Economic Daily",
           "geopoliticalBypass": true,
@@ -263,66 +652,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Nvidia Blackwell Servers Reach China, Raising Export-Control Risks Seoul Economic Daily",
-          "id": "a5"
-        },
-        {
-          "title": "Jensen Huang Set for House Interviews on China Chip Claims - findarticles.com",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnBTaTVQcTd6TlNzUEdWRm5Sdnk3WEpNdmpORmdzcmhiVFgzTDRobG5jc21va29Jak5IUk51T01iZHhrZ0l1eWd1VkZBQWIxcnRmaHctaWlwU20yaktQWHd2NmVkUHFxZERMY0trTUxfQ3hxQ0tjdUV3OTFmQUZ0ek8zaw?oc=5",
-          "description": "Jensen Huang Set for House Interviews on China Chip Claims findarticles.com",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-30T00:42:53.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "findarticles.com",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Jensen Huang Set for House Interviews on China Chip Claims findarticles.com",
-          "id": "a6"
-        },
-        {
-          "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-          "description": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T23:03:44.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.103Z",
-          "fetchStrategy": "rss",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-          "id": "a7"
-        },
-        {
-          "title": "Ro Khanna to Question Nvidia CEO Jensen Huang About Alleged Chip Smuggling to China - SSBCrack",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMERScFlWNWxfUExUWlNHV2t4bHVkNUxoN0EwQXI0X3BqNW9Pc1Z5eTZFd0RSS2taVEY5Y3VMVnZFVXFZY1BGaFkybXYwbEo0VmtDWmtVQmItVldhZUREUHMwR3pUQU1vaVpKUW10Mk9idlRTWnpHMVdDYkRraTh1RnZaTzZuRlh3SVJMcTVSUkp6X1drWi15VWZaV2loWFpPVEU3QWlUZzZ0enZ6VTg4?oc=5",
-          "description": "Ro Khanna to Question Nvidia CEO Jensen Huang About Alleged Chip Smuggling to China SSBCrack",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T23:01:14.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "SSBCrack",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Ro Khanna to Question Nvidia CEO Jensen Huang About Alleged Chip Smuggling to China SSBCrack",
-          "id": "a8"
+          "id": "a27"
         },
         {
           "title": "America’s Failed Gamble on the CHIPS Act - Columbia Political Review",
@@ -332,7 +662,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-29T22:30:28.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Columbia Political Review",
           "geopoliticalBypass": true,
@@ -342,66 +672,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "America’s Failed Gamble on the CHIPS Act Columbia Political Review",
-          "id": "a9"
-        },
-        {
-          "title": "Jensen Huang scheduled to testify before Congress this week",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-          "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China. On Thursday, Huang will then have to face the Sen … Read the full story at The Verge.",
-          "source": "The Verge",
-          "sourceId": "the-verge",
-          "sourceGroup": "tech",
-          "publishedAt": "2026-11-29T21:43:48.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.966Z",
-          "fetchStrategy": "rss",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China. On Thursday, Huang will then have to face the Sen … Read the full story at The Verge.",
-          "id": "a10"
-        },
-        {
-          "title": "Sen. Van Hollen Says Congress Needs to Investigate Huang’s Role in Shaping the Trump Admin’s Chip Export Policy Toward China - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwSnpXanJWMUFjbjRQZGF2bFM3aGlFQ0VFeFVjbnpITXRKU1NvYXFuN1VBampZaWRPb3dF?oc=5",
-          "description": "Sen. Van Hollen Says Congress Needs to Investigate Huang’s Role in Shaping the Trump Admin’s Chip Export Policy Toward China Howl.Link",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T20:28:24.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Howl.Link",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Van Hollen Says Congress Needs to Investigate Huang’s Role in Shaping the Trump Admin’s Chip Export Policy Toward China Howl.Link",
-          "id": "a11"
-        },
-        {
-          "title": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers - Superpower Daily",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOam1YUWFPemh5N0RzNlhvbXVFbnNfQVdFMFBqV2htaEpJMkNZWTZyRWliTnBIaW93NXpOVTZydFpaN25IMGlOaE85YkFQUENUNGRQVTl5TVNDSWluU1Z1MlNidFBtNzQwUE1UZXZfZnByWm5OSVE5aGhrUFlwR2t3b09LOGtlS3BmYzFNYm40ZW9acF9hMkoxd0J4TGNpY3JTbGlvY1N6dHhoekFGOTd5UUVORm52WGpaNnA1NHJxZm56a3JfU1pDcQ?oc=5",
-          "description": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers Superpower Daily",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T19:08:41.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Superpower Daily",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers Superpower Daily",
-          "id": "a12"
+          "id": "a28"
         },
         {
           "title": "Hassett says US will tighten chip controls if Nvidia chips reached China - MLQ.ai",
@@ -411,7 +682,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-29T18:37:00.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "MLQ.ai",
           "geopoliticalBypass": true,
@@ -421,47 +692,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Hassett says US will tighten chip controls if Nvidia chips reached China MLQ.ai",
-          "id": "a13"
-        },
-        {
-          "title": "White House Signals Tighter Chip Export Curbs if China Leak Is Confirmed - The Eastern Herald",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkhSMXpZakVSLWp6aDlsaVBDcmY2T3FRajI5bWZLT0MzblY3M0YxeF81MHA5dV9JWGZmQ1JxMTVxcmhRMDBYeEIxZGtxTk1QcHdtZFBBWUxqNkxDZndjUWxnQkhIMU5xbW5IVHZUeS0zclBhQ3NKZTJNT3laNlRxc2h4SlRRLUlp?oc=5",
-          "description": "White House Signals Tighter Chip Export Curbs if China Leak Is Confirmed The Eastern Herald",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T17:52:57.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "The Eastern Herald",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "White House Signals Tighter Chip Export Curbs if China Leak Is Confirmed The Eastern Herald",
-          "id": "a15"
-        },
-        {
-          "title": "White House to Tighten Rules If Advanced Chip Diversion to China Confirmed, NEC Director Says - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LWjhtUVp0VGhjX3NIay11aE9la0o0Vll2Yy1GT0c2ak5RVUZLRnZVREtDd3RXa2Vrb0ZsYTFlUjJXenp2ZUFkOUw1WlNNbHZsbS01NFZ5Z0ZSVThITVRpZHI5R1ZKdlZhaGtPbllJSnRSZjVhNkE?oc=5",
-          "description": "White House to Tighten Rules If Advanced Chip Diversion to China Confirmed, NEC Director Says BigGo Finance",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T17:25:00.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "BigGo Finance",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "White House to Tighten Rules If Advanced Chip Diversion to China Confirmed, NEC Director Says BigGo Finance",
-          "id": "a16"
+          "id": "a29"
         },
         {
           "title": "Rep. Michael McCaul Calls Trump's Reinstatement of Jensen Huang a National Security Risk - Howl.Link",
@@ -471,7 +702,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-29T15:57:13.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
+          "fetchedAt": "2026-11-30T14:32:21.503Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Howl.Link",
           "geopoliticalBypass": true,
@@ -481,27 +712,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Michael McCaul Calls Trump's Reinstatement of Jensen Huang a National Security Risk Howl.Link",
-          "id": "a17"
-        },
-        {
-          "title": "Huang Return Fuels GOP Push to Curb China Chip Sales - Newsmax",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcEJ4YlM1ZnRuLUYxdUd0WFplOXkwbnVrSFlOZy03VEQ3OVFMMGtpVFYxdUY5NElCSHpzb3pTZ1ZQZ1pTYUk5czVKanZXZHBOV05rZjlVQ2xpekYwLU1yejlTQkZlLWpQNEdBYXRpdm9uU2ZRSUFoNnR0V3d5dnNsaXB6d1oxa3o1Smp6NFR3UVdmdlNSSXAw?oc=5",
-          "description": "Huang Return Fuels GOP Push to Curb China Chip Sales Newsmax",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T15:33:05.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Newsmax",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Huang Return Fuels GOP Push to Curb China Chip Sales Newsmax",
-          "id": "a18"
+          "id": "a30"
         },
         {
           "title": "Trump Just Got Handed a Warning From Both Parties: Nvidia's CEO Is Back, and Lawmakers Want Tighter Limits on Advanced Chips for China - National Security Journal",
@@ -511,7 +722,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-29T15:13:23.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
+          "fetchedAt": "2026-11-30T14:32:21.504Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "National Security Journal",
           "geopoliticalBypass": true,
@@ -521,166 +732,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Trump Just Got Handed a Warning From Both Parties: Nvidia's CEO Is Back, and Lawmakers Want Tighter Limits on Advanced Chips for China National Security Journal",
-          "id": "a19"
-        },
-        {
-          "title": "Europe needs to learn to choose greed over fear",
-          "url": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
-          "description": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
-          "source": "Financial Times",
-          "sourceId": "ft",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T13:00:00.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.709Z",
-          "fetchStrategy": "rss",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
-          "id": "a20"
-        },
-        {
-          "title": "No Evidence China Directed Spying on Nvidia CEO: WSJ - THE ELEC, Korea Electronics Industry Media",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90U0w1dEZGcXo0bzkzUXFNUGN4c3FnbnlWcklIV0R6QnJpLWxLRVNLRndtZjdfUEY0VWhHQk5LNjRJbWJvSFlsOVBTTlVRRUZZU0plWmRoOFpoMlVqLWhNSHBUNUVQbW8?oc=5",
-          "description": "No Evidence China Directed Spying on Nvidia CEO: WSJ THE ELEC, Korea Electronics Industry Media",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T11:38:51.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "THE ELEC, Korea Electronics Industry Media",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "No Evidence China Directed Spying on Nvidia CEO: WSJ THE ELEC, Korea Electronics Industry Media",
-          "id": "a21"
-        },
-        {
-          "title": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdG1QTnM5aVdtVnI2TXQ0ZFpXaENIcGhUZU5jd1lQR25xdzFLNlhMV0tidW5Oajk0WDZPZ1dac0VPb3N0LXB2QnZnTk9hNnVrUlUxT1Uwcy1lZk5MWG8wa0duRUNvRXRybThfeDlEZks4QTZCSVVpanpmd3R6Umw1VmNTUGR1d1kteF9nVnBJRVVUTjFuQ3NVN1NR?oc=5",
-          "description": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand Yahoo Finance",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T11:09:12.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Yahoo Finance",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "market-performance",
-          "subLabel": "market-performance",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand Yahoo Finance",
-          "id": "a22"
-        },
-        {
-          "title": "Nvidia’s Jensen Huang faces Congress: Why the AI chip scandal could reshape US-China tech relations - Business Today",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFVvQU1iUUl6eDBBdndUUy12VnFGckRfSThWTFNEXzZoR2s5QzZrd0lQWFRtX1gxUWZEbkVOYUNKUzlHZnJBRDNyUzJOLUM5VElVbGtac19YTUlCVVdtQTN1UjhyOS1QSHhfOHg4MUJPdFZmOWFPZ1lITUdocDFlWTYySmdDbmJOMWs3Rlh0cXQ4UWRDanpEV3JLNUJwT3pkUVA0QjhVYUo3WmpiM3FtNW4zbUVKaG0tTWxudGRINUJmRl9PMWxrQ0VJZER1RWgwU3YtT1U5Q2VEcVRwY1JvWWpDZFg5d0JhdFZ3akhwTDNDQVVjeUVDNHh30gH_AUFVX3lxTE5HVUpOWElfV2lMSW1GdVpSOHhrX3VFbVBicW1YR25sRTl0REk3VUFGdm95ak5VMFNCMW1Wb2VKdnZpRXlXRU1Ba0dIZFgwbFZrOHZTTldPYUlDdGo4TWN6dUpQWUJtMWVGaFJnTkxOeDZ3Sll6eG5nNDh6MTdxaWtzb1RwTWZBd0Y5X0N3OXJEa1diS3hFMWJ2RHdXUmcwclJNRjViSXV5alY5dU5rSkdvbmFLWUZfXzB6ckVaUzBDRmxIcG5zcGR6VzF1VFZhVlF5SHhqeHk0ZnNSc0pDQU92QXAzNEFKUkNnTy1LMDhLZk1BOWdQWEJuMHdzX3FSUQ?oc=5",
-          "description": "Nvidia’s Jensen Huang faces Congress: Why the AI chip scandal could reshape US-China tech relations Business Today",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T10:51:05.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Business Today",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Nvidia’s Jensen Huang faces Congress: Why the AI chip scandal could reshape US-China tech relations Business Today",
-          "id": "a23"
-        },
-        {
-          "title": "Huang to Testify on AI Chip Export Controls - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa0JKVFF1bTB0ellmaFg2MUQ4dEZGZE5ES0pwYXRKTDlfcFRqRVhZbFM2XzJyX2IxeURHdVU0NVhUcHVBS1p3V1h0eDFLSldnLTVVWXNKY0V0UHZCM1pKNVJhTktLQzBJQ0t1bkd3ZXpHZFJxeTdFdlpOUThIQUJ6LWhwTExwdw?oc=5",
-          "description": "Huang to Testify on AI Chip Export Controls Wisevoter",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T10:13:21.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Wisevoter",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Huang to Testify on AI Chip Export Controls Wisevoter",
-          "id": "a24"
-        },
-        {
-          "title": "US lawmakers summon Nvidia chief over alleged chip smuggling to China - Newswav",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEVvZjhBU05zWUhXbTZQaEEtTGJVMFFQOWRKUG5wdkpVUUY5ZFhRRDlzMTdQNHNxZ01PbFpnZzRVYzZyWURia2hISkczZUV1RnhVeXJEbGJJNm9DUlgtSTNXdFB6a2FocjFTVDhoRDUtbWdrbkZmVWtSWEl1MUpubzdPc0JGU3NPRXpSY040Qjh4Y2Vmc003MnNhbmlVM21hUk9NdjJtdk50VE1nODIw?oc=5",
-          "description": "US lawmakers summon Nvidia chief over alleged chip smuggling to China Newswav",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T05:44:00.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Newswav",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "US lawmakers summon Nvidia chief over alleged chip smuggling to China Newswav",
-          "id": "a25"
-        },
-        {
-          "title": "How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs - The Star",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNDlVN1pUekR2Yk1KaFJIOWdnZ1M0NTFUb1hZM3RsU3VIODRSRVZwNzVpWUNrbnpDdU1rbmVtWldJTW1KRTZwSWUyN08zSU95b05BRENFaWV5SklYVHA1NUFucjVVZ1dHNnY3ejV2TUhvMlBZVzl1T1RiMzNDS0w4dVlGRTJUNUFCT245d1hUZml2ZU9lZEdsYWVNcFRQX29tSEg3U0ZIODJMWWNPSmRRT2tJb24tVWJSRTNJVmNmaHlob2xqT1JIcGJXNmtxZEFlbTdV?oc=5",
-          "description": "How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs The Star",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T04:11:00.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "The Star",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs The Star",
-          "id": "a26"
-        },
-        {
-          "title": "Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns - 联合早报",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON29FNFB5bDlTZnBTNGNzOWhGUmUydkd6bU9EOWh3TGtGU3dwakVtZ3JqbXljbG13WTJXUkZBUXMzeVNIU0NWMS1KNkl0b1ZuZ0VzSkZoX1hqSDFXa3VvLVpqUUROSlc2V1FLeE1ZSm5IY3dHZUd0bzBvUFBDRnFobWZ5enR1aTJmT1paeFVvaUdnbXRmcUM3Z0llUEFjVk5McVBpcjBFZjlEaC10ZnBjdF9lTzNLUU9aY2U2M2ZXYVVaQjBRdnhFZ2JiLWw3ME41bFE?oc=5",
-          "description": "Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns 联合早报",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-29T03:59:11.000Z",
-          "fetchedAt": "2026-11-30T02:58:56.916Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "联合早报",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns 联合早报",
-          "id": "a27"
+          "id": "a31"
         },
         {
           "title": "Qualcomm and Nvidia Soar 20% in a Week as Chips Rebound. Qualcomm Just Set CEO Award Hurdles Up to $500",
@@ -690,7 +742,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-28T20:38:24.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -698,7 +750,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Key TakeawaysQualcomm shares jumped 20% in the past week, as did Nvidia, in a chip rebound. New stock awards for Qualcomm’s CEO and CFO pay out only if the shares reach $250 to $500.",
-          "id": "a28"
+          "id": "a32"
         },
         {
           "title": "Virtually no economic growth in UPC contracting member states: meanwhile, strong growth in U.S., China, India, Indonesia, and even UK",
@@ -708,7 +760,7 @@
           "sourceId": "ip-fray",
           "sourceGroup": "ip",
           "publishedAt": "2026-11-28T14:24:12.000Z",
-          "fetchedAt": "2026-11-30T02:58:54.241Z",
+          "fetchedAt": "2026-11-30T14:32:18.709Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -717,7 +769,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "On balance, the UPC's contracting member are facing economic stagnation. The weighted annualized growth rate is only 0.31%.",
-          "id": "a30"
+          "id": "a34"
         },
         {
           "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -727,7 +779,7 @@
           "sourceId": "techcrunch",
           "sourceGroup": "tech",
           "publishedAt": "2026-11-28T14:00:00.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.048Z",
+          "fetchedAt": "2026-11-30T14:32:12.568Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -736,7 +788,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-          "id": "a31"
+          "id": "a35"
         },
         {
           "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
@@ -746,7 +798,7 @@
           "sourceId": "ip-fray",
           "sourceGroup": "ip",
           "publishedAt": "2026-11-28T09:17:54.000Z",
-          "fetchedAt": "2026-11-30T02:58:54.241Z",
+          "fetchedAt": "2026-11-30T14:32:18.709Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -757,7 +809,7 @@
             "oem"
           ],
           "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-          "id": "a32"
+          "id": "a36"
         },
         {
           "title": "How Many Shares of Microchip or Qualcomm Pay $1,000 a Month in Dividends?",
@@ -767,7 +819,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-27T22:35:20.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -775,7 +827,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Key TakeawaysAt today’s prices, about 6,594 shares of Microchip Technology, costing about $398,100, or about 3,261 shares of Qualcomm, costing about $584,600, would each pay $1,000 a month in dividends.",
-          "id": "a33"
+          "id": "a37"
         },
         {
           "title": "Qualcomm Stocks Climb 4.18% After Tying CEO Award to $500 Share Price",
@@ -785,7 +837,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-27T18:19:11.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -793,7 +845,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Qualcomm granted up to $65 million in performance stock to its top two executives, paying only at price milestones from $250 to $500.",
-          "id": "a34"
+          "id": "a38"
         },
         {
           "title": "Qualcomm (QCOM) Stock Is Up 6.9% Today: Chip Stocks Rally With Market",
@@ -803,7 +855,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-27T17:15:18.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -811,7 +863,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "27, the shares rose 6.9% as chip stocks rallied with the broader market, without company-specific news.",
-          "id": "a36"
+          "id": "a40"
         },
         {
           "title": "Qualcomm Is Betting Big on a $5 Billion Opportunity. Here’s What It Could Mean for the Stock",
@@ -821,7 +873,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-11-27T16:33:19.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "customers-partners",
@@ -829,49 +881,12 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Handsets are shrinking, the stock just whipsawed double digits, and Wall Street analysts mostly shrug. Yet one fast-growing business, limited by supply instead of demand, may be quietly rewriting Qualcomm's story. Can it outrun the risks hiding in its customer list?",
-          "id": "a37"
-        },
-        {
-          "title": "Why Is Qualcomm Stock Rallying Today?",
-          "url": "https://investorshub.advfn.com/market-news/article/40788/why-is-qualcomm-stock-rallying-today?.tsrc=rss",
-          "description": "Shares of Qualcomm (NASDAQ:QCOM) rose 3. 3% to $174.",
-          "source": "Yahoo Finance",
-          "sourceId": "yahoo-finance",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-27T11:50:39.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
-          "fetchStrategy": "rss",
-          "section": "macro-environment",
-          "subCategory": "market-performance",
-          "subLabel": "market-performance",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Shares of Qualcomm (NASDAQ:QCOM) rose 3.",
-          "id": "a40"
-        },
-        {
-          "title": "Netherlands, US row escalates over ASML curbs",
-          "url": "https://www.mobileworldlive.com/europe/asml-hits-out-at-proposed-us-curbs/",
-          "description": "The Dutch government widened a row with the US after stepping up opposition to proposed legislation designed to restrict ASML chip equipment sales to China. The post Netherlands, US row escalates over ASML curbs appeared first on Mobile World Live.",
-          "source": "Mobile World Live",
-          "sourceId": "mobile-world-live",
-          "sourceGroup": "telecom",
-          "publishedAt": "2026-11-27T11:15:19.000Z",
-          "fetchedAt": "2026-11-30T02:58:55.447Z",
-          "fetchStrategy": "rss",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "The Dutch government widened a row with the US after stepping up opposition to proposed legislation designed to restrict ASML chip equipment sales to China. The post Netherlands, US row escalates over ASML curbs appeared first on Mobile World Live.",
           "id": "a41"
         }
       ]
     },
     "competitors": {
-      "generatedAt": "2026-11-30T02:58:56.952Z",
+      "generatedAt": "2026-11-30T14:32:21.541Z",
       "date": "2026-11-30",
       "section": "competitors",
       "sectionTitle": "Competitors",
@@ -882,57 +897,98 @@
       "articles": []
     },
     "stakeholders": {
-      "generatedAt": "2026-11-30T02:58:56.952Z",
+      "generatedAt": "2026-11-30T14:32:21.541Z",
       "date": "2026-11-30",
       "section": "stakeholders",
       "sectionTitle": "Key Stakeholders",
       "briefing": {
-        "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 3 articles were aggregated from monitored sources.",
+        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 4 articles were aggregated from monitored sources.",
         "keyTakeaways": [
           {
-            "text": "Semiconductors: The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive",
+            "text": "market-performance: Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
             "articleIds": [
-              "a14"
+              "a2"
             ],
-            "subCategory": "semiconductors"
+            "subCategory": "market-performance"
           },
           {
-            "text": "Geopolitics & Export Controls: The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZT",
+            "text": "Geopolitics & Export Controls: Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at Th",
             "articleIds": [
-              "a32"
+              "a7"
             ],
             "subCategory": "geopolitics-export-controls"
           },
           {
-            "text": "Foundries: Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s bus",
+            "text": "Semiconductors: A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
             "articleIds": [
-              "a38"
+              "a9"
             ],
-            "subCategory": "foundry"
+            "subCategory": "semiconductors"
           }
         ]
       },
       "articles": [
         {
-          "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-          "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-          "description": "The base model Dell XPS 13 is just $500 right now. | Photo: Antonio G. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief. If your current computer is working well for you, good. Happy for you. But if you’re in the market for something more powerful, bigger, smaller, thinner, etc. — and you prefer new over used — you can save some decent dough on MacBooks, Windows notebooks, and gaming laptops. The biggest savings are typically reserved for more expensive laptops, like models running Nvidia’s new RTX Spark platform — which are getting their first major discounts. There are some decent deals on cheaper laptops too, though, including the MacBook Neo. The current $100 discount on Apple’s budget laptop might seem like small potatoes considering it’s just a return to its original price, but it’s the best you can do for now (if you can’t hold out for a rumored new one in 2027). Dell’s latest XPS 13 is the strongest competitor to the Neo yet, and it’s also an exceptional value right now — discounted to just $500 ($300 off). It’s limited to 8GB of RAM at that price, but I was pleasantly surprised how well it performed during my time reviewing it. As always, the deals below are for laptops we’ve reviewed or tested firsthand in some way at The Verge — either that exact model or a similar one we expect to be equally good. There are many laptops out there and myriad deals running now through Cyber Monday, but if any of these fit your needs, you can’t go wrong. Dell XPS 13 (2026) The best XPS 13 in years. It doesn’t have a headphone jack and starts with only 8GB of RAM, but it’s an excellent thin-and-light with a great screen, a solid Intel chip, and speedy storage. Where to Buy: $799.99 $499.99 at Best Buy (8GB / 512GB) $1799.99 $1249.99 at Dell (16GB / 1TB) $999.99 at Best Buy (16GB / 512GB) MacBook Neo Apple’s most affordable laptop uses the same A18 Pro chip found in the iPhone 16 Pro. It features a vibrant 13-inch display, surprisingly good speakers, and 8GB of RAM, making it a solid option for students and anyone who needs a laptop for everyday tasks. Read our review. Where to Buy: $799 $699 at Amazon (512GB, Touch ID) $699 $649 at Best Buy (256GB) $699 $599 at Amazon (256GB) Microsoft Surface Laptop 13-inch (8GB, 2026) The latest 13-inch Surface Laptop has lower starting specs than the 2025 model, with 8GB of RAM, but it’s still a well-put-together laptop that now feels better to use after some notable Windows 11 updates. Read our review. Where to Buy: $949.99 $599.99 at Best Buy $949.99 $849.99 at Microsoft Apple MacBook Air 13 (M5) Apple’s latest MacBook Air features an M5 chip and starts with 512GB of storage, with significantly faster performance than prior generations. It’s still an excellent machine despite the higher base price, especially given the battery life and speakers. Read our review. Where to Buy: $1299 $1134 at Amazon (512GB) $1299 $999 at Best Buy (512GB) $1599 $1199 at Amazon (1TB) Apple MacBook Pro 14 (2026, M6) Apple gave its base model MacBook Pro an upgrade to a 12-core M6 chip for 2026, and not a whole lot else. Read our review. Where to Buy: $1999 $1749 at Amazon $1999 $1849 at Best Buy Apple MacBook Pro (M5 Pro / Max, 2026) The non-OLED M5 Pro and M5 Max versions of the MacBook Pro deliver exceptional power and speed, making them ideal for creative work while offering best-in-class battery life. Read our review. Where to Buy: $2499 $2199 at Amazon (14-inch M5 Pro, 1TB SSD, 24GB RAM) $2499 $2249 at Best Buy (14-inch M5 Pro, 1TB SSD, 24GB RAM) $2999 $2699 at Amazon (16-inch M5 Pro, 1TB SSD, 24GB RAM) Apple MacBook Pro with PROLED XDR Display Apple’s latest (and priciest) MacBook Pro is its first with a touchscreen. The new PROLED models pack familiar M5 Pro and M5 Max chips into a thinner and lighter chassis. Read our review. Where to Buy: $3399 $3249 at Best Buy (16-inch, M5 Pro, 24GB, 1TB) Dell XPS 14 (2026) An incredibly nice-feeling laptop with great battery life and a love-it-or-hate-it latticeless keyboard. Read our review. Where to Buy: $2249.99 $1499.99 at Dell (IPS, Intel 325, 16GB, 512GB) $2469.99 at Dell (OLED, Intel 358H, 32GB, 1TB) Lenovo IdeaPad Slim 3x The IdeaPad Slim 3x offers a 15.3-inch touchscreen and a comfortable keyboard. It runs a base Snapdragon X chip, making it well suited for the basics. The real highlights are battery life and port selection. The speakers, however, are terrible. Read our review. Where to Buy: $749.99 $499.99 at Best Buy Lenovo IdeaPad Slim 3i (2026) One of Lenovo’s new alternatives to the MacBook Neo, with an Intel Wildcat Lake chip, 8GB of RAM, and plenty of ports. Where to Buy: $729.99 $399.99 at Best Buy (Intel Core 5, 8GB, 256GB) Acer Chromebook Plus Spin 514 (2025) A great convertible Chromebook with fantastic battery life. Read our review. Where to Buy: $999 $499 at Best Buy Asus Zenbook A16 A 16-inch laptop that’s as light as a 13-inch MacBook Air, packing a powerful Snapdragon X2 Elite Extreme chip and 48GB of RAM. Where to Buy: $1999.99 $1699.99 at Best Buy $2199.99 $1699.99 at Asus Asus Zenbook A14 Asus’s Zenbook A14 is a bit of a MacBook Air wannabe, but it’s a compelling alternative if you value a superlight Windows laptop with long battery life. The 2025 model sports an Arm-based Qualcomm Snapdragon X Plus chip, a nice 14-inch OLED display, and a sleek textured beige finish. Where to Buy: $1599.99 $1199.99 at Best Buy (Snapdragon X, 32GB, 1TB) Asus Zenbook Duo (2026) An expensive but excellent dual-screen laptop with a powerful Intel Panther Lake chip. The only thing better than a lovely OLED display is having two of them. Read our review. Where to Buy: $2699.99 $2399.99 at Best Buy HyperX Omen 15 (2026) The Omen 15 isn’t as affordable as its previous generations, but its upgrade to an RTX 50-series GPU means access to Nvidia’s latest DLSS game enhancements. Read our review. Where to Buy: $1769.99 $1349.99 at Amazon (Intel Ultra 7 365H, RTX 5050, 16GB, 1TB) $1609 $1199 at Walmart (Intel Core 5 210H, RTX 5050, 16GB, 512GB) $1899 $1199 at Walmart (AMD Ryzen 7 8745HX, RTX 5060, 16GB, 1TB) Asus ROG Zephyrus G14 (2026, Intel) Our favorite do-it-all gaming laptop for everyday use and portability got a nice upgrade for 2026: a faster Intel chip, better battery life, and a full-size SD card slot. It also got much more expensive than its previous generation. Read our review. Where to Buy: $3199.99 $2679.99 at Best Buy (RTX 5070 Ti, 16GB, 1TB) HP OmniBook 5 14 (2025, Snapdragon X Plus) A nice OLED, 16GB of RAM, and marathon battery life in a travel-friendly laptop with an affordable price. Build quality is only okay. Read our review. Where to Buy: $1299.99 $649.99 at HP Acer Swift Go 16 AI One of Acer’s most affordable 16-inch laptops can be had with either Intel or AMD chips. The large display isn’t particularly bright or high resolution, but it’s got a smooth 120Hz refresh. Where to Buy: $1549.99 $1299.99 at Best Buy (Intel Core Ultra 7, 32GB, 1TB) Lenovo Yoga Pro 9n Lenovo’s Yoga Pro 9n with an 18-core RTX Spark chip has a high quality 15.3-inch OLED display and comes with a stylus you can use on either its screen or trackpad. Read our initial Nvidia RTX Spark hands-on. Where to Buy: $3299.99 $2829 at Best Buy (RTX Spark 18-core, 32GB, 1TB) Update, November 29th: Updated to reflect current pricing / availability.",
+          "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
+          "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g&.tsrc=rss",
+          "description": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U. S.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T14:08:31.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
+          "fetchStrategy": "rss",
+          "section": "macro-environment",
+          "subCategory": "market-performance",
+          "subLabel": "market-performance",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
+          "id": "a2"
+        },
+        {
+          "title": "The Verge’s guide to Cyber Monday 2026",
+          "url": "https://www.theverge.com/gadgets/1027765/black-friday-cyber-monday-guide-2026",
+          "description": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money. The contents of this page will be updated regularly throughout the remainder of the shopping holiday, too, so you can keep up with the latest deals and discounts. Category Deals The best Cyber Monday deals we’ve found so far Here are our favorite deals from REI’s giant Holiday Sale Here are the Apple deals actually worth picking up ahead of Black Friday Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday Dreame and Eufy are offering nearly 60 percent off robovacs for Black Friday These Cyber Monday deals help take some of the sting out of buying a laptop Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday Our favorite headphones and earbuds are cheaper than ever for Black Friday Here are the best Black Friday deals you can still grab for $30 or less The best Cyber Monday deals on our favorite smart home gear The best robot vacuums we’ve tested are up to 60 percent off for Black Friday Many of our favorite Blu-ray movies are over 50 percent off for Black Friday The 25 best gaming deals we’ve found so far for Black Friday These are some of our favorite Cyber Monday deals under $100 Here’s what other Verge readers bought during Black Friday A tech girlie’s Black Friday guide to fabulous nails The OLED gaming monitor deals are plentiful during Cyber Monday These early Cyber Monday gaming laptop deals offer the most GPU for the least money Breakout Tech Deals The Apple Watch Series 12 is cheaper than ever ahead of Black Friday HBO Max is offering one of the best Black Friday deals we’ve seen this year Peacock subscriptions are up to 66 percent off for Black Friday My trusty 27-inch Alienware QD-OLED gaming monitor is just $280 Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday Nintendo’s Switch 2 console is $50 off for Black Friday Amazon’s first digital photo frame is up to 50 percent off for Black Friday Some of our favorite Switch 2 games are cheaper through Black Friday Eufy’s Omni C28 is 53 percent off ahead of Black Friday Our go-to earbuds for taking calls have fallen to their lowest price to date Sony’s WH-1000XM5 are cheaper than ever for Black Friday Multiplying your Switch 2’s storage costs less than usual right now Amazon’s last-gen Kindle Paperwhite hasn’t been this cheap since June Sonos is taking up to 30 percent off speakers and soundbars right now You can grab two months of Paramount Plus for just $2.99 for Black Friday Sony’s impressive Bravia 8 II OLED hits a new low price ahead of Black Friday The MacBook Neo is receiving a rare $100 discount for Black Friday JBL’s headphones that are great for in-flight entertainment are 67 percent off Scoop up three great 4K Blu-ray movies for $33 Some of our favorite PlayStation games are steeply discounted for Black Friday Sony’s PlayStation 5 accessories are cheaper ahead of Black Friday The Fire TV Stick 4K Plus is on sale for less than Amazon’s entry-level streamer CMF’s milk carton-shaped Bluetooth speaker is down to a new low price Fanttik’s S1 Pro electric screwdriver is $40 off in the run-up to Black Friday LG’s budget-friendly B6E OLED TV is up to 50 percent off this weekend Here’s where you can save (a little) on the Ocarina of Time remake The Fairphone 6 Plus is modular, repairable, and $100 off right now Amazon is knocking almost $50 off six months of Apple TV Harman Kardon’s classic, see-through SoundSticks 4 are half off You can lock in Hulu and Disney Plus for as low as $5 per month for a year Xteink’s pocketable X4 Classic e-reader is down to just $55 for Black Friday The Garmin Forerunner 265S is down to $300, its best price of the year The Oura Ring 5 just got its biggest discount ever for Black Friday The SE 3 is the Apple Watch most people should buy on Black Friday You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24 Anker’s 100W universal travel charger is down to $60, its lowest price yet Sony’s 1000XM4C headphones are a Black Friday bargain at $198 Apple’s latest AirTags have dropped to just $18 a pop for Black Friday The new iPad Mini is getting its first major discount for Black Friday Nothing’s ANC-equipped earbuds are on sale for less than $20 for Black Friday The M5 MacBook Air just got its biggest discount since Apple raised the price Kodak’s adorable Charmera keychain camera is on sale for just $30 Govee’s smart outdoor lights are 30 percent off just in time for the holidays Birdbuddy’s latest smart feeders are still at their low Black Friday prices You can get a Pixel 11 Pro for what flagship phones used to cost You can save $20 on Nimble’s splittable 10,000mAh power bank right now My Frame TV died on Black Friday, so I bought a Hisense instead Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday The tech blogger’s portable espresso grinder of choice is on sale The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son L’Oreal’s fancy hairdryer is 25 percent off for Cyber Monday The very fun Nex Playground is 30 percent off during Cyber Monday Apple’s trusty USB-C EarPods are half off during Cyber Monday News and Tips How The Verge is picking which Black Friday deals to share Here are the shipping and return policies for all the big-name retailers How to shop like a pro during Black Friday and Cyber Monday Here’s when the Black Friday sales start at Walmart, Target, and other retailers We’re giving away a bag filled with almost $900 worth of tech for Black Friday Here are the price-matching policies for Best Buy, Walmart, and others",
           "source": "The Verge",
           "sourceId": "the-verge",
           "sourceGroup": "tech",
-          "publishedAt": "2026-11-29T17:53:06.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.966Z",
+          "publishedAt": "2026-11-30T13:30:00.000Z",
+          "fetchedAt": "2026-11-30T14:32:13.244Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "oem",
+            "platform-partner"
+          ],
+          "summary": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money.",
+          "id": "a7"
+        },
+        {
+          "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
+          "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+          "description": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-11-30T13:00:04.000Z",
+          "fetchedAt": "2026-11-30T14:32:12.708Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
           "subLabel": "Semiconductors",
           "competitors": [],
           "stakeholders": [
-            "oem",
-            "platform-partner"
+            "oem"
           ],
-          "summary": "The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief.",
-          "id": "a14"
+          "summary": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
+          "id": "a9"
         },
         {
           "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
@@ -942,7 +998,7 @@
           "sourceId": "ip-fray",
           "sourceGroup": "ip",
           "publishedAt": "2026-11-28T09:17:54.000Z",
-          "fetchedAt": "2026-11-30T02:58:54.241Z",
+          "fetchedAt": "2026-11-30T14:32:18.709Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -953,31 +1009,10 @@
             "oem"
           ],
           "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-          "id": "a32"
-        },
-        {
-          "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple",
-          "url": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple?ref=yahoofinance&tlnk=yf-261127-wff3mmwm&.tsrc=rss",
-          "description": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-          "source": "Yahoo Finance",
-          "sourceId": "yahoo-finance",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-11-27T13:40:36.000Z",
-          "fetchedAt": "2026-11-30T02:58:49.126Z",
-          "fetchStrategy": "rss",
-          "section": "stakeholders",
-          "subCategory": "foundry",
-          "subLabel": "Foundries",
-          "competitors": [],
-          "stakeholders": [
-            "oem",
-            "foundry"
-          ],
-          "summary": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-          "id": "a38"
+          "id": "a36"
         }
       ]
     }
   },
-  "totalArticles": 43
+  "totalArticles": 45
 }
