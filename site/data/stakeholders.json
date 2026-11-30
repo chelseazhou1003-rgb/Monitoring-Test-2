@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:57:38.455Z",
+  "generatedAt": "2026-11-30T02:58:56.952Z",
   "date": "2026-11-30",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,21 +9,21 @@
       {
         "text": "Semiconductors: The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive",
         "articleIds": [
-          "a4"
+          "a14"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Geopolitics & Export Controls: The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZT",
         "articleIds": [
-          "a31"
+          "a32"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Foundries: Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s bus",
         "articleIds": [
-          "a37"
+          "a38"
         ],
         "subCategory": "foundry"
       }
@@ -38,7 +38,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-11-29T17:53:06.000Z",
-      "fetchedAt": "2026-11-29T20:57:32.173Z",
+      "fetchedAt": "2026-11-30T02:58:49.966Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -49,7 +49,7 @@
         "platform-partner"
       ],
       "summary": "The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief.",
-      "id": "a4"
+      "id": "a14"
     },
     {
       "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
@@ -59,7 +59,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-11-28T09:17:54.000Z",
-      "fetchedAt": "2026-11-29T20:57:36.828Z",
+      "fetchedAt": "2026-11-30T02:58:54.241Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -70,7 +70,7 @@
         "oem"
       ],
       "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-      "id": "a31"
+      "id": "a32"
     },
     {
       "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple",
@@ -80,7 +80,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-27T13:40:36.000Z",
-      "fetchedAt": "2026-11-29T20:57:31.523Z",
+      "fetchedAt": "2026-11-30T02:58:49.126Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "foundry",
@@ -91,7 +91,7 @@
         "foundry"
       ],
       "summary": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-      "id": "a37"
+      "id": "a38"
     }
   ]
 }

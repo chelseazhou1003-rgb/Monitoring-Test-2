@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:57:38.455Z",
+  "generatedAt": "2026-11-30T02:58:56.952Z",
   "date": "2026-11-30",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,14 +9,14 @@
       {
         "text": "Semiconductors: The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive",
         "articleIds": [
-          "a4"
+          "a14"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
         "articleIds": [
-          "a28"
+          "a29"
         ],
         "subCategory": "mobile-chips"
       }
@@ -31,7 +31,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-11-29T17:53:06.000Z",
-      "fetchedAt": "2026-11-29T20:57:32.173Z",
+      "fetchedAt": "2026-11-30T02:58:49.966Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -42,7 +42,7 @@
         "platform-partner"
       ],
       "summary": "The base model Dell XPS 13 is just $500 right now. Di Benedetto / The Verge Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, the remaining deals can offer a little relief.",
-      "id": "a4"
+      "id": "a14"
     },
     {
       "title": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
@@ -52,7 +52,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-28T16:27:08.000Z",
-      "fetchedAt": "2026-11-29T20:57:31.523Z",
+      "fetchedAt": "2026-11-30T02:58:49.126Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -60,7 +60,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
-      "id": "a28"
+      "id": "a29"
     },
     {
       "title": "Does Qualcomm Stock Have A Future?",
@@ -70,7 +70,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-27T12:45:29.000Z",
-      "fetchedAt": "2026-11-29T20:57:31.523Z",
+      "fetchedAt": "2026-11-30T02:58:49.126Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -78,7 +78,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-      "id": "a38"
+      "id": "a39"
     }
   ]
 }
