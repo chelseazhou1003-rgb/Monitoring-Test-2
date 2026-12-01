@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T14:32:21.542Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T05:12:22.863Z",
+  "date": "2026-12-01",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 3,
-      "topHeadline": "Sonatus Collaborates with Qualcomm on New Categories of In-Vehicle AI Use Cases on the Snapdragon Cockpit Elite Platform",
-      "topHeadlineId": "a3",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Mobile Chips (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources."
+      "articleCount": 6,
+      "topHeadline": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
+      "topHeadlineId": "a23",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Wireless Communication (2 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -19,31 +19,31 @@
     "growth-areas": {
       "title": "Growth Areas",
       "articleCount": 1,
-      "topHeadline": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO",
-      "topHeadlineId": "a39",
-      "briefingSummary": "One article today covering Embodied AI & Robotics. Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first "
+      "topHeadline": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
+      "topHeadlineId": "a37",
+      "briefingSummary": "One article today covering On-Device AI / Edge AI. Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.D"
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 37,
-      "topHeadline": "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings",
+      "articleCount": 54,
+      "topHeadline": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (29 articles), market-performance (7 articles), Customers & Partners (1 article). A total of 37 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (48 articles), market-performance (5 articles), Customers & Partners (1 article). A total of 54 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
-      "articleCount": 0,
-      "topHeadline": null,
-      "topHeadlineId": null,
-      "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
+      "articleCount": 1,
+      "topHeadline": "Huawei 5G patent claims revoked at UPC; HMD seeks CJEU FRAND clarification",
+      "topHeadlineId": "a47",
+      "briefingSummary": "One article today covering Geopolitics & Export Controls. Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 4,
-      "topHeadline": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
-      "topHeadlineId": "a2",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 4 articles were aggregated from monitored sources."
+      "articleCount": 6,
+      "topHeadline": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+      "topHeadlineId": "a6",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), On-Device AI / Edge AI (1 article), Platform & Ecosystem Partners (1 article). A total of 6 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 45
+  "totalArticles": 68
 }

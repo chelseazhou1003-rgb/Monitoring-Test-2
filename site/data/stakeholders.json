@@ -1,35 +1,112 @@
 {
-  "generatedAt": "2026-11-30T14:32:21.541Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T05:12:22.861Z",
+  "date": "2026-12-01",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), On-Device AI / Edge AI (1 article), Platform & Ecosystem Partners (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "market-performance: Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
+        "text": "Geopolitics & Export Controls: Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
         "articleIds": [
-          "a2"
-        ],
-        "subCategory": "market-performance"
-      },
-      {
-        "text": "Geopolitics & Export Controls: Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at Th",
-        "articleIds": [
-          "a7"
+          "a6"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
+        "text": "On-Device AI / Edge AI: Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Art",
+        "articleIds": [
+          "a37"
+        ],
+        "subCategory": "on-device-ai"
+      },
+      {
+        "text": "Platform & Ecosystem Partners: Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GL",
+        "articleIds": [
+          "a38"
+        ],
+        "subCategory": "platform-partner"
+      },
+      {
+        "text": "market-performance: Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
+        "articleIds": [
+          "a50"
+        ],
+        "subCategory": "market-performance"
+      },
+      {
         "text": "Semiconductors: A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
         "articleIds": [
-          "a9"
+          "a55"
         ],
         "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
+    {
+      "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+      "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+      "description": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
+      "source": "Financial Times",
+      "sourceId": "ft",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-01T03:42:20.000Z",
+      "fetchedAt": "2026-12-01T05:12:16.552Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
+      "id": "a6"
+    },
+    {
+      "title": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/global-edge-artificial-intelligence-ai-154400480.html?.tsrc=rss",
+      "description": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global edge artificial intelligence (AI) processor market is experiencing rapid expansion, driven by increasing demand for real-time data processing, low-latency computing and ener",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-11-30T15:44:00.000Z",
+      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchStrategy": "rss",
+      "section": "growth-areas",
+      "subCategory": "on-device-ai",
+      "subLabel": "On-Device AI / Edge AI",
+      "competitors": [],
+      "stakeholders": [
+        "oem",
+        "platform-partner"
+      ],
+      "summary": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global edge artificial intelligence (AI) processor market is experiencing rapid expansion, driven by increasing demand for real-time data processing, low-latency computing and ener",
+      "id": "a37"
+    },
+    {
+      "title": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
+      "url": "https://finance.yahoo.com/technology/articles/advanced-risc-machine-arm-microprocessor-153600641.html?.tsrc=rss",
+      "description": "Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Advanced RISC Machine (ARM) Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Advanced RISC Machine (ARM) Microprocessor Market to Reach $19.89 Billion by 2030 as AI, Edge Computing and Smartphone Demand Accelerate The global advanced RI",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-11-30T15:36:00.000Z",
+      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchStrategy": "rss",
+      "section": "stakeholders",
+      "subCategory": "platform-partner",
+      "subLabel": "Platform & Ecosystem Partners",
+      "competitors": [],
+      "stakeholders": [
+        "oem",
+        "platform-partner"
+      ],
+      "summary": "Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Advanced RISC Machine (ARM) Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Advanced RISC Machine (ARM) Microprocessor Market to Reach $19.89 Billion by 2030 as AI, Edge Computing and Smartphone Demand Accelerate The global advanced RI",
+      "id": "a38"
+    },
     {
       "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
       "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g&.tsrc=rss",
@@ -38,7 +115,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T14:08:31.000Z",
-      "fetchedAt": "2026-11-30T14:32:12.708Z",
+      "fetchedAt": "2026-12-01T05:12:16.319Z",
       "fetchStrategy": "rss",
       "section": "macro-environment",
       "subCategory": "market-performance",
@@ -48,29 +125,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
-      "id": "a2"
-    },
-    {
-      "title": "The Verge’s guide to Cyber Monday 2026",
-      "url": "https://www.theverge.com/gadgets/1027765/black-friday-cyber-monday-guide-2026",
-      "description": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money. The contents of this page will be updated regularly throughout the remainder of the shopping holiday, too, so you can keep up with the latest deals and discounts. Category Deals The best Cyber Monday deals we’ve found so far Here are our favorite deals from REI’s giant Holiday Sale Here are the Apple deals actually worth picking up ahead of Black Friday Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday Dreame and Eufy are offering nearly 60 percent off robovacs for Black Friday These Cyber Monday deals help take some of the sting out of buying a laptop Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday Our favorite headphones and earbuds are cheaper than ever for Black Friday Here are the best Black Friday deals you can still grab for $30 or less The best Cyber Monday deals on our favorite smart home gear The best robot vacuums we’ve tested are up to 60 percent off for Black Friday Many of our favorite Blu-ray movies are over 50 percent off for Black Friday The 25 best gaming deals we’ve found so far for Black Friday These are some of our favorite Cyber Monday deals under $100 Here’s what other Verge readers bought during Black Friday A tech girlie’s Black Friday guide to fabulous nails The OLED gaming monitor deals are plentiful during Cyber Monday These early Cyber Monday gaming laptop deals offer the most GPU for the least money Breakout Tech Deals The Apple Watch Series 12 is cheaper than ever ahead of Black Friday HBO Max is offering one of the best Black Friday deals we’ve seen this year Peacock subscriptions are up to 66 percent off for Black Friday My trusty 27-inch Alienware QD-OLED gaming monitor is just $280 Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday Nintendo’s Switch 2 console is $50 off for Black Friday Amazon’s first digital photo frame is up to 50 percent off for Black Friday Some of our favorite Switch 2 games are cheaper through Black Friday Eufy’s Omni C28 is 53 percent off ahead of Black Friday Our go-to earbuds for taking calls have fallen to their lowest price to date Sony’s WH-1000XM5 are cheaper than ever for Black Friday Multiplying your Switch 2’s storage costs less than usual right now Amazon’s last-gen Kindle Paperwhite hasn’t been this cheap since June Sonos is taking up to 30 percent off speakers and soundbars right now You can grab two months of Paramount Plus for just $2.99 for Black Friday Sony’s impressive Bravia 8 II OLED hits a new low price ahead of Black Friday The MacBook Neo is receiving a rare $100 discount for Black Friday JBL’s headphones that are great for in-flight entertainment are 67 percent off Scoop up three great 4K Blu-ray movies for $33 Some of our favorite PlayStation games are steeply discounted for Black Friday Sony’s PlayStation 5 accessories are cheaper ahead of Black Friday The Fire TV Stick 4K Plus is on sale for less than Amazon’s entry-level streamer CMF’s milk carton-shaped Bluetooth speaker is down to a new low price Fanttik’s S1 Pro electric screwdriver is $40 off in the run-up to Black Friday LG’s budget-friendly B6E OLED TV is up to 50 percent off this weekend Here’s where you can save (a little) on the Ocarina of Time remake The Fairphone 6 Plus is modular, repairable, and $100 off right now Amazon is knocking almost $50 off six months of Apple TV Harman Kardon’s classic, see-through SoundSticks 4 are half off You can lock in Hulu and Disney Plus for as low as $5 per month for a year Xteink’s pocketable X4 Classic e-reader is down to just $55 for Black Friday The Garmin Forerunner 265S is down to $300, its best price of the year The Oura Ring 5 just got its biggest discount ever for Black Friday The SE 3 is the Apple Watch most people should buy on Black Friday You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24 Anker’s 100W universal travel charger is down to $60, its lowest price yet Sony’s 1000XM4C headphones are a Black Friday bargain at $198 Apple’s latest AirTags have dropped to just $18 a pop for Black Friday The new iPad Mini is getting its first major discount for Black Friday Nothing’s ANC-equipped earbuds are on sale for less than $20 for Black Friday The M5 MacBook Air just got its biggest discount since Apple raised the price Kodak’s adorable Charmera keychain camera is on sale for just $30 Govee’s smart outdoor lights are 30 percent off just in time for the holidays Birdbuddy’s latest smart feeders are still at their low Black Friday prices You can get a Pixel 11 Pro for what flagship phones used to cost You can save $20 on Nimble’s splittable 10,000mAh power bank right now My Frame TV died on Black Friday, so I bought a Hisense instead Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday The tech blogger’s portable espresso grinder of choice is on sale The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son L’Oreal’s fancy hairdryer is 25 percent off for Cyber Monday The very fun Nex Playground is 30 percent off during Cyber Monday Apple’s trusty USB-C EarPods are half off during Cyber Monday News and Tips How The Verge is picking which Black Friday deals to share Here are the shipping and return policies for all the big-name retailers How to shop like a pro during Black Friday and Cyber Monday Here’s when the Black Friday sales start at Walmart, Target, and other retailers We’re giving away a bag filled with almost $900 worth of tech for Black Friday Here are the price-matching policies for Best Buy, Walmart, and others",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "sourceGroup": "tech",
-      "publishedAt": "2026-11-30T13:30:00.000Z",
-      "fetchedAt": "2026-11-30T14:32:13.244Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem",
-        "platform-partner"
-      ],
-      "summary": "Whether you’re finally upgrading your TV or just getting a head start on holiday shopping, Black Friday and Cyber Monday still offer some of the best chances to save on the gadgets we prize most at The Verge. From wireless earbuds and smartwatches to robot vacuums and the latest gaming gear, retailers continue to offer some of the best discounts we’ve seen this year across a wide swath of tech. But with thousands of items still on sale for Cyber Monday, figuring out which deals are actually worth your time (and cold, hard cash) is easier said than done. Fortunately, to help you navigate another tariff-riddled shopping season, we’ve compiled all our Cyber Monday coverage in one place. Here, you’ll find the best deals on our favorite gadgets, along with tips for making the most of your money.",
-      "id": "a7"
+      "id": "a50"
     },
     {
       "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
@@ -80,7 +135,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T13:00:04.000Z",
-      "fetchedAt": "2026-11-30T14:32:12.708Z",
+      "fetchedAt": "2026-12-01T05:12:16.319Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -90,7 +145,7 @@
         "oem"
       ],
       "summary": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
-      "id": "a9"
+      "id": "a55"
     },
     {
       "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
@@ -100,7 +155,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-11-28T09:17:54.000Z",
-      "fetchedAt": "2026-11-30T14:32:18.709Z",
+      "fetchedAt": "2026-12-01T05:12:21.101Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -111,7 +166,7 @@
         "oem"
       ],
       "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-      "id": "a36"
+      "id": "a62"
     }
   ]
 }
