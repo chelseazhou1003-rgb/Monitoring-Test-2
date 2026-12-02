@@ -1,42 +1,89 @@
 {
-  "generatedAt": "2026-12-02T00:26:11.548Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T22:06:08.397Z",
+  "date": "2026-12-03",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Wireless Communication (2 articles), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 7 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Mobile Chips: If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March q",
+        "text": "Semiconductors: Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a",
         "articleIds": [
-          "a13"
-        ],
-        "subCategory": "mobile-chips"
-      },
-      {
-        "text": "Semiconductors: Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"",
-        "articleIds": [
-          "a21"
+          "a3"
         ],
         "subCategory": "semiconductors"
       },
       {
-        "text": "Wireless Communication: Qualcomm is giving its CEO a $50 million long-term incentive package.",
+        "text": "Mobile Chips: If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March q",
         "articleIds": [
-          "a36"
+          "a35"
         ],
-        "subCategory": "wireless"
+        "subCategory": "mobile-chips"
       },
       {
-        "text": "IoT & XR: ROI strategies: develop low-power SoCs and evaluation boards to speed prototyping; form sensor-controller partnerships to accelerate IoT and consumer-device launches.Dublin, Nov. 30, 2026 (GLOBE NEWSW",
+        "text": "Wireless Communication: Qualcomm is giving its CEO a $50 million long-term incentive package.",
         "articleIds": [
           "a42"
         ],
-        "subCategory": "iot-xr"
+        "subCategory": "wireless"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "description": "Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a close look.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-02T20:50:02.000Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a close look.",
+      "id": "a3"
+    },
+    {
+      "title": "What Would It Take For Qualcomm Stock To Move Higher?",
+      "url": "https://www.trefis.com/stock/qcom/articles/630521/what-would-it-take-for-qualcomm-stock-to-move-higher-2/2026-12-02?.tsrc=rss",
+      "description": "Qualcomm stock closed at $170.67 on Tuesday, about 32% below its high in late May. If you own it or are weighing it, the question is what could carry it meaningfully higher, and we think the likeliest answer is a business that only started shipping in October. For it to work, Qualcomm's new chips have to reach customers on the schedule management set, and the revenue they bring has to outgrow the slide in its phone chip sales. So what is this business, and how far along is it.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-02T15:56:50.000Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm stock closed at $170.67 on Tuesday, about 32% below its high in late May. If you own it or are weighing it, the question is what could carry it meaningfully higher, and we think the likeliest answer is a business that only started shipping in October. For it to work, Qualcomm's new chips have to reach customers on the schedule management set, and the revenue they bring has to outgrow the slide in its phone chip sales. So what is this business, and how far along is it.",
+      "id": "a16"
+    },
+    {
+      "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
+      "url": "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "description": "Qualcomm (NASDAQ:QCOM) is maintaining its fiscal 2027 forecast despite new regulations, Chief Executive Officer Cristiano Amon said, as the chipmaker expands beyond its handset business into data centers, automotive technology and robotics. Speaking at a UBS event with semiconductor analyst Tim Arc",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-02T02:12:05.000Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm (NASDAQ:QCOM) is maintaining its fiscal 2027 forecast despite new regulations, Chief Executive Officer Cristiano Amon said, as the chipmaker expands beyond its handset business into data centers, automotive technology and robotics. Speaking at a UBS event with semiconductor analyst Tim Arc",
+      "id": "a32"
+    },
     {
       "title": "Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?",
       "url": "https://www.trefis.com/stock/qcom/articles/630141/is-qualcomm-stock-a-buy-today-or-just-cheap-looking/2026-12-01?.tsrc=rss",
@@ -45,7 +92,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T17:18:16.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -53,7 +100,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March quarter in which Qualcomm earned $7.4 billion on just $2.3 billion of operating income. Without that quarter the price sits much closer to the market's, and sales are shrinking. So the case at about $171 rests on whether cars and data centers can make up for a phone market the company expects to stay",
-      "id": "a13"
+      "id": "a35"
     },
     {
       "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
@@ -63,7 +110,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T14:24:00.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -73,7 +120,7 @@
         "oem"
       ],
       "summary": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
-      "id": "a21"
+      "id": "a37"
     },
     {
       "title": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
@@ -83,7 +130,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T19:17:19.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -91,7 +138,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm is giving its CEO a $50 million long-term incentive package.",
-      "id": "a36"
+      "id": "a42"
     },
     {
       "title": "Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding",
@@ -101,7 +148,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T19:10:18.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -109,42 +156,6 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "QUALCOMM (NasdaqGS:QCOM) is linked to a new AI chip startup, Nuvacore, launched by ex-Nuvia founders with Arm-backed funding reportedly above US$200m in 2026. Nuvacore follows the earlier sale of Nuvia to Qualcomm, tying a fresh AI compute entrant back to Qualcomm's prior acquisition history. Separately, Sonatus and Qualcomm announced a collaboration to support new in-vehicle AI functions on the Snapdragon Cockpit Elite platform. The launch of Nuvacore and the Sonatus Snapdragon Cockpit...",
-      "id": "a37"
-    },
-    {
-      "title": "Global Single-Core Microprocessor Market Report 2026-2030 | Capitalize on Low-Power Automotive and IoT Demand with Qualcomm, Renesas, MediaTek and Texas Instruments",
-      "url": "https://finance.yahoo.com/technology/articles/global-single-core-microprocessor-market-153500800.html?.tsrc=rss",
-      "description": "ROI strategies: develop low-power SoCs and evaluation boards to speed prototyping; form sensor-controller partnerships to accelerate IoT and consumer-device launches.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Single-Core Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Single-Core Microprocessor Market Set to Reach $41.38 Billion by 2030 as Automotive and Industrial Demand Accelerates The global single-core microprocessor market is experiencing stron",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T15:35:00.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "iot-xr",
-      "subLabel": "IoT & XR",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "ROI strategies: develop low-power SoCs and evaluation boards to speed prototyping; form sensor-controller partnerships to accelerate IoT and consumer-device launches.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Single-Core Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Single-Core Microprocessor Market Set to Reach $41.38 Billion by 2030 as Automotive and Industrial Demand Accelerates The global single-core microprocessor market is experiencing stron",
-      "id": "a42"
-    },
-    {
-      "title": "Global Long Distance Wireless Microcontroller Unit (MCU) Market Report 2026 | Capitalize on 5G, LoRa and NB-IoT Growth with Texas Instruments, STMicroelectronics, NXP and Semtech",
-      "url": "https://finance.yahoo.com/technology/articles/global-long-distance-wireless-microcontroller-152700745.html?.tsrc=rss",
-      "description": "Players: Panasonic, Broadcom, Qualcomm, Texas Instruments and STMicroelectronics. Profiles cover MCU products, segments, regional shares, trends, opportunities and competition.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Long Distance Wireless Connection Microcontroller Unit (MCU) Global Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global long-distance wireless connection microcontroller unit (MCU) market is experiencing strong growth as industries expand connected",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T15:27:00.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "wireless",
-      "subLabel": "Wireless Communication",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Players: Panasonic, Broadcom, Qualcomm, Texas Instruments and STMicroelectronics. Profiles cover MCU products, segments, regional shares, trends, opportunities and competition.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Long Distance Wireless Connection Microcontroller Unit (MCU) Global Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global long-distance wireless connection microcontroller unit (MCU) market is experiencing strong growth as industries expand connected",
       "id": "a43"
     }
   ]

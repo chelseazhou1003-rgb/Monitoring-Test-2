@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T00:26:11.551Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T22:06:08.399Z",
+  "date": "2026-12-03",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 6,
-      "topHeadline": "Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?",
-      "topHeadlineId": "a13",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Wireless Communication (2 articles), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources."
+      "articleCount": 7,
+      "topHeadline": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+      "topHeadlineId": "a3",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 7 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -20,30 +20,30 @@
       "title": "Growth Areas",
       "articleCount": 2,
       "topHeadline": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-      "topHeadlineId": "a10",
+      "topHeadlineId": "a34",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), On-Device AI / Edge AI (1 article). A total of 2 articles were aggregated from monitored sources."
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 39,
-      "topHeadline": "The unfolding Jensen Huang scandal: a timeline",
+      "articleCount": 41,
+      "topHeadline": "Huang vows to ‘keep national security in mind’ after Washington grilling",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (35 articles), market-performance (3 articles), Customers & Partners (1 article). A total of 39 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles). A total of 41 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
       "articleCount": 1,
       "topHeadline": "Huawei 5G patent claims revoked at UPC; HMD seeks CJEU FRAND clarification",
-      "topHeadlineId": "a45",
+      "topHeadlineId": "a48",
       "briefingSummary": "One article today covering Geopolitics & Export Controls. Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 6,
-      "topHeadline": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
-      "topHeadlineId": "a3",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), On-Device AI / Edge AI (1 article). A total of 6 articles were aggregated from monitored sources."
+      "articleCount": 5,
+      "topHeadline": "Nvidia gets DOJ subpoenas as China chip diversion probe escalates: report - TradingView",
+      "topHeadlineId": "a24",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article), On-Device AI / Edge AI (1 article). A total of 5 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 54
+  "totalArticles": 56
 }

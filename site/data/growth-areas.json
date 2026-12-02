@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:26:11.548Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T22:06:08.397Z",
+  "date": "2026-12-03",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
@@ -9,14 +9,14 @@
       {
         "text": "Infotainment & ADAS: The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
         "articleIds": [
-          "a10"
+          "a34"
         ],
         "subCategory": "in-vehicle-infotainment-adas"
       },
       {
         "text": "On-Device AI / Edge AI: Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Art",
         "articleIds": [
-          "a40"
+          "a46"
         ],
         "subCategory": "on-device-ai"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T18:34:17.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "in-vehicle-infotainment-adas",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
-      "id": "a10"
+      "id": "a34"
     },
     {
       "title": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T15:44:00.000Z",
-      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchedAt": "2026-12-02T22:05:58.479Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "on-device-ai",
@@ -60,7 +60,7 @@
         "platform-partner"
       ],
       "summary": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global edge artificial intelligence (AI) processor market is experiencing rapid expansion, driven by increasing demand for real-time data processing, low-latency computing and ener",
-      "id": "a40"
+      "id": "a46"
     }
   ]
 }
