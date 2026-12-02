@@ -1,58 +1,113 @@
 {
-  "generatedAt": "2026-12-01T05:12:22.861Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T00:26:11.548Z",
+  "date": "2026-12-02",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), On-Device AI / Edge AI (1 article), Platform & Ecosystem Partners (1 article). A total of 6 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), On-Device AI / Edge AI (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
+        "text": "Geopolitics & Export Controls: The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Institute for Advanced Study Harold F",
         "articleIds": [
-          "a6"
+          "a3"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
+        "text": "Semiconductors: Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"",
+        "articleIds": [
+          "a21"
+        ],
+        "subCategory": "semiconductors"
+      },
+      {
         "text": "On-Device AI / Edge AI: Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Art",
         "articleIds": [
-          "a37"
+          "a40"
         ],
         "subCategory": "on-device-ai"
       },
       {
         "text": "Platform & Ecosystem Partners: Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GL",
         "articleIds": [
-          "a38"
+          "a41"
         ],
         "subCategory": "platform-partner"
-      },
-      {
-        "text": "market-performance: Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
-        "articleIds": [
-          "a50"
-        ],
-        "subCategory": "market-performance"
-      },
-      {
-        "text": "Semiconductors: A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
-        "articleIds": [
-          "a55"
-        ],
-        "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
     {
-      "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-      "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
-      "description": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
-      "source": "Financial Times",
-      "sourceId": "ft",
+      "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-close-12-1-2026-video",
+      "description": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Institute for Advanced Study Harold F. Linder Professor Alondra Nelson, Dimensional Fund Advisors Co-CIO Savina Rizova, Empower CEO & President Ed Murphy, AWS CEO Matt Garman, Goldman Sachs Asset Management Small-Cap Portfolio Manager Greg Tuorto, Janus Henderson Americas Equities Head Marc Pinto, Gerber Kawasaki Wealth & Investment Management Co-Founder, President, & CEO Ross Gerber, IMAX CEO Richard Gelfond, Henry Schein CEO Fred Lowery, & Council of Foreign Relations Senior Fellow For China & Emerging Technologies Chris McGuire. (Source: Bloomberg)",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
       "sourceGroup": "finance",
-      "publishedAt": "2026-12-01T03:42:20.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.552Z",
+      "publishedAt": "2026-12-01T23:31:49.000Z",
+      "fetchedAt": "2026-12-02T00:26:03.372Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Institute for Advanced Study Harold F. Linder Professor Alondra Nelson, Dimensional Fund Advisors Co-CIO Savina Rizova, Empower CEO & President Ed Murphy, AWS CEO Matt Garman, Goldman Sachs Asset Management Small-Cap Portfolio Manager Greg Tuorto, Janus Henderson Americas Equities Head Marc Pinto, Gerber Kawasaki Wealth & Investment Management Co-Founder, President, & CEO Ross Gerber, IMAX CEO Richard Gelfond, Henry Schein CEO Fred Lowery, & Council of Foreign Relations Senior Fellow For China & Emerging Technologies Chris McGuire.",
+      "id": "a3"
+    },
+    {
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "description": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+      "source": "CNBC",
+      "sourceId": "cnbc",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-01T17:45:01.000Z",
+      "fetchedAt": "2026-12-02T00:26:03.037Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+      "id": "a12"
+    },
+    {
+      "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
+      "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+      "description": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-01T14:24:00.000Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
+      "id": "a21"
+    },
+    {
+      "title": "Samsung sought ‘reverse’ injunction against ZTE in China prior to settlement",
+      "url": "https://www.iam-media.com/article/samsung-sought-reverse-injunction-against-zte-in-china-prior-settlement",
+      "description": "Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
+      "source": "IAM",
+      "sourceId": "iam",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-01T09:39:55.000Z",
+      "fetchedAt": "2026-12-02T00:26:05.888Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -62,8 +117,8 @@
       "stakeholders": [
         "oem"
       ],
-      "summary": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
-      "id": "a6"
+      "summary": "Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
+      "id": "a25"
     },
     {
       "title": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
@@ -73,7 +128,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T15:44:00.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "on-device-ai",
@@ -84,7 +139,7 @@
         "platform-partner"
       ],
       "summary": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global edge artificial intelligence (AI) processor market is experiencing rapid expansion, driven by increasing demand for real-time data processing, low-latency computing and ener",
-      "id": "a37"
+      "id": "a40"
     },
     {
       "title": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
@@ -94,7 +149,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T15:36:00.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -105,68 +160,7 @@
         "platform-partner"
       ],
       "summary": "Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Advanced RISC Machine (ARM) Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Advanced RISC Machine (ARM) Microprocessor Market to Reach $19.89 Billion by 2030 as AI, Edge Computing and Smartphone Demand Accelerate The global advanced RI",
-      "id": "a38"
-    },
-    {
-      "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
-      "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g&.tsrc=rss",
-      "description": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U. S.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T14:08:31.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
-      "fetchStrategy": "rss",
-      "section": "macro-environment",
-      "subCategory": "market-performance",
-      "subLabel": "market-performance",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Key TakeawaysApple’s (AAPL:NASDAQ) share of U.",
-      "id": "a50"
-    },
-    {
-      "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
-      "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "description": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T13:00:04.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
-      "id": "a55"
-    },
-    {
-      "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
-      "url": "https://ipfray.com/samsung-v-zte-produced-another-landmark-ruling-supreme-peoples-court-of-china-denied-intra-chinese-antisuit-injunction/",
-      "description": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-      "source": "IP Fray",
-      "sourceId": "ip-fray",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-11-28T09:17:54.000Z",
-      "fetchedAt": "2026-12-01T05:12:21.101Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-      "id": "a62"
+      "id": "a41"
     }
   ]
 }

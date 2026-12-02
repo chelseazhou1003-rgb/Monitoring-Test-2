@@ -1,21 +1,46 @@
 {
-  "generatedAt": "2026-12-01T05:12:22.861Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T00:26:11.548Z",
+  "date": "2026-12-02",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "One article today covering On-Device AI / Edge AI. Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.D",
+    "summary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), On-Device AI / Edge AI (1 article). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Infotainment & ADAS: The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
+        "articleIds": [
+          "a10"
+        ],
+        "subCategory": "in-vehicle-infotainment-adas"
+      },
       {
         "text": "On-Device AI / Edge AI: Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Art",
         "articleIds": [
-          "a37"
+          "a40"
         ],
         "subCategory": "on-device-ai"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
+      "url": "https://www.just-auto.com/news/sonatus-partners-qualcomm-in-vehicle-ai/?.tsrc=rss",
+      "description": "The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-01T18:34:17.000Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchStrategy": "rss",
+      "section": "growth-areas",
+      "subCategory": "in-vehicle-infotainment-adas",
+      "subLabel": "Infotainment & ADAS",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
+      "id": "a10"
+    },
     {
       "title": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
       "url": "https://finance.yahoo.com/technology/ai/articles/global-edge-artificial-intelligence-ai-154400480.html?.tsrc=rss",
@@ -24,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T15:44:00.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "on-device-ai",
@@ -35,7 +60,7 @@
         "platform-partner"
       ],
       "summary": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global edge artificial intelligence (AI) processor market is experiencing rapid expansion, driven by increasing demand for real-time data processing, low-latency computing and ener",
-      "id": "a37"
+      "id": "a40"
     }
   ]
 }

@@ -1,42 +1,80 @@
 {
-  "generatedAt": "2026-12-01T05:12:22.861Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T00:26:11.548Z",
+  "date": "2026-12-02",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Wireless Communication (2 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Wireless Communication (2 articles), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Wireless Communication: Qualcomm is giving its CEO a $50 million long-term incentive package.",
+        "text": "Mobile Chips: If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March q",
         "articleIds": [
-          "a23"
+          "a13"
         ],
-        "subCategory": "wireless"
+        "subCategory": "mobile-chips"
       },
       {
-        "text": "Semiconductors: QUALCOMM (NasdaqGS:QCOM) is linked to a new AI chip startup, Nuvacore, launched by ex-Nuvia founders with Arm-backed funding reportedly above US$200m in 2026. Nuvacore follows the earlier sale of Nuvi",
+        "text": "Semiconductors: Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"",
         "articleIds": [
-          "a24"
+          "a21"
         ],
         "subCategory": "semiconductors"
       },
       {
-        "text": "IoT & XR: ROI strategies: develop low-power SoCs and evaluation boards to speed prototyping; form sensor-controller partnerships to accelerate IoT and consumer-device launches.Dublin, Nov. 30, 2026 (GLOBE NEWSW",
+        "text": "Wireless Communication: Qualcomm is giving its CEO a $50 million long-term incentive package.",
         "articleIds": [
-          "a39"
+          "a36"
         ],
-        "subCategory": "iot-xr"
+        "subCategory": "wireless"
       },
       {
-        "text": "Mobile Chips: SUNNYVALE, Calif., November 30, 2026--Sonatus is collaborating with Qualcomm to give automakers a faster, lower-cost way to create, deploy, and refine AI-based solutions.",
+        "text": "IoT & XR: ROI strategies: develop low-power SoCs and evaluation boards to speed prototyping; form sensor-controller partnerships to accelerate IoT and consumer-device launches.Dublin, Nov. 30, 2026 (GLOBE NEWSW",
         "articleIds": [
-          "a51"
+          "a42"
         ],
-        "subCategory": "mobile-chips"
+        "subCategory": "iot-xr"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?",
+      "url": "https://www.trefis.com/stock/qcom/articles/630141/is-qualcomm-stock-a-buy-today-or-just-cheap-looking/2026-12-01?.tsrc=rss",
+      "description": "If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March quarter in which Qualcomm earned $7.4 billion on just $2.3 billion of operating income. Without that quarter the price sits much closer to the market's, and sales are shrinking. So the case at about $171 rests on whether cars and data centers can make up for a phone market the company expects to stay",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-01T17:18:16.000Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "subLabel": "Mobile Chips",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March quarter in which Qualcomm earned $7.4 billion on just $2.3 billion of operating income. Without that quarter the price sits much closer to the market's, and sales are shrinking. So the case at about $171 rests on whether cars and data centers can make up for a phone market the company expects to stay",
+      "id": "a13"
+    },
+    {
+      "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
+      "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
+      "description": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-01T14:24:00.000Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
+      "id": "a21"
+    },
     {
       "title": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
       "url": "https://www.barchart.com/story/news/9062379/as-qualcomm-diversifies-revenue-leadership-stability-is-likely-to-support-growth?.tsrc=rss",
@@ -45,7 +83,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T19:17:19.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -53,7 +91,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm is giving its CEO a $50 million long-term incentive package.",
-      "id": "a23"
+      "id": "a36"
     },
     {
       "title": "Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding",
@@ -63,7 +101,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T19:10:18.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -71,7 +109,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "QUALCOMM (NasdaqGS:QCOM) is linked to a new AI chip startup, Nuvacore, launched by ex-Nuvia founders with Arm-backed funding reportedly above US$200m in 2026. Nuvacore follows the earlier sale of Nuvia to Qualcomm, tying a fresh AI compute entrant back to Qualcomm's prior acquisition history. Separately, Sonatus and Qualcomm announced a collaboration to support new in-vehicle AI functions on the Snapdragon Cockpit Elite platform. The launch of Nuvacore and the Sonatus Snapdragon Cockpit...",
-      "id": "a24"
+      "id": "a37"
     },
     {
       "title": "Global Single-Core Microprocessor Market Report 2026-2030 | Capitalize on Low-Power Automotive and IoT Demand with Qualcomm, Renesas, MediaTek and Texas Instruments",
@@ -81,7 +119,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T15:35:00.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -89,7 +127,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "ROI strategies: develop low-power SoCs and evaluation boards to speed prototyping; form sensor-controller partnerships to accelerate IoT and consumer-device launches.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Single-Core Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Single-Core Microprocessor Market Set to Reach $41.38 Billion by 2030 as Automotive and Industrial Demand Accelerates The global single-core microprocessor market is experiencing stron",
-      "id": "a39"
+      "id": "a42"
     },
     {
       "title": "Global Long Distance Wireless Microcontroller Unit (MCU) Market Report 2026 | Capitalize on 5G, LoRa and NB-IoT Growth with Texas Instruments, STMicroelectronics, NXP and Semtech",
@@ -99,7 +137,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-11-30T15:27:00.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
+      "fetchedAt": "2026-12-02T00:26:03.071Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -107,45 +145,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Players: Panasonic, Broadcom, Qualcomm, Texas Instruments and STMicroelectronics. Profiles cover MCU products, segments, regional shares, trends, opportunities and competition.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Long Distance Wireless Connection Microcontroller Unit (MCU) Global Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global long-distance wireless connection microcontroller unit (MCU) market is experiencing strong growth as industries expand connected",
-      "id": "a40"
-    },
-    {
-      "title": "Sonatus Collaborates with Qualcomm on New Categories of In-Vehicle AI Use Cases on the Snapdragon Cockpit Elite Platform",
-      "url": "https://finance.yahoo.com/technology/ai/articles/sonatus-collaborates-qualcomm-categories-vehicle-140000071.html?.tsrc=rss",
-      "description": "SUNNYVALE, Calif., November 30, 2026--Sonatus is collaborating with Qualcomm to give automakers a faster, lower-cost way to create, deploy, and refine AI-based solutions.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T14:00:00.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "SUNNYVALE, Calif., November 30, 2026--Sonatus is collaborating with Qualcomm to give automakers a faster, lower-cost way to create, deploy, and refine AI-based solutions.",
-      "id": "a51"
-    },
-    {
-      "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
-      "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "description": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T13:00:04.000Z",
-      "fetchedAt": "2026-12-01T05:12:16.319Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
-      "id": "a55"
+      "id": "a43"
     }
   ]
 }

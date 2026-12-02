@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01T05:12:22.863Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T00:26:11.551Z",
+  "date": "2026-12-02",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 6,
-      "topHeadline": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
-      "topHeadlineId": "a23",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Wireless Communication (2 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources."
+      "topHeadline": "Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?",
+      "topHeadlineId": "a13",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Wireless Communication (2 articles), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -18,32 +18,32 @@
     },
     "growth-areas": {
       "title": "Growth Areas",
-      "articleCount": 1,
-      "topHeadline": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
-      "topHeadlineId": "a37",
-      "briefingSummary": "One article today covering On-Device AI / Edge AI. Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.D"
+      "articleCount": 2,
+      "topHeadline": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
+      "topHeadlineId": "a10",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), On-Device AI / Edge AI (1 article). A total of 2 articles were aggregated from monitored sources."
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 54,
-      "topHeadline": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "articleCount": 39,
+      "topHeadline": "The unfolding Jensen Huang scandal: a timeline",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (48 articles), market-performance (5 articles), Customers & Partners (1 article). A total of 54 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (35 articles), market-performance (3 articles), Customers & Partners (1 article). A total of 39 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
       "articleCount": 1,
       "topHeadline": "Huawei 5G patent claims revoked at UPC; HMD seeks CJEU FRAND clarification",
-      "topHeadlineId": "a47",
+      "topHeadlineId": "a45",
       "briefingSummary": "One article today covering Geopolitics & Export Controls. Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
       "articleCount": 6,
-      "topHeadline": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-      "topHeadlineId": "a6",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), On-Device AI / Edge AI (1 article), Platform & Ecosystem Partners (1 article). A total of 6 articles were aggregated from monitored sources."
+      "topHeadline": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
+      "topHeadlineId": "a3",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), On-Device AI / Edge AI (1 article). A total of 6 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 68
+  "totalArticles": 54
 }
