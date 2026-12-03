@@ -1,11 +1,38 @@
 {
-  "generatedAt": "2026-12-02T22:06:08.397Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T21:51:46.623Z",
+  "date": "2026-12-04",
   "section": "ip-legal",
   "sectionTitle": "IP & Legal",
   "briefing": {
-    "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
-    "keyTakeaways": []
+    "summary": "One article today covering IP / Intellectual Property. IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies",
+    "keyTakeaways": [
+      {
+        "text": "IP / Intellectual Property: IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies by percentage growth, at 41%.",
+        "articleIds": [
+          "a26"
+        ],
+        "subCategory": "ip"
+      }
+    ]
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Qualcomm closes in on IBM in S&P 100 patent ranking as Intel loses 20% of its patent families",
+      "url": "https://ipfray.com/qualcomm-closes-in-on-ibm-in-sp-100-patent-ranking-as-intel-loses-20-of-its-patent-families/",
+      "description": "IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies by percentage growth, at 41%.",
+      "source": "IP Fray",
+      "sourceId": "ip-fray",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-03T06:34:51.000Z",
+      "fetchedAt": "2026-12-03T21:51:44.891Z",
+      "fetchStrategy": "rss",
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies by percentage growth, at 41%.",
+      "id": "a26"
+    }
+  ]
 }

@@ -1,41 +1,11 @@
 {
-  "generatedAt": "2026-12-02T22:06:08.397Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T21:51:46.623Z",
+  "date": "2026-12-04",
   "section": "competitors",
   "sectionTitle": "Competitors",
   "briefing": {
-    "summary": "One article today covering Geopolitics & Export Controls. Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle",
-    "keyTakeaways": [
-      {
-        "text": "Geopolitics & Export Controls: Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle",
-        "articleIds": [
-          "a48"
-        ],
-        "subCategory": "geopolitics-export-controls"
-      }
-    ]
+    "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
+    "keyTakeaways": []
   },
-  "articles": [
-    {
-      "title": "Huawei 5G patent claims revoked at UPC; HMD seeks CJEU FRAND clarification",
-      "url": "https://www.iam-media.com/index.php/article/huawei-5g-patent-claims-revoked-upc-hmd-seeks-cjeu-frand-clarification",
-      "description": "Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle",
-      "source": "IAM",
-      "sourceId": "iam",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-11-30T14:27:35.000Z",
-      "fetchedAt": "2026-12-02T22:06:01.354Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [
-        "huawei"
-      ],
-      "stakeholders": [],
-      "summary": "Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle",
-      "id": "a48"
-    }
-  ]
+  "articles": []
 }

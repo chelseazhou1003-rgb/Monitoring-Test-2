@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-02T22:06:08.399Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T21:51:46.625Z",
+  "date": "2026-12-04",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 7,
+      "articleCount": 5,
       "topHeadline": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
-      "topHeadlineId": "a3",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 7 articles were aggregated from monitored sources."
+      "topHeadlineId": "a31",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
+      "articleCount": 1,
+      "topHeadline": "Qualcomm closes in on IBM in S&P 100 patent ranking as Intel loses 20% of its patent families",
+      "topHeadlineId": "a26",
+      "briefingSummary": "One article today covering IP / Intellectual Property. IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies"
+    },
+    "growth-areas": {
+      "title": "Growth Areas",
+      "articleCount": 1,
+      "topHeadline": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
+      "topHeadlineId": "a35",
+      "briefingSummary": "One article today covering Infotainment & ADAS. The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues."
+    },
+    "macro-environment": {
+      "title": "Macro",
+      "articleCount": 34,
+      "topHeadline": "Nine big moments from Jensen Huang’s hearing",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (31 articles), market-performance (3 articles). A total of 34 articles were aggregated from monitored sources."
+    },
+    "competitors": {
+      "title": "Competitors",
       "articleCount": 0,
       "topHeadline": null,
       "topHeadlineId": null,
       "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
     },
-    "growth-areas": {
-      "title": "Growth Areas",
-      "articleCount": 2,
-      "topHeadline": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-      "topHeadlineId": "a34",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), On-Device AI / Edge AI (1 article). A total of 2 articles were aggregated from monitored sources."
-    },
-    "macro-environment": {
-      "title": "Macro",
-      "articleCount": 41,
-      "topHeadline": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles). A total of 41 articles were aggregated from monitored sources."
-    },
-    "competitors": {
-      "title": "Competitors",
-      "articleCount": 1,
-      "topHeadline": "Huawei 5G patent claims revoked at UPC; HMD seeks CJEU FRAND clarification",
-      "topHeadlineId": "a48",
-      "briefingSummary": "One article today covering Geopolitics & Export Controls. Licensor’s loss follows setbacks in Germany and wins in China in the multijurisdictional battle"
-    },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 5,
-      "topHeadline": "Nvidia gets DOJ subpoenas as China chip diversion probe escalates: report - TradingView",
-      "topHeadlineId": "a24",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article), On-Device AI / Edge AI (1 article). A total of 5 articles were aggregated from monitored sources."
+      "articleCount": 2,
+      "topHeadline": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
+      "topHeadlineId": "a37",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 56
+  "totalArticles": 43
 }

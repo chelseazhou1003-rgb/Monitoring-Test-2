@@ -1,31 +1,24 @@
 {
-  "generatedAt": "2026-12-02T22:06:08.397Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T21:51:46.623Z",
+  "date": "2026-12-04",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 7 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Semiconductors: Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a",
         "articleIds": [
-          "a3"
+          "a31"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March q",
         "articleIds": [
-          "a35"
+          "a36"
         ],
         "subCategory": "mobile-chips"
-      },
-      {
-        "text": "Wireless Communication: Qualcomm is giving its CEO a $50 million long-term incentive package.",
-        "articleIds": [
-          "a42"
-        ],
-        "subCategory": "wireless"
       }
     ]
   },
@@ -38,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-02T20:50:02.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchedAt": "2026-12-03T21:51:41.000Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -46,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a close look.",
-      "id": "a3"
+      "id": "a31"
     },
     {
       "title": "What Would It Take For Qualcomm Stock To Move Higher?",
@@ -56,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-02T15:56:50.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchedAt": "2026-12-03T21:51:41.000Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -64,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm stock closed at $170.67 on Tuesday, about 32% below its high in late May. If you own it or are weighing it, the question is what could carry it meaningfully higher, and we think the likeliest answer is a business that only started shipping in October. For it to work, Qualcomm's new chips have to reach customers on the schedule management set, and the revenue they bring has to outgrow the slide in its phone chip sales. So what is this business, and how far along is it.",
-      "id": "a16"
+      "id": "a32"
     },
     {
       "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
@@ -74,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-02T02:12:05.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchedAt": "2026-12-03T21:51:41.000Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -82,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm (NASDAQ:QCOM) is maintaining its fiscal 2027 forecast despite new regulations, Chief Executive Officer Cristiano Amon said, as the chipmaker expands beyond its handset business into data centers, automotive technology and robotics. Speaking at a UBS event with semiconductor analyst Tim Arc",
-      "id": "a32"
+      "id": "a34"
     },
     {
       "title": "Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?",
@@ -92,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T17:18:16.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchedAt": "2026-12-03T21:51:41.000Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -100,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March quarter in which Qualcomm earned $7.4 billion on just $2.3 billion of operating income. Without that quarter the price sits much closer to the market's, and sales are shrinking. So the case at about $171 rests on whether cars and data centers can make up for a phone market the company expects to stay",
-      "id": "a35"
+      "id": "a36"
     },
     {
       "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
@@ -110,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T14:24:00.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchedAt": "2026-12-03T21:51:41.000Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -121,42 +114,6 @@
       ],
       "summary": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
       "id": "a37"
-    },
-    {
-      "title": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
-      "url": "https://www.barchart.com/story/news/9062379/as-qualcomm-diversifies-revenue-leadership-stability-is-likely-to-support-growth?.tsrc=rss",
-      "description": "Qualcomm is giving its CEO a $50 million long-term incentive package.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T19:17:19.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "wireless",
-      "subLabel": "Wireless Communication",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Qualcomm is giving its CEO a $50 million long-term incentive package.",
-      "id": "a42"
-    },
-    {
-      "title": "Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding",
-      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-gains-ai-chip-191018837.html?.tsrc=rss",
-      "description": "QUALCOMM (NasdaqGS:QCOM) is linked to a new AI chip startup, Nuvacore, launched by ex-Nuvia founders with Arm-backed funding reportedly above US$200m in 2026. Nuvacore follows the earlier sale of Nuvia to Qualcomm, tying a fresh AI compute entrant back to Qualcomm's prior acquisition history. Separately, Sonatus and Qualcomm announced a collaboration to support new in-vehicle AI functions on the Snapdragon Cockpit Elite platform. The launch of Nuvacore and the Sonatus Snapdragon Cockpit...",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T19:10:18.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "QUALCOMM (NasdaqGS:QCOM) is linked to a new AI chip startup, Nuvacore, launched by ex-Nuvia founders with Arm-backed funding reportedly above US$200m in 2026. Nuvacore follows the earlier sale of Nuvia to Qualcomm, tying a fresh AI compute entrant back to Qualcomm's prior acquisition history. Separately, Sonatus and Qualcomm announced a collaboration to support new in-vehicle AI functions on the Snapdragon Cockpit Elite platform. The launch of Nuvacore and the Sonatus Snapdragon Cockpit...",
-      "id": "a43"
     }
   ]
 }

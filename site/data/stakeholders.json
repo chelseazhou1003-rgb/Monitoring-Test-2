@@ -1,18 +1,11 @@
 {
-  "generatedAt": "2026-12-02T22:06:08.397Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T21:51:46.623Z",
+  "date": "2026-12-04",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article), On-Device AI / Edge AI (1 article). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
-      {
-        "text": "Geopolitics & Export Controls: Nvidia gets DOJ subpoenas as China chip diversion probe escalates: report TradingView",
-        "articleIds": [
-          "a24"
-        ],
-        "subCategory": "geopolitics-export-controls"
-      },
       {
         "text": "Semiconductors: Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"",
         "articleIds": [
@@ -21,44 +14,15 @@
         "subCategory": "semiconductors"
       },
       {
-        "text": "On-Device AI / Edge AI: Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Art",
+        "text": "Geopolitics & Export Controls: Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
         "articleIds": [
-          "a46"
+          "a39"
         ],
-        "subCategory": "on-device-ai"
-      },
-      {
-        "text": "Platform & Ecosystem Partners: Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GL",
-        "articleIds": [
-          "a47"
-        ],
-        "subCategory": "platform-partner"
+        "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
-    {
-      "title": "Nvidia gets DOJ subpoenas as China chip diversion probe escalates: report - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWm5hT1dxRVktQ1dsa01mRlBteS10SG5tTVZSNWpNVVozZUp5dGZUOXlHNXVfbkd5YVZ4bzJYeUgxZUtBYy1GeUNOM1Myd0lSZjVDQUlGdmJoSGZjRjVnSFNCUGk5Y2lLanpxZVI4ckRSUHo0TVlkWUxPdFp1QVgyYkppallHX3M4UjZvUU96d2gtNFpCVEhiRVZESGIzUWNKTUlfTjFJYy10UzdyeUgyTXpMSGZRWURIelZCNnd1eFhLUy1CdGZ5TA?oc=5",
-      "description": "Nvidia gets DOJ subpoenas as China chip diversion probe escalates: report TradingView",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-02T11:05:32.000Z",
-      "fetchedAt": "2026-12-02T22:06:08.120Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "TradingView",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "regulators"
-      ],
-      "summary": "Nvidia gets DOJ subpoenas as China chip diversion probe escalates: report TradingView",
-      "id": "a24"
-    },
     {
       "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
       "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
@@ -67,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T14:24:00.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
+      "fetchedAt": "2026-12-03T21:51:41.000Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -81,13 +45,13 @@
     },
     {
       "title": "Samsung sought ‘reverse’ injunction against ZTE in China prior to settlement",
-      "url": "https://www.iam-media.com/index.php/article/samsung-sought-reverse-injunction-against-zte-in-china-prior-settlement",
+      "url": "https://www.iam-media.com/article/samsung-sought-reverse-injunction-against-zte-in-china-prior-settlement",
       "description": "Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
       "source": "IAM",
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-01T09:39:55.000Z",
-      "fetchedAt": "2026-12-02T22:06:01.354Z",
+      "fetchedAt": "2026-12-03T21:51:42.867Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -99,48 +63,6 @@
       ],
       "summary": "Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
       "id": "a39"
-    },
-    {
-      "title": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
-      "url": "https://finance.yahoo.com/technology/ai/articles/global-edge-artificial-intelligence-ai-154400480.html?.tsrc=rss",
-      "description": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global edge artificial intelligence (AI) processor market is experiencing rapid expansion, driven by increasing demand for real-time data processing, low-latency computing and ener",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T15:44:00.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
-      "fetchStrategy": "rss",
-      "section": "growth-areas",
-      "subCategory": "on-device-ai",
-      "subLabel": "On-Device AI / Edge AI",
-      "competitors": [],
-      "stakeholders": [
-        "oem",
-        "platform-partner"
-      ],
-      "summary": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global edge artificial intelligence (AI) processor market is experiencing rapid expansion, driven by increasing demand for real-time data processing, low-latency computing and ener",
-      "id": "a46"
-    },
-    {
-      "title": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
-      "url": "https://finance.yahoo.com/technology/articles/advanced-risc-machine-arm-microprocessor-153600641.html?.tsrc=rss",
-      "description": "Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Advanced RISC Machine (ARM) Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Advanced RISC Machine (ARM) Microprocessor Market to Reach $19.89 Billion by 2030 as AI, Edge Computing and Smartphone Demand Accelerate The global advanced RI",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-11-30T15:36:00.000Z",
-      "fetchedAt": "2026-12-02T22:05:58.479Z",
-      "fetchStrategy": "rss",
-      "section": "stakeholders",
-      "subCategory": "platform-partner",
-      "subLabel": "Platform & Ecosystem Partners",
-      "competitors": [],
-      "stakeholders": [
-        "oem",
-        "platform-partner"
-      ],
-      "summary": "Players: Amazon, Apple, Google, Microsoft and Samsung. Profiles cover ARM microprocessor companies serving mobile, embedded, automotive, edge, data center and AI applications.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Advanced RISC Machine (ARM) Microprocessor Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Advanced RISC Machine (ARM) Microprocessor Market to Reach $19.89 Billion by 2030 as AI, Edge Computing and Smartphone Demand Accelerate The global advanced RI",
-      "id": "a47"
     }
   ]
 }
