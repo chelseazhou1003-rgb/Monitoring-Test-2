@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:51:46.623Z",
+  "generatedAt": "2026-12-04T11:18:33.895Z",
   "date": "2026-12-04",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
@@ -9,7 +9,7 @@
       {
         "text": "Infotainment & ADAS: The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
         "articleIds": [
-          "a35"
+          "a45"
         ],
         "subCategory": "in-vehicle-infotainment-adas"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T18:34:17.000Z",
-      "fetchedAt": "2026-12-03T21:51:41.000Z",
+      "fetchedAt": "2026-12-04T11:18:27.325Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "in-vehicle-infotainment-adas",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
-      "id": "a35"
+      "id": "a45"
     }
   ]
 }

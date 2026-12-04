@@ -1,21 +1,40 @@
 {
-  "generatedAt": "2026-12-03T21:51:46.623Z",
+  "generatedAt": "2026-12-04T11:18:33.895Z",
   "date": "2026-12-04",
   "section": "ip-legal",
   "sectionTitle": "IP & Legal",
   "briefing": {
-    "summary": "One article today covering IP / Intellectual Property. IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies",
+    "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "IP / Intellectual Property: IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies by percentage growth, at 41%.",
+        "text": "IP / Intellectual Property: Qualcomm Almost Overtakes IBM As Top Patent Family Holder Law360",
         "articleIds": [
-          "a26"
+          "a13"
         ],
         "subCategory": "ip"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder - Law360",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVE1Jd2VFaTZUNWRvRHFpVF9ZRFBVTEVDaUw2b2F3eFVMM1UzTkUzTVBXcERDMjkzQmxzaEcyVllONEdra2hrSWJIQnJ2MXVpbF80MEtyYkxmZVEzSTZKR3Zpd2pBZUcwT1lpd25GYWpuNXhFa1oxUXZqLXZCWkZaYThJUm1BYWRrckFzNTl5UHBUVW1abEpTbdIBVkFVX3lxTFBHYkJjRjltczJMOHNmUzM2ZWR6d01uX3pBV3pwVnJsVl9wMXB5ZlR4VmVKZDZaSWZvX0NPQmpNTEU3YWhsZ3JYaGF6RHdiR3RpdEVzZkxn?oc=5",
+      "description": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder Law360",
+      "source": "Law360 IP",
+      "sourceId": "law360-ip",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-04T00:36:46.000Z",
+      "fetchedAt": "2026-12-04T11:18:33.727Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "Law360",
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder Law360",
+      "id": "a13"
+    },
     {
       "title": "Qualcomm closes in on IBM in S&P 100 patent ranking as Intel loses 20% of its patent families",
       "url": "https://ipfray.com/qualcomm-closes-in-on-ibm-in-sp-100-patent-ranking-as-intel-loses-20-of-its-patent-families/",
@@ -24,7 +43,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-03T06:34:51.000Z",
-      "fetchedAt": "2026-12-03T21:51:44.891Z",
+      "fetchedAt": "2026-12-04T11:18:32.452Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -32,7 +51,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies by percentage growth, at 41%.",
-      "id": "a26"
+      "id": "a40"
     }
   ]
 }

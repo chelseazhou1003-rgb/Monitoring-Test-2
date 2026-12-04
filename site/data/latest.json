@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-03T21:51:46.625Z",
+  "generatedAt": "2026-12-04T11:18:33.897Z",
   "date": "2026-12-04",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 5,
-      "topHeadline": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
-      "topHeadlineId": "a31",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources."
+      "articleCount": 6,
+      "topHeadline": "Qualcomm’s John Han warns against patent valuation shortcuts as 6G approaches",
+      "topHeadlineId": "a3",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
-      "articleCount": 1,
-      "topHeadline": "Qualcomm closes in on IBM in S&P 100 patent ranking as Intel loses 20% of its patent families",
-      "topHeadlineId": "a26",
-      "briefingSummary": "One article today covering IP / Intellectual Property. IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies"
+      "articleCount": 2,
+      "topHeadline": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder - Law360",
+      "topHeadlineId": "a13",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources."
     },
     "growth-areas": {
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-      "topHeadlineId": "a35",
+      "topHeadlineId": "a45",
       "briefingSummary": "One article today covering Infotainment & ADAS. The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues."
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 34,
-      "topHeadline": "Nine big moments from Jensen Huang’s hearing",
+      "articleCount": 39,
+      "topHeadline": "‘GTA VI’ sparks outrage in China over Taiwanese flag",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (31 articles), market-performance (3 articles). A total of 34 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (36 articles), market-performance (3 articles). A total of 39 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 2,
+      "articleCount": 1,
       "topHeadline": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
-      "topHeadlineId": "a37",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources."
+      "topHeadlineId": "a47",
+      "briefingSummary": "One article today covering Semiconductors. Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic pr"
     }
   },
-  "totalArticles": 43
+  "totalArticles": 49
 }

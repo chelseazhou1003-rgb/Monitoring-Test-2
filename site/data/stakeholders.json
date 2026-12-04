@@ -1,24 +1,17 @@
 {
-  "generatedAt": "2026-12-03T21:51:46.623Z",
+  "generatedAt": "2026-12-04T11:18:33.895Z",
   "date": "2026-12-04",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "One article today covering Semiconductors. Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic pr",
     "keyTakeaways": [
       {
         "text": "Semiconductors: Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"",
         "articleIds": [
-          "a37"
+          "a47"
         ],
         "subCategory": "semiconductors"
-      },
-      {
-        "text": "Geopolitics & Export Controls: Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
-        "articleIds": [
-          "a39"
-        ],
-        "subCategory": "geopolitics-export-controls"
       }
     ]
   },
@@ -31,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-01T14:24:00.000Z",
-      "fetchedAt": "2026-12-03T21:51:41.000Z",
+      "fetchedAt": "2026-12-04T11:18:27.325Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -41,28 +34,7 @@
         "oem"
       ],
       "summary": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
-      "id": "a37"
-    },
-    {
-      "title": "Samsung sought ‘reverse’ injunction against ZTE in China prior to settlement",
-      "url": "https://www.iam-media.com/article/samsung-sought-reverse-injunction-against-zte-in-china-prior-settlement",
-      "description": "Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
-      "source": "IAM",
-      "sourceId": "iam",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-01T09:39:55.000Z",
-      "fetchedAt": "2026-12-03T21:51:42.867Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Newly published Supreme People’s Court ruling sheds light on the Chinese prong of the major 5G SEP dispute",
-      "id": "a39"
+      "id": "a47"
     }
   ]
 }
