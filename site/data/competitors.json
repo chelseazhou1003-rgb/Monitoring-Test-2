@@ -1,11 +1,42 @@
 {
-  "generatedAt": "2026-12-04T11:18:33.895Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T19:55:23.742Z",
+  "date": "2026-12-05",
   "section": "competitors",
   "sectionTitle": "Competitors",
   "briefing": {
-    "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
-    "keyTakeaways": []
+    "summary": "One article today covering IP / Intellectual Property. This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against Open",
+    "keyTakeaways": [
+      {
+        "text": "IP / Intellectual Property: This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s",
+        "articleIds": [
+          "a1"
+        ],
+        "subCategory": "ip"
+      }
+    ]
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
+      "url": "https://ipwatchdog.com/2026/12/04/bites-barks-research-security-act-would-require-safeguards-for-federally-funded-ip-and-uspto-rfi-seek/",
+      "description": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+      "source": "IPWatchdog",
+      "sourceId": "ipwatchdog",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-04T19:15:31.000Z",
+      "fetchedAt": "2026-12-04T19:55:12.986Z",
+      "fetchStrategy": "rss",
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [
+        "apple"
+      ],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+      "id": "a1"
+    }
+  ]
 }

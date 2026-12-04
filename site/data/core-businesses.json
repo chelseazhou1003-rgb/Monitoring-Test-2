@@ -1,35 +1,98 @@
 {
-  "generatedAt": "2026-12-04T11:18:33.895Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T19:55:23.742Z",
+  "date": "2026-12-05",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), IoT & XR (1 article), Mobile Chips (1 article). A total of 7 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Wireless Communication: Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
+        "text": "Semiconductors: If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its M",
         "articleIds": [
-          "a3"
-        ],
-        "subCategory": "wireless"
-      },
-      {
-        "text": "Semiconductors: Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a",
-        "articleIds": [
-          "a41"
+          "a8"
         ],
         "subCategory": "semiconductors"
       },
       {
-        "text": "Mobile Chips: If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March q",
+        "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
         "articleIds": [
-          "a46"
+          "a11"
+        ],
+        "subCategory": "iot-xr"
+      },
+      {
+        "text": "Mobile Chips: Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
+        "articleIds": [
+          "a12"
         ],
         "subCategory": "mobile-chips"
+      },
+      {
+        "text": "Wireless Communication: Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
+        "articleIds": [
+          "a23"
+        ],
+        "subCategory": "wireless"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Can Qualcomm Stock Jump 40% From Here?",
+      "url": "https://www.trefis.com/stock/qcom/articles/631390/can-qualcomm-stock-jump-40-from-here/2026-12-04?.tsrc=rss",
+      "description": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-04T15:22:04.000Z",
+      "fetchedAt": "2026-12-04T19:55:09.317Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
+      "id": "a8"
+    },
+    {
+      "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
+      "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
+      "description": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-04T15:03:00.000Z",
+      "fetchedAt": "2026-12-04T19:55:09.317Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "iot-xr",
+      "subLabel": "IoT & XR",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
+      "id": "a11"
+    },
+    {
+      "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html?.tsrc=rss",
+      "description": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-04T15:03:00.000Z",
+      "fetchedAt": "2026-12-04T19:55:09.317Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "subLabel": "Mobile Chips",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
+      "id": "a12"
+    },
     {
       "title": "Qualcomm’s John Han warns against patent valuation shortcuts as 6G approaches",
       "url": "https://www.iam-media.com/article/qualcomms-john-han-warns-against-patent-valuation-shortcuts-6g-approaches",
@@ -38,7 +101,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T09:00:00.000Z",
-      "fetchedAt": "2026-12-04T11:18:30.161Z",
+      "fetchedAt": "2026-12-04T19:55:12.015Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -46,7 +109,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
-      "id": "a3"
+      "id": "a23"
     },
     {
       "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
@@ -56,7 +119,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-02T20:50:02.000Z",
-      "fetchedAt": "2026-12-04T11:18:27.325Z",
+      "fetchedAt": "2026-12-04T19:55:09.317Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -64,7 +127,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a close look.",
-      "id": "a41"
+      "id": "a62"
     },
     {
       "title": "What Would It Take For Qualcomm Stock To Move Higher?",
@@ -74,7 +137,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-02T15:56:50.000Z",
-      "fetchedAt": "2026-12-04T11:18:27.325Z",
+      "fetchedAt": "2026-12-04T19:55:09.317Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -82,7 +145,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm stock closed at $170.67 on Tuesday, about 32% below its high in late May. If you own it or are weighing it, the question is what could carry it meaningfully higher, and we think the likeliest answer is a business that only started shipping in October. For it to work, Qualcomm's new chips have to reach customers on the schedule management set, and the revenue they bring has to outgrow the slide in its phone chip sales. So what is this business, and how far along is it.",
-      "id": "a42"
+      "id": "a63"
     },
     {
       "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
@@ -92,7 +155,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-02T02:12:05.000Z",
-      "fetchedAt": "2026-12-04T11:18:27.325Z",
+      "fetchedAt": "2026-12-04T19:55:09.317Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -100,45 +163,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm (NASDAQ:QCOM) is maintaining its fiscal 2027 forecast despite new regulations, Chief Executive Officer Cristiano Amon said, as the chipmaker expands beyond its handset business into data centers, automotive technology and robotics. Speaking at a UBS event with semiconductor analyst Tim Arc",
-      "id": "a44"
-    },
-    {
-      "title": "Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?",
-      "url": "https://www.trefis.com/stock/qcom/articles/630141/is-qualcomm-stock-a-buy-today-or-just-cheap-looking/2026-12-01?.tsrc=rss",
-      "description": "If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March quarter in which Qualcomm earned $7.4 billion on just $2.3 billion of operating income. Without that quarter the price sits much closer to the market's, and sales are shrinking. So the case at about $171 rests on whether cars and data centers can make up for a phone market the company expects to stay",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-01T17:18:16.000Z",
-      "fetchedAt": "2026-12-04T11:18:27.325Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "If you have been eyeing Qualcomm since its slide from the May high, it looks cheap at about 13 times its profit over the past year, against about 22 for the S&P 500. But that profit includes a March quarter in which Qualcomm earned $7.4 billion on just $2.3 billion of operating income. Without that quarter the price sits much closer to the market's, and sales are shrinking. So the case at about $171 rests on whether cars and data centers can make up for a phone market the company expects to stay",
-      "id": "a46"
-    },
-    {
-      "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
-      "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
-      "description": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-01T14:24:00.000Z",
-      "fetchedAt": "2026-12-04T11:18:27.325Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
-      "id": "a47"
+      "id": "a65"
     }
   ]
 }

@@ -1,40 +1,98 @@
 {
-  "generatedAt": "2026-12-04T11:18:33.895Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T19:55:23.742Z",
+  "date": "2026-12-05",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "One article today covering Semiconductors. Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic pr",
+    "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (1 article), IoT & XR (1 article), Geopolitics & Export Controls (1 article). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"",
+        "text": "IP / Intellectual Property: This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s",
         "articleIds": [
-          "a47"
+          "a1"
         ],
-        "subCategory": "semiconductors"
+        "subCategory": "ip"
+      },
+      {
+        "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
+        "articleIds": [
+          "a11"
+        ],
+        "subCategory": "iot-xr"
+      },
+      {
+        "text": "Geopolitics & Export Controls: Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI eeNews Europe",
+        "articleIds": [
+          "a14"
+        ],
+        "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
     {
-      "title": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
-      "url": "https://finance.yahoo.com/technology/articles/global-integrated-graphics-processing-unit-142400345.html?.tsrc=rss",
-      "description": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-01T14:24:00.000Z",
-      "fetchedAt": "2026-12-04T11:18:27.325Z",
+      "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
+      "url": "https://ipwatchdog.com/2026/12/04/bites-barks-research-security-act-would-require-safeguards-for-federally-funded-ip-and-uspto-rfi-seek/",
+      "description": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+      "source": "IPWatchdog",
+      "sourceId": "ipwatchdog",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-04T19:15:31.000Z",
+      "fetchedAt": "2026-12-04T19:55:12.986Z",
       "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [
+        "apple"
+      ],
       "stakeholders": [
         "oem"
       ],
-      "summary": "Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic presence.Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Integrated Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global integrated graphics processing unit (GPU) market is experiencing strong growth as demand rises for energy-efficient computing, enhanced visual performance and compact",
-      "id": "a47"
+      "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+      "id": "a1"
+    },
+    {
+      "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
+      "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
+      "description": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-04T15:03:00.000Z",
+      "fetchedAt": "2026-12-04T19:55:09.317Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "iot-xr",
+      "subLabel": "IoT & XR",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
+      "id": "a11"
+    },
+    {
+      "title": "Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI - eeNews Europe",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EUzFkeERRWFdwcWNRYmEzSFJjcmpQN1ZnQU9tNjFkcUdzR0Y3SUJXSmFVYTdQbDBzWU5VVVVnOS03N2YtRzhlcVpwTDFvbnY2SmwtRVhuZ1BISG5nejdodU1BbXhZSGlrLXA3cFF2TVZINXkyTnYw?oc=5",
+      "description": "Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI eeNews Europe",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-04T13:42:18.000Z",
+      "fetchedAt": "2026-12-04T19:55:23.691Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "eeNews Europe",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "industry-assoc"
+      ],
+      "summary": "Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI eeNews Europe",
+      "id": "a14"
     }
   ]
 }

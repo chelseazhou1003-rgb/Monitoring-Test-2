@@ -1,38 +1,11 @@
 {
-  "generatedAt": "2026-12-04T11:18:33.895Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T19:55:23.742Z",
+  "date": "2026-12-05",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "One article today covering Infotainment & ADAS. The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
-    "keyTakeaways": [
-      {
-        "text": "Infotainment & ADAS: The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
-        "articleIds": [
-          "a45"
-        ],
-        "subCategory": "in-vehicle-infotainment-adas"
-      }
-    ]
+    "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
+    "keyTakeaways": []
   },
-  "articles": [
-    {
-      "title": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-      "url": "https://www.just-auto.com/news/sonatus-partners-qualcomm-in-vehicle-ai/?.tsrc=rss",
-      "description": "The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-01T18:34:17.000Z",
-      "fetchedAt": "2026-12-04T11:18:27.325Z",
-      "fetchStrategy": "rss",
-      "section": "growth-areas",
-      "subCategory": "in-vehicle-infotainment-adas",
-      "subLabel": "Infotainment & ADAS",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues.",
-      "id": "a45"
-    }
-  ]
+  "articles": []
 }

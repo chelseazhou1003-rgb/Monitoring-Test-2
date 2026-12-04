@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-04T11:18:33.897Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T19:55:23.743Z",
+  "date": "2026-12-05",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 6,
-      "topHeadline": "Qualcomm’s John Han warns against patent valuation shortcuts as 6G approaches",
-      "topHeadlineId": "a3",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources."
+      "articleCount": 7,
+      "topHeadline": "Can Qualcomm Stock Jump 40% From Here?",
+      "topHeadlineId": "a8",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), IoT & XR (1 article), Mobile Chips (1 article). A total of 7 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
-      "articleCount": 2,
-      "topHeadline": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder - Law360",
-      "topHeadlineId": "a13",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources."
+      "articleCount": 3,
+      "topHeadline": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (3 articles). A total of 3 articles were aggregated from monitored sources."
     },
     "growth-areas": {
       "title": "Growth Areas",
-      "articleCount": 1,
-      "topHeadline": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-      "topHeadlineId": "a45",
-      "briefingSummary": "One article today covering Infotainment & ADAS. The initial work will focus on using in-vehicle AI to detect emerging vehicle-quality issues."
-    },
-    "macro-environment": {
-      "title": "Macro",
-      "articleCount": 39,
-      "topHeadline": "‘GTA VI’ sparks outrage in China over Taiwanese flag",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (36 articles), market-performance (3 articles). A total of 39 articles were aggregated from monitored sources."
-    },
-    "competitors": {
-      "title": "Competitors",
       "articleCount": 0,
       "topHeadline": null,
       "topHeadlineId": null,
       "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
     },
+    "macro-environment": {
+      "title": "Macro",
+      "articleCount": 55,
+      "topHeadline": "Nvidia Shares Slide as Huang Faces Mounting Scrutiny",
+      "topHeadlineId": "a2",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (50 articles), market-performance (3 articles), Supply Chain (2 articles). A total of 55 articles were aggregated from monitored sources."
+    },
+    "competitors": {
+      "title": "Competitors",
+      "articleCount": 1,
+      "topHeadline": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
+      "topHeadlineId": "a1",
+      "briefingSummary": "One article today covering IP / Intellectual Property. This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against Open"
+    },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 1,
-      "topHeadline": "Global Integrated Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 9.7% CAGR Through 2030 as NVIDIA, Intel, AMD, Apple and Qualcomm Accelerate AI and Edge",
-      "topHeadlineId": "a47",
-      "briefingSummary": "One article today covering Semiconductors. Profiles AMD, Apple, Intel, NVIDIA and Qualcomm, covering integrated-GPU offerings, hybrid architectures, AI workloads, partnerships and geographic pr"
+      "articleCount": 3,
+      "topHeadline": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (1 article), IoT & XR (1 article), Geopolitics & Export Controls (1 article). A total of 3 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 49
+  "totalArticles": 69
 }
