@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-05T02:41:38.557Z",
+  "generatedAt": "2026-12-05T11:14:28.142Z",
   "date": "2026-12-05",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 6,
       "topHeadline": "Can Qualcomm Stock Jump 40% From Here?",
-      "topHeadlineId": "a16",
+      "topHeadlineId": "a24",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), IoT & XR (1 article), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
       "articleCount": 2,
       "topHeadline": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
-      "topHeadlineId": "a10",
+      "topHeadlineId": "a16",
       "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources."
     },
     "growth-areas": {
@@ -25,25 +25,25 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 52,
-      "topHeadline": "Nvidia chief admits chip smuggling to China, details affair with woman accused of spy links - Arab News PK",
+      "articleCount": 39,
+      "topHeadline": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (47 articles), market-performance (3 articles), Supply Chain (2 articles). A total of 52 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (35 articles), market-performance (3 articles), Supply Chain (1 article). A total of 39 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
       "articleCount": 1,
       "topHeadline": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
-      "topHeadlineId": "a10",
+      "topHeadlineId": "a16",
       "briefingSummary": "One article today covering IP / Intellectual Property. This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against Open"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
       "articleCount": 4,
       "topHeadline": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "topHeadlineId": "a4",
+      "topHeadlineId": "a9",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Foundries (1 article), IP / Intellectual Property (1 article), IoT & XR (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 65
+  "totalArticles": 52
 }

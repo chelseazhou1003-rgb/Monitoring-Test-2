@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:41:38.554Z",
+  "generatedAt": "2026-12-05T11:14:28.140Z",
   "date": "2026-12-05",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,28 +9,28 @@
       {
         "text": "Foundries: President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fift",
         "articleIds": [
-          "a4"
+          "a9"
         ],
         "subCategory": "foundry"
       },
       {
         "text": "IP / Intellectual Property: This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s",
         "articleIds": [
-          "a10"
+          "a16"
         ],
         "subCategory": "ip"
       },
       {
         "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
         "articleIds": [
-          "a19"
+          "a27"
         ],
         "subCategory": "iot-xr"
       },
       {
         "text": "Geopolitics & Export Controls: Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI eeNews Europe",
         "articleIds": [
-          "a22"
+          "a31"
         ],
         "subCategory": "geopolitics-export-controls"
       }
@@ -45,7 +45,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-04T22:57:28.000Z",
-      "fetchedAt": "2026-12-05T02:41:27.227Z",
+      "fetchedAt": "2026-12-05T11:14:22.866Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "foundry",
@@ -56,7 +56,7 @@
         "foundry"
       ],
       "summary": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US.",
-      "id": "a4"
+      "id": "a9"
     },
     {
       "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -66,7 +66,7 @@
       "sourceId": "ipwatchdog",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T19:15:31.000Z",
-      "fetchedAt": "2026-12-05T02:41:29.997Z",
+      "fetchedAt": "2026-12-05T11:14:24.903Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -78,7 +78,7 @@
         "oem"
       ],
       "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "id": "a10"
+      "id": "a16"
     },
     {
       "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -88,7 +88,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-05T02:41:26.609Z",
+      "fetchedAt": "2026-12-05T11:14:22.532Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -98,7 +98,7 @@
         "platform-partner"
       ],
       "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "id": "a19"
+      "id": "a27"
     },
     {
       "title": "Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI - eeNews Europe",
@@ -108,7 +108,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T13:42:18.000Z",
-      "fetchedAt": "2026-12-05T02:41:38.505Z",
+      "fetchedAt": "2026-12-05T11:14:28.097Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "eeNews Europe",
       "geopoliticalBypass": true,
@@ -120,7 +120,7 @@
         "industry-assoc"
       ],
       "summary": "Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI eeNews Europe",
-      "id": "a22"
+      "id": "a31"
     }
   ]
 }
