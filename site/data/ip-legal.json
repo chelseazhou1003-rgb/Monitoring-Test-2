@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-04T19:55:23.742Z",
+  "generatedAt": "2026-12-05T02:41:38.554Z",
   "date": "2026-12-05",
   "section": "ip-legal",
   "sectionTitle": "IP & Legal",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (3 articles). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "IP / Intellectual Property: This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s",
         "articleIds": [
-          "a1"
+          "a10"
         ],
         "subCategory": "ip"
       }
@@ -24,7 +24,7 @@
       "sourceId": "ipwatchdog",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T19:15:31.000Z",
-      "fetchedAt": "2026-12-04T19:55:12.986Z",
+      "fetchedAt": "2026-12-05T02:41:29.997Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -36,26 +36,7 @@
         "oem"
       ],
       "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "id": "a1"
-    },
-    {
-      "title": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder - Law360",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVE1Jd2VFaTZUNWRvRHFpVF9ZRFBVTEVDaUw2b2F3eFVMM1UzTkUzTVBXcERDMjkzQmxzaEcyVllONEdra2hrSWJIQnJ2MXVpbF80MEtyYkxmZVEzSTZKR3Zpd2pBZUcwT1lpd25GYWpuNXhFa1oxUXZqLXZCWkZaYThJUm1BYWRrckFzNTl5UHBUVW1abEpTbdIBVkFVX3lxTFBHYkJjRjltczJMOHNmUzM2ZWR6d01uX3pBV3pwVnJsVl9wMXB5ZlR4VmVKZDZaSWZvX0NPQmpNTEU3YWhsZ3JYaGF6RHdiR3RpdEVzZkxn?oc=5",
-      "description": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder Law360",
-      "source": "Law360 IP",
-      "sourceId": "law360-ip",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-04T00:36:46.000Z",
-      "fetchedAt": "2026-12-04T19:55:23.496Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "Law360",
-      "section": "ip-legal",
-      "subCategory": "ip",
-      "subLabel": "IP / Intellectual Property",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Qualcomm Almost Overtakes IBM As Top Patent Family Holder Law360",
-      "id": "a44"
+      "id": "a10"
     },
     {
       "title": "Qualcomm closes in on IBM in S&P 100 patent ranking as Intel loses 20% of its patent families",
@@ -65,7 +46,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-03T06:34:51.000Z",
-      "fetchedAt": "2026-12-04T19:55:14.411Z",
+      "fetchedAt": "2026-12-05T02:41:36.873Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -73,7 +54,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies by percentage growth, at 41%.",
-      "id": "a61"
+      "id": "a58"
     }
   ]
 }
