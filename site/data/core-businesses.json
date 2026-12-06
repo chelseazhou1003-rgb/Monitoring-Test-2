@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-05T19:32:18.109Z",
+  "generatedAt": "2026-12-06T01:16:25.774Z",
   "date": "2026-12-06",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), IoT & XR (1 article), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), IoT & XR (1 article), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Semiconductors: If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its M",
         "articleIds": [
-          "a22"
+          "a29"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
         "articleIds": [
-          "a24"
+          "a31"
         ],
         "subCategory": "iot-xr"
       },
       {
         "text": "Mobile Chips: Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
         "articleIds": [
-          "a25"
+          "a32"
         ],
         "subCategory": "mobile-chips"
       },
       {
         "text": "Wireless Communication: Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
         "articleIds": [
-          "a28"
+          "a35"
         ],
         "subCategory": "wireless"
       }
@@ -45,7 +45,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:22:04.000Z",
-      "fetchedAt": "2026-12-05T19:32:11.743Z",
+      "fetchedAt": "2026-12-06T01:16:19.293Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -53,7 +53,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
-      "id": "a22"
+      "id": "a29"
     },
     {
       "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -63,7 +63,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-05T19:32:11.743Z",
+      "fetchedAt": "2026-12-06T01:16:19.293Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -73,7 +73,7 @@
         "platform-partner"
       ],
       "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "id": "a24"
+      "id": "a31"
     },
     {
       "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
@@ -83,7 +83,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-05T19:32:11.743Z",
+      "fetchedAt": "2026-12-06T01:16:19.293Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -91,7 +91,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
-      "id": "a25"
+      "id": "a32"
     },
     {
       "title": "Qualcomm’s John Han warns against patent valuation shortcuts as 6G approaches",
@@ -101,7 +101,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T09:00:00.000Z",
-      "fetchedAt": "2026-12-05T19:32:14.218Z",
+      "fetchedAt": "2026-12-06T01:16:21.636Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -109,25 +109,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
-      "id": "a28"
-    },
-    {
-      "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "description": "Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a close look.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-02T20:50:02.000Z",
-      "fetchedAt": "2026-12-05T19:32:11.743Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Qualcomm's push into automotive and industrial computing contrasts with Taiwan Semiconductor's role as the factory for the world's leading chip designers, and the valuation gap between them warrants a close look.",
-      "id": "a37"
+      "id": "a35"
     }
   ]
 }

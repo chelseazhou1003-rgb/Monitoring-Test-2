@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:32:18.109Z",
+  "generatedAt": "2026-12-06T01:16:25.774Z",
   "date": "2026-12-06",
   "section": "ip-legal",
   "sectionTitle": "IP & Legal",
@@ -9,7 +9,7 @@
       {
         "text": "IP / Intellectual Property: This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s",
         "articleIds": [
-          "a19"
+          "a26"
         ],
         "subCategory": "ip"
       }
@@ -24,7 +24,7 @@
       "sourceId": "ipwatchdog",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T19:15:31.000Z",
-      "fetchedAt": "2026-12-05T19:32:14.653Z",
+      "fetchedAt": "2026-12-06T01:16:22.047Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -36,7 +36,7 @@
         "oem"
       ],
       "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "id": "a19"
+      "id": "a26"
     },
     {
       "title": "Qualcomm closes in on IBM in S&P 100 patent ranking as Intel loses 20% of its patent families",
@@ -46,7 +46,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-03T06:34:51.000Z",
-      "fetchedAt": "2026-12-05T19:32:16.236Z",
+      "fetchedAt": "2026-12-06T01:16:23.811Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -54,7 +54,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "IFI CLAIMS data shows Qualcomm just 1,205 patent families behind IBM after adding 3,034, while Intel lost 4,549. Wells Fargo led all S&P 100 companies by percentage growth, at 41%.",
-      "id": "a36"
+      "id": "a43"
     }
   ]
 }
