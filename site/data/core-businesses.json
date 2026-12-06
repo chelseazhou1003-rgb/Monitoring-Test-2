@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:16:25.774Z",
+  "generatedAt": "2026-12-06T09:30:01.675Z",
   "date": "2026-12-06",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,28 +9,28 @@
       {
         "text": "Semiconductors: If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its M",
         "articleIds": [
-          "a29"
+          "a25"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
         "articleIds": [
-          "a31"
+          "a27"
         ],
         "subCategory": "iot-xr"
       },
       {
         "text": "Mobile Chips: Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
         "articleIds": [
-          "a32"
+          "a28"
         ],
         "subCategory": "mobile-chips"
       },
       {
         "text": "Wireless Communication: Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
         "articleIds": [
-          "a35"
+          "a31"
         ],
         "subCategory": "wireless"
       }
@@ -45,7 +45,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:22:04.000Z",
-      "fetchedAt": "2026-12-06T01:16:19.293Z",
+      "fetchedAt": "2026-12-06T09:29:48.050Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -53,7 +53,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
-      "id": "a29"
+      "id": "a25"
     },
     {
       "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -63,7 +63,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-06T01:16:19.293Z",
+      "fetchedAt": "2026-12-06T09:29:48.050Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -73,7 +73,7 @@
         "platform-partner"
       ],
       "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "id": "a31"
+      "id": "a27"
     },
     {
       "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
@@ -83,7 +83,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-06T01:16:19.293Z",
+      "fetchedAt": "2026-12-06T09:29:48.050Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -91,7 +91,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
-      "id": "a32"
+      "id": "a28"
     },
     {
       "title": "Qualcomm’s John Han warns against patent valuation shortcuts as 6G approaches",
@@ -101,7 +101,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T09:00:00.000Z",
-      "fetchedAt": "2026-12-06T01:16:21.636Z",
+      "fetchedAt": "2026-12-06T09:29:50.442Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -109,7 +109,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
-      "id": "a35"
+      "id": "a31"
     }
   ]
 }

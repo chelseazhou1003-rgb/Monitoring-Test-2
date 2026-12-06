@@ -1,11 +1,38 @@
 {
-  "generatedAt": "2026-12-06T01:16:25.774Z",
+  "generatedAt": "2026-12-06T09:30:01.675Z",
   "date": "2026-12-06",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
-    "keyTakeaways": []
+    "summary": "One article today covering Data Center. Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
+    "keyTakeaways": [
+      {
+        "text": "Data Center: Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
+        "articleIds": [
+          "a1"
+        ],
+        "subCategory": "data-center"
+      }
+    ]
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "description": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-06T07:04:23.000Z",
+      "fetchedAt": "2026-12-06T09:29:48.050Z",
+      "fetchStrategy": "rss",
+      "section": "growth-areas",
+      "subCategory": "data-center",
+      "subLabel": "Data Center",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
+      "id": "a1"
+    }
+  ]
 }

@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-06T01:16:25.776Z",
+  "generatedAt": "2026-12-06T09:30:01.678Z",
   "date": "2026-12-06",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 4,
       "topHeadline": "Can Qualcomm Stock Jump 40% From Here?",
-      "topHeadlineId": "a29",
+      "topHeadlineId": "a25",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), IoT & XR (1 article), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
-      "articleCount": 2,
+      "articleCount": 1,
       "topHeadline": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
-      "topHeadlineId": "a26",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources."
+      "topHeadlineId": "a22",
+      "briefingSummary": "One article today covering IP / Intellectual Property. This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against Open"
     },
     "growth-areas": {
       "title": "Growth Areas",
-      "articleCount": 0,
-      "topHeadline": null,
-      "topHeadlineId": null,
-      "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
+      "articleCount": 1,
+      "topHeadline": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+      "topHeadlineId": "a1",
+      "briefingSummary": "One article today covering Data Center. Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure."
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 37,
-      "topHeadline": "Sondland says Nvidia probes center on national security, not scandal - Crypto Briefing",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (32 articles), market-performance (3 articles), Customers & Partners (1 article). A total of 37 articles were aggregated from monitored sources."
+      "articleCount": 30,
+      "topHeadline": "How export controls on Nvidia chips are supposed to work to protect US national security - OnlineKhabar English News",
+      "topHeadlineId": "a2",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (27 articles), market-performance (2 articles), Supply Chain (1 article). A total of 30 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
       "articleCount": 1,
       "topHeadline": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
-      "topHeadlineId": "a26",
+      "topHeadlineId": "a22",
       "briefingSummary": "One article today covering IP / Intellectual Property. This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against Open"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
       "articleCount": 4,
       "topHeadline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "topHeadlineId": "a5",
+      "topHeadlineId": "a10",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), IP / Intellectual Property (1 article), IoT & XR (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 48
+  "totalArticles": 41
 }

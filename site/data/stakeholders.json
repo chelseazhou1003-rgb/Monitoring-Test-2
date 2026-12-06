@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:16:25.774Z",
+  "generatedAt": "2026-12-06T09:30:01.675Z",
   "date": "2026-12-06",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,21 +9,21 @@
       {
         "text": "Geopolitics & Export Controls: We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
         "articleIds": [
-          "a5"
+          "a10"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "IP / Intellectual Property: This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s",
         "articleIds": [
-          "a26"
+          "a22"
         ],
         "subCategory": "ip"
       },
       {
         "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
         "articleIds": [
-          "a31"
+          "a27"
         ],
         "subCategory": "iot-xr"
       }
@@ -38,7 +38,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-05T15:00:00.000Z",
-      "fetchedAt": "2026-12-06T01:16:19.745Z",
+      "fetchedAt": "2026-12-06T09:29:48.471Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -50,7 +50,7 @@
         "platform-partner"
       ],
       "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
-      "id": "a5"
+      "id": "a10"
     },
     {
       "title": "“I Knew He Was Going to Take Credit for the Chips Act”: Lutnick’s TSMC Cameo Draws Fire Amid Nvidia Scrutiny - The Union Star",
@@ -60,7 +60,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-05T12:40:42.000Z",
-      "fetchedAt": "2026-12-06T01:16:25.727Z",
+      "fetchedAt": "2026-12-06T09:30:01.629Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "The Union Star",
       "geopoliticalBypass": true,
@@ -72,7 +72,7 @@
         "foundry"
       ],
       "summary": "“I Knew He Was Going to Take Credit for the Chips Act”: Lutnick’s TSMC Cameo Draws Fire Amid Nvidia Scrutiny The Union Star",
-      "id": "a7"
+      "id": "a13"
     },
     {
       "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -82,7 +82,7 @@
       "sourceId": "ipwatchdog",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T19:15:31.000Z",
-      "fetchedAt": "2026-12-06T01:16:22.047Z",
+      "fetchedAt": "2026-12-06T09:29:50.794Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -94,7 +94,7 @@
         "oem"
       ],
       "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "id": "a26"
+      "id": "a22"
     },
     {
       "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -104,7 +104,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-06T01:16:19.293Z",
+      "fetchedAt": "2026-12-06T09:29:48.050Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -114,7 +114,7 @@
         "platform-partner"
       ],
       "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "id": "a31"
+      "id": "a27"
     }
   ]
 }
