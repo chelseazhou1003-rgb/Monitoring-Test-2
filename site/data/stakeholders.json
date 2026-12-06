@@ -1,35 +1,58 @@
 {
-  "generatedAt": "2026-12-06T09:30:01.675Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T18:18:03.239Z",
+  "date": "2026-12-07",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), IP / Intellectual Property (1 article), IoT & XR (1 article). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), Geopolitics & Export Controls (1 article), IoT & XR (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
+        "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
         "articleIds": [
-          "a10"
-        ],
-        "subCategory": "geopolitics-export-controls"
-      },
-      {
-        "text": "IP / Intellectual Property: This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s",
-        "articleIds": [
-          "a22"
+          "a14"
         ],
         "subCategory": "ip"
       },
       {
+        "text": "Geopolitics & Export Controls: We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
+        "articleIds": [
+          "a28"
+        ],
+        "subCategory": "geopolitics-export-controls"
+      },
+      {
         "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
         "articleIds": [
-          "a27"
+          "a36"
         ],
         "subCategory": "iot-xr"
       }
     ]
   },
   "articles": [
+    {
+      "title": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
+      "url": "https://www.iam-media.com/article/ipbc-asia-highlights-google-inks-velos-licence-apple-v-optis-october-patent-transactions-qualcomms-john-han-valuation-plus-much-more",
+      "description": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
+      "source": "IAM",
+      "sourceId": "iam",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-06T11:30:32.000Z",
+      "fetchedAt": "2026-12-06T18:17:59.583Z",
+      "fetchStrategy": "rss",
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [
+        "apple"
+      ],
+      "stakeholders": [
+        "oem",
+        "platform-partner"
+      ],
+      "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
+      "id": "a14"
+    },
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
@@ -38,7 +61,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-05T15:00:00.000Z",
-      "fetchedAt": "2026-12-06T09:29:48.471Z",
+      "fetchedAt": "2026-12-06T18:17:57.948Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -50,29 +73,7 @@
         "platform-partner"
       ],
       "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
-      "id": "a10"
-    },
-    {
-      "title": "“I Knew He Was Going to Take Credit for the Chips Act”: Lutnick’s TSMC Cameo Draws Fire Amid Nvidia Scrutiny - The Union Star",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOblFQTHZWVnp6QUpoVWFoNlpNLU1XRkljd0c0ci1aYW1haWFaelBTNHl0NDZGSkxHU3N1aGFoYWVnWVd2RU1USm5maFEtQmpzM0hPcFJVS0k2dlNlek5oVmpLenplSlp2Z216T2oyM0JNQ3NnTE9uaHZCR0pWalNuNXRfRDNuZmZ0d3gta3ZfZHJCZmU2RWo3X25sX3ZnX1NvY3FYcmt0amNUd2ZRTE9LdC12V1JHVTVMNGRuYkJfc0VwU1NscjdEb0w5STMwZms?oc=5",
-      "description": "“I Knew He Was Going to Take Credit for the Chips Act”: Lutnick’s TSMC Cameo Draws Fire Amid Nvidia Scrutiny The Union Star",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-05T12:40:42.000Z",
-      "fetchedAt": "2026-12-06T09:30:01.629Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "The Union Star",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "foundry"
-      ],
-      "summary": "“I Knew He Was Going to Take Credit for the Chips Act”: Lutnick’s TSMC Cameo Draws Fire Amid Nvidia Scrutiny The Union Star",
-      "id": "a13"
+      "id": "a28"
     },
     {
       "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -82,7 +83,7 @@
       "sourceId": "ipwatchdog",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-04T19:15:31.000Z",
-      "fetchedAt": "2026-12-06T09:29:50.794Z",
+      "fetchedAt": "2026-12-06T18:18:00.352Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -94,7 +95,7 @@
         "oem"
       ],
       "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "id": "a22"
+      "id": "a31"
     },
     {
       "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -104,7 +105,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-06T09:29:48.050Z",
+      "fetchedAt": "2026-12-06T18:17:56.963Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -114,7 +115,7 @@
         "platform-partner"
       ],
       "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "id": "a27"
+      "id": "a36"
     }
   ]
 }
