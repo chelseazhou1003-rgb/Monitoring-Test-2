@@ -1,28 +1,48 @@
 {
-  "generatedAt": "2026-12-07T09:01:50.278Z",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T23:20:26.410Z",
+  "date": "2026-12-08",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), IoT & XR (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (1 article), IP / Intellectual Property (1 article). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Platform & Ecosystem Partners: The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and Ope",
+        "articleIds": [
+          "a18"
+        ],
+        "subCategory": "platform-partner"
+      },
       {
         "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
         "articleIds": [
-          "a34"
+          "a38"
         ],
         "subCategory": "ip"
-      },
-      {
-        "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
-        "articleIds": [
-          "a43"
-        ],
-        "subCategory": "iot-xr"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Custom AI Accelerator Market Forecast to Grow from $15.7 Billion (2025) to $233 Billion by 2030 as Marvell and Qualcomm Grant Hyperscalers Stock Warrants for Second-Source Seats",
+      "url": "https://finance.yahoo.com/technology/ai/articles/custom-ai-accelerator-market-forecast-155800782.html?.tsrc=rss",
+      "description": "The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and OpenAI.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Custom AI Accelerator Market Size and Forecast 2025-2030: A $15.7 Billion Market in 2025 Where Chip Suppliers Pay Hyperscalers in Stock for Second-Source Seats\" has been added to ResearchAndMarkets.com's offering. Custom AI Accelerator Market Forecast t",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-07T15:58:00.000Z",
+      "fetchedAt": "2026-12-07T23:20:19.304Z",
+      "fetchStrategy": "rss",
+      "section": "stakeholders",
+      "subCategory": "platform-partner",
+      "subLabel": "Platform & Ecosystem Partners",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and OpenAI.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Custom AI Accelerator Market Size and Forecast 2025-2030: A $15.7 Billion Market in 2025 Where Chip Suppliers Pay Hyperscalers in Stock for Second-Source Seats\" has been added to ResearchAndMarkets.com's offering. Custom AI Accelerator Market Forecast t",
+      "id": "a18"
+    },
     {
       "title": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
       "url": "https://www.iam-media.com/article/ipbc-asia-highlights-google-inks-velos-licence-apple-v-optis-october-patent-transactions-qualcomms-john-han-valuation-plus-much-more",
@@ -31,7 +51,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-06T11:30:32.000Z",
-      "fetchedAt": "2026-12-07T09:01:43.586Z",
+      "fetchedAt": "2026-12-07T23:20:21.976Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -44,49 +64,7 @@
         "platform-partner"
       ],
       "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-      "id": "a34"
-    },
-    {
-      "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
-      "url": "https://ipwatchdog.com/2026/12/04/bites-barks-research-security-act-would-require-safeguards-for-federally-funded-ip-and-uspto-rfi-seek/",
-      "description": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "source": "IPWatchdog",
-      "sourceId": "ipwatchdog",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-04T19:15:31.000Z",
-      "fetchedAt": "2026-12-07T09:01:43.996Z",
-      "fetchStrategy": "rss",
-      "section": "ip-legal",
-      "subCategory": "ip",
-      "subLabel": "IP / Intellectual Property",
-      "competitors": [
-        "apple"
-      ],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
       "id": "a38"
-    },
-    {
-      "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
-      "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
-      "description": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-07T09:01:41.056Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "iot-xr",
-      "subLabel": "IoT & XR",
-      "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "id": "a43"
     }
   ]
 }

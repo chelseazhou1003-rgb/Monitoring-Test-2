@@ -1,90 +1,38 @@
 {
-  "generatedAt": "2026-12-07T09:01:50.278Z",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T23:20:26.410Z",
+  "date": "2026-12-08",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), IoT & XR (1 article), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "One article today covering Semiconductors. QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pair",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its M",
+        "text": "Semiconductors: QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move in",
         "articleIds": [
-          "a41"
+          "a3"
         ],
         "subCategory": "semiconductors"
-      },
-      {
-        "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
-        "articleIds": [
-          "a43"
-        ],
-        "subCategory": "iot-xr"
-      },
-      {
-        "text": "Mobile Chips: Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
-        "articleIds": [
-          "a44"
-        ],
-        "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
     {
-      "title": "Can Qualcomm Stock Jump 40% From Here?",
-      "url": "https://www.trefis.com/stock/qcom/articles/631390/can-qualcomm-stock-jump-40-from-here/2026-12-04?.tsrc=rss",
-      "description": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
+      "title": "Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips",
+      "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-faces-rising-pressure-220640205.html?.tsrc=rss",
+      "description": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
-      "publishedAt": "2026-12-04T15:22:04.000Z",
-      "fetchedAt": "2026-12-07T09:01:41.056Z",
+      "publishedAt": "2026-12-07T22:06:40.000Z",
+      "fetchedAt": "2026-12-07T23:20:19.304Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
       "subLabel": "Semiconductors",
       "competitors": [],
       "stakeholders": [],
-      "summary": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
-      "id": "a41"
-    },
-    {
-      "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
-      "url": "https://finance.yahoo.com/technology/ai/articles/situation-awareness-system-global-strategic-150300988.html?.tsrc=rss",
-      "description": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-07T09:01:41.056Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "iot-xr",
-      "subLabel": "IoT & XR",
-      "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-      "id": "a43"
-    },
-    {
-      "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html?.tsrc=rss",
-      "description": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-04T15:03:00.000Z",
-      "fetchedAt": "2026-12-07T09:01:41.056Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
-      "id": "a44"
+      "summary": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
+      "id": "a3"
     }
   ]
 }
