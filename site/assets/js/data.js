@@ -2,7 +2,7 @@
 
 export const NEWS_DATA = {
   "competitors": {
-    "generatedAt": "2026-12-06T18:18:03.239Z",
+    "generatedAt": "2026-12-07T00:41:36.725Z",
     "date": "2026-12-07",
     "section": "competitors",
     "sectionTitle": "Competitors",
@@ -12,7 +12,7 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
           "articleIds": [
-            "a14"
+            "a24"
           ],
           "subCategory": "ip"
         }
@@ -27,7 +27,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-06T11:30:32.000Z",
-        "fetchedAt": "2026-12-06T18:17:59.583Z",
+        "fetchedAt": "2026-12-07T00:41:32.401Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -40,7 +40,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-        "id": "a14"
+        "id": "a24"
       },
       {
         "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -50,7 +50,7 @@ export const NEWS_DATA = {
         "sourceId": "ipwatchdog",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-04T19:15:31.000Z",
-        "fetchedAt": "2026-12-06T18:18:00.352Z",
+        "fetchedAt": "2026-12-07T00:41:33.623Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -62,12 +62,12 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "id": "a31"
+        "id": "a33"
       }
     ]
   },
   "core-businesses": {
-    "generatedAt": "2026-12-06T18:18:03.239Z",
+    "generatedAt": "2026-12-07T00:41:36.725Z",
     "date": "2026-12-07",
     "section": "core-businesses",
     "sectionTitle": "Core Businesses",
@@ -77,28 +77,28 @@ export const NEWS_DATA = {
         {
           "text": "Semiconductors: If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its M",
           "articleIds": [
-            "a34"
+            "a36"
           ],
           "subCategory": "semiconductors"
         },
         {
           "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
           "articleIds": [
-            "a36"
+            "a38"
           ],
           "subCategory": "iot-xr"
         },
         {
           "text": "Mobile Chips: Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
           "articleIds": [
-            "a37"
+            "a39"
           ],
           "subCategory": "mobile-chips"
         },
         {
           "text": "Wireless Communication: Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
           "articleIds": [
-            "a40"
+            "a42"
           ],
           "subCategory": "wireless"
         }
@@ -113,7 +113,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-04T15:22:04.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -121,7 +121,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
-        "id": "a34"
+        "id": "a36"
       },
       {
         "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -131,7 +131,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-04T15:03:00.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "iot-xr",
@@ -141,7 +141,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-        "id": "a36"
+        "id": "a38"
       },
       {
         "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
@@ -151,7 +151,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-04T15:03:00.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "mobile-chips",
@@ -159,7 +159,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
-        "id": "a37"
+        "id": "a39"
       },
       {
         "title": "Qualcomm’s John Han warns against patent valuation shortcuts as 6G approaches",
@@ -169,7 +169,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-04T09:00:00.000Z",
-        "fetchedAt": "2026-12-06T18:17:59.583Z",
+        "fetchedAt": "2026-12-07T00:41:32.401Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "wireless",
@@ -177,12 +177,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
-        "id": "a40"
+        "id": "a42"
       }
     ]
   },
   "growth-areas": {
-    "generatedAt": "2026-12-06T18:18:03.239Z",
+    "generatedAt": "2026-12-07T00:41:36.725Z",
     "date": "2026-12-07",
     "section": "growth-areas",
     "sectionTitle": "Growth Areas",
@@ -192,7 +192,7 @@ export const NEWS_DATA = {
         {
           "text": "Data Center: Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
           "articleIds": [
-            "a17"
+            "a26"
           ],
           "subCategory": "data-center"
         }
@@ -207,7 +207,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-06T07:04:23.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
         "fetchStrategy": "rss",
         "section": "growth-areas",
         "subCategory": "data-center",
@@ -215,12 +215,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-        "id": "a17"
+        "id": "a26"
       }
     ]
   },
   "ip-legal": {
-    "generatedAt": "2026-12-06T18:18:03.239Z",
+    "generatedAt": "2026-12-07T00:41:36.725Z",
     "date": "2026-12-07",
     "section": "ip-legal",
     "sectionTitle": "IP & Legal",
@@ -230,7 +230,7 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
           "articleIds": [
-            "a14"
+            "a24"
           ],
           "subCategory": "ip"
         }
@@ -245,7 +245,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-06T11:30:32.000Z",
-        "fetchedAt": "2026-12-06T18:17:59.583Z",
+        "fetchedAt": "2026-12-07T00:41:32.401Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -258,7 +258,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-        "id": "a14"
+        "id": "a24"
       },
       {
         "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -268,7 +268,7 @@ export const NEWS_DATA = {
         "sourceId": "ipwatchdog",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-04T19:15:31.000Z",
-        "fetchedAt": "2026-12-06T18:18:00.352Z",
+        "fetchedAt": "2026-12-07T00:41:33.623Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -280,85 +280,85 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "id": "a31"
+        "id": "a33"
       }
     ]
   },
   "latest": {
-    "generatedAt": "2026-12-06T18:18:03.241Z",
+    "generatedAt": "2026-12-07T00:41:36.727Z",
     "date": "2026-12-07",
     "sections": {
       "core-businesses": {
         "title": "Core Businesses",
         "articleCount": 4,
         "topHeadline": "Can Qualcomm Stock Jump 40% From Here?",
-        "topHeadlineId": "a34",
+        "topHeadlineId": "a36",
         "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), IoT & XR (1 article), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources."
       },
       "ip-legal": {
         "title": "IP & Legal",
         "articleCount": 2,
         "topHeadline": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-        "topHeadlineId": "a14",
+        "topHeadlineId": "a24",
         "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources."
       },
       "growth-areas": {
         "title": "Growth Areas",
         "articleCount": 1,
         "topHeadline": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
-        "topHeadlineId": "a17",
+        "topHeadlineId": "a26",
         "briefingSummary": "One article today covering Data Center. Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure."
       },
       "macro-environment": {
         "title": "Macro",
-        "articleCount": 37,
-        "topHeadline": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge - BLiTZ - Fears None But God",
+        "articleCount": 35,
+        "topHeadline": "US defends Nvidia boss as China chip-smuggling investigation intensifies - RNZ",
         "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (2 articles), Supply Chain (1 article). A total of 37 articles were aggregated from monitored sources."
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (32 articles), market-performance (2 articles), Supply Chain (1 article). A total of 35 articles were aggregated from monitored sources."
       },
       "competitors": {
         "title": "Competitors",
         "articleCount": 2,
         "topHeadline": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-        "topHeadlineId": "a14",
+        "topHeadlineId": "a24",
         "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources."
       },
       "stakeholders": {
         "title": "Key Stakeholders",
-        "articleCount": 4,
+        "articleCount": 3,
         "topHeadline": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-        "topHeadlineId": "a14",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), Geopolitics & Export Controls (1 article), IoT & XR (1 article). A total of 4 articles were aggregated from monitored sources."
+        "topHeadlineId": "a24",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), IoT & XR (1 article). A total of 3 articles were aggregated from monitored sources."
       }
     },
-    "totalArticles": 50
+    "totalArticles": 47
   },
   "macro-environment": {
-    "generatedAt": "2026-12-06T18:18:03.239Z",
+    "generatedAt": "2026-12-07T00:41:36.725Z",
     "date": "2026-12-07",
     "section": "macro-environment",
     "sectionTitle": "Macro",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (2 articles), Supply Chain (1 article). A total of 37 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (32 articles), market-performance (2 articles), Supply Chain (1 article). A total of 35 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+          "text": "Geopolitics & Export Controls: US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
           "articleIds": [
             "a1"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
-          "text": "market-performance: Qualcomm (QCOM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "text": "market-performance: Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
           "articleIds": [
-            "a33"
+            "a8"
           ],
           "subCategory": "market-performance"
         },
         {
           "text": "Supply Chain: UK firm RETN vows to fight its exclusion from US peering and interconnection, which was imposed by the BIS due to unspecified supply chain risks.",
           "articleIds": [
-            "a35"
+            "a37"
           ],
           "subCategory": "supply-chain"
         }
@@ -366,93 +366,114 @@ export const NEWS_DATA = {
     },
     "articles": [
       {
-        "title": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge - BLiTZ - Fears None But God",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkp0NWR4aXBVUS0tbDREb3Uyd1o1RFpaeTlJOHAyQlV0VzRBMWdyUnRxUW0xdjNKZTZoV3ZqN0hmSXozZ2Q2dk5Damh6Q3p1c0o1bEdtV3F4a2w1VmZZekFQZEs4cWp3bjlxNTFlYzlzcV9FOXdfNnBNNWpOQVJoOHl0Yy0ydlVhSWdZODRDSGdiTktZTjFZMUhQbS1QNmN5bDBfaHd1dXlRUQ?oc=5",
-        "description": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+        "title": "US defends Nvidia boss as China chip-smuggling investigation intensifies - RNZ",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN19tMWRuMlh4Zl9KLXI4WXBlbzRycjdUWUdueXhhRllPcjQ5YzFjMVlfQkxUcXRkazIxeXFjWDlPLUhSSGlHQUl2Y3pUVTV3ZFVQZXFpVDBlQlpkc3pWX3lTc0Q3MjFPa2c2bGxxMHhmYlBhRDhlM09HZ19uT0YwalF2ajU4ZURhajFpZEFMUFlEaTFCVTFWdFdyNzZQSkl2QlJtb3o4bmNHYkR6bHlWemdnSQ?oc=5",
+        "description": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T18:06:26.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
+        "publishedAt": "2026-12-06T23:38:33.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "BLiTZ - Fears None But God",
+        "googleNewsSource": "RNZ",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+        "summary": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
         "id": "a1"
       },
       {
-        "title": "12/6/26 National Security and Korean News and Commentary - Small Wars Journal",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWNXT3F4MzFOUVVLTm5CZmVQR2hxLWdldXViM2pjMnQtVTVuUG1ZdXVRWW1ZLTlHYVFxdWFjeHJiRTBsSHdMWnhOWmM4OUFaOUhXeW44U0d1aU9McV93eW1Xa1BFb0pTWkd5YW5IUWdxcGJsTlRoakZNNkF6MnZXRjRPZWM1ZjRxUXBFN1BuNFlqMzdMdFVlMjNXTXdtdw?oc=5",
-        "description": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+        "title": "Scott and Hagerty Warn of China AI and Defense Threats - Peradaban.id",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ELWM4cjZkMF9ZdXZSNExFRjNPd3hYM2M0X3o1cWZ0TFgtQTkzTmFKUDdLSFN6cVRRMlh4RTBqa2ozcjQ1RVl6T1l5REtkdUZJekxWVDk1LVg1dGZRczhCRGJYNUFkSkV3OVVr?oc=5",
+        "description": "Scott and Hagerty Warn of China AI and Defense Threats Peradaban.id",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T17:37:43.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
+        "publishedAt": "2026-12-06T22:43:00.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "Small Wars Journal",
+        "googleNewsSource": "Peradaban.id",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+        "summary": "Scott and Hagerty Warn of China AI and Defense Threats Peradaban.id",
         "id": "a2"
       },
       {
-        "title": "Man City leaders rebuked in full misconduct ruling",
-        "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
-        "description": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
-        "source": "Financial Times",
-        "sourceId": "ft",
+        "title": "Nvidia China Chip Export Controls: Kennedy's Proposal - NeoTeo",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGdJR3VMMlJrMnd4QXk3TDE3Wmd4eUt2ZmVlandwRW4tLV9pTUh6bnRQUXA1aVcySWM4UWMyVVZCLU1nT3Rkd1VWVnZCMnhHWlUzSlo2QXY3cFNqWDJyUkJ2MkxmeHA3ckJBaVVyZFhHQ25ES0tHRk10RUJLVWtxanBCNVpUMHZ3NFZaMQ?oc=5",
+        "description": "Nvidia China Chip Export Controls: Kennedy's Proposal NeoTeo",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T17:28:28.000Z",
-        "fetchedAt": "2026-12-06T18:17:57.781Z",
-        "fetchStrategy": "rss",
+        "publishedAt": "2026-12-06T22:16:33.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "NeoTeo",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+        "summary": "Nvidia China Chip Export Controls: Kennedy's Proposal NeoTeo",
         "id": "a3"
       },
       {
-        "title": "Europe faces chip export control risk as U.S. pressure on ASML grows - Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjROWDdWN3pOS1laMlUtTERBT0NwQ214enljem1DRURwdWE4d0RqYlNuejU2LTBPRFdWY2lvYVFIVFh6NG15TGZXcEh5U2p6VmlSQ3A0WVl5aV9IY0U2SlJxR3NVcE90YUwwOTN0czNoM3hLMWpHdkR5UldnejVBd1l2SnFMcUlCZEoyRUVYNUY1SlotaEIzeA?oc=5",
-        "description": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+        "title": "Sen. John Kennedy Says Congress May Need to Transfer Semiconductor Export Control Authority From Commerce Secretary Howard Lutnick to Scott Bessent or Marco Rubio Amid National Security Scrutiny of Nvidia — “Mr. Lutnick Has Some Explaining to D - NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNYy12NkU1OU1jUDdybHlrUjU4MWJzMmxrSWV1TkZoeDRzY3RxdnoyZlhBd0hGNGZ6dlNrN2piVjVkLWJDeTdzUFdkRENxRHFnRTUxVnZlWXZCQVh6NWxhNDlZMFdoeWxlYkJVbDBYeDVzM2Z1SDdCWFhHMEFoMXFNZjhvNG9PdHNiUGRUaUstYk5mSG1rVTl5dVN6akVsWVJNb194Q2hqeHA5V1VYWk5Lcmp0SXZ0Q1pMRHJUMlczWEw4WmcwWEFnOFJQY05DbWlmd2ZBVkFidHNGdm5pNkVVZEZCVjZkQ3ZwMkZPUF96Z2daOV93Z0QtMzNyemZOTlZyZThLbG1TNVNoVTczUi1sY0xEY3AxLTM2dUZSQ0ZPcG5TX0RpbElXb1pfQ0xzeU5HMG9OZ2RyWVZGeTh0RmdfYmZscWZRU09QTW5GT211OEY4S012OVYwZ3hkZV85LUR0TUJwQlhSSUJocmhISWVucjlyVS1YbmxoYV94NjFvUkliU05RR0RIcEtETW5ESGt3RE9kcnkyM1FsaFdIY2ZBMnhRbHp5aklvZVk3bG5RbzU?oc=5",
+        "description": "Sen. John Kennedy Says Congress May Need to Transfer Semiconductor Export Control Authority From Commerce Secretary Howard Lutnick to Scott Bessent or Marco Rubio Amid National Security Scrutiny of Nvidia — “Mr. Lutnick Has Some Explaining to D NewsBreak: Local News & Alerts",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T17:11:36.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
+        "publishedAt": "2026-12-06T21:13:52.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "Traders Union",
+        "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+        "summary": "John Kennedy Says Congress May Need to Transfer Semiconductor Export Control Authority From Commerce Secretary Howard Lutnick to Scott Bessent or Marco Rubio Amid National Security Scrutiny of Nvidia — “Mr. Lutnick Has Some Explaining to D NewsBreak: Local News & Alerts",
         "id": "a4"
       },
       {
-        "title": "America must not turn its chip controls on allies",
-        "url": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
-        "description": "A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML",
-        "source": "Financial Times",
-        "sourceId": "ft",
+        "title": "Sen. Tillis Calls for Howard Lutnick’s Removal Amid National Security Scrutiny of Nvidia as He Criticizes Trump Administration’s Response to Republican Midterm Election Losses — “He Needs to Go” - NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNS3hpOGR1dWE1V0JhMjIzX1U2TDBubG5tRC1HMElpM2RqZFNYbWE5cHUwanJwbXh2cE11Y3dmWnRsakJoSDU4RTFYbE1ka19Sd3VEb2xyM3ZVd0lOTjRSaWlaNUR6T3Rsb0VyZS1CNzdobkVUWFJzMy1DMEdPNzk3NUlBejhMZkdDLU5RaE5WenMyalhrWW0xQkZsdW9NbmFpWHJoT3J2T0ZhcERWWGFQeDA2V2JPRFpYblF4VGZSam45dDNKdDBrMW5mVEE4ajAzNElNQUljeTJrYmJmYm5JSGlOclR0LW9wTGpWdmdnM1ZCdzE3ZDYzUU5NX2VsR3BLM1FCcHAyOW5zVGU1RV9vV1FtbFM0Nml6aW5XZWJzWEMtWWhqYk5HMUNGalA2Qmx0ZXJvYjFCSEIzekJfMFYxeko5Q3ppUVNybUtJUC1fTEtTYWJTMENtZHJSbjZoc0NmMnZsa1o4Q1NYZzlC?oc=5",
+        "description": "Sen. Tillis Calls for Howard Lutnick’s Removal Amid National Security Scrutiny of Nvidia as He Criticizes Trump Administration’s Response to Republican Midterm Election Losses — “He Needs to Go” NewsBreak: Local News & Alerts",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T16:00:08.000Z",
-        "fetchedAt": "2026-12-06T18:17:57.781Z",
+        "publishedAt": "2026-12-06T21:08:52.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Tillis Calls for Howard Lutnick’s Removal Amid National Security Scrutiny of Nvidia as He Criticizes Trump Administration’s Response to Republican Midterm Election Losses — “He Needs to Go” NewsBreak: Local News & Alerts",
+        "id": "a5"
+      },
+      {
+        "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+        "description": "American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders from Alibaba Group Holding Ltd. to Moonshot AI, Bloomberg Intelligence said in a report.",
+        "source": "Bloomberg",
+        "sourceId": "bloomberg",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T21:04:00.000Z",
+        "fetchedAt": "2026-12-07T00:41:29.545Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -460,148 +481,8 @@ export const NEWS_DATA = {
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML",
-        "id": "a5"
-      },
-      {
-        "title": "Taiwan mulling tighter export controls for chips - Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ldjl0dkpLTTRmRDh0dXFnczdVSGdIRjJJWnZvM0xtZnRRUWU1VG5BVmhMeEhrazFqTl90aG84c1FydGFBTkN4eXlZVllZTDBqMEZCOVZtSzA4SERVZ2FqLTViOWptbzl4VmI4Tkh2bk5xcnphQVdJUQ?oc=5",
-        "description": "Taiwan mulling tighter export controls for chips Taipei Times",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T16:00:00.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Taipei Times",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Taiwan mulling tighter export controls for chips Taipei Times",
+        "summary": "American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders from Alibaba Group Holding Ltd. to Moonshot AI, Bloomberg Intelligence said in a report.",
         "id": "a6"
-      },
-      {
-        "title": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony - Analytics Insight",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlhnYk45U2Z5Wnd0RGNkY1gxWGlYMEJBNGQ2UmRlclFraUlWZGJxMUFOQlAzaTZVRjRsZnk0RVRxeXpiZnNMTkVhcDVvb3dSR3R2Y1lkdVBzRjRzSzJuOHIyV0dybjZ1cVUtdW5xNHB5bGlCOE9DWHVlQzQ0YkdaaEVZbThMRWZhX1pEN2xVWDZ0LTJ1N2VUS0lUNE5sODZaTEdKbmlDMXVlcjd2WGVGZGN2ZTRZd9IBwwFBVV95cUxPVkhxNGh2Y284SHRxcXFpWTRlMVpzaTFaQVQzUVp4TGYyeHd0NmZWWm5ac3R2UERmQTJnLXdTSWI5cHBPRV9rYzdvZzU5cjR4M1hMdjZHOHctSUk1bVp6cEQyNFF2d2tlLXRfaTdmeXFBVzh0S2VhajNhSkdnU2ZweTlFcmJpaGstajNJMGRkUmxEWlNoYVFZNi0xdi00QlFfeDJ4YmZCWEZ0Yi10Vno1eDNhTTh5OURlY3FMNWVvV0lib0k?oc=5",
-        "description": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T15:30:00.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Analytics Insight",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
-        "id": "a7"
-      },
-      {
-        "title": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? - We Got This Covered",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXRWelFLM3ZCVDBrTXFKX1FGZTBieXlJbURabklwQ09BUXVlLXhnYVdQUk8tMUFFTjRWaGxEU0RqWktINi1aQlJ0QWMyTzdkSnNxRjlQWkVXaHZ0YjN0MkIwbEUxVzRqV3pOVkJfWDlONjZUWVlfck5rcUNScE5TYklYaS1VS09UTThkM19remxrbVRSc21GYWs5bzdoRmRTM05uZVpyUThhWm8xRlhrT0RKQXVoU2xKN3E5bFJIRTRZYzdORy1LU1NOdXIzc1pKTVQ1NmRRVnNGR1JiS3ZFbXFaR08yYVRQMU9rS3RlcXA0M2NxRXJhM19IYk4xcHFjeDhValNrYlNBY1U5?oc=5",
-        "description": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? We Got This Covered",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T15:30:00.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "We Got This Covered",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China?",
-        "id": "a8"
-      },
-      {
-        "title": "Trump’s Commerce Department Faces Funding Threat Over Nvidia Scandal - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmxadF9UZW9BTU8wUDYwdmpRSVlBaWR6UmlqTGp6QlVCcWdOU3pJS2sxb2FxVGMxR1NvVEowYWRyREtWeXZtUHY0Um1IUnZRZE5tcldfejlvM1hGR3lzNFhwdTdIUm5jSXgwbXE0ZG5sZ3Y3Q1BuUllCdV92UmliQUdHanhLU0xJNUtDVFFoSnozRllkZTI3eUpfWV9fUQ?oc=5",
-        "description": "Trump’s Commerce Department Faces Funding Threat Over Nvidia Scandal Newsweek",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T15:15:00.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Newsweek",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump’s Commerce Department Faces Funding Threat Over Nvidia Scandal Newsweek",
-        "id": "a9"
-      },
-      {
-        "title": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says - TechStory",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2UtWk9yWGR0VkhHLVZqS2VaR200emZMcEcwbU5XeWRSS1J1cnd5UXRjUkpuSU83Wkt2N1lTWlppYjJhSXM4Vzg0T0VFY3lpMXBoTW5oMTh5a3B3cEN4NHFvVE9oQmU2TXU2WW1HejBNMDRtcG5nU2lmM2VmS0hSQ2RZVld5ZVV4LUpQOHVFNWVLdUF4NzBqcEwtczFMMUVD?oc=5",
-        "description": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T14:34:07.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "TechStory",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
-        "id": "a10"
-      },
-      {
-        "title": "Jensen Huang faces tough questions over Nvidia's China links - Bol News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNENacGp4RkxnMWdBM3FvYWlFcTktcWU0NFVRLTRTMnhCb2l3Y1pFSEV2MGYxOWtwTE1KNmh0RVNWbWVwSV9YQW1uN19qc0R3S2tmZ3lzaVZXX3JUWk1HYmozR0Z1UzU3X0ozYUJ2M0F3d2FsOE15dHd1bmhpQmdpRTU4WG9jWVJERVhxVlRjaFVDTU0?oc=5",
-        "description": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T13:35:02.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Bol News",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
-        "id": "a11"
-      },
-      {
-        "title": "China Weighs Export Curbs on YMTC Xtacking Tech - CASRAI",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX19HSm9VcTdzbFNxUUNJZTFnRjYzOUFCSWx5bm5VZWw0NWhDWVJIMm9faG15YlAwdFdxd2V0Rkp2UnN1Zm9WeC10MU5SeVVRMUJNd3FoMWZqd2ZwN253WHpiWTBhcHlFSEVkMV9OaG1MQmliLVAySEhmSkdNYUlRb0NGcTU4OEVQbzJDR3FERzFfX0U?oc=5",
-        "description": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T12:07:16.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "CASRAI",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
-        "id": "a12"
       },
       {
         "title": "What Nvidia CEO Jensen Huang told US lawmakers about China, chip smuggling and political ties - The Business Standard",
@@ -610,8 +491,8 @@ export const NEWS_DATA = {
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T12:02:17.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
+        "publishedAt": "2026-12-06T21:00:01.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "The Business Standard",
         "geopoliticalBypass": true,
@@ -621,7 +502,323 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "What Nvidia CEO Jensen Huang told US lawmakers about China, chip smuggling and political ties The Business Standard",
+        "id": "a7"
+      },
+      {
+        "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+        "url": "https://www.tikr.com/blog/a-3-2-billion-fund-bought-these-3-dividend-stocks-last-quarter-2?ref=yahoofinancedividend&tlnk=yf-261206-j26366mm&.tsrc=rss",
+        "description": "Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
+        "source": "Yahoo Finance",
+        "sourceId": "yahoo-finance",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T20:50:26.000Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
+        "fetchStrategy": "rss",
+        "section": "macro-environment",
+        "subCategory": "market-performance",
+        "subLabel": "market-performance",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
+        "id": "a8"
+      },
+      {
+        "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+        "description": "The US National Security Agency is weighing a set of broad restrictions on artificial intelligence-powered cryptography research by AI companies, Reuters reported, citing people familiar with the matter.",
+        "source": "Bloomberg",
+        "sourceId": "bloomberg",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T20:32:02.000Z",
+        "fetchedAt": "2026-12-07T00:41:29.545Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "The US National Security Agency is weighing a set of broad restrictions on artificial intelligence-powered cryptography research by AI companies, Reuters reported, citing people familiar with the matter.",
+        "id": "a9"
+      },
+      {
+        "title": "Republican Senator Says Biden Was Tough On Keeping Chips Out Of China As Trump Leaks Like A Sieve - The Daily",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yZHYwWldSbnYxNGhERU4ycXNMQnJManQ2aDZvXzFneGx6dXdCcGZiWDdMRllNYWxnZmIzY2h3SlNLUjFHUGFwVUswZ3dMRVFPZjRtN19oOHc0UWVZdGN3eGF4M1lmUllzWm5uUEhGN2QxRVgwRnNwTHdxQjk?oc=5",
+        "description": "Republican Senator Says Biden Was Tough On Keeping Chips Out Of China As Trump Leaks Like A Sieve The Daily",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T20:04:47.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Daily",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Republican Senator Says Biden Was Tough On Keeping Chips Out Of China As Trump Leaks Like A Sieve The Daily",
+        "id": "a10"
+      },
+      {
+        "title": "Van Hollen Prepared To Withhold Commerce Department Funding Ahead Of Lutnick's Testimony On Nvidia Scandal - RealClearPolitics",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVota2szNWs4aFc1MDJkZTZNdWd1RUp1QWZmMl9fdlZZSEt2eGJrcDBCVEx0eGRmOVRiQ2pZM0JxVkI5MU1VS0w3MTdlTHI5RUJIUDBBM3lLVXExbWV6dDJYLVVtQ3dkQ2xTMmRZOFd5RUlCcU1XelFqN2lqdGRNV0lwM0U0WXZfRENGcmNiTVN1MEFKemtMVGdVdVAta3dtQWZZQU8wczQ3VlhTYVJ6QzVLNlhLOE1hQmFDdVlLSjRQRHlZNWRvY2hBaEZYcUt2aHRJa0EtbGVQRkQ4WFBEdUJGdC1rMU1pSXhxejNPWFdLWTI1c2djRA?oc=5",
+        "description": "Van Hollen Prepared To Withhold Commerce Department Funding Ahead Of Lutnick's Testimony On Nvidia Scandal RealClearPolitics",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T19:07:49.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "RealClearPolitics",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Van Hollen Prepared To Withhold Commerce Department Funding Ahead Of Lutnick's Testimony On Nvidia Scandal RealClearPolitics",
+        "id": "a11"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over China - Dosya Haber",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUFZOEF3c0xXNmxQUGt3SGJpbzczaEdVb1hBbmlUVUI5OGZ6SHFLcm9oNDlSTDItX19YXzVnNjN1SDVUaFd5MlJQR3JPTWtPT2pHczNnZW14ZElGOXlzWm9OOTUydlFCY3k4QXlSQXlaa3lROHNDZ0tkbkxWRWNheFJxR0dEZ0lPdVAzZWJCdmF4UDAxZDljT3ZtTVlYV2NObEFLd1ltcVhTc3ZxUi1Z?oc=5",
+        "description": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over China Dosya Haber",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T18:28:22.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Dosya Haber",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over China Dosya Haber",
+        "id": "a12"
+      },
+      {
+        "title": "'No Evidence': US Attorney General Defends Nvidia CEO Jensen Huang Amid China Chip Probe - Times Now",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZml4d0NOZTJpYXRBYVk3dzJUSFpoTDNYWjhxRjRaSDJaY3lBSUNxNVVzWHJKZDFZZENlOC1rVnNxVTNuV2xObmFMX09jRzh0c1R3V1FRbjBWTHJ4WVJzOWstMTZ0NGhBTVNadld1X0N6QmJmRGxPaDRBYnF6ZWFpS1ZlYlpjeXdQYl9Ibk9tSE1BMl9aR1NZSkZHTHc3TG9pd1NrZk9SMno2aWlrUFJZa3d4N1gtNFptSEtxYkdqV2h6MlhlUGxZVGRrTG40SGpkczdON21ZQWx5N1g0bmtHTVJkSEF4MlNnNmVwTWRzajJ3Yk55YWfSAfsBQVVfeXFMT2RQRG5Zc3dmTXpyb05yaWFxYXQ0d1R2NldxdXdTTTdLdXl0cC1YeDJoWUduS1A5Tm9zbHZNX1ZpUzJhekhhSFRVUWpBSGZsNlM5ZENGLVhfSTU4NjVJTFN5VV93WGVDSGRJX2lmcTRHN3p0SG84QmdlS2pFOUpNT0RJdV95d0I5c2FRWl93a1FDZ0FzNDJUeXlvbnVMSzhvWnRkMHYycWUwX3dkZWk5MmdyTXlibTIzZERPMTNUYUpBcVpqTzhLWm9mMUZYM1RJVHhxVmxPZTJxeXpZT015SXlna2xGYmwxQlBoYUJjX2xVMkRxbDQ5RXUwTmM?oc=5",
+        "description": "'No Evidence': US Attorney General Defends Nvidia CEO Jensen Huang Amid China Chip Probe Times Now",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T18:10:29.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Times Now",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "'No Evidence': US Attorney General Defends Nvidia CEO Jensen Huang Amid China Chip Probe Times Now",
         "id": "a13"
+      },
+      {
+        "title": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge - BLiTZ - Fears None But God",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkp0NWR4aXBVUS0tbDREb3Uyd1o1RFpaeTlJOHAyQlV0VzRBMWdyUnRxUW0xdjNKZTZoV3ZqN0hmSXozZ2Q2dk5Damh6Q3p1c0o1bEdtV3F4a2w1VmZZekFQZEs4cWp3bjlxNTFlYzlzcV9FOXdfNnBNNWpOQVJoOHl0Yy0ydlVhSWdZODRDSGdiTktZTjFZMUhQbS1QNmN5bDBfaHd1dXlRUQ?oc=5",
+        "description": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T18:08:21.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "BLiTZ - Fears None But God",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+        "id": "a14"
+      },
+      {
+        "title": "12/6/26 National Security and Korean News and Commentary - Small Wars Journal",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWNXT3F4MzFOUVVLTm5CZmVQR2hxLWdldXViM2pjMnQtVTVuUG1ZdXVRWW1ZLTlHYVFxdWFjeHJiRTBsSHdMWnhOWmM4OUFaOUhXeW44U0d1aU9McV93eW1Xa1BFb0pTWkd5YW5IUWdxcGJsTlRoakZNNkF6MnZXRjRPZWM1ZjRxUXBFN1BuNFlqMzdMdFVlMjNXTXdtdw?oc=5",
+        "description": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T17:42:18.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Small Wars Journal",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+        "id": "a15"
+      },
+      {
+        "title": "Man City leaders rebuked in full misconduct ruling",
+        "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+        "description": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+        "source": "Financial Times",
+        "sourceId": "ft",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T17:28:28.000Z",
+        "fetchedAt": "2026-12-07T00:41:30.065Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+        "id": "a16"
+      },
+      {
+        "title": "Europe faces chip export control risk as U.S. pressure on ASML grows - Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjROWDdWN3pOS1laMlUtTERBT0NwQ214enljem1DRURwdWE4d0RqYlNuejU2LTBPRFdWY2lvYVFIVFh6NG15TGZXcEh5U2p6VmlSQ3A0WVl5aV9IY0U2SlJxR3NVcE90YUwwOTN0czNoM3hLMWpHdkR5UldnejVBd1l2SnFMcUlCZEoyRUVYNUY1SlotaEIzeA?oc=5",
+        "description": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T17:11:36.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Traders Union",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+        "id": "a17"
+      },
+      {
+        "title": "Taiwan mulling tighter export controls for chips - Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ldjl0dkpLTTRmRDh0dXFnczdVSGdIRjJJWnZvM0xtZnRRUWU1VG5BVmhMeEhrazFqTl90aG84c1FydGFBTkN4eXlZVllZTDBqMEZCOVZtSzA4SERVZ2FqLTViOWptbzl4VmI4Tkh2bk5xcnphQVdJUQ?oc=5",
+        "description": "Taiwan mulling tighter export controls for chips Taipei Times",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T16:00:00.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Taipei Times",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Taiwan mulling tighter export controls for chips Taipei Times",
+        "id": "a18"
+      },
+      {
+        "title": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? - We Got This Covered",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXRWelFLM3ZCVDBrTXFKX1FGZTBieXlJbURabklwQ09BUXVlLXhnYVdQUk8tMUFFTjRWaGxEU0RqWktINi1aQlJ0QWMyTzdkSnNxRjlQWkVXaHZ0YjN0MkIwbEUxVzRqV3pOVkJfWDlONjZUWVlfck5rcUNScE5TYklYaS1VS09UTThkM19remxrbVRSc21GYWs5bzdoRmRTM05uZVpyUThhWm8xRlhrT0RKQXVoU2xKN3E5bFJIRTRZYzdORy1LU1NOdXIzc1pKTVQ1NmRRVnNGR1JiS3ZFbXFaR08yYVRQMU9rS3RlcXA0M2NxRXJhM19IYk4xcHFjeDhValNrYlNBY1U5?oc=5",
+        "description": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? We Got This Covered",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T15:30:00.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "We Got This Covered",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China?",
+        "id": "a19"
+      },
+      {
+        "title": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony - Analytics Insight",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlhnYk45U2Z5Wnd0RGNkY1gxWGlYMEJBNGQ2UmRlclFraUlWZGJxMUFOQlAzaTZVRjRsZnk0RVRxeXpiZnNMTkVhcDVvb3dSR3R2Y1lkdVBzRjRzSzJuOHIyV0dybjZ1cVUtdW5xNHB5bGlCOE9DWHVlQzQ0YkdaaEVZbThMRWZhX1pEN2xVWDZ0LTJ1N2VUS0lUNE5sODZaTEdKbmlDMXVlcjd2WGVGZGN2ZTRZd9IBwwFBVV95cUxPVkhxNGh2Y284SHRxcXFpWTRlMVpzaTFaQVQzUVp4TGYyeHd0NmZWWm5ac3R2UERmQTJnLXdTSWI5cHBPRV9rYzdvZzU5cjR4M1hMdjZHOHctSUk1bVp6cEQyNFF2d2tlLXRfaTdmeXFBVzh0S2VhajNhSkdnU2ZweTlFcmJpaGstajNJMGRkUmxEWlNoYVFZNi0xdi00QlFfeDJ4YmZCWEZ0Yi10Vno1eDNhTTh5OURlY3FMNWVvV0lib0k?oc=5",
+        "description": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T15:30:00.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Analytics Insight",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
+        "id": "a20"
+      },
+      {
+        "title": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says - TechStory",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2UtWk9yWGR0VkhHLVZqS2VaR200emZMcEcwbU5XeWRSS1J1cnd5UXRjUkpuSU83Wkt2N1lTWlppYjJhSXM4Vzg0T0VFY3lpMXBoTW5oMTh5a3B3cEN4NHFvVE9oQmU2TXU2WW1HejBNMDRtcG5nU2lmM2VmS0hSQ2RZVld5ZVV4LUpQOHVFNWVLdUF4NzBqcEwtczFMMUVD?oc=5",
+        "description": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T14:34:07.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "TechStory",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
+        "id": "a21"
+      },
+      {
+        "title": "Jensen Huang faces tough questions over Nvidia's China links - Bol News",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNENacGp4RkxnMWdBM3FvYWlFcTktcWU0NFVRLTRTMnhCb2l3Y1pFSEV2MGYxOWtwTE1KNmh0RVNWbWVwSV9YQW1uN19qc0R3S2tmZ3lzaVZXX3JUWk1HYmozR0Z1UzU3X0ozYUJ2M0F3d2FsOE15dHd1bmhpQmdpRTU4WG9jWVJERVhxVlRjaFVDTU0?oc=5",
+        "description": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T13:35:02.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Bol News",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
+        "id": "a22"
+      },
+      {
+        "title": "China Weighs Export Curbs on YMTC Xtacking Tech - CASRAI",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX19HSm9VcTdzbFNxUUNJZTFnRjYzOUFCSWx5bm5VZWw0NWhDWVJIMm9faG15YlAwdFdxd2V0Rkp2UnN1Zm9WeC10MU5SeVVRMUJNd3FoMWZqd2ZwN253WHpiWTBhcHlFSEVkMV9OaG1MQmliLVAySEhmSkdNYUlRb0NGcTU4OEVQbzJDR3FERzFfX0U?oc=5",
+        "description": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-06T12:07:16.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "CASRAI",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
+        "id": "a23"
       },
       {
         "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
@@ -631,7 +828,7 @@ export const NEWS_DATA = {
         "sourceId": "bloomberg",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-06T09:41:25.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.960Z",
+        "fetchedAt": "2026-12-07T00:41:29.545Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -640,27 +837,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
-        "id": "a15"
-      },
-      {
-        "title": "Republicans’ Hard Line on China Puts Trump’s Trade Truce to the Test - 매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02eHpvc2JMaXdIUVRaY2pRVGhLZVM3MUlPSV9kMVE3U1gydFVVMmlRRzZPX1pkT3JQZ1FfZmI2c24tUy1zWHJKZy14WF9tYzA?oc=5",
-        "description": "Republicans’ Hard Line on China Puts Trump’s Trade Truce to the Test 매일경제",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T08:34:29.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "매일경제",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Republicans’ Hard Line on China Puts Trump’s Trade Truce to the Test 매일경제",
-        "id": "a16"
+        "id": "a25"
       },
       {
         "title": "How export controls on Nvidia chips are supposed to work to protect US national security - OnlineKhabar English News",
@@ -670,7 +847,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-06T05:45:00.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "OnlineKhabar English News",
         "geopoliticalBypass": true,
@@ -680,7 +857,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "How export controls on Nvidia chips are supposed to work to protect US national security OnlineKhabar English News",
-        "id": "a18"
+        "id": "a27"
       },
       {
         "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
@@ -690,7 +867,7 @@ export const NEWS_DATA = {
         "sourceId": "bloomberg",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-06T05:35:14.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.960Z",
+        "fetchedAt": "2026-12-07T00:41:29.545Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -699,27 +876,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "More than 60% of companies inspected by Chinese police had issues with the sourcing, labeling or use of artificial intelligence training data, exposing compliance gaps in the country’s AI industry.",
-        "id": "a19"
+        "id": "a28"
       },
       {
-        "title": "US chip export restrictions could affect tens of thousands of Malaysian workers - Newswav",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVVoS3VkMXlOMUtwbzhuYllCRGZQWnIzNkxuaGZfVmJ6aFB5aS1zYzdJVU1UVk5XNnVDMGQzT18tRW4yUEFfRDhNa0Y2V0pPaGxzSDMwVkJaQnhIeUNYSlFPNldtU0lrcE1UUlczWE5saGdKekZsZFYxbE9xeWsyNXNvdEdJaElmRTdPcXhuVFpRUEExa1lZNHlhckJ6dDByYm9weGlod3BWNU5WZkdwOXRkVVAxSkU?oc=5",
-        "description": "US chip export restrictions could affect tens of thousands of Malaysian workers Newswav",
+        "title": "China warns against 'overstretching' national security after Nvidia CEO's testimony - Awani International",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM0ttNXNNLVhhbUlNSjd2SjZRbWdMejBGQnVpYUhvNWZISVJISTQ4NER3NmxWTnF0bmFqeU1TcEVOdXR6am13NEZnLTNvOXlsV0EtX3hHWkJSazhkSEFpYl9HSjBHYlE1cEVJNEZTUU5faElYcXhrTnVVUS1QWFUxbUozUDZGN2EtQnRTUWx0cjRseUJ4TkxkMERtQVp6d3ZBeG5KVXFoekxpRlFxYTZMdU1HWU9RemRpMUxoQi1oVGJkVWduNlpsMg?oc=5",
+        "description": "China warns against 'overstretching' national security after Nvidia CEO's testimony Awani International",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T05:02:10.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
+        "publishedAt": "2026-12-06T05:31:26.000Z",
+        "fetchedAt": "2026-12-07T00:41:36.683Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "Newswav",
+        "googleNewsSource": "Awani International",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "US chip export restrictions could affect tens of thousands of Malaysian workers Newswav",
-        "id": "a20"
+        "summary": "China warns against 'overstretching' national security after Nvidia CEO's testimony Awani International",
+        "id": "a29"
       },
       {
         "title": "US senator urges biosecurity restrictions on 2 Chinese biotech firms - Chosunbiz",
@@ -729,7 +906,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-06T02:28:00.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
+        "fetchedAt": "2026-12-07T00:41:36.682Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Chosunbiz",
         "geopoliticalBypass": true,
@@ -739,149 +916,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "US senator urges biosecurity restrictions on 2 Chinese biotech firms Chosunbiz",
-        "id": "a21"
-      },
-      {
-        "title": "The Nvidia scandal is emboldening China hawks — and testing Trump’s truce - The Australian",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQkRMVjV5YkpnZWtjMDB2czFra0ZYS0F1XzZiVlhFc3VOZVFQUEc5dUlfWTJUV1NMOFF0cE10d3RTRlBCZkhyZmFYV0hYWkVka3IyaVdjZGM5alVDOWszTXU0STh6MFlzTW9NUHdOZENmeFBmRlBPcmxGdWNNeTRsTS1BX2hQZEo1RVM1V1oxN1JPTTQxTFFUWk9TX24zdWRfczk2TDdzZldWTGFxTjJIblpKeUJ5UUFMYzFjYy1XN3ZsQUhmYm9yQ19KRUtqN1lpcjhIYTN0ZFNPNFE4WV9ZSjROUHhoVmZz?oc=5",
-        "description": "The Nvidia scandal is emboldening China hawks — and testing Trump’s truce The Australian",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T00:18:02.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Australian",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "The Nvidia scandal is emboldening China hawks — and testing Trump’s truce The Australian",
-        "id": "a22"
-      },
-      {
-        "title": "Watch WSJ panel exposes national security risks in NVIDIA's China chip diversion - The Journal Editorial Report - FOX One",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUFRTQi00VnVtTkNHYkNUYlVwOWUyRy0tc0dxZkpWczY1S2dsWkI1VFVvWV90MXJ0WkpuVzAxa0IwZFlJUV9mazN6WFJhaWdMckJoZ1lFdUI2c0YwLXB4VFRsTG94MzlUdlIxcm1jU0d2anRRdDk2aXlnQUFTRUktWUdlakhiRmNGVWNJZy1CY0VGeVY3Y09jRXdTYTV0bzNxV1MzWXdBXzdGWEZDc1V0UURVSVRiZzI4a01nLWxuNnJOQjRL?oc=5",
-        "description": "Watch WSJ panel exposes national security risks in NVIDIA's China chip diversion - The Journal Editorial Report FOX One",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-05T23:39:35.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "FOX One",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Watch WSJ panel exposes national security risks in NVIDIA's China chip diversion - The Journal Editorial Report FOX One",
-        "id": "a23"
-      },
-      {
-        "title": "Sondland says Nvidia probes center on national security, not scandal - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOUExU1ZlaE8zTEF4VFl3bmRmaWNROVV6SlNjVGR6V090ekJIbEhsZ256WGlPYWpRWUNTb1pfY3hEWWg5T0VHcThrMFA2Tk1oYmE3Mzc4Si12LTVEX2xhdlFndHR5SUJNblJCQXhRUFdPZXV6dzdHeDJySk90b2JSUTZR?oc=5",
-        "description": "Sondland says Nvidia probes center on national security, not scandal Crypto Briefing",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-05T23:20:19.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Crypto Briefing",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Sondland says Nvidia probes center on national security, not scandal Crypto Briefing",
-        "id": "a24"
-      },
-      {
-        "title": "AI, national security, and the Nvidia effect - The Sunday Guardian",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzRjNGdDVjJzdC00SFRqOGdVbnlQQzNKRHBDUmExZEhWcGJodEpkemJNOERTcXFON1pWOXpYcTlUMmNwS1VQUWlaYlprUzZ5eTY2dUh6c284Z1ZCOVZKcmFvNmxLWVVDMlc0aWF4OWc4djRVV3VGUmxuSC1kSnhpTFIzVm9WSUs0dmJ6Zk40VHRtZlZrODFyRUZB0gGaAUFVX3lxTFBLNGM0Z0NWMnN0LTRIVGo4Z1VueVBDM0pEcENSYTFkSFZwYmh0SmR6Yk04RFNxcU43WlY5elhxOVQyY3BLVVBRaVpiWmtTNnl5NjZ1SHpzbzhnVkI5VkpyYW82bEtZVUMyVzRpYXg5Zzh2NFVXdUZSbG5ILWRKeGlMUjNWb1ZJSzR2YnpmTjRUdG1mVms4MXJFRkE?oc=5",
-        "description": "AI, national security, and the Nvidia effect The Sunday Guardian",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-05T21:16:20.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Sunday Guardian",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "AI, national security, and the Nvidia effect The Sunday Guardian",
-        "id": "a25"
-      },
-      {
-        "title": "This is bigger than Jensen Huang or Nvidia. American national security cannot take a back seat to corporate interests. We need strong export controls, meaningful oversight, and accountability across the entire chip industry. https://t.co/Et4a03VER2 - Forth.News",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45MFBkYkxCdk52ZmN4YmhSTEtnS0lfRGl1UnMzMWVHQ1l4S2ZWVUdTV2tIQUJRRWJkRW1uRTVaSUpKR3RXZzhRb29JWXluT3JYNk11R0VWZEdWY3BNYnBtblpVUjdSVHJubEhfZUpZU3lPQQ?oc=5",
-        "description": "This is bigger than Jensen Huang or Nvidia. American national security cannot take a back seat to corporate interests. We need strong export controls, meaningful oversight, and accountability across the entire chip industry. https://t.co/Et4a03VER2 Forth.News",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-05T21:00:00.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.192Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Forth.News",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "This is bigger than Jensen Huang or Nvidia. American national security cannot take a back seat to corporate interests. We need strong export controls, meaningful oversight, and accountability across the entire chip industry. https://t.co/Et4a03VER2 Forth.News",
-        "id": "a26"
-      },
-      {
-        "title": "CHIP SCRUTINY Nvidia chief Jensen Huang faces congressional scrutiny over AI chip exports to China - UKNIP",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHFFRFQ4U1BBVUU3ZVRqSlZYaWo5NW9BdllpYm1FeVNlVG44ZWFsQXhycEhCVzZoazFEYXI3T3JoWFFsRkJmU3dvc2JVeVg2blNVOHphbjd5bzJDWlNhSlhfVjllVnJwNjBET2JNaUlLamxuZ3Y4VDlzQll4RGNnUTVaT21WWWlhY0VBLWh5VlBwdFB6X1hVb2dtNkJma0w4U0pQbDRHWXlNeGdtc0tLWERhRkZRTTI2SzdfQWR0YUNCX2E3T1NObVB3?oc=5",
-        "description": "CHIP SCRUTINY Nvidia chief Jensen Huang faces congressional scrutiny over AI chip exports to China UKNIP",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-05T19:14:51.000Z",
-        "fetchedAt": "2026-12-06T18:18:03.193Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "UKNIP",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "CHIP SCRUTINY Nvidia chief Jensen Huang faces congressional scrutiny over AI chip exports to China UKNIP",
-        "id": "a27"
-      },
-      {
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-        "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home. I also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China. Oliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Odyssey CEO Oliver Cameron. Here we go. This interview has been lightly edited by length and clarity. Hey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey. It’s great to see you. All right. I have so many questions for you. Let’s begin. When are the robots going to take all of our jobs, Oliver? When are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars. We got into a lot of trouble putting dates on things. But I guess one way to look at it would be to look at the data sets that these models are training on and say, ‘’If you were to inspect 10,000 feet, all these data sets, what tasks are these models learning?” I guess if you looked enough at all those tasks, you’d probably assume it’s going to happen pretty soon. So you did come from driverless cars. You were at Cruise? VP of product at Cruise. This is the comparison that’s in my mind as I sat down to prepare to have a conversation with you. We did go through a pretty rough journey to, I don’t know, Zoox cars driving around Vegas. It’s still jagged. They can’t do everything, but we’ve arrived at a place where you can see there’s an inflection point in driverless cars. World models are in the same kind of pathway, right? Mm-hmm. Make the comparison. How should I evaluate what a world model that can control any arbitrary robot is and how close we are to that to the pathway we took to a different set of technologies that might be able to drive a car? With hindsight, we have been building driverless cars all wrong. Yeah? Arguably [we’ve been building] all robots all wrong for a long period of time. I don’t blame people because it was just what was known at the time, but if somehow now we could wipe from our memory self-driving cars and say, “With today’s technology, how would we build a car that can drive by itself?” it would definitely not be how they’re currently architected, albeit they’re still amazing and incredible things. I think we’d probably say, “How do we humans drive cars?” We grow up. We go through 17 years of experience. We fall over. We make mistakes. We watch our parents drive. We learn rules. We learn fear. We learn all these concepts, and then we get behind the wheel of a car for 30 hours. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. So how could an intelligence replicate that sort of behavior? If you were to look at a self-driving car today, what it really is, is effectively an intelligence that only knows how to drive and needs to be fed hundreds of thousands of hours of driving to drive a car, and it can’t do anything else, and it gets stuck in dumb situations from time to time. What this really represents is that most of robotics, most physical AI historically has been very narrow. You teach these models very narrow concepts. They learn the narrow concepts, but they miss the broader picture. World models really represent this idea that you can build a general physical intelligence, a very generally capable technology that has this broad understanding of the world. You can then place that into any physical embodiment, whether that’s a car, a robot, a humanoid, a drone, and it knows what to do and knows how to act. Let’s talk about Odyssey in that context. This is your company. You started it. Explain what the mission is. You started with building entertainment products and video models. You pivoted to world models. Talk about how you ended up at world models, and then specifically, for this audience, how the world model is different from the standard LLM models that we’re all familiar with at this point. Our mission is to learn about the world to better it. There is something about the world that we exist in that’s really fascinating, really beautiful, and amazing. If we just can learn it in a machine, that’s going to produce really interesting breakthroughs, scientific breakthroughs, cultural breakthroughs even, who knows? That’s our mission. That’s why we wake up every day. And our company got started with this idea that in driverless cars, we trained these relatively narrow models that could predict the world, that could predict the actions of humans in the world. That just seemed really cool, and these were what we’d now refer to as early world models, narrow world models. One of the beliefs we had is that that should be a general-purpose technology, that you could expand these narrow models to become more general. And at the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models. I think as we’ve grown the capabilities of these models, advanced them, we’ve just seen that inside them is all this knowledge and all of these potential new applications beyond just those. Now, we’re very much focused on those, but more increasingly on physical artificial intelligence. At this point we’re in an era of the large language model. We’ve ingested the internet. We’ve taken all the copyrighted work in the world, and we put it in these models, and we can do next-token prediction for words and images to do multimodal reasonably well. We can write a lot of software code. We can solve the Riemann hypothesis. A world model seems notably different to me. You can take any arbitrary mechanical device and control it to some amount of precision in the real world. How is the training of that different, and then how is the architecture of the model itself different? A language model, of course, learns from lots of text that exists on the internet and beyond, and a world model learns from lots of video. What a world model is learning during training time is what happens to that video over time, and if this video is of the world, then what it’s learning is how the world itself evolves over time. So take this bottle: I won’t do this, but if I was to push it over and there was a video of that, what is the model learning? It’s learning that I am a human, that I’m strong enough to push this bottle, that if I push it with this much force and it falls this way, gravity’s going to take it from here and it’s going to fall to the ground. Is it doing frame by frame analysis? Yes, correct. To say, “Okay, the bottle has moved this amount of time in this many frames.” Between this frame and this frame, what’s changed? Yeah. It learns all the patterns that exist in that change, and then what that can be used for after you train that model is to provide the model with what the world currently looks like and say, “Here’s an action I want to take.” [For example, say] I’m a robot now. I’m a humanoid. My action is I want to pick up this glass cup here, and what it’s going to predict is that action taking place and the consequences of the action and if the action is successful. And then it’s going to simulate that and roll that out, and what that really means is that you have this physical intelligence in the brain of a robot that can predict the consequences of its actions, and it’s trained directly on what the world is and how it unfolds over time. We believe it is this physical intelligence that understands the world, understands how it changes and has the capability of interacting within it. And you’ve trained three generations of a world model, right? Yeah. You’re on Odyssey-3? Yeah. What does that training look like? Where are you getting the data sets from? How compute intensive is it? Internet skill video, plus there is this marketplace of physical AI data companies that are— I’m sorry, what is a physical AI data company? That’s a strange term, I know. But in the last year, this almost new industry has sprouted of all of these companies that, to put it very simply, are putting cameras on people and — dystopian, I know — recording the tasks that they do. So take, I don’t know, a factory worker on a factory line. It’s recording from the perspective of the human, what they’re doing with their hands, the tasks that they’re doing, and that is one piece of training data that makes its way into models like ours. You sum all this up and what you have is this sort of gargantuan data set of the world from every angle you can think of. It’s tasks of humans, environments that humans are in, physics simulations — just everything that you could possibly want to describe. To me, this is an example of the comparison with lived experience. If we were to somehow be able to inspect our lived experience, I think it would look a lot like the data sets that these models are being trained on. I’m trying to imagine my lived experience of, like, “I really hate unloading the dishwasher.” This is useful information for a company that wants to be worth many, many millions of dollars. I think all you would get from me is, “I truly hate doing this task.” Make the comparison for me to the pathway that LLMs took, and then again to cars. Because I think we can experience the cars, but it feels like the cars are brittle in very specific ways. Yes. And you are describing something that might not be so brittle. With LLMs, we did next-token prediction. We got to, I don’t know, GPT-3. Everyone thought the computer was alive for five minutes. Bing tried to make out with my friend Kevin Roose on the front page of The New York Times — a very important moment for me personally as a consumer of The Times and Kevin’s friend. Then we did reinforcement learning. We built harnesses to get to agents. Are these all the same techniques you will use? Yeah. Because reinforcement learning for cars was like you had a safety driver. Right, right. Make the comparison here. They’re two totally different technological paths. In the driverless car example, and it’s a safety-critical system, it somewhat makes sense to say you have your input of your senses, and then you have this array of different models for different tasks. You have your perception model, your planning model, your prediction model, and each step of the way, really those models are implementing a bunch of heuristics of what the world looks like, how to behave and those sorts of things. You get this very… not quite deterministic system, but a more predictable system. And then you have steering commands that come out the other side. It is sort of very robotic, but not very intelligent. That’s driverless cars. Then language models are really what we would refer to as end-to-end systems. You put in text, big model outcomes text on the other side, and there are a whole bunch of capabilities that have been pioneered, reasoning, scaling, post-training, reinforcement learning and so on. World models get to benefit that sort of tech tree, too. There’ll be in the next six months a reasoning equivalent for world models. Should world models reason in physics and dynamics instead of text? Probably. We’re already on the journey of scale. World models are very tiny relative to language models today, and so we’re going to scale these things up to much bigger proportions. We already implement mid post-training reinforcement learning to these models today. Everything’s just going faster and faster because— What does reinforcement training look like in this context? Is it when the robot falls over and you say, “Bad job”? How does that work exactly? Not quite. There are definitely interesting research paths to have real-world feedback loops. A robot does a dumb thing, it learns from that, repeat. But you’ll find obviously that in the physical world, that loop is really slow. If GPT had to do their [reinforcement learning] in the physical world, that would take forever to do it. So it’s lots of stuff like how you can encourage the right rewards for these models. For example, we want to reward physics accuracy. How can we encourage a world model to be increasingly physics accurate? And what I mean by that is the model truly learning physics. You can expose it to environments, and those environments have rewards for physics. Even more rudimentary things like exposing it to properly written text. At its base level, maybe it’s not good at imagining text, but if you expose it to a reward of better text, it can learn those things. One of the things I’m really interested about, we’re in the middle of an endless debate about AI safety. Dario Amodei just published another blog post saying we should slow down. I saw. Which he mostly does whenever Google gets ahead. Just going to lay that out. Maybe. I know Mustafa Suleyman, CEO of Microsoft AI, who has been on Decoder several times, and what he will tell you is control is the most important thing right now, and we need interpretability. Yep. [Mustafa says] we should not allow models to speak in neuralese. You’re saying maybe world models shouldn’t reason in words. They should reason in physics or something else. How would you provide for interpretability in this context? I think that it’s important to know what world models are trained to do and what language models are trained to do and how they differ in that. How I think of this is that in our heads, we have cognitive intelligence and we have a world model, and the world model is kind of like our muscle memory. When you’re driving a car, you don’t think about driving a car. You just naturally have this incident. You’re in a flow state. In a flow state. Music on. You just know how to do it, right? Yeah. It’s very natural, but there are certain cognitive tasks where you have to say, “Okay, stop. Think about this. I’m going to reason through this. I’m going to think through this.” If you train a language model on lots of tasks that look like cyber attacks and that look like dangerous things, and then you allow models to reason and neuralese or whatever, that’s a very dangerous model. I think a world model’s training objective, on the other hand, is just different. We shouldn’t necessarily think of them as having the same risk profiles. But there are definitely risk profiles to world models. This is physical intelligence — it’s with us all, it’s physically in your proximity. It could do dangerous things. Yeah. I feel like the danger of the Terminator scenario is much higher. Yeah. Just because it’s physical. Yeah. It can manifest. We can’t just turn off the data center and everything disappears, there’s a physical robot here, although kill switches are becoming a thing and so on. It’s a really important and necessary new frontier of research into the safety of physical systems. Driverless cars were a great starting point for that. The complexity of deploying a car that can drive 60 to 70 miles an hour in proximity to other humans, that’s been done. We have some prior. But these are now becoming more general systems, more intelligent systems. We have to figure that out. I want to take one minute and ask you the Decoder questions and then I want to talk about putting all this into practice. How many people is Odyssey today? Just over 80 people. AI labs are some of the most interestingly structured companies in the entire world. How have you structured Odyssey? By interesting, you mean weird or— Weird. Weird. Truly, it’s like one guy, 50 agents, another guy. [Laughs] It’s true. It is exactly what’s happening. I wrote a memo called “Agents as Employees” very recently. So we may be one of the weird labs. What we have structurally is we have what we call frontier research, we have foundation model research and we have applied research. They all do things like they sound. Frontier research is working on very long time horizons. It’s working on very novel techniques, things like reasoning, for example. The foundation model research team is focused on how we can build a factory of foundation models that get increasingly capable over time. How can we scale these models to epic proportions? Applied research says these models are already really good at certain things, so let’s get that now into the hands of customers and have real world impact. Culturally, maybe we’re a little strange, but I think we’re also got a great bunch of folks. Of the 80 people, how is the split between those two tasks? How many people are on long-range stuff and how many people are trying to make it practical today? On the research team it’s probably almost an even split among all three. There is a ferocious competition for AI talent in this world. Is it just that “come work on robots” is a better pitch than “build the next vertical for Claude”? No, I don’t think so. There’s also been this incredible explosion of physical intelligence companies. What is important is that if folks want to do actual novel research that they’ll look back on, I don’t know, 20, 30, 40 years from now and say, “I was a part of that,” they have to be in a place and environment where they can actually do those types of research bets. We’ve got a good track record of providing that. There are going to be many places you can go work on language models, you can go work on tuning this model to deploy it and they’re cool companies. There are very few places where you can go work on general world models that learn reality and physics and crazy stuff. The other Decoder question I ask everybody is about decisions. You have an awful lot of decisions to make at the bleeding edge of society and culture and then just running a company, raising money and spending it. How do you make decisions? What’s your framework? How do I make decisions? “I ask the AI.” No, no, increasingly not. No, I think earlier in my career, everything was an existential decision. Do or die. We’ve got to get this right. Your mind is in overdrive. Increasingly as I’ve aged a little bit, I think it’s important to have this understanding of what decisions are truly a one way door. You cannot come back from it. It’s so important that you have to get it right. Versus, “This decision is important, but let’s see what the team thinks. Let’s in fact encourage them to make a decision on this.” And importantly, one of our mantras in the company is that it’s okay to make a mistake, just don’t make it twice. Go make those decisions you can come back from, and make them really fast. If you make a mistake, just make sure you share it, make sure you learn from it, and share it across the company so we don’t make it again. One of the things I’m really curious about when it comes to decisions, particularly for companies that are building models at the bleeding edge, is you have to spend a lot of capital on compute and on data. It sounds like there’s a burgeoning market for data. You have to evaluate a bunch of new data providers that appear to be showing up every day out of nowhere. Every day. How do you connect the dots between “we’re going to do a bunch of interesting research tasks that will enable new kinds of computing” and “I need to spend money today”? Because they don’t often seem in the same universe, but the practical reality is you have to deploy a lot of capital. One of the things that went — what’s the right word — under-reported about OpenAI’s $10 billion round, way back in the day with Microsoft, was that they weren’t really just telling Microsoft, “We have this cool idea, this GPT thing. Give us some money. We’ll make it cool.” They were really showing scaling laws that said, “Hey, we now have evidence that if we scale a model with this amount of compute to these proportions, here are the capabilities you should expect out of that spend.” It was a very rigorous scientific exercise. We do lots of small-scale experiments. We have a large cluster where people are running all types of experiments. When we’re ready to scale something to much bigger proportions, we expect to have scaling laws. We expect to have this understanding that with this amount of compute, what are we going to get out the other side? That rigor is a very important thing. That goes for data, too. You can’t just YOLO data spend. It’s very expensive. The same with compute time. So yeah, that’s how we think about it. The interesting part is about data being expensive now, because for the first set of models the data was free. Whether or not it should have been free is the subject of ongoing litigation. But they basically scraped the internet. There were a handful of data sets they used to train that first set of models. You have access to the same kinds of data. I know you train on video game footage, all this other stuff, but now it sounds like you need to fill out the gaps in your data set and the market for that is developing in all kinds of ways. Do you expect the cost of data to come down? Because if you have to contend with the cost of compute and the cost of data, then your inference charges are going to be very high. There are just economics here that I’m trying to understand. There is definitely, I would say, capitalism playing out. Big labs need data, and the ecosystem rises to the challenge. All these companies start sprouting up doing creative things. All these companies now start selling data, but they’re also competing with each other to sell more data for these tasks at this price point. Today, yes, lots of this data that we buy is really quite expensive, but you have this ecosystem that’s also filling this very important gap, which is that there are just certain tasks, certain things that you can’t— You put out requests? Do you say, “I need more videos of people knitting”? Yeah, that’s the thing. I could email three data companies right now and tomorrow they would be collecting whatever task you could possibly imagine. And is that just plausible deniability for you? You say, “I need videos of Grand Theft Auto VI and I don’t want to know how you’re going to get it,” and it just shows up at your doorstep? No, no. I mean, we license this data. They have to play by a whole set of rules on many facets of copyright and so on. But really it’s that these people, this ecosystem, can get really creative about this stuff. Because they’re all trying to win against each other, they’re all willing to do that. But again, you would just be able to inspect the model. If you were able to say what tasks and what things are now in distribution for the model that they weren’t before, you’d see all kinds of stuff — people on production lines that you’d never see on YouTube or anywhere. So that sort of stuff is just really, really valuable. One of the things I’m particularly curious about as world models develop is what those economics look like. This will be very reductive, but go with me for one minute. If I was starting a new company today, I would say one of the most lucrative things you could do is take a pretty cheap-to-run model, and just run around to a bunch of businesses and automate them with a cheap model. You would pay almost nothing for inference because the costs have come down and you would get a bunch of AI benefits and you would become some sort of automation vendor and that would be great. Our frontier AI companies are all trying to build AGI, so they’re not doing that. But someone might do that along the way. The fact that open-weight models are cheap to run or you can run the inference locally enables that potentially to exist. World models are not there yet. There’s no cheap-to-run open-weight world model that can just operate a robot. To make one, you have pretty enormous costs and just straightforwardly describing it. Is there going to be a point on the curve where there is an open-weight world model that is cheap to run that you have to compete with and what will that competition look like? Those exist today, meaning there are open-weight world models that can run on-device. Regardless of open-weight, it’s just that as long as you have this constraint of local hardware and you live with that constraint, you always just have one arm behind your back. Language models would not have turned out like language models have if they had to fit on a laptop at all times. So you think world models are going to have to be local at all times? No, no. World models can be local, but increasingly will be in the cloud. Meaning, robot brains beam down to robots from the cloud and data centers because we have Starlink now and we have big GPU clusters in close proximity to all these manufacturing facilities. I see no reason why you can’t have a big world model in the cloud doing all these tasks. The thing that’s most important is that even with our most powerful models, and I’m speaking generally that the language models, the world models, the era of robotics we’re in is a really basic era. It’s like “pick up spoon, place spoon here” versus dextrous tasks that take 10 to 20 minutes that require faster-than-human speed. The mental picture for me is a humanoid walks in the room, there’s Ikea furniture — 10 things from Ikea you’ve just bought. It’s all on the floor. It’s all disorganized. Can that humanoid just be told to build the furniture and it just does it? That’s the state and to do that skill I think is very important and we’re going to have to spend a lot of time and do a whole bunch of research to get there. Let me just ask you about that example because that’s the example that I think if you tell most people the robot is coming for your laptop job, that destabilizes the economy. If you tell most people a humanoid robot will do your dishes and build the furniture, okay, maybe we all look at that very differently. But just where will the model live? Where will the inference take place? You’re going to have to beam a lot of video to a data center. The latency is going to have to be almost zero. I do not think our 5G networks today operate at that level of latency, although whether or not we won the race to 5G with China is an open question. That’s a lot of ancillary technologies to enable the kinds of consumer products you’re describing. Whereas in an enterprise or manufacturing context, you can immediately control those variables. You can control the networking standard, you can control the latency, you can place the compute local. But then if you’re in a manufacturing context, why do you need a dextrous arbitrary task robot? Because you can control that as well. So how does that dynamic work? It is interesting, just as a point on that. Talking to lots of folks that have spent enormous amounts of money on robots to automate their industrial processes, they’ve automated tons of stuff and lots of the low-hanging fruit is now handled by big robot arms moving stuff around. But they’re now increasingly worried about this long tail of stuff. I was talking to someone today who said, “One of the things they have is this robot that can do a unit of work, pick and place things like that, but it doesn’t have the concept of moving to a new place to start a new task.” So a human, when it’s done doing that task, has to physically intervene, place work in front of the robot, and now the robot does the work again. So what is the gap between those things? You could argue it’s a sense of general physical intelligence that has more of an understanding than just “do the task.” It’s going to seek work, not just do the thing it’s told to do. You realize it’s just a jump from there to the Terminator scenario. I will seek John Connor. It’s like right there. Yeah, it’s a serious thing. I believe that this is alignment in lots of ways. To say “seek work and do no harm,” there’s a lot of work that needs to happen to make that work. But I generally think that it’s going to live in the cloud — big robot brains in the cloud — and that in industrial settings, if you are building an advanced industrial facility, you’re going to have ethernet, you’re going to have Wi-Fi, you’re going to have great connectivity. So the big robot brain can stream. In a home, you’re right, there are going to be dead spots and things like that. But in a home, I think people are very willing to have a robot that moves slowly, but does interesting and useful things. In a manufacturing facility, it needs to be fast and reliable. At home, I have my humanoid, I tell it to unload the dishes. If it takes 30 minutes, do I care? Probably not. You can relax the latency constraint just that little bit in certain environments. We’ll see how it plays out. What’s the connection between the models you’re building and the actual physical instantiation of the robot? Do you need to work closely with the robot vendors? Are your models able to control any arbitrary actuator? How does that work? Today our models are what we’d call few-shot, which means that we need to provide the model with some examples of the embodiment, the sort of camera angles to expect and maybe some of the tasks that the robot can do. And then the model can say, “Okay, you’ve given me some examples. I can now do this thing.” What we’ve done is do that for robot arms, for humanoids, for driverless cars. We’ve done that for drones. With just a few examples, the model’s adapted to that physical embodiment. That’s the way it is today. In a reasonably short amount of time, these models will begin to be either one-shot or zero-shot. One-shot would mean you just show a single example of what the robot perspective is and things like that. Zero-shot would be you could just place this world model in any physical embodiment and it would just figure it out. For example, let’s imagine we switched bodies for a second. Your body’s slightly different from mine. You’d know how to walk, you’d know how to interface with the world. Why should it be different for robots? Can we just sit in that example for one second? First of all, that’s the plot of several great movies. I’m just going through the greatest hits of my mind. That idea that you could put a model in any arbitrary piece of hardware, the thing that is just racing through my mind as I think about it is that those pieces of hardware have different physical limitations. Yes. The models we have today do a good job of faking learning through memory and [retrieval-augmented generation] and other techniques, but they don’t actually learn. You have to train another model to get the benefit of any learning it’s done. To me, this feels very brittle. This is the inherent brittleness of next-token prediction is that there’s no learning happening here. Whether the next model gets so much smarter doesn’t matter to me as part of the ongoing AGI debate. For world models, to me, it feels like they would have to learn. So if you and I switch bodies, I would have to learn to use your body in some way. If you take your model and put it in a different robot tomorrow, it would have to learn, “The motors to use whatever facility are stronger than the other motors here.” How does that process work? How does that learning work for a world model? Because the stakes feel even higher when you’re moving around in the physical world. Specifically there would be this control system that sits on the robot, and then the brain is telling the control system, “Actuate this, do this, do that.” On one hand, that control system is this universal interface. Today, it’s not very standard, and so when you integrate a model to the robot, you have to do all this custom work to hook the thing up. To zero-shot any physical embodiment, the model would just need to have learned from lots of physical embodiments and then spot patterns and things. I was talking to someone today about the build-out of robotics, and they don’t know what robots to buy because they keep being told that certain robots are good at certain things. You have to be very specific about the type of robot that you want. I can’t help but think that that is just a consequence of the intelligence being dumb today. If I put grippers on your hands right now and said you can only use these two grippers, you’d probably be able to do something useful. It might take you a few bits of practice, but you’d be able to figure it out. But in robots, it doesn’t really work. They have to be very specific. Most things in AI will be solved with data and scale. We have enough examples of enough embodiments. The model will just figure out how to work bodies of many different types. Have you seen examples in your labs or in prototypes that have been those moments for you where you know you’re on the right path? What does that look like? Yeah, there’s one in particular recently, which was this task of turning a lamp on. We put this lamp in front of the robot arms, two robot arms. There is a plug, but it’s unplugged. There is a plug socket on the table. There are two things that happen. One is that the model recognizes that to turn the lamp on, the lamp needs to be plugged into the plug socket. There’s no explicit instruction, just “I need to first plug this thing in.” That emerges from training, not from explicit instruction. The second thing though — it’s hard to visualize without the video — these are two robot grippers and the plug is picked up by one arm, and it realizes pretty quickly that it’s not going to be able to get the plug into the plug socket as it’s trying. So the other arm comes, takes the plug off this arm, and reorients the plug. This arm comes back, picks it up, and now can plug it in the plug socket. It looks very uncannily like a human would, which is you just manipulate things without thinking. You realize that this goes in here, and so you need to use your other arm to do this. We’re seeing lots of examples of this. To put it another way, we’re a long way ahead of the idea that robots are just like dumb “pick and place” machines. We’re seeing these emergent behaviors in these robots. Just to give me a sense of where we are on the curve, how long did that take? You said your robots can be very slow. And then how much compute did that cost you? This model was a 14-billion-parameter world model, which, on one hand, is quite big for a world model, but in the scheme of language models, it’s subscale. Language models, the largest, are five- to seven-trillion parameters. It costs a lot of R&D and money and training to train. That task I would bet is probably something like 20 cents — to plug in a lamp, which, on one hand, is really expensive. On the other hand, you ride the cost curve. If I asked my eight-year old to plug in a lamp, she would charge me more than 20 cents. [Laughs] Yeah, I think I would probably charge more than 20 cents. The reason I’m asking is, again, the economics at the end of the road are fascinating to me. Maybe we’re going to replace a whole bunch of physical labor with these robots, but maybe we won’t if it is so costly that it’s not worth it. There has to be a benefit or a benefit has to be very great in some other dimension [such as] reliability, amount of time the robot is willing to work. How do you think those economics will play out? First and foremost, you cannot compromise on intelligence. We’ve had industrial robots that can do basic tasks for a long time to many nines of accuracy. Let’s assume that the market is saturated for now. This next market is to solve intelligence. And then once you have big intelligence, what we’ve seen in language models is that that big intelligence trains the next generation of the small intelligence. And then you train the next big intelligence that trains the next generation of the small intelligence. You just keep going round and round. Plus every time you train, you get all these efficiency gains, training infrastructure, data infrastructure, deployment data, all makes this go faster. So anyway, the second thing would be yes, you’ve got big intelligence. Now make intelligence more efficient through serving, through inference, and then go train a big model again and just repeat that process. If you talk to leaders of the big labs, some of them will just casually tell you AGI is here. When [OpenAI’s] Greg Brockman introduced the last version of GPT, he was like, “Well, it’s AGI,” at the end of the call, and he hung up. It was literally the most casual declaration of AGI anyone’s ever heard. They’re brought in on RSI, recursive improvement. One of the reasons for that is because their models can write software code, which is just a very useful task. It’s an economically useful task, but it’s also useful in the journey to AGI. World models probably can’t write software code unless you get the model to type on a keyboard. What does your version of RSI look like? Our version is robots that can build robots. It’s a recursive loop. You train the model to be great at manufacturing, to be dextrous, to gather materials, to be intelligent. It can train to then manufacture the next generation of robots. You know what’s interesting about the AGI thing? Not to go back to self-driving cars, but in San Francisco, we have super intelligent drivers today. You can just look out in San Francisco, you’ll see Waymos everywhere, and Zoox now. There’s Tesla FSD everywhere. And then you go to, I don’t know, another town that bans self-driving cars and that doesn’t have them and you don’t have super intelligent drivers. On one hand, Greg’s right, there is a super intelligence that is incredible and amazing, but yeah, you go to some industries, no one’s using it. I don’t know, it reminds me of some of the driverless car debates I had where people dismissed driverless cars without realizing this local expansion. Maybe that’s industry by industry. I live in New York where there are test Waymos and people have very skittish reactions to them. My friends who live in San Francisco say, “I think people like AI here more.” They’re more open to it because they just have these experiences all the time. But I’m curious, are you AGI pilled? Are you a believer that AGI is here? Yeah, I am. I know you wrote a blog post talking about super intelligence and world models. There is a pretty big debate over whether you can get to, I don’t know, big AGI, the real AGI, without world models, without understanding the real world around you. My formulation of it is that I don’t believe that pure language is intelligence. This formulation is under a lot of pressure as the models do more and more. But I truly don’t believe that pure language is the sum total of intelligence. The world models might be what adds to it. Do you foresee a world in which the frontier LLMs are working in concert with world models? Do you foresee a world in which they expand and take some of your market? Demis Hassabis, DeepMind’s… I don’t know what his title is these days. Founder? Guy. [Laughs] Yeah. Demis has talked at length about the need for world models in language and the need for there to be this working in concert with one another. One way you can see this is that a language model today is exposed to all of these RL environments, all of these tasks it’s said to get great at, and all of these environments today are handcrafted. All these data companies, RL environment companies are cranking out tasks, like “here’s how to use Salesforce, here’s how to do this and that.” Language models get better at those tasks, but they’re very handcrafted, very specific. One way to see a world model is that it’s the ultimate RL environment. You can place a language model in a world model, and the language model can be exposed to any task and any reward from being in that world model. That makes sense to me. That would take language models beyond where they are today. But I think there’s a way that these two intelligences coexist. Using the human analogy, we have a world model in our mind that means muscle memory. We have cognitive intelligence. To be in the physical world, there is a connection between those two things sometimes. There’s a way they merge and live together for sure. Those live together to me. It feels like you have been wanting to talk about Freaky Friday, and I’ve been wanting to talk about Terminator this entire time. I haven’t seen Freaky Friday. It’s a body switch movie, right? Isn’t that a body switch? Yeah. We got a yes from the audience. Face Off is the other movie that’s in my mind. What you’re describing is I’m just going to talk to a robot and it will understand what I want. It will reason out what it needs to do in the digital world and what it might need to do in the physical world, and off it goes. It just occurs to me that the safety implications of that alone are off the charts because you have to solve alignment not in one domain, but in two. Yes. And in the physical domain, there might not be monitorability in a way that makes sense in the same way that it does in the language domain. How would you impose even any set of rules, not even a regulatory structure, but just a set of common sense rules? This, I believe, is this topic of alignment to human values, to human safety. And there are certain things you should say to the model, “You absolutely cannot do this,” just like you would to a language model to say— Do you think that kind of alignment works? I’ve had this debate with several people where infusing the model with a constitution Anthropic style, it might be effective, but it might have some very brittle limits. It works to the extent that language models today are safeguarded. The language models we use are heavily safeguarded against us doing the things the world model can do. I think that works. If I was to try with Claude or GPT today to create a cyber attack, I’m very, very, very confident that that would not be possible with the safeguards that they put in place. But I can go get some weird abliterated open weight model. You could. Right. We all live in that world today. I see in physical intelligence the need then to have, on the physical robot itself, some redundancy. We did this in driverless cars, that if it just so turned out that the connection between the steering wheel and the actuators was broken, that there is a separate connector that’s there to pull the vehicle over to the side of the road. There’s probably an equivalent in robots where on each robot, there is a physical constraint that prevents the robot from swinging their arms at a particular speed, from lifting mass that’s too heavy, and that’s physically constrained on the robot itself, regardless of our intelligence. You just need to solve this with a maraud of different things. The safeguards are not just one thing the language model companies have done. There’s a series of systems that means that it prevents you from doing things. The same would be true of physical, but it’s definitely a highest stakes topic and something to absolutely get right. As I talk to people who have lived and worked with humanoid robots, the fact that they’re heavy comes up a lot. Yeah, absolutely. There’s a lot of mass moving in your home. They can fall on pets, fall on kids. It’s a real thing, for sure. How do you account for that in the model itself? Or is that a separate control system as you’re describing? No, not to pass the buck, but that’s mostly on the robot itself because the robot can die anytime, the battery dies or something like that. The robot itself needs to have a series of redundancies to say, “Oh, all my power went. I’m not just going to collapse on the floor. I’m going to go to a safe state. That safe state I can be around humans in.” That’s necessary for the robot companies to build. That is an extra dimension because at least now when I use GPT or Claude, I’m just interfacing between GPT or Claude. With robots, you could be interfacing with multiple different systems. You have multiple manufacturers of robots in your house and different tasks and things like that makes it more complex. I feel like you can’t have a conversation about AI in 2026 without talking about China for at least five minutes. We’re talking a lot about robots. They’re all made in China. The actuator industry alone is dominant in China. Maybe some set of American industrial policies will boost manufacturing here over time. Who knows? But you’re describing a model that will ultimately control hardware that is by and large made in China. How does that work? Do you feel the same race with China pressure as the frontier AI labs? I think increasingly, in particular the last six months, there’s been this real surge of American and Western robotics companies building humanoids, building robot arms, building new types of robot. They have foreseen, and it didn’t take a genius really to foresee, that there are going to be limitations placed on the ability to buy Chinese hardware or utilize Chinese hardware. That makes sense. It’s a physical thing in homes with cameras. That sounds like something that should be built in the U.S. The ecosystem has risen to the challenge of that and now we have many options for other humanoids and things like that. I want to end by just trying to sketch a picture of a computer with you. I’m very curious what a computer looks like five years from now. The entire Verge is built on the idea that computers are going to be phones. We had desktop computers, we made smartphones, and everything will change around the smartphone. I knew what 15 years of our coverage looked like. I have no idea what a computer looks like five years from now. There’s some version of a computer that looks exactly the same as a MacBook today and I’m running deterministic code on an ARM processor and that’s great. There’s some version of a computer where every single thing that happens is sent to a frontier model to write bespoke code from scratch. That seems inefficient, but it also seems like what at least a dozen companies are building right now. There’s another version of a computer where I talk to a frontier LLM and it communicates with your world model to accomplish some task. Maybe that task is using a deterministic computer in the form of a manufacturing line. There’s something about the computer system right now that I don’t know where the logic lives. I don’t know where the processor lives. I don’t know where the data lives. And then you have a robot arm. In five years, what does the computer look like to you? I think it’s close to the Holodeck. Okay. The idea that we can simulate worlds that are useful, interactive, beautiful, inspirational. I think that’s increasingly likely how we interface with machines. So will I live in a virtual world? Or the machines will live in a virtual world? The machines will be in the physical world and this is not dystopian, like we’re… What’s the Pixar movie with the overweight, obese people? Wall-E. Wall-E. Or also the Metaverse, I believe was another version. It’s whatever we make it and we can make it amazing. I think on one hand, writing code superfast actually feels more Terminator to me than anything else. Really? The idea that it could mega-speed code of anything that you could possibly imagine. I agree with the sentiment that that doesn’t feel like the future, to architect a system that’s just rapidly spewing out code. We can bypass that. That’s why world models make sense to me. Our sensory inputs are the world, that’s what the world models are learning from, and thus they can simulate experiences that are useful, whether for robots or for humans. I see no reason why that shouldn’t exist. Let me push on this just one more time. I have this concept that I call “software brain” where anybody who interacts with a frontier model for long enough begins to see the world as a series of databases on the internet. Yeah, that’s true. [Google CEO] Sundar Pichai has looked at me and literally said, “The web is just a series of databases.” And then you could get rid of the front end. Demis Hassabis says, “Maybe we’ll get rid of all the front end interfaces and our agents will just go poke at databases online and then we’ll rule the world.” If you collapse humanity into a series of databases online, many things get flattened away. There’s some corollary to software brain in what you’re saying here, right? That the world model can simulate the next state in a digital simulation of the real world and then bring that into the real world and do something. Instead of “the world is a series of databases,” it’s like the world is a series of levers. The world model will go and push all the buttons in the appropriate order and that will be how we affect action in the real world. That’s still an abstraction. It still creates an abstraction layer over reality. Part of my question is where does the computer live? And to what abstraction do we operate the computer? And the other one is like, “…And then what are we going to do?” How do you see that playing out? I’m the biggest Apple fanboy in the world. I grew up idolizing Steve Jobs and every Macworld WWDC. The reason I did that is that there was all this craft in the software that Apple built. The difference between Windows and Mac was the fact you had this experience that felt beautiful, well-thought-out. I think what I do feel about software today, increasingly — I know it’s easy to characterize as “slop,” but everything’s just looking the same. Everyone’s building the same thing. You see the small caps and you know exactly where they came from. See the small caps, 001, 002, these tells, right? I think increasingly, those will be worked out by the models. We’ve seen this over time. But I just can’t help but feel that, again, it’s not the leap that we were hoping it would be when growing up. You picture sci-fi, and I don’t think you felt you wanted to be using software that is instantaneously generating websites. That doesn’t feel like the future. Again, I come back to the Holodeck as this more romantic, immersive, useful, new thing. That’s what I want, but I’m sure there’s lots of people that want [that]. This is my last question. When will we get to use a robot powered by one of your world models? You can actually use this right now. If you came to our office, you’d see robots doing interesting things. Just plugging in lamps all day long? Plugging in lamps. I mean out in the world, mainstream. 20 cents each time it does it. You should build a coin operated lamp machine. We should. Think about it. That’s a great idea. At a quarter, you’re going to make a tiny profit. You just look at AI historically, you go from a thing that can do things sort of intelligently to a thing that can do a thing reliably, very intelligently. The time spent for that now is something like three months. You just have to look at language models to see what they were bad at three months before and three months now. They’re very good at certain things. The same will play out now in world models. You’ll see things where it works, but it could be faster, it could be smarter, more reliable. But I have to ask you the version of the self-driving car question I asked everybody. Yep. That was always, when will I see a car without a steering wheel? Maybe that’s today. When will I see a robot just out in the world doing stuff, running on a world model? I think the true test of this is a humanoid in the home. It’s trust, it’s intelligence, all these things. In less than a year, you’ll have people in pockets of the country with a humanoid in their house, unloading dishwashers, cleaning up their kids’ rooms, tasks like that. Less than a year. All right. Well, I’m holding you to it because I want that robot. Please do. Oliver, thank you so much for being on Decoder. Thank you so much. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
-        "source": "The Verge",
-        "sourceId": "the-verge",
-        "sourceGroup": "tech",
-        "publishedAt": "2026-12-05T15:00:00.000Z",
-        "fetchedAt": "2026-12-06T18:17:57.948Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [
-          "oem",
-          "platform-partner"
-        ],
-        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
-        "id": "a28"
+        "id": "a30"
       },
       {
         "title": "IPR Petitioner Motive and Sanctions: Federal Circuit Protects a Meritorious Petition Filed for Money (VLSI v. OpenSky)",
@@ -891,7 +926,7 @@ export const NEWS_DATA = {
         "sourceId": "patently-o",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-04T22:02:47.000Z",
-        "fetchedAt": "2026-12-06T18:18:01.153Z",
+        "fetchedAt": "2026-12-07T00:41:34.082Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -900,7 +935,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The Federal Circuit held that VLSI could not end the OpenSky and PQA IPRs over the petitioners' motives and affirmed cancellation of the claims behind its $2+ billion Intel verdict. Continue reading this post on Patently-O.",
-        "id": "a29"
+        "id": "a31"
       },
       {
         "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
@@ -910,7 +945,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-04T20:56:57.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -919,7 +954,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Nvidia’s Huang admitted chips are being smuggled into China, while Su took a star turn alongside Trump onstage in Phoenix.",
-        "id": "a30"
+        "id": "a32"
       },
       {
         "title": "Europe urged to overcome defeatist tech narrative",
@@ -929,7 +964,7 @@ export const NEWS_DATA = {
         "sourceId": "mobile-world-live",
         "sourceGroup": "telecom",
         "publishedAt": "2026-12-04T15:31:56.000Z",
-        "fetchedAt": "2026-12-06T18:18:01.204Z",
+        "fetchedAt": "2026-12-07T00:41:34.200Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -938,7 +973,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The European Central Bank argued the continent’s lawmakers must massively redirect resources towards digital infrastructure and enhanced R&D support to compete with China and the US in the global technology race. The post Europe urged to overcome defeatist tech narrative appeared first on Mobile World Live.",
-        "id": "a32"
+        "id": "a34"
       },
       {
         "title": "Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report?",
@@ -948,7 +983,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-04T15:30:11.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -956,7 +991,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm (QCOM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-        "id": "a33"
+        "id": "a35"
       },
       {
         "title": "RETN faces 'unprecedented' ban on US operations",
@@ -966,7 +1001,7 @@ export const NEWS_DATA = {
         "sourceId": "light-reading",
         "sourceGroup": "telecom",
         "publishedAt": "2026-12-04T15:08:21.000Z",
-        "fetchedAt": "2026-12-06T18:18:01.439Z",
+        "fetchedAt": "2026-12-07T00:41:34.844Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -975,7 +1010,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "UK firm RETN vows to fight its exclusion from US peering and interconnection, which was imposed by the BIS due to unspecified supply chain risks.",
-        "id": "a35"
+        "id": "a37"
       },
       {
         "title": "China’s top court refines its global SEP rate-setting framework in VIPL v. Toyota, leaving for trial whether global rate-setting is “necessary and appropriate”",
@@ -985,7 +1020,7 @@ export const NEWS_DATA = {
         "sourceId": "ip-fray",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-04T13:14:38.000Z",
-        "fetchedAt": "2026-12-06T18:18:01.571Z",
+        "fetchedAt": "2026-12-07T00:41:34.279Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -994,7 +1029,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "In a Korean non-practicing entity’s suit against Toyota, China’s top court upheld jurisdiction but left for trial whether worldwide terms were “necessary and appropriate,” giving the court room to address competing proceedings. We examine the implications for licensors and implementers as China’s rate-setting practice evolves.",
-        "id": "a38"
+        "id": "a40"
       },
       {
         "title": "Analysis: Senate grilling puts Huang on the defensive",
@@ -1004,7 +1039,7 @@ export const NEWS_DATA = {
         "sourceId": "mobile-world-live",
         "sourceGroup": "telecom",
         "publishedAt": "2026-12-04T09:58:22.000Z",
-        "fetchedAt": "2026-12-06T18:18:01.204Z",
+        "fetchedAt": "2026-12-07T00:41:34.200Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1013,82 +1048,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Nvidia CEO Jensen Huang faced sharp bipartisan questioning during a Senate Banking Committee hearing, conceding for the first time computers containing his company's chips were being smuggled into China. The post Analysis: Senate grilling puts Huang on the defensive appeared first on Mobile World Live.",
-        "id": "a39"
-      },
-      {
-        "title": "Federal Circuit Upholds Director Sanctions Against PQA for Refusing Mandated Discovery",
-        "url": "https://ipwatchdog.com/2026/12/03/federal-circuit-upholds-director-sanctions-against-pqa-for-refusing-mandated-discovery/",
-        "description": "The U.S. Court of Appeals for the Federal Circuit (CAFC) issued a long-awaited precedential decision today in Patent Quality Assurance LLC v. VLSI Technology LLC, affirming a sanctions determination by then-Director of the United States Patent and Trademark Office (USPTO) Kathi Vidal against Patent Quality Assurance, LLC (PQA) in an inter partes review (IPR) proceeding. The CAFC held that the Director possessed authority to require the discovery at issue, and that substantial evidence supported the Director’s finding that PQA misrepresented its engagement of an expert witness. The post Federal Circuit Upholds Director Sanctions Against PQA for Refusing Mandated Discovery appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "source": "IPWatchdog",
-        "sourceId": "ipwatchdog",
-        "sourceGroup": "ip",
-        "publishedAt": "2026-12-03T23:15:09.000Z",
-        "fetchedAt": "2026-12-06T18:18:00.353Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Court of Appeals for the Federal Circuit (CAFC) issued a long-awaited precedential decision today in Patent Quality Assurance LLC v. VLSI Technology LLC, affirming a sanctions determination by then-Director of the United States Patent and Trademark Office (USPTO) Kathi Vidal against Patent Quality Assurance, LLC (PQA) in an inter partes review (IPR) proceeding. The CAFC held that the Director possessed authority to require the discovery at issue, and that substantial evidence supported the Director’s finding that PQA misrepresented its engagement of an expert witness. The post Federal Circuit Upholds Director Sanctions Against PQA for Refusing Mandated Discovery appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
         "id": "a41"
-      },
-      {
-        "title": "CAFC Remands Attorney’s Fees Award Against OpenSky, Denies VLSI Challenge to Sanctions Award",
-        "url": "https://ipwatchdog.com/2026/12/03/cafc-remands-attorneys-fees-award-against-opensky-denies-vlsi-challenge-to-sanctions-award/",
-        "description": "Today, the U.S. Court of Appeals for the Federal Circuit issued a pair of precedential decisions relating to inter partes review (IPR) proceedings at the Patent Trial and Appeal Board (PTAB) in which petitioner OpenSky Industries was sanctioned for misconduct regarding settlement negotiations with patent owner VLSI. The post CAFC Remands Attorney’s Fees Award Against OpenSky, Denies VLSI Challenge to Sanctions Award appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "source": "IPWatchdog",
-        "sourceId": "ipwatchdog",
-        "sourceGroup": "ip",
-        "publishedAt": "2026-12-03T22:24:58.000Z",
-        "fetchedAt": "2026-12-06T18:18:00.353Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Court of Appeals for the Federal Circuit issued a pair of precedential decisions relating to inter partes review (IPR) proceedings at the Patent Trial and Appeal Board (PTAB) in which petitioner OpenSky Industries was sanctioned for misconduct regarding settlement negotiations with patent owner VLSI. The post CAFC Remands Attorney’s Fees Award Against OpenSky, Denies VLSI Challenge to Sanctions Award appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "id": "a42"
-      },
-      {
-        "title": "Protective Order Violations: Attorney Sanctioned for Showing Counsel-Only Discovery to His Client",
-        "url": "https://patentlyo.com/patent/2026/12/protective-order-violations-attorney-sanctioned-for-showing-counsel-only-discovery-to-his-client.html",
-        "description": "The Federal Circuit affirmed a Rule 37(b) sanction, capped at $25,000, against a patentee's lawyer who twice showed Lowe's counsel-only data to his client's president. Continue reading this post on Patently-O.",
-        "source": "Patently-O",
-        "sourceId": "patently-o",
-        "sourceGroup": "ip",
-        "publishedAt": "2026-12-03T21:35:53.000Z",
-        "fetchedAt": "2026-12-06T18:18:01.153Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "The Federal Circuit affirmed a Rule 37(b) sanction, capped at $25,000, against a patentee's lawyer who twice showed Lowe's counsel-only data to his client's president. Continue reading this post on Patently-O.",
-        "id": "a43"
-      },
-      {
-        "title": "Is Qualcomm's Next Big Thing Already Shipping?",
-        "url": "https://www.trefis.com/stock/qcom/articles/630947/is-qualcomm-s-next-big-thing-already-shipping/2026-12-03?.tsrc=rss",
-        "description": "Qualcomm stock closed at $165.68 on Wednesday, about a third below its May 29 high. If you own it or are weighing it, the question is what could carry it meaningfully higher from here. We think the best candidate is a business that only started shipping in October. It could matter a lot, but only if the rest of Qualcomm holds up while it grows. So what is that business, and is it working yet.",
-        "source": "Yahoo Finance",
-        "sourceId": "yahoo-finance",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-03T19:12:12.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
-        "fetchStrategy": "rss",
-        "section": "macro-environment",
-        "subCategory": "market-performance",
-        "subLabel": "market-performance",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Qualcomm stock closed at $165.68 on Wednesday, about a third below its May 29 high. If you own it or are weighing it, the question is what could carry it meaningfully higher from here. We think the best candidate is a business that only started shipping in October. It could matter a lot, but only if the rest of Qualcomm holds up while it grows. So what is that business, and is it working yet.",
-        "id": "a44"
       }
     ]
   },
@@ -1284,31 +1244,24 @@ export const NEWS_DATA = {
     }
   ],
   "stakeholders": {
-    "generatedAt": "2026-12-06T18:18:03.239Z",
+    "generatedAt": "2026-12-07T00:41:36.725Z",
     "date": "2026-12-07",
     "section": "stakeholders",
     "sectionTitle": "Key Stakeholders",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), Geopolitics & Export Controls (1 article), IoT & XR (1 article). A total of 4 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), IoT & XR (1 article). A total of 3 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
           "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
           "articleIds": [
-            "a14"
+            "a24"
           ],
           "subCategory": "ip"
         },
         {
-          "text": "Geopolitics & Export Controls: We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
-          "articleIds": [
-            "a28"
-          ],
-          "subCategory": "geopolitics-export-controls"
-        },
-        {
           "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
           "articleIds": [
-            "a36"
+            "a38"
           ],
           "subCategory": "iot-xr"
         }
@@ -1323,7 +1276,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-06T11:30:32.000Z",
-        "fetchedAt": "2026-12-06T18:17:59.583Z",
+        "fetchedAt": "2026-12-07T00:41:32.401Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -1336,29 +1289,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-        "id": "a14"
-      },
-      {
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-        "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home. I also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China. Oliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Odyssey CEO Oliver Cameron. Here we go. This interview has been lightly edited by length and clarity. Hey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey. It’s great to see you. All right. I have so many questions for you. Let’s begin. When are the robots going to take all of our jobs, Oliver? When are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars. We got into a lot of trouble putting dates on things. But I guess one way to look at it would be to look at the data sets that these models are training on and say, ‘’If you were to inspect 10,000 feet, all these data sets, what tasks are these models learning?” I guess if you looked enough at all those tasks, you’d probably assume it’s going to happen pretty soon. So you did come from driverless cars. You were at Cruise? VP of product at Cruise. This is the comparison that’s in my mind as I sat down to prepare to have a conversation with you. We did go through a pretty rough journey to, I don’t know, Zoox cars driving around Vegas. It’s still jagged. They can’t do everything, but we’ve arrived at a place where you can see there’s an inflection point in driverless cars. World models are in the same kind of pathway, right? Mm-hmm. Make the comparison. How should I evaluate what a world model that can control any arbitrary robot is and how close we are to that to the pathway we took to a different set of technologies that might be able to drive a car? With hindsight, we have been building driverless cars all wrong. Yeah? Arguably [we’ve been building] all robots all wrong for a long period of time. I don’t blame people because it was just what was known at the time, but if somehow now we could wipe from our memory self-driving cars and say, “With today’s technology, how would we build a car that can drive by itself?” it would definitely not be how they’re currently architected, albeit they’re still amazing and incredible things. I think we’d probably say, “How do we humans drive cars?” We grow up. We go through 17 years of experience. We fall over. We make mistakes. We watch our parents drive. We learn rules. We learn fear. We learn all these concepts, and then we get behind the wheel of a car for 30 hours. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. So how could an intelligence replicate that sort of behavior? If you were to look at a self-driving car today, what it really is, is effectively an intelligence that only knows how to drive and needs to be fed hundreds of thousands of hours of driving to drive a car, and it can’t do anything else, and it gets stuck in dumb situations from time to time. What this really represents is that most of robotics, most physical AI historically has been very narrow. You teach these models very narrow concepts. They learn the narrow concepts, but they miss the broader picture. World models really represent this idea that you can build a general physical intelligence, a very generally capable technology that has this broad understanding of the world. You can then place that into any physical embodiment, whether that’s a car, a robot, a humanoid, a drone, and it knows what to do and knows how to act. Let’s talk about Odyssey in that context. This is your company. You started it. Explain what the mission is. You started with building entertainment products and video models. You pivoted to world models. Talk about how you ended up at world models, and then specifically, for this audience, how the world model is different from the standard LLM models that we’re all familiar with at this point. Our mission is to learn about the world to better it. There is something about the world that we exist in that’s really fascinating, really beautiful, and amazing. If we just can learn it in a machine, that’s going to produce really interesting breakthroughs, scientific breakthroughs, cultural breakthroughs even, who knows? That’s our mission. That’s why we wake up every day. And our company got started with this idea that in driverless cars, we trained these relatively narrow models that could predict the world, that could predict the actions of humans in the world. That just seemed really cool, and these were what we’d now refer to as early world models, narrow world models. One of the beliefs we had is that that should be a general-purpose technology, that you could expand these narrow models to become more general. And at the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models. I think as we’ve grown the capabilities of these models, advanced them, we’ve just seen that inside them is all this knowledge and all of these potential new applications beyond just those. Now, we’re very much focused on those, but more increasingly on physical artificial intelligence. At this point we’re in an era of the large language model. We’ve ingested the internet. We’ve taken all the copyrighted work in the world, and we put it in these models, and we can do next-token prediction for words and images to do multimodal reasonably well. We can write a lot of software code. We can solve the Riemann hypothesis. A world model seems notably different to me. You can take any arbitrary mechanical device and control it to some amount of precision in the real world. How is the training of that different, and then how is the architecture of the model itself different? A language model, of course, learns from lots of text that exists on the internet and beyond, and a world model learns from lots of video. What a world model is learning during training time is what happens to that video over time, and if this video is of the world, then what it’s learning is how the world itself evolves over time. So take this bottle: I won’t do this, but if I was to push it over and there was a video of that, what is the model learning? It’s learning that I am a human, that I’m strong enough to push this bottle, that if I push it with this much force and it falls this way, gravity’s going to take it from here and it’s going to fall to the ground. Is it doing frame by frame analysis? Yes, correct. To say, “Okay, the bottle has moved this amount of time in this many frames.” Between this frame and this frame, what’s changed? Yeah. It learns all the patterns that exist in that change, and then what that can be used for after you train that model is to provide the model with what the world currently looks like and say, “Here’s an action I want to take.” [For example, say] I’m a robot now. I’m a humanoid. My action is I want to pick up this glass cup here, and what it’s going to predict is that action taking place and the consequences of the action and if the action is successful. And then it’s going to simulate that and roll that out, and what that really means is that you have this physical intelligence in the brain of a robot that can predict the consequences of its actions, and it’s trained directly on what the world is and how it unfolds over time. We believe it is this physical intelligence that understands the world, understands how it changes and has the capability of interacting within it. And you’ve trained three generations of a world model, right? Yeah. You’re on Odyssey-3? Yeah. What does that training look like? Where are you getting the data sets from? How compute intensive is it? Internet skill video, plus there is this marketplace of physical AI data companies that are— I’m sorry, what is a physical AI data company? That’s a strange term, I know. But in the last year, this almost new industry has sprouted of all of these companies that, to put it very simply, are putting cameras on people and — dystopian, I know — recording the tasks that they do. So take, I don’t know, a factory worker on a factory line. It’s recording from the perspective of the human, what they’re doing with their hands, the tasks that they’re doing, and that is one piece of training data that makes its way into models like ours. You sum all this up and what you have is this sort of gargantuan data set of the world from every angle you can think of. It’s tasks of humans, environments that humans are in, physics simulations — just everything that you could possibly want to describe. To me, this is an example of the comparison with lived experience. If we were to somehow be able to inspect our lived experience, I think it would look a lot like the data sets that these models are being trained on. I’m trying to imagine my lived experience of, like, “I really hate unloading the dishwasher.” This is useful information for a company that wants to be worth many, many millions of dollars. I think all you would get from me is, “I truly hate doing this task.” Make the comparison for me to the pathway that LLMs took, and then again to cars. Because I think we can experience the cars, but it feels like the cars are brittle in very specific ways. Yes. And you are describing something that might not be so brittle. With LLMs, we did next-token prediction. We got to, I don’t know, GPT-3. Everyone thought the computer was alive for five minutes. Bing tried to make out with my friend Kevin Roose on the front page of The New York Times — a very important moment for me personally as a consumer of The Times and Kevin’s friend. Then we did reinforcement learning. We built harnesses to get to agents. Are these all the same techniques you will use? Yeah. Because reinforcement learning for cars was like you had a safety driver. Right, right. Make the comparison here. They’re two totally different technological paths. In the driverless car example, and it’s a safety-critical system, it somewhat makes sense to say you have your input of your senses, and then you have this array of different models for different tasks. You have your perception model, your planning model, your prediction model, and each step of the way, really those models are implementing a bunch of heuristics of what the world looks like, how to behave and those sorts of things. You get this very… not quite deterministic system, but a more predictable system. And then you have steering commands that come out the other side. It is sort of very robotic, but not very intelligent. That’s driverless cars. Then language models are really what we would refer to as end-to-end systems. You put in text, big model outcomes text on the other side, and there are a whole bunch of capabilities that have been pioneered, reasoning, scaling, post-training, reinforcement learning and so on. World models get to benefit that sort of tech tree, too. There’ll be in the next six months a reasoning equivalent for world models. Should world models reason in physics and dynamics instead of text? Probably. We’re already on the journey of scale. World models are very tiny relative to language models today, and so we’re going to scale these things up to much bigger proportions. We already implement mid post-training reinforcement learning to these models today. Everything’s just going faster and faster because— What does reinforcement training look like in this context? Is it when the robot falls over and you say, “Bad job”? How does that work exactly? Not quite. There are definitely interesting research paths to have real-world feedback loops. A robot does a dumb thing, it learns from that, repeat. But you’ll find obviously that in the physical world, that loop is really slow. If GPT had to do their [reinforcement learning] in the physical world, that would take forever to do it. So it’s lots of stuff like how you can encourage the right rewards for these models. For example, we want to reward physics accuracy. How can we encourage a world model to be increasingly physics accurate? And what I mean by that is the model truly learning physics. You can expose it to environments, and those environments have rewards for physics. Even more rudimentary things like exposing it to properly written text. At its base level, maybe it’s not good at imagining text, but if you expose it to a reward of better text, it can learn those things. One of the things I’m really interested about, we’re in the middle of an endless debate about AI safety. Dario Amodei just published another blog post saying we should slow down. I saw. Which he mostly does whenever Google gets ahead. Just going to lay that out. Maybe. I know Mustafa Suleyman, CEO of Microsoft AI, who has been on Decoder several times, and what he will tell you is control is the most important thing right now, and we need interpretability. Yep. [Mustafa says] we should not allow models to speak in neuralese. You’re saying maybe world models shouldn’t reason in words. They should reason in physics or something else. How would you provide for interpretability in this context? I think that it’s important to know what world models are trained to do and what language models are trained to do and how they differ in that. How I think of this is that in our heads, we have cognitive intelligence and we have a world model, and the world model is kind of like our muscle memory. When you’re driving a car, you don’t think about driving a car. You just naturally have this incident. You’re in a flow state. In a flow state. Music on. You just know how to do it, right? Yeah. It’s very natural, but there are certain cognitive tasks where you have to say, “Okay, stop. Think about this. I’m going to reason through this. I’m going to think through this.” If you train a language model on lots of tasks that look like cyber attacks and that look like dangerous things, and then you allow models to reason and neuralese or whatever, that’s a very dangerous model. I think a world model’s training objective, on the other hand, is just different. We shouldn’t necessarily think of them as having the same risk profiles. But there are definitely risk profiles to world models. This is physical intelligence — it’s with us all, it’s physically in your proximity. It could do dangerous things. Yeah. I feel like the danger of the Terminator scenario is much higher. Yeah. Just because it’s physical. Yeah. It can manifest. We can’t just turn off the data center and everything disappears, there’s a physical robot here, although kill switches are becoming a thing and so on. It’s a really important and necessary new frontier of research into the safety of physical systems. Driverless cars were a great starting point for that. The complexity of deploying a car that can drive 60 to 70 miles an hour in proximity to other humans, that’s been done. We have some prior. But these are now becoming more general systems, more intelligent systems. We have to figure that out. I want to take one minute and ask you the Decoder questions and then I want to talk about putting all this into practice. How many people is Odyssey today? Just over 80 people. AI labs are some of the most interestingly structured companies in the entire world. How have you structured Odyssey? By interesting, you mean weird or— Weird. Weird. Truly, it’s like one guy, 50 agents, another guy. [Laughs] It’s true. It is exactly what’s happening. I wrote a memo called “Agents as Employees” very recently. So we may be one of the weird labs. What we have structurally is we have what we call frontier research, we have foundation model research and we have applied research. They all do things like they sound. Frontier research is working on very long time horizons. It’s working on very novel techniques, things like reasoning, for example. The foundation model research team is focused on how we can build a factory of foundation models that get increasingly capable over time. How can we scale these models to epic proportions? Applied research says these models are already really good at certain things, so let’s get that now into the hands of customers and have real world impact. Culturally, maybe we’re a little strange, but I think we’re also got a great bunch of folks. Of the 80 people, how is the split between those two tasks? How many people are on long-range stuff and how many people are trying to make it practical today? On the research team it’s probably almost an even split among all three. There is a ferocious competition for AI talent in this world. Is it just that “come work on robots” is a better pitch than “build the next vertical for Claude”? No, I don’t think so. There’s also been this incredible explosion of physical intelligence companies. What is important is that if folks want to do actual novel research that they’ll look back on, I don’t know, 20, 30, 40 years from now and say, “I was a part of that,” they have to be in a place and environment where they can actually do those types of research bets. We’ve got a good track record of providing that. There are going to be many places you can go work on language models, you can go work on tuning this model to deploy it and they’re cool companies. There are very few places where you can go work on general world models that learn reality and physics and crazy stuff. The other Decoder question I ask everybody is about decisions. You have an awful lot of decisions to make at the bleeding edge of society and culture and then just running a company, raising money and spending it. How do you make decisions? What’s your framework? How do I make decisions? “I ask the AI.” No, no, increasingly not. No, I think earlier in my career, everything was an existential decision. Do or die. We’ve got to get this right. Your mind is in overdrive. Increasingly as I’ve aged a little bit, I think it’s important to have this understanding of what decisions are truly a one way door. You cannot come back from it. It’s so important that you have to get it right. Versus, “This decision is important, but let’s see what the team thinks. Let’s in fact encourage them to make a decision on this.” And importantly, one of our mantras in the company is that it’s okay to make a mistake, just don’t make it twice. Go make those decisions you can come back from, and make them really fast. If you make a mistake, just make sure you share it, make sure you learn from it, and share it across the company so we don’t make it again. One of the things I’m really curious about when it comes to decisions, particularly for companies that are building models at the bleeding edge, is you have to spend a lot of capital on compute and on data. It sounds like there’s a burgeoning market for data. You have to evaluate a bunch of new data providers that appear to be showing up every day out of nowhere. Every day. How do you connect the dots between “we’re going to do a bunch of interesting research tasks that will enable new kinds of computing” and “I need to spend money today”? Because they don’t often seem in the same universe, but the practical reality is you have to deploy a lot of capital. One of the things that went — what’s the right word — under-reported about OpenAI’s $10 billion round, way back in the day with Microsoft, was that they weren’t really just telling Microsoft, “We have this cool idea, this GPT thing. Give us some money. We’ll make it cool.” They were really showing scaling laws that said, “Hey, we now have evidence that if we scale a model with this amount of compute to these proportions, here are the capabilities you should expect out of that spend.” It was a very rigorous scientific exercise. We do lots of small-scale experiments. We have a large cluster where people are running all types of experiments. When we’re ready to scale something to much bigger proportions, we expect to have scaling laws. We expect to have this understanding that with this amount of compute, what are we going to get out the other side? That rigor is a very important thing. That goes for data, too. You can’t just YOLO data spend. It’s very expensive. The same with compute time. So yeah, that’s how we think about it. The interesting part is about data being expensive now, because for the first set of models the data was free. Whether or not it should have been free is the subject of ongoing litigation. But they basically scraped the internet. There were a handful of data sets they used to train that first set of models. You have access to the same kinds of data. I know you train on video game footage, all this other stuff, but now it sounds like you need to fill out the gaps in your data set and the market for that is developing in all kinds of ways. Do you expect the cost of data to come down? Because if you have to contend with the cost of compute and the cost of data, then your inference charges are going to be very high. There are just economics here that I’m trying to understand. There is definitely, I would say, capitalism playing out. Big labs need data, and the ecosystem rises to the challenge. All these companies start sprouting up doing creative things. All these companies now start selling data, but they’re also competing with each other to sell more data for these tasks at this price point. Today, yes, lots of this data that we buy is really quite expensive, but you have this ecosystem that’s also filling this very important gap, which is that there are just certain tasks, certain things that you can’t— You put out requests? Do you say, “I need more videos of people knitting”? Yeah, that’s the thing. I could email three data companies right now and tomorrow they would be collecting whatever task you could possibly imagine. And is that just plausible deniability for you? You say, “I need videos of Grand Theft Auto VI and I don’t want to know how you’re going to get it,” and it just shows up at your doorstep? No, no. I mean, we license this data. They have to play by a whole set of rules on many facets of copyright and so on. But really it’s that these people, this ecosystem, can get really creative about this stuff. Because they’re all trying to win against each other, they’re all willing to do that. But again, you would just be able to inspect the model. If you were able to say what tasks and what things are now in distribution for the model that they weren’t before, you’d see all kinds of stuff — people on production lines that you’d never see on YouTube or anywhere. So that sort of stuff is just really, really valuable. One of the things I’m particularly curious about as world models develop is what those economics look like. This will be very reductive, but go with me for one minute. If I was starting a new company today, I would say one of the most lucrative things you could do is take a pretty cheap-to-run model, and just run around to a bunch of businesses and automate them with a cheap model. You would pay almost nothing for inference because the costs have come down and you would get a bunch of AI benefits and you would become some sort of automation vendor and that would be great. Our frontier AI companies are all trying to build AGI, so they’re not doing that. But someone might do that along the way. The fact that open-weight models are cheap to run or you can run the inference locally enables that potentially to exist. World models are not there yet. There’s no cheap-to-run open-weight world model that can just operate a robot. To make one, you have pretty enormous costs and just straightforwardly describing it. Is there going to be a point on the curve where there is an open-weight world model that is cheap to run that you have to compete with and what will that competition look like? Those exist today, meaning there are open-weight world models that can run on-device. Regardless of open-weight, it’s just that as long as you have this constraint of local hardware and you live with that constraint, you always just have one arm behind your back. Language models would not have turned out like language models have if they had to fit on a laptop at all times. So you think world models are going to have to be local at all times? No, no. World models can be local, but increasingly will be in the cloud. Meaning, robot brains beam down to robots from the cloud and data centers because we have Starlink now and we have big GPU clusters in close proximity to all these manufacturing facilities. I see no reason why you can’t have a big world model in the cloud doing all these tasks. The thing that’s most important is that even with our most powerful models, and I’m speaking generally that the language models, the world models, the era of robotics we’re in is a really basic era. It’s like “pick up spoon, place spoon here” versus dextrous tasks that take 10 to 20 minutes that require faster-than-human speed. The mental picture for me is a humanoid walks in the room, there’s Ikea furniture — 10 things from Ikea you’ve just bought. It’s all on the floor. It’s all disorganized. Can that humanoid just be told to build the furniture and it just does it? That’s the state and to do that skill I think is very important and we’re going to have to spend a lot of time and do a whole bunch of research to get there. Let me just ask you about that example because that’s the example that I think if you tell most people the robot is coming for your laptop job, that destabilizes the economy. If you tell most people a humanoid robot will do your dishes and build the furniture, okay, maybe we all look at that very differently. But just where will the model live? Where will the inference take place? You’re going to have to beam a lot of video to a data center. The latency is going to have to be almost zero. I do not think our 5G networks today operate at that level of latency, although whether or not we won the race to 5G with China is an open question. That’s a lot of ancillary technologies to enable the kinds of consumer products you’re describing. Whereas in an enterprise or manufacturing context, you can immediately control those variables. You can control the networking standard, you can control the latency, you can place the compute local. But then if you’re in a manufacturing context, why do you need a dextrous arbitrary task robot? Because you can control that as well. So how does that dynamic work? It is interesting, just as a point on that. Talking to lots of folks that have spent enormous amounts of money on robots to automate their industrial processes, they’ve automated tons of stuff and lots of the low-hanging fruit is now handled by big robot arms moving stuff around. But they’re now increasingly worried about this long tail of stuff. I was talking to someone today who said, “One of the things they have is this robot that can do a unit of work, pick and place things like that, but it doesn’t have the concept of moving to a new place to start a new task.” So a human, when it’s done doing that task, has to physically intervene, place work in front of the robot, and now the robot does the work again. So what is the gap between those things? You could argue it’s a sense of general physical intelligence that has more of an understanding than just “do the task.” It’s going to seek work, not just do the thing it’s told to do. You realize it’s just a jump from there to the Terminator scenario. I will seek John Connor. It’s like right there. Yeah, it’s a serious thing. I believe that this is alignment in lots of ways. To say “seek work and do no harm,” there’s a lot of work that needs to happen to make that work. But I generally think that it’s going to live in the cloud — big robot brains in the cloud — and that in industrial settings, if you are building an advanced industrial facility, you’re going to have ethernet, you’re going to have Wi-Fi, you’re going to have great connectivity. So the big robot brain can stream. In a home, you’re right, there are going to be dead spots and things like that. But in a home, I think people are very willing to have a robot that moves slowly, but does interesting and useful things. In a manufacturing facility, it needs to be fast and reliable. At home, I have my humanoid, I tell it to unload the dishes. If it takes 30 minutes, do I care? Probably not. You can relax the latency constraint just that little bit in certain environments. We’ll see how it plays out. What’s the connection between the models you’re building and the actual physical instantiation of the robot? Do you need to work closely with the robot vendors? Are your models able to control any arbitrary actuator? How does that work? Today our models are what we’d call few-shot, which means that we need to provide the model with some examples of the embodiment, the sort of camera angles to expect and maybe some of the tasks that the robot can do. And then the model can say, “Okay, you’ve given me some examples. I can now do this thing.” What we’ve done is do that for robot arms, for humanoids, for driverless cars. We’ve done that for drones. With just a few examples, the model’s adapted to that physical embodiment. That’s the way it is today. In a reasonably short amount of time, these models will begin to be either one-shot or zero-shot. One-shot would mean you just show a single example of what the robot perspective is and things like that. Zero-shot would be you could just place this world model in any physical embodiment and it would just figure it out. For example, let’s imagine we switched bodies for a second. Your body’s slightly different from mine. You’d know how to walk, you’d know how to interface with the world. Why should it be different for robots? Can we just sit in that example for one second? First of all, that’s the plot of several great movies. I’m just going through the greatest hits of my mind. That idea that you could put a model in any arbitrary piece of hardware, the thing that is just racing through my mind as I think about it is that those pieces of hardware have different physical limitations. Yes. The models we have today do a good job of faking learning through memory and [retrieval-augmented generation] and other techniques, but they don’t actually learn. You have to train another model to get the benefit of any learning it’s done. To me, this feels very brittle. This is the inherent brittleness of next-token prediction is that there’s no learning happening here. Whether the next model gets so much smarter doesn’t matter to me as part of the ongoing AGI debate. For world models, to me, it feels like they would have to learn. So if you and I switch bodies, I would have to learn to use your body in some way. If you take your model and put it in a different robot tomorrow, it would have to learn, “The motors to use whatever facility are stronger than the other motors here.” How does that process work? How does that learning work for a world model? Because the stakes feel even higher when you’re moving around in the physical world. Specifically there would be this control system that sits on the robot, and then the brain is telling the control system, “Actuate this, do this, do that.” On one hand, that control system is this universal interface. Today, it’s not very standard, and so when you integrate a model to the robot, you have to do all this custom work to hook the thing up. To zero-shot any physical embodiment, the model would just need to have learned from lots of physical embodiments and then spot patterns and things. I was talking to someone today about the build-out of robotics, and they don’t know what robots to buy because they keep being told that certain robots are good at certain things. You have to be very specific about the type of robot that you want. I can’t help but think that that is just a consequence of the intelligence being dumb today. If I put grippers on your hands right now and said you can only use these two grippers, you’d probably be able to do something useful. It might take you a few bits of practice, but you’d be able to figure it out. But in robots, it doesn’t really work. They have to be very specific. Most things in AI will be solved with data and scale. We have enough examples of enough embodiments. The model will just figure out how to work bodies of many different types. Have you seen examples in your labs or in prototypes that have been those moments for you where you know you’re on the right path? What does that look like? Yeah, there’s one in particular recently, which was this task of turning a lamp on. We put this lamp in front of the robot arms, two robot arms. There is a plug, but it’s unplugged. There is a plug socket on the table. There are two things that happen. One is that the model recognizes that to turn the lamp on, the lamp needs to be plugged into the plug socket. There’s no explicit instruction, just “I need to first plug this thing in.” That emerges from training, not from explicit instruction. The second thing though — it’s hard to visualize without the video — these are two robot grippers and the plug is picked up by one arm, and it realizes pretty quickly that it’s not going to be able to get the plug into the plug socket as it’s trying. So the other arm comes, takes the plug off this arm, and reorients the plug. This arm comes back, picks it up, and now can plug it in the plug socket. It looks very uncannily like a human would, which is you just manipulate things without thinking. You realize that this goes in here, and so you need to use your other arm to do this. We’re seeing lots of examples of this. To put it another way, we’re a long way ahead of the idea that robots are just like dumb “pick and place” machines. We’re seeing these emergent behaviors in these robots. Just to give me a sense of where we are on the curve, how long did that take? You said your robots can be very slow. And then how much compute did that cost you? This model was a 14-billion-parameter world model, which, on one hand, is quite big for a world model, but in the scheme of language models, it’s subscale. Language models, the largest, are five- to seven-trillion parameters. It costs a lot of R&D and money and training to train. That task I would bet is probably something like 20 cents — to plug in a lamp, which, on one hand, is really expensive. On the other hand, you ride the cost curve. If I asked my eight-year old to plug in a lamp, she would charge me more than 20 cents. [Laughs] Yeah, I think I would probably charge more than 20 cents. The reason I’m asking is, again, the economics at the end of the road are fascinating to me. Maybe we’re going to replace a whole bunch of physical labor with these robots, but maybe we won’t if it is so costly that it’s not worth it. There has to be a benefit or a benefit has to be very great in some other dimension [such as] reliability, amount of time the robot is willing to work. How do you think those economics will play out? First and foremost, you cannot compromise on intelligence. We’ve had industrial robots that can do basic tasks for a long time to many nines of accuracy. Let’s assume that the market is saturated for now. This next market is to solve intelligence. And then once you have big intelligence, what we’ve seen in language models is that that big intelligence trains the next generation of the small intelligence. And then you train the next big intelligence that trains the next generation of the small intelligence. You just keep going round and round. Plus every time you train, you get all these efficiency gains, training infrastructure, data infrastructure, deployment data, all makes this go faster. So anyway, the second thing would be yes, you’ve got big intelligence. Now make intelligence more efficient through serving, through inference, and then go train a big model again and just repeat that process. If you talk to leaders of the big labs, some of them will just casually tell you AGI is here. When [OpenAI’s] Greg Brockman introduced the last version of GPT, he was like, “Well, it’s AGI,” at the end of the call, and he hung up. It was literally the most casual declaration of AGI anyone’s ever heard. They’re brought in on RSI, recursive improvement. One of the reasons for that is because their models can write software code, which is just a very useful task. It’s an economically useful task, but it’s also useful in the journey to AGI. World models probably can’t write software code unless you get the model to type on a keyboard. What does your version of RSI look like? Our version is robots that can build robots. It’s a recursive loop. You train the model to be great at manufacturing, to be dextrous, to gather materials, to be intelligent. It can train to then manufacture the next generation of robots. You know what’s interesting about the AGI thing? Not to go back to self-driving cars, but in San Francisco, we have super intelligent drivers today. You can just look out in San Francisco, you’ll see Waymos everywhere, and Zoox now. There’s Tesla FSD everywhere. And then you go to, I don’t know, another town that bans self-driving cars and that doesn’t have them and you don’t have super intelligent drivers. On one hand, Greg’s right, there is a super intelligence that is incredible and amazing, but yeah, you go to some industries, no one’s using it. I don’t know, it reminds me of some of the driverless car debates I had where people dismissed driverless cars without realizing this local expansion. Maybe that’s industry by industry. I live in New York where there are test Waymos and people have very skittish reactions to them. My friends who live in San Francisco say, “I think people like AI here more.” They’re more open to it because they just have these experiences all the time. But I’m curious, are you AGI pilled? Are you a believer that AGI is here? Yeah, I am. I know you wrote a blog post talking about super intelligence and world models. There is a pretty big debate over whether you can get to, I don’t know, big AGI, the real AGI, without world models, without understanding the real world around you. My formulation of it is that I don’t believe that pure language is intelligence. This formulation is under a lot of pressure as the models do more and more. But I truly don’t believe that pure language is the sum total of intelligence. The world models might be what adds to it. Do you foresee a world in which the frontier LLMs are working in concert with world models? Do you foresee a world in which they expand and take some of your market? Demis Hassabis, DeepMind’s… I don’t know what his title is these days. Founder? Guy. [Laughs] Yeah. Demis has talked at length about the need for world models in language and the need for there to be this working in concert with one another. One way you can see this is that a language model today is exposed to all of these RL environments, all of these tasks it’s said to get great at, and all of these environments today are handcrafted. All these data companies, RL environment companies are cranking out tasks, like “here’s how to use Salesforce, here’s how to do this and that.” Language models get better at those tasks, but they’re very handcrafted, very specific. One way to see a world model is that it’s the ultimate RL environment. You can place a language model in a world model, and the language model can be exposed to any task and any reward from being in that world model. That makes sense to me. That would take language models beyond where they are today. But I think there’s a way that these two intelligences coexist. Using the human analogy, we have a world model in our mind that means muscle memory. We have cognitive intelligence. To be in the physical world, there is a connection between those two things sometimes. There’s a way they merge and live together for sure. Those live together to me. It feels like you have been wanting to talk about Freaky Friday, and I’ve been wanting to talk about Terminator this entire time. I haven’t seen Freaky Friday. It’s a body switch movie, right? Isn’t that a body switch? Yeah. We got a yes from the audience. Face Off is the other movie that’s in my mind. What you’re describing is I’m just going to talk to a robot and it will understand what I want. It will reason out what it needs to do in the digital world and what it might need to do in the physical world, and off it goes. It just occurs to me that the safety implications of that alone are off the charts because you have to solve alignment not in one domain, but in two. Yes. And in the physical domain, there might not be monitorability in a way that makes sense in the same way that it does in the language domain. How would you impose even any set of rules, not even a regulatory structure, but just a set of common sense rules? This, I believe, is this topic of alignment to human values, to human safety. And there are certain things you should say to the model, “You absolutely cannot do this,” just like you would to a language model to say— Do you think that kind of alignment works? I’ve had this debate with several people where infusing the model with a constitution Anthropic style, it might be effective, but it might have some very brittle limits. It works to the extent that language models today are safeguarded. The language models we use are heavily safeguarded against us doing the things the world model can do. I think that works. If I was to try with Claude or GPT today to create a cyber attack, I’m very, very, very confident that that would not be possible with the safeguards that they put in place. But I can go get some weird abliterated open weight model. You could. Right. We all live in that world today. I see in physical intelligence the need then to have, on the physical robot itself, some redundancy. We did this in driverless cars, that if it just so turned out that the connection between the steering wheel and the actuators was broken, that there is a separate connector that’s there to pull the vehicle over to the side of the road. There’s probably an equivalent in robots where on each robot, there is a physical constraint that prevents the robot from swinging their arms at a particular speed, from lifting mass that’s too heavy, and that’s physically constrained on the robot itself, regardless of our intelligence. You just need to solve this with a maraud of different things. The safeguards are not just one thing the language model companies have done. There’s a series of systems that means that it prevents you from doing things. The same would be true of physical, but it’s definitely a highest stakes topic and something to absolutely get right. As I talk to people who have lived and worked with humanoid robots, the fact that they’re heavy comes up a lot. Yeah, absolutely. There’s a lot of mass moving in your home. They can fall on pets, fall on kids. It’s a real thing, for sure. How do you account for that in the model itself? Or is that a separate control system as you’re describing? No, not to pass the buck, but that’s mostly on the robot itself because the robot can die anytime, the battery dies or something like that. The robot itself needs to have a series of redundancies to say, “Oh, all my power went. I’m not just going to collapse on the floor. I’m going to go to a safe state. That safe state I can be around humans in.” That’s necessary for the robot companies to build. That is an extra dimension because at least now when I use GPT or Claude, I’m just interfacing between GPT or Claude. With robots, you could be interfacing with multiple different systems. You have multiple manufacturers of robots in your house and different tasks and things like that makes it more complex. I feel like you can’t have a conversation about AI in 2026 without talking about China for at least five minutes. We’re talking a lot about robots. They’re all made in China. The actuator industry alone is dominant in China. Maybe some set of American industrial policies will boost manufacturing here over time. Who knows? But you’re describing a model that will ultimately control hardware that is by and large made in China. How does that work? Do you feel the same race with China pressure as the frontier AI labs? I think increasingly, in particular the last six months, there’s been this real surge of American and Western robotics companies building humanoids, building robot arms, building new types of robot. They have foreseen, and it didn’t take a genius really to foresee, that there are going to be limitations placed on the ability to buy Chinese hardware or utilize Chinese hardware. That makes sense. It’s a physical thing in homes with cameras. That sounds like something that should be built in the U.S. The ecosystem has risen to the challenge of that and now we have many options for other humanoids and things like that. I want to end by just trying to sketch a picture of a computer with you. I’m very curious what a computer looks like five years from now. The entire Verge is built on the idea that computers are going to be phones. We had desktop computers, we made smartphones, and everything will change around the smartphone. I knew what 15 years of our coverage looked like. I have no idea what a computer looks like five years from now. There’s some version of a computer that looks exactly the same as a MacBook today and I’m running deterministic code on an ARM processor and that’s great. There’s some version of a computer where every single thing that happens is sent to a frontier model to write bespoke code from scratch. That seems inefficient, but it also seems like what at least a dozen companies are building right now. There’s another version of a computer where I talk to a frontier LLM and it communicates with your world model to accomplish some task. Maybe that task is using a deterministic computer in the form of a manufacturing line. There’s something about the computer system right now that I don’t know where the logic lives. I don’t know where the processor lives. I don’t know where the data lives. And then you have a robot arm. In five years, what does the computer look like to you? I think it’s close to the Holodeck. Okay. The idea that we can simulate worlds that are useful, interactive, beautiful, inspirational. I think that’s increasingly likely how we interface with machines. So will I live in a virtual world? Or the machines will live in a virtual world? The machines will be in the physical world and this is not dystopian, like we’re… What’s the Pixar movie with the overweight, obese people? Wall-E. Wall-E. Or also the Metaverse, I believe was another version. It’s whatever we make it and we can make it amazing. I think on one hand, writing code superfast actually feels more Terminator to me than anything else. Really? The idea that it could mega-speed code of anything that you could possibly imagine. I agree with the sentiment that that doesn’t feel like the future, to architect a system that’s just rapidly spewing out code. We can bypass that. That’s why world models make sense to me. Our sensory inputs are the world, that’s what the world models are learning from, and thus they can simulate experiences that are useful, whether for robots or for humans. I see no reason why that shouldn’t exist. Let me push on this just one more time. I have this concept that I call “software brain” where anybody who interacts with a frontier model for long enough begins to see the world as a series of databases on the internet. Yeah, that’s true. [Google CEO] Sundar Pichai has looked at me and literally said, “The web is just a series of databases.” And then you could get rid of the front end. Demis Hassabis says, “Maybe we’ll get rid of all the front end interfaces and our agents will just go poke at databases online and then we’ll rule the world.” If you collapse humanity into a series of databases online, many things get flattened away. There’s some corollary to software brain in what you’re saying here, right? That the world model can simulate the next state in a digital simulation of the real world and then bring that into the real world and do something. Instead of “the world is a series of databases,” it’s like the world is a series of levers. The world model will go and push all the buttons in the appropriate order and that will be how we affect action in the real world. That’s still an abstraction. It still creates an abstraction layer over reality. Part of my question is where does the computer live? And to what abstraction do we operate the computer? And the other one is like, “…And then what are we going to do?” How do you see that playing out? I’m the biggest Apple fanboy in the world. I grew up idolizing Steve Jobs and every Macworld WWDC. The reason I did that is that there was all this craft in the software that Apple built. The difference between Windows and Mac was the fact you had this experience that felt beautiful, well-thought-out. I think what I do feel about software today, increasingly — I know it’s easy to characterize as “slop,” but everything’s just looking the same. Everyone’s building the same thing. You see the small caps and you know exactly where they came from. See the small caps, 001, 002, these tells, right? I think increasingly, those will be worked out by the models. We’ve seen this over time. But I just can’t help but feel that, again, it’s not the leap that we were hoping it would be when growing up. You picture sci-fi, and I don’t think you felt you wanted to be using software that is instantaneously generating websites. That doesn’t feel like the future. Again, I come back to the Holodeck as this more romantic, immersive, useful, new thing. That’s what I want, but I’m sure there’s lots of people that want [that]. This is my last question. When will we get to use a robot powered by one of your world models? You can actually use this right now. If you came to our office, you’d see robots doing interesting things. Just plugging in lamps all day long? Plugging in lamps. I mean out in the world, mainstream. 20 cents each time it does it. You should build a coin operated lamp machine. We should. Think about it. That’s a great idea. At a quarter, you’re going to make a tiny profit. You just look at AI historically, you go from a thing that can do things sort of intelligently to a thing that can do a thing reliably, very intelligently. The time spent for that now is something like three months. You just have to look at language models to see what they were bad at three months before and three months now. They’re very good at certain things. The same will play out now in world models. You’ll see things where it works, but it could be faster, it could be smarter, more reliable. But I have to ask you the version of the self-driving car question I asked everybody. Yep. That was always, when will I see a car without a steering wheel? Maybe that’s today. When will I see a robot just out in the world doing stuff, running on a world model? I think the true test of this is a humanoid in the home. It’s trust, it’s intelligence, all these things. In less than a year, you’ll have people in pockets of the country with a humanoid in their house, unloading dishwashers, cleaning up their kids’ rooms, tasks like that. Less than a year. All right. Well, I’m holding you to it because I want that robot. Please do. Oliver, thank you so much for being on Decoder. Thank you so much. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
-        "source": "The Verge",
-        "sourceId": "the-verge",
-        "sourceGroup": "tech",
-        "publishedAt": "2026-12-05T15:00:00.000Z",
-        "fetchedAt": "2026-12-06T18:17:57.948Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [
-          "oem",
-          "platform-partner"
-        ],
-        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
-        "id": "a28"
+        "id": "a24"
       },
       {
         "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -1368,7 +1299,7 @@ export const NEWS_DATA = {
         "sourceId": "ipwatchdog",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-04T19:15:31.000Z",
-        "fetchedAt": "2026-12-06T18:18:00.352Z",
+        "fetchedAt": "2026-12-07T00:41:33.623Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -1380,7 +1311,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "id": "a31"
+        "id": "a33"
       },
       {
         "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -1390,7 +1321,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-04T15:03:00.000Z",
-        "fetchedAt": "2026-12-06T18:17:56.963Z",
+        "fetchedAt": "2026-12-07T00:41:29.504Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "iot-xr",
@@ -1400,893 +1331,9 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-        "id": "a36"
+        "id": "a38"
       }
     ]
-  },
-  "archive-2026-11-06": {
-    "generatedAt": "2026-11-06T11:33:45.224Z",
-    "date": "2026-11-06",
-    "sections": {
-      "core-businesses": {
-        "generatedAt": "2026-11-06T11:33:45.222Z",
-        "date": "2026-11-06",
-        "section": "core-businesses",
-        "sectionTitle": "Core Businesses",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Wireless Communication (3 articles), Mobile Chips (2 articles). A total of 8 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Semiconductors: Alphabet discloses $548 million worth of Qualcomm stake Reuters",
-              "articleIds": [
-                "a1"
-              ],
-              "subCategory": "semiconductors"
-            },
-            {
-              "text": "Mobile Chips: Mobile World Live (MWL) brings you our top three picks of the week as SpaceX tapped Qualcomm to power its US mobile network, experts warned the UK could face a growing wave of AI-powered cyberattacks ",
-              "articleIds": [
-                "a6"
-              ],
-              "subCategory": "mobile-chips"
-            },
-            {
-              "text": "Wireless Communication: The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-              "articleIds": [
-                "a26"
-              ],
-              "subCategory": "wireless"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Alphabet discloses $548 million worth of Qualcomm stake - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlYcFdWcV9JU25ST013NGFEdWszTUFKS0xKNG5vYVhnVm1fbHFoa2lUWk16RGhqMmVXdzFkQ0NwRGcwaTdSdl82VjdUZWREdnhJZ1VIYXJUQzdWbVJCUTlySUJHVFFzc0M1QlNieFRSTU81bkF2MWpfbUlWQUxnUEhsUzdnUlBwRGo1a0hPcWh3VkFmYnJOX3E2UnE?oc=5",
-            "description": "Alphabet discloses $548 million worth of Qualcomm stake Reuters",
-            "source": "Reuters",
-            "sourceId": "reuters",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T11:20:59.000Z",
-            "fetchedAt": "2026-11-06T11:33:44.003Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Reuters",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Alphabet discloses $548 million worth of Qualcomm stake Reuters",
-            "id": "a1"
-          },
-          {
-            "title": "The Friday File: SpaceX; UK cyberattacks; Nokia",
-            "url": "https://www.mobileworldlive.com/ai-cloud/the-friday-file-spacex-uk-cyberattacks-nokia/",
-            "description": "Mobile World Live (MWL) brings you our top three picks of the week as SpaceX tapped Qualcomm to power its US mobile network, experts warned the UK could face a growing wave of AI-powered cyberattacks and Nokia forecast AI to drive almost half of global network traffic by 2035. The post The Friday File: SpaceX; UK cyberattacks; Nokia appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-06T09:17:57.000Z",
-            "fetchedAt": "2026-11-06T11:33:42.907Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Mobile World Live (MWL) brings you our top three picks of the week as SpaceX tapped Qualcomm to power its US mobile network, experts warned the UK could face a growing wave of AI-powered cyberattacks and Nokia forecast AI to drive almost half of global network traffic by 2035. The post The Friday File: SpaceX; UK cyberattacks; Nokia appeared first on Mobile World Live.",
-            "id": "a6"
-          },
-          {
-            "title": "Qualcomm Stocks Fall 13.63% as Handset Weakness Overshadows Diversification",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stocks-fall-13-63-193136086.html?.tsrc=rss",
-            "description": "Automotive growth has not yet offset a much larger decline in smartphone-chip revenue.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T19:31:36.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Automotive growth has not yet offset a much larger decline in smartphone-chip revenue.",
-            "id": "a22"
-          },
-          {
-            "title": "Qualcomm shares slump as weak smartphone chip sales overshadow data-center momentum - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeENYSWEwaDRLMW55UG5qd3NaNDNVenVSbXBpUHZfbHI1R1pqMk5VVkJUbkRYMG9QMzYtYzMzSWhPLS1SeTg2eXVUWkU4MGFMWlBiajlPMjY4RDItX1dXYlU3djA5cUJNMFItVGQ3RWhoUHdIcVVMcWMzLTB2eE5vLThWckM4bVByTmRXb0RPWFpVV0NDWjZHZ0k3R1ZrWjBJWXl6ajV4cEFTaHRFejk3elYtS1Vxekl5aDlhYjAyRDlaVG52dzQweDMxS1UyeGJ5?oc=5",
-            "description": "Qualcomm shares slump as weak smartphone chip sales overshadow data-center momentum Reuters",
-            "source": "Reuters",
-            "sourceId": "reuters",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T14:54:15.000Z",
-            "fetchedAt": "2026-11-06T11:33:44.002Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Reuters",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm shares slump as weak smartphone chip sales overshadow data-center momentum Reuters",
-            "id": "a23"
-          },
-          {
-            "title": "Qualcomm’s annual licensing revenue of nearly $5.6B fueled by Apple, Huawei, Transsion patent agreement renewals",
-            "url": "https://ipfray.com/qualcomms-annual-licensing-revenue-of-nearly-5-6b-fueled-by-apple-huawei-transsion-patent-agreement-renewals/",
-            "description": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-05T08:28:31.000Z",
-            "fetchedAt": "2026-11-06T11:33:43.429Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [
-              "apple",
-              "huawei"
-            ],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "id": "a26"
-          },
-          {
-            "title": "SpaceX taps Qualcomm to power Starlink Mobile in US",
-            "url": "https://www.mobileworldlive.com/network-tech/spacex-taps-qualcomm-to-power-starlink-mobile-in-us/",
-            "description": "SpaceX signed a deal with Qualcomm to use the chipmaker’s Dragwing Cellular Infrastructure offering for Starlink Mobile’s nationwide mobile network rollout in the US, while agreeing to collaborate on AI-native 6G infrastructure. The post SpaceX taps Qualcomm to power Starlink Mobile in US appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-04T14:48:00.000Z",
-            "fetchedAt": "2026-11-06T11:33:42.907Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "SpaceX signed a deal with Qualcomm to use the chipmaker’s Dragwing Cellular Infrastructure offering for Starlink Mobile’s nationwide mobile network rollout in the US, while agreeing to collaborate on AI-native 6G infrastructure. The post SpaceX taps Qualcomm to power Starlink Mobile in US appeared first on Mobile World Live.",
-            "id": "a28"
-          },
-          {
-            "title": "SpaceX boldly goes into 'huge' 5G network rollout with Qualcomm",
-            "url": "https://www.lightreading.com/5g/spacex-boldly-goes-into-huge-5g-network-rollout-with-qualcomm",
-            "description": "After trying satellites and small cells, Elon Musk's SpaceX is to build a terrestrial mobile network across tens of thousands of sites with Qualcomm.",
-            "source": "Light Reading",
-            "sourceId": "light-reading",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-04T13:30:00.000Z",
-            "fetchedAt": "2026-11-06T11:33:43.526Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "After trying satellites and small cells, Elon Musk's SpaceX is to build a terrestrial mobile network across tens of thousands of sites with Qualcomm.",
-            "id": "a29"
-          },
-          {
-            "title": "SpaceX recurre a Qualcomm para desplegar su red 5G en EE. UU.",
-            "url": "https://www.mobileworldlive.com/spanish/spacex-recurre-a-qualcomm-para-desplegar-su-red-5g-en-ee-uu/",
-            "description": "SpaceX ha suscrito un acuerdo con Qualcomm para utilizar la infraestructura celular Dragonwing del fabricante de chips en el despliegue Read more... The post SpaceX recurre a Qualcomm para desplegar su red 5G en EE. UU. appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-04T10:46:26.000Z",
-            "fetchedAt": "2026-11-06T11:33:42.907Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "SpaceX ha suscrito un acuerdo con Qualcomm para utilizar la infraestructura celular Dragonwing del fabricante de chips en el despliegue Read more... The post SpaceX recurre a Qualcomm para desplegar su red 5G en EE. appeared first on Mobile World Live.",
-            "id": "a30"
-          }
-        ]
-      },
-      "ip-legal": {
-        "generatedAt": "2026-11-06T11:33:45.222Z",
-        "date": "2026-11-06",
-        "section": "ip-legal",
-        "sectionTitle": "IP & Legal",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans FRAND & Licensing (2 articles). A total of 2 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "FRAND & Licensing: Licensing renewals and automotive growth shape the chipmaker's outlook.",
-              "articleIds": [
-                "a21"
-              ],
-              "subCategory": "frand-licensing"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "QUALCOMM (QCOM) Q4 2026 Earnings Call Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/qualcomm-qcom-q4-2026-earnings-call-transcript/?.tsrc=rss",
-            "description": "Licensing renewals and automotive growth shape the chipmaker's outlook.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T20:19:01.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "ip-legal",
-            "subCategory": "frand-licensing",
-            "subLabel": "FRAND & Licensing",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Licensing renewals and automotive growth shape the chipmaker's outlook.",
-            "id": "a21"
-          },
-          {
-            "title": "Qualcomm completes 5G licence renewals as annual licensing revenue holds near $5.6 billion",
-            "url": "https://www.iam-media.com/article/qualcomm-completes-5g-licence-renewals-annual-licensing-revenue-holds-near-56-billion",
-            "description": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "source": "IAM",
-            "sourceId": "iam",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-04T23:12:13.000Z",
-            "fetchedAt": "2026-11-06T11:33:41.715Z",
-            "fetchStrategy": "rss",
-            "section": "ip-legal",
-            "subCategory": "frand-licensing",
-            "subLabel": "FRAND & Licensing",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "id": "a27"
-          }
-        ]
-      },
-      "growth-areas": {
-        "generatedAt": "2026-11-06T11:33:45.222Z",
-        "date": "2026-11-06",
-        "section": "growth-areas",
-        "sectionTitle": "Growth Areas",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Data Center (2 articles). A total of 2 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Data Center: Key TakeawaysBaird cut its Qualcomm price target to $320 from $400 after the fiscal fourth-quarter report and kept its Outperform rating. Qualcomm’s phone chip sales are shrinking as Apple moves to it",
-              "articleIds": [
-                "a12"
-              ],
-              "subCategory": "data-center"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Baird Cut Its Qualcomm Target to $320. It Still Sees 104% Upside",
-            "url": "https://www.tikr.com/blog/baird-cut-its-qualcomm-target-to-320-it-still-sees-104-upside?ref=yahoofinance&tlnk=yf-261105-m8g363m2&.tsrc=rss",
-            "description": "Key TakeawaysBaird cut its Qualcomm price target to $320 from $400 after the fiscal fourth-quarter report and kept its Outperform rating. Qualcomm’s phone chip sales are shrinking as Apple moves to its own modems, while its data center chips start shipping to Amazon and a second hyperscaler.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T22:16:15.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "growth-areas",
-            "subCategory": "data-center",
-            "subLabel": "Data Center",
-            "competitors": [],
-            "stakeholders": [
-              "oem",
-              "platform-partner"
-            ],
-            "summary": "Key TakeawaysBaird cut its Qualcomm price target to $320 from $400 after the fiscal fourth-quarter report and kept its Outperform rating. Qualcomm’s phone chip sales are shrinking as Apple moves to its own modems, while its data center chips start shipping to Amazon and a second hyperscaler.",
-            "id": "a12"
-          },
-          {
-            "title": "Qualcomm's Data Center Investments Could Weigh on Near-Term Margins, RBC Says",
-            "url": "https://finance.yahoo.com/technology/articles/qualcomm-apos-data-center-investments-205746920.html?.tsrc=rss",
-            "description": "Qualcomm (QCOM) faces near-term margin headwinds from mounting data center investments amid componen",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T20:57:46.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "growth-areas",
-            "subCategory": "data-center",
-            "subLabel": "Data Center",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm (QCOM) faces near-term margin headwinds from mounting data center investments amid componen",
-            "id": "a18"
-          }
-        ]
-      },
-      "macro-environment": {
-        "generatedAt": "2026-11-06T11:33:45.222Z",
-        "date": "2026-11-06",
-        "section": "macro-environment",
-        "sectionTitle": "Macro",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (11 articles), market-performance (6 articles), Supply Chain (1 article). A total of 19 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Geopolitics & Export Controls: Italian prosecutors target China-linked network accused of tracking dissident Reuters",
-              "articleIds": [
-                "a2"
-              ],
-              "subCategory": "geopolitics-export-controls"
-            },
-            {
-              "text": "market-performance: QUALCOMM came into this Q4 2026 report with the stock already drifting lower over the past month. The real shock landed after the numbers hit, with the share price dropping about 9% to around US$156 i",
-              "articleIds": [
-                "a7"
-              ],
-              "subCategory": "market-performance"
-            },
-            {
-              "text": "Supply Chain: HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semicondu",
-              "articleIds": [
-                "a8"
-              ],
-              "subCategory": "supply-chain"
-            },
-            {
-              "text": "Customers & Partners: ACM Research, Inc., a supplier of wafer processing solutions for semiconductor and advanced packaging applications, today announced the shipment of its first 310 × 310 mm Ultra ECP ap-p panel-level ho",
-              "articleIds": [
-                "a31"
-              ],
-              "subCategory": "customers-partners"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Italian prosecutors target China-linked network accused of tracking dissident - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM2ZjelA5eTZaeElCNHdERE1pZGVDRGVfOXN2N1oyRTJvQk92aTNNQlJyS3cxeV9rMGY4N3pOZ2xtWFlFU290RXo2b2FFZ1Y4VW9mREhZWXA1WGRmZkpLSGFvZUQ4LUN2VU9kbkpaVmtqekQ4N3ZrSVlweE9pVEZqRnkwekdURXczX0ZpaWlIRkFpSENMaHo0UHcwYmlKX1p2Mjg4Q3JMdzQxR1h6Nkd0Ty1GYl9VbGNzMTZBakFmNTVsQ0F5UzhadHhpaUt2Zw?oc=5",
-            "description": "Italian prosecutors target China-linked network accused of tracking dissident Reuters",
-            "source": "Reuters",
-            "sourceId": "reuters",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T11:15:44.000Z",
-            "fetchedAt": "2026-11-06T11:33:44.003Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Reuters",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Italian prosecutors target China-linked network accused of tracking dissident Reuters",
-            "id": "a2"
-          },
-          {
-            "title": "House Republicans Summon Nvidia's Jensen Huang for Closed-Door Briefing on Alleged China Spy Ties - BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tT0MySXBvejZjdHZ1SmNZMVVfWHB2NHhRUHh3bHpoWGNGSXoxUXN4QW5PMTh4aTB3eENvelA5RFNHOVAxc1BMUURWMVdsX1M4VVZjaE52LUxoYTJmaHJaUE9yal9ZZWxwQVlrR1lCY3JFbi1UWlE?oc=5",
-            "description": "House Republicans Summon Nvidia's Jensen Huang for Closed-Door Briefing on Alleged China Spy Ties BigGo Finance",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T11:05:00.000Z",
-            "fetchedAt": "2026-11-06T11:33:45.174Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "BigGo Finance",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "House Republicans Summon Nvidia's Jensen Huang for Closed-Door Briefing on Alleged China Spy Ties BigGo Finance",
-            "id": "a3"
-          },
-          {
-            "title": "Donald Trump has taught the world that tariffs are useless",
-            "url": "https://www.ft.com/content/aab95234-0b9a-4b95-b1e5-d932669076d5?syn-25a6b1a6=1",
-            "description": "The Republicans’ evisceration in the midterm elections shows the economic and political costs of mindless protectionism",
-            "source": "Financial Times",
-            "sourceId": "ft",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T11:00:09.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.924Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "The Republicans’ evisceration in the midterm elections shows the economic and political costs of mindless protectionism",
-            "id": "a4"
-          },
-          {
-            "title": "After Two Whiplash Trump Years, Democrats Have Two More to Get China Right - Newsweek",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDJETXRuTjRDNjhUUThna1NNNWRjblA4WnZPVXhtVjFRUjZIVkplLVRMM1BqdlpiZXc2NmlQVWNZY0RrdVlnZDkwajlHaEJETlBibV8xSXdLV3h5Sk1hMlZEWmRTM0p2X3FYZmlOSTkyRmFsMXZ0VU9fREFkUnUzSmctQmVfY2FCdmNGc0hEMllhNmQzMl81TFcybExIRXl0?oc=5",
-            "description": "After Two Whiplash Trump Years, Democrats Have Two More to Get China Right Newsweek",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T10:00:00.000Z",
-            "fetchedAt": "2026-11-06T11:33:45.174Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Newsweek",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "After Two Whiplash Trump Years, Democrats Have Two More to Get China Right Newsweek",
-            "id": "a5"
-          },
-          {
-            "title": "Qualcomm (QCOM) Stock Price Slides As Q4 Earnings Expose Margin Squeeze",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-price-slides-081137207.html?.tsrc=rss",
-            "description": "QUALCOMM came into this Q4 2026 report with the stock already drifting lower over the past month. The real shock landed after the numbers hit, with the share price dropping about 9% to around US$156 in the first full session after earnings. What sparked that kind of reaction was not collapsing sales. Quarterly revenue printed at roughly US$10.3b, while basic earnings per share of about US$1.18 pointed to a clear profit squeeze versus the prior quarter. For a chip giant long sold on a premium...",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T08:11:37.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "QUALCOMM came into this Q4 2026 report with the stock already drifting lower over the past month. The real shock landed after the numbers hit, with the share price dropping about 9% to around US$156 in the first full session after earnings. What sparked that kind of reaction was not collapsing sales. Quarterly revenue printed at roughly US$10.3b, while basic earnings per share of about US$1.18 pointed to a clear profit squeeze versus the prior quarter. For a chip giant long sold on a premium...",
-            "id": "a7"
-          },
-          {
-            "title": "Chip Industry Week In Review",
-            "url": "https://semiengineering.com/chip-industry-week-in-review-163/",
-            "description": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "source": "Semiconductor Engineering",
-            "sourceId": "semiconductor-engineering",
-            "sourceGroup": "semiconductor",
-            "publishedAt": "2026-11-06T08:01:01.000Z",
-            "fetchedAt": "2026-11-06T11:33:41.123Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "supply-chain",
-            "subLabel": "Supply Chain",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "id": "a8"
-          },
-          {
-            "title": "Equinix points to smaller facilities as scrutiny of U.S. data center construction grows",
-            "url": "https://www.cnbc.com/2026/11/06/equinix-us-data-center-growth-asia.html",
-            "description": "Equinix says smaller data centers may be less exposed to U.S. restrictions as scrutiny of AI infrastructure grows.",
-            "source": "CNBC",
-            "sourceId": "cnbc",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T07:23:02.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.604Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Equinix says smaller data centers may be less exposed to U.S. restrictions as scrutiny of AI infrastructure grows.",
-            "id": "a9"
-          },
-          {
-            "title": "China’s midterm dilemma: A weaker Trump could mean a tougher Washington for Xi - Firstpost",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnpNRXNaZ0plb3JIcGRxQU9uUDJ4V19EcUhRNmpSTE9faElsRlg5TGs1ZXNVd19qeHhJNmJQeEhZbjFZM0sybTZ1dl9reUVNMVRBN1pkQzhXaF9uWGE4akRhUjRKc0tDZ1VKU2lBNjl5UUt2OEJ5WTUzdGNHejdvRDRrY0hyZUp6TmVKZVlLQV9NWUF5dmZmY051X1AwX3lDQTUyc9IBqgFBVV95cUxNeTBta1F5UjhERE9BelVHTHVReGpZYmVhT2F2Q1loMmx1US1BUVROWHd4MzdvR25NOXFWam1uX2JjOW1veTdpMDZwcnhfSHZ1aGJZY2prLVF3RVkzQWhpRG40UXNQalVnMHlmZ0oyQ3laZl9YdkY5QVRRaFVnWEZEdFloOXluLU1NNms1SlNXMTNFbUhnQ1BqbHpIZTFWaDhsa2ZtMUU1eGRMZw?oc=5",
-            "description": "China’s midterm dilemma: A weaker Trump could mean a tougher Washington for Xi Firstpost",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T04:54:52.000Z",
-            "fetchedAt": "2026-11-06T11:33:45.174Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Firstpost",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "China’s midterm dilemma: A weaker Trump could mean a tougher Washington for Xi Firstpost",
-            "id": "a10"
-          },
-          {
-            "title": "China's Q3 emissions post biggest drop since pandemic as Hormuz crisis curbs fossil fuel use - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOek9mbzZtNDlzcFBXWjJQMnYtQUJvNHdkUkZTUzFHUDhvSVlaRy1xemJ0a3BhRlVlZDhKTkVrdzFqYTRBYUYxTFRGN1VRZ21uUS01VGlMOWRJUXVfWVZwamllNExNLW00U0dKWVhnQWNCY1lQWHp0cDRSQ1ZRSVFOR0hjR3gwYUpQX2owYVJYVDFqRmlBV05tWkpPRDE5OUphVjNzTDdSOHRoaXRwNDEzVXZjc3VCRWhlRGlxTWJtZnRZcjhMRE1nLXoxaw?oc=5",
-            "description": "China's Q3 emissions post biggest drop since pandemic as Hormuz crisis curbs fossil fuel use Reuters",
-            "source": "Reuters",
-            "sourceId": "reuters",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T04:34:00.000Z",
-            "fetchedAt": "2026-11-06T11:33:44.002Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Reuters",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "China's Q3 emissions post biggest drop since pandemic as Hormuz crisis curbs fossil fuel use Reuters",
-            "id": "a11"
-          },
-          {
-            "title": "Nvidia, Micron, Intel, Sandisk, Palantir, AppLovin, Qualcomm, and More Stocks That Explain Today’s Market",
-            "url": "https://finance.yahoo.com/m/de98938f-df98-3afd-93e7-51ed0664b1a9/nvidia%2C-micron%2C-intel%2C.html?.tsrc=rss",
-            "description": "Intel stock is on track to slump more than 50% in a month.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T22:12:00.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Intel stock is on track to slump more than 50% in a month.",
-            "id": "a13"
-          },
-          {
-            "title": "Qualcomm CFO outlines AI's next big transformation: A new type of personal device",
-            "url": "https://finance.yahoo.com/video/qualcomm-cfo-outlines-ais-next-big-transformation-a-new-type-of-personal-device-215605977.html?.tsrc=rss",
-            "description": "Qualcomm (QCOM) CFO and COO Akash Palkhiwala joins Yahoo Finance Tech Editor Dan Howley to talk further about the company's earnings and its forecasts surrounding handheld devices and AI data centers.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T21:56:05.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm (QCOM) CFO and COO Akash Palkhiwala joins Yahoo Finance Tech Editor Dan Howley to talk further about the company's earnings and its forecasts surrounding handheld devices and AI data centers.",
-            "id": "a14"
-          },
-          {
-            "title": "Chip Stocks Tumble After Arm, Qualcomm Reports",
-            "url": "https://finance.yahoo.com/m/4ffd1fa7-89e8-30b1-8b51-102fb1d0af19/chip-stocks-tumble-after-arm%2C.html?.tsrc=rss",
-            "description": "Chip stocks continued to fall Thursday in the wake of Tuesday's election results and earnings reports from Arm, Qualcomm and others.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T21:43:43.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Chip stocks continued to fall Thursday in the wake of Tuesday's election results and earnings reports from Arm, Qualcomm and others.",
-            "id": "a15"
-          },
-          {
-            "title": "The New Economics of National Security (Part I) - Daily Times",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0RVem5aNDBUUkpFTVFWMVlvQUdGRG5ZcGJaTlFSazRFYjBIWkRVU0JwMHpfcHFqcmM4OU1uYXFRZFdYVTdubzFTNnlzOEsxOERKdUZScDkxenRmYlpBeU1FQlQ2c0lSMVluR3VFUHBiaURNSlFTbzdZbHpqb09JeFdmWUV2b28?oc=5",
-            "description": "The New Economics of National Security (Part I) Daily Times",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T21:07:32.000Z",
-            "fetchedAt": "2026-11-06T11:33:45.174Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Daily Times",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "The New Economics of National Security (Part I) Daily Times",
-            "id": "a16"
-          },
-          {
-            "title": "China Blocks SoftBank’s $5.4 Billion Robotics Deal as US Tech Tensions Escalate - Vision Times",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUxVUEtlNm1JTTdSUEpHT0p0b01zbXRVd2RpM3BTd2NHVUlOaUJLZktBelo4T2FDa3lXcHJXajJ4NUpFV0Q3UFRxVWhRdVdCbjZ6eUtDLXFhWGY0UFpkZ1ZtMjhOb0VVb2RLNzZQdmVpQ0dnMjFyTHY1V28xXy0wTUt1TDJaU3UybDVsMVhuM2pDMUQ3Y3AwN2JnZDhyb2NYTzJoNXIxa1NQbUhhaHpGTVRLWC1pbHllVkMyeFdR?oc=5",
-            "description": "China Blocks SoftBank’s $5.4 Billion Robotics Deal as US Tech Tensions Escalate Vision Times",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T21:00:04.000Z",
-            "fetchedAt": "2026-11-06T11:33:45.174Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Vision Times",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "China Blocks SoftBank’s $5.4 Billion Robotics Deal as US Tech Tensions Escalate Vision Times",
-            "id": "a17"
-          },
-          {
-            "title": "Qualcomm Stock Forecast – Why Analysts Cut Price Targets After Q4 Results",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-forecast-why-analysts-205447868.html?.tsrc=rss",
-            "description": "Chipmaker Qualcomm (QCOM) reported better-than-expected Q4 results after the market closed on November 4. However, despite the earnings beat, analysts remain concerned about rising component costs, gross margin pressure, and potential weakness in the handset market. Following the results, several analysts lowered their price targets on QCOM, with some maintaining Sell ratings. Shares were trading lower in premarket trading on November 5. Meanwhile, Qualcomm is making progress in diversifying bey",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T20:54:47.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Chipmaker Qualcomm (QCOM) reported better-than-expected Q4 results after the market closed on November 4. However, despite the earnings beat, analysts remain concerned about rising component costs, gross margin pressure, and potential weakness in the handset market. Following the results, several analysts lowered their price targets on QCOM, with some maintaining Sell ratings. Shares were trading lower in premarket trading on November 5. Meanwhile, Qualcomm is making progress in diversifying bey",
-            "id": "a19"
-          },
-          {
-            "title": "Qualcomm earnings analysis: questions answered and next catalysts",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-earnings-analysis-questions-answered-205248480.html?.tsrc=rss",
-            "description": "Investing.com -- Qualcomm (QCOM) cleared the low bar on the headline numbers. It still fell, because the quality of the quarter and the guidance disappointed. The stock trades at $155.09 (-10.45%) as of Nov 5, 1:24 PM EST. It is down 16.35% over one week.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T20:52:48.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Investing.com -- Qualcomm (QCOM) cleared the low bar on the headline numbers. It still fell, because the quality of the quarter and the guidance disappointed. The stock trades at $155.09 (-10.45%) as of Nov 5, 1:24 PM EST. It is down 16.35% over one week.",
-            "id": "a20"
-          },
-          {
-            "title": "Hole Emerges in U.S.-China Chip Ban as Moonshot AI Reportedly Seeks to Rent Over 8,000 Blackwell Chips in Europe - BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxMEpDYU51VXc5TWhBMldkTWlzMTU4cjRjV3lOc191SDJtSWVYTW1laWhYSFlHMDZRdHA4dTdZQXp3ZkY2WkVjRllQRnhaME1UUGFqVlpBUldiWENMbmNYcFRKMjhwcVhHV1gxX0E3MmMyd2t0OGc?oc=5",
-            "description": "Hole Emerges in U.S.-China Chip Ban as Moonshot AI Reportedly Seeks to Rent Over 8,000 Blackwell Chips in Europe BigGo Finance",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T14:26:00.000Z",
-            "fetchedAt": "2026-11-06T11:33:45.174Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "BigGo Finance",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Hole Emerges in U.S.-China Chip Ban as Moonshot AI Reportedly Seeks to Rent Over 8,000 Blackwell Chips in Europe BigGo Finance",
-            "id": "a24"
-          },
-          {
-            "title": "China blocks SoftBank, ABB robotics deal",
-            "url": "https://www.mobileworldlive.com/ai-cloud/china-blocks-softbank-abb-robotics-deal/",
-            "description": "SoftBank Group’s proposed $5.4 billion deal to acquire ABB’s industrial robot business has been blocked by Chinese regulators, in a major blow to the Japanese company’s well-publicised ambitions around physical AI. The post China blocks SoftBank, ABB robotics deal appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-05T13:48:41.000Z",
-            "fetchedAt": "2026-11-06T11:33:42.907Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "SoftBank Group’s proposed $5.4 billion deal to acquire ABB’s industrial robot business has been blocked by Chinese regulators, in a major blow to the Japanese company’s well-publicised ambitions around physical AI. The post China blocks SoftBank, ABB robotics deal appeared first on Mobile World Live.",
-            "id": "a25"
-          },
-          {
-            "title": "ACM Research Announces Shipment of Its First 310 × 310 mm Ultra ECP ap-p Panel-Level Horizontal Electroplating Production Tool",
-            "url": "https://www.semiconductor-digest.com/acm-research-announces-shipment-of-its-first-310-x-310-mm-ultra-ecp-ap-p-panel-level-horizontal-electroplating-production-tool/?utm_source=rss&utm_medium=rss&utm_campaign=acm-research-announces-shipment-of-its-first-310-x-310-mm-ultra-ecp-ap-p-panel-level-horizontal-electroplating-production-tool",
-            "description": "ACM Research, Inc., a supplier of wafer processing solutions for semiconductor and advanced packaging applications, today announced the shipment of its first 310 × 310 mm Ultra ECP ap-p panel-level horizontal electroplating production system to a customer in Asia outside mainland China. The post ACM Research Announces Shipment of Its First 310 × 310 mm Ultra ECP ap-p Panel-Level Horizontal Electroplating Production Tool appeared first on Semiconductor Digest.",
-            "source": "Semiconductor Digest",
-            "sourceId": "semiconductor-digest",
-            "sourceGroup": "semiconductor",
-            "publishedAt": "2026-11-03T19:32:48.000Z",
-            "fetchedAt": "2026-11-06T11:33:42.748Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "customers-partners",
-            "subLabel": "Customers & Partners",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "ACM Research, Inc., a supplier of wafer processing solutions for semiconductor and advanced packaging applications, today announced the shipment of its first 310 × 310 mm Ultra ECP ap-p panel-level horizontal electroplating production system to a customer in Asia outside mainland China. The post ACM Research Announces Shipment of Its First 310 × 310 mm Ultra ECP ap-p Panel-Level Horizontal Electroplating Production Tool appeared first on Semiconductor Digest.",
-            "id": "a31"
-          }
-        ]
-      },
-      "competitors": {
-        "generatedAt": "2026-11-06T11:33:45.222Z",
-        "date": "2026-11-06",
-        "section": "competitors",
-        "sectionTitle": "Competitors",
-        "briefing": {
-          "summary": "One article today covering Wireless Communication. The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-          "keyTakeaways": [
-            {
-              "text": "Wireless Communication: The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-              "articleIds": [
-                "a26"
-              ],
-              "subCategory": "wireless"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Qualcomm’s annual licensing revenue of nearly $5.6B fueled by Apple, Huawei, Transsion patent agreement renewals",
-            "url": "https://ipfray.com/qualcomms-annual-licensing-revenue-of-nearly-5-6b-fueled-by-apple-huawei-transsion-patent-agreement-renewals/",
-            "description": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-05T08:28:31.000Z",
-            "fetchedAt": "2026-11-06T11:33:43.429Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [
-              "apple",
-              "huawei"
-            ],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "id": "a26"
-          }
-        ]
-      },
-      "stakeholders": {
-        "generatedAt": "2026-11-06T11:33:45.222Z",
-        "date": "2026-11-06",
-        "section": "stakeholders",
-        "sectionTitle": "Key Stakeholders",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Supply Chain (1 article), Data Center (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Supply Chain: HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semicondu",
-              "articleIds": [
-                "a8"
-              ],
-              "subCategory": "supply-chain"
-            },
-            {
-              "text": "Data Center: Key TakeawaysBaird cut its Qualcomm price target to $320 from $400 after the fiscal fourth-quarter report and kept its Outperform rating. Qualcomm’s phone chip sales are shrinking as Apple moves to it",
-              "articleIds": [
-                "a12"
-              ],
-              "subCategory": "data-center"
-            },
-            {
-              "text": "Wireless Communication: The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-              "articleIds": [
-                "a26"
-              ],
-              "subCategory": "wireless"
-            },
-            {
-              "text": "FRAND & Licensing: Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-              "articleIds": [
-                "a27"
-              ],
-              "subCategory": "frand-licensing"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Chip Industry Week In Review",
-            "url": "https://semiengineering.com/chip-industry-week-in-review-163/",
-            "description": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "source": "Semiconductor Engineering",
-            "sourceId": "semiconductor-engineering",
-            "sourceGroup": "semiconductor",
-            "publishedAt": "2026-11-06T08:01:01.000Z",
-            "fetchedAt": "2026-11-06T11:33:41.123Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "supply-chain",
-            "subLabel": "Supply Chain",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "id": "a8"
-          },
-          {
-            "title": "Baird Cut Its Qualcomm Target to $320. It Still Sees 104% Upside",
-            "url": "https://www.tikr.com/blog/baird-cut-its-qualcomm-target-to-320-it-still-sees-104-upside?ref=yahoofinance&tlnk=yf-261105-m8g363m2&.tsrc=rss",
-            "description": "Key TakeawaysBaird cut its Qualcomm price target to $320 from $400 after the fiscal fourth-quarter report and kept its Outperform rating. Qualcomm’s phone chip sales are shrinking as Apple moves to its own modems, while its data center chips start shipping to Amazon and a second hyperscaler.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-05T22:16:15.000Z",
-            "fetchedAt": "2026-11-06T11:33:39.665Z",
-            "fetchStrategy": "rss",
-            "section": "growth-areas",
-            "subCategory": "data-center",
-            "subLabel": "Data Center",
-            "competitors": [],
-            "stakeholders": [
-              "oem",
-              "platform-partner"
-            ],
-            "summary": "Key TakeawaysBaird cut its Qualcomm price target to $320 from $400 after the fiscal fourth-quarter report and kept its Outperform rating. Qualcomm’s phone chip sales are shrinking as Apple moves to its own modems, while its data center chips start shipping to Amazon and a second hyperscaler.",
-            "id": "a12"
-          },
-          {
-            "title": "Qualcomm’s annual licensing revenue of nearly $5.6B fueled by Apple, Huawei, Transsion patent agreement renewals",
-            "url": "https://ipfray.com/qualcomms-annual-licensing-revenue-of-nearly-5-6b-fueled-by-apple-huawei-transsion-patent-agreement-renewals/",
-            "description": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-05T08:28:31.000Z",
-            "fetchedAt": "2026-11-06T11:33:43.429Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [
-              "apple",
-              "huawei"
-            ],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "id": "a26"
-          },
-          {
-            "title": "Qualcomm completes 5G licence renewals as annual licensing revenue holds near $5.6 billion",
-            "url": "https://www.iam-media.com/article/qualcomm-completes-5g-licence-renewals-annual-licensing-revenue-holds-near-56-billion",
-            "description": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "source": "IAM",
-            "sourceId": "iam",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-04T23:12:13.000Z",
-            "fetchedAt": "2026-11-06T11:33:41.715Z",
-            "fetchStrategy": "rss",
-            "section": "ip-legal",
-            "subCategory": "frand-licensing",
-            "subLabel": "FRAND & Licensing",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "id": "a27"
-          }
-        ]
-      }
-    },
-    "totalArticles": 36
   },
   "archive-2026-11-07": {
     "generatedAt": "2026-11-07T10:42:23.472Z",
@@ -32850,11 +31897,11 @@ export const NEWS_DATA = {
     "totalArticles": 41
   },
   "archive-2026-12-07": {
-    "generatedAt": "2026-12-06T18:18:03.242Z",
+    "generatedAt": "2026-12-07T00:41:36.727Z",
     "date": "2026-12-07",
     "sections": {
       "core-businesses": {
-        "generatedAt": "2026-12-06T18:18:03.239Z",
+        "generatedAt": "2026-12-07T00:41:36.725Z",
         "date": "2026-12-07",
         "section": "core-businesses",
         "sectionTitle": "Core Businesses",
@@ -32864,28 +31911,28 @@ export const NEWS_DATA = {
             {
               "text": "Semiconductors: If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its M",
               "articleIds": [
-                "a34"
+                "a36"
               ],
               "subCategory": "semiconductors"
             },
             {
               "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
               "articleIds": [
-                "a36"
+                "a38"
               ],
               "subCategory": "iot-xr"
             },
             {
               "text": "Mobile Chips: Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
               "articleIds": [
-                "a37"
+                "a39"
               ],
               "subCategory": "mobile-chips"
             },
             {
               "text": "Wireless Communication: Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
               "articleIds": [
-                "a40"
+                "a42"
               ],
               "subCategory": "wireless"
             }
@@ -32900,7 +31947,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-04T15:22:04.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -32908,7 +31955,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "If you own Qualcomm or have watched it slide since late May, the question is what could carry it a long way back up. As of Thursday's close, the stock would need to rise about 49% to get back to its May 29 high, its best close in three years. We think the answer lies in chips Qualcomm began shipping in October to customers that don't make phones. What are those chips, and is there proof yet.",
-            "id": "a34"
+            "id": "a36"
           },
           {
             "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -32918,7 +31965,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-04T15:03:00.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "iot-xr",
@@ -32928,7 +31975,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-            "id": "a36"
+            "id": "a38"
           },
           {
             "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
@@ -32938,7 +31985,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-04T15:03:00.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "mobile-chips",
@@ -32946,7 +31993,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm's six-month slide reflects weak handset demand and earnings pressures. Can surging automotive revenue help revive its prospects?",
-            "id": "a37"
+            "id": "a39"
           },
           {
             "title": "Qualcomm’s John Han warns against patent valuation shortcuts as 6G approaches",
@@ -32956,7 +32003,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-04T09:00:00.000Z",
-            "fetchedAt": "2026-12-06T18:17:59.583Z",
+            "fetchedAt": "2026-12-07T00:41:32.401Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "wireless",
@@ -32964,12 +32011,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Speaking at IPBC Asia, QTL’s licensing chief explains why technical scrutiny matters regardless of portfolio size and how transparent dealmaking can ease negotiations and future renewals",
-            "id": "a40"
+            "id": "a42"
           }
         ]
       },
       "ip-legal": {
-        "generatedAt": "2026-12-06T18:18:03.239Z",
+        "generatedAt": "2026-12-07T00:41:36.725Z",
         "date": "2026-12-07",
         "section": "ip-legal",
         "sectionTitle": "IP & Legal",
@@ -32979,7 +32026,7 @@ export const NEWS_DATA = {
             {
               "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
               "articleIds": [
-                "a14"
+                "a24"
               ],
               "subCategory": "ip"
             }
@@ -32994,7 +32041,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-06T11:30:32.000Z",
-            "fetchedAt": "2026-12-06T18:17:59.583Z",
+            "fetchedAt": "2026-12-07T00:41:32.401Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33007,7 +32054,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-            "id": "a14"
+            "id": "a24"
           },
           {
             "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -33017,7 +32064,7 @@ export const NEWS_DATA = {
             "sourceId": "ipwatchdog",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-04T19:15:31.000Z",
-            "fetchedAt": "2026-12-06T18:18:00.352Z",
+            "fetchedAt": "2026-12-07T00:41:33.623Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33029,12 +32076,12 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-            "id": "a31"
+            "id": "a33"
           }
         ]
       },
       "growth-areas": {
-        "generatedAt": "2026-12-06T18:18:03.239Z",
+        "generatedAt": "2026-12-07T00:41:36.725Z",
         "date": "2026-12-07",
         "section": "growth-areas",
         "sectionTitle": "Growth Areas",
@@ -33044,7 +32091,7 @@ export const NEWS_DATA = {
             {
               "text": "Data Center: Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
               "articleIds": [
-                "a17"
+                "a26"
               ],
               "subCategory": "data-center"
             }
@@ -33059,7 +32106,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-06T07:04:23.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
             "fetchStrategy": "rss",
             "section": "growth-areas",
             "subCategory": "data-center",
@@ -33067,36 +32114,36 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-            "id": "a17"
+            "id": "a26"
           }
         ]
       },
       "macro-environment": {
-        "generatedAt": "2026-12-06T18:18:03.239Z",
+        "generatedAt": "2026-12-07T00:41:36.725Z",
         "date": "2026-12-07",
         "section": "macro-environment",
         "sectionTitle": "Macro",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (2 articles), Supply Chain (1 article). A total of 37 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (32 articles), market-performance (2 articles), Supply Chain (1 article). A total of 35 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "Geopolitics & Export Controls: Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+              "text": "Geopolitics & Export Controls: US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
               "articleIds": [
                 "a1"
               ],
               "subCategory": "geopolitics-export-controls"
             },
             {
-              "text": "market-performance: Qualcomm (QCOM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+              "text": "market-performance: Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
               "articleIds": [
-                "a33"
+                "a8"
               ],
               "subCategory": "market-performance"
             },
             {
               "text": "Supply Chain: UK firm RETN vows to fight its exclusion from US peering and interconnection, which was imposed by the BIS due to unspecified supply chain risks.",
               "articleIds": [
-                "a35"
+                "a37"
               ],
               "subCategory": "supply-chain"
             }
@@ -33104,93 +32151,114 @@ export const NEWS_DATA = {
         },
         "articles": [
           {
-            "title": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge - BLiTZ - Fears None But God",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkp0NWR4aXBVUS0tbDREb3Uyd1o1RFpaeTlJOHAyQlV0VzRBMWdyUnRxUW0xdjNKZTZoV3ZqN0hmSXozZ2Q2dk5Damh6Q3p1c0o1bEdtV3F4a2w1VmZZekFQZEs4cWp3bjlxNTFlYzlzcV9FOXdfNnBNNWpOQVJoOHl0Yy0ydlVhSWdZODRDSGdiTktZTjFZMUhQbS1QNmN5bDBfaHd1dXlRUQ?oc=5",
-            "description": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+            "title": "US defends Nvidia boss as China chip-smuggling investigation intensifies - RNZ",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN19tMWRuMlh4Zl9KLXI4WXBlbzRycjdUWUdueXhhRllPcjQ5YzFjMVlfQkxUcXRkazIxeXFjWDlPLUhSSGlHQUl2Y3pUVTV3ZFVQZXFpVDBlQlpkc3pWX3lTc0Q3MjFPa2c2bGxxMHhmYlBhRDhlM09HZ19uT0YwalF2ajU4ZURhajFpZEFMUFlEaTFCVTFWdFdyNzZQSkl2QlJtb3o4bmNHYkR6bHlWemdnSQ?oc=5",
+            "description": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T18:06:26.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
+            "publishedAt": "2026-12-06T23:38:33.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
             "fetchStrategy": "google-news",
-            "googleNewsSource": "BLiTZ - Fears None But God",
+            "googleNewsSource": "RNZ",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+            "summary": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
             "id": "a1"
           },
           {
-            "title": "12/6/26 National Security and Korean News and Commentary - Small Wars Journal",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWNXT3F4MzFOUVVLTm5CZmVQR2hxLWdldXViM2pjMnQtVTVuUG1ZdXVRWW1ZLTlHYVFxdWFjeHJiRTBsSHdMWnhOWmM4OUFaOUhXeW44U0d1aU9McV93eW1Xa1BFb0pTWkd5YW5IUWdxcGJsTlRoakZNNkF6MnZXRjRPZWM1ZjRxUXBFN1BuNFlqMzdMdFVlMjNXTXdtdw?oc=5",
-            "description": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+            "title": "Scott and Hagerty Warn of China AI and Defense Threats - Peradaban.id",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ELWM4cjZkMF9ZdXZSNExFRjNPd3hYM2M0X3o1cWZ0TFgtQTkzTmFKUDdLSFN6cVRRMlh4RTBqa2ozcjQ1RVl6T1l5REtkdUZJekxWVDk1LVg1dGZRczhCRGJYNUFkSkV3OVVr?oc=5",
+            "description": "Scott and Hagerty Warn of China AI and Defense Threats Peradaban.id",
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T17:37:43.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
+            "publishedAt": "2026-12-06T22:43:00.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
             "fetchStrategy": "google-news",
-            "googleNewsSource": "Small Wars Journal",
+            "googleNewsSource": "Peradaban.id",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+            "summary": "Scott and Hagerty Warn of China AI and Defense Threats Peradaban.id",
             "id": "a2"
           },
           {
-            "title": "Man City leaders rebuked in full misconduct ruling",
-            "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
-            "description": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
-            "source": "Financial Times",
-            "sourceId": "ft",
+            "title": "Nvidia China Chip Export Controls: Kennedy's Proposal - NeoTeo",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGdJR3VMMlJrMnd4QXk3TDE3Wmd4eUt2ZmVlandwRW4tLV9pTUh6bnRQUXA1aVcySWM4UWMyVVZCLU1nT3Rkd1VWVnZCMnhHWlUzSlo2QXY3cFNqWDJyUkJ2MkxmeHA3ckJBaVVyZFhHQ25ES0tHRk10RUJLVWtxanBCNVpUMHZ3NFZaMQ?oc=5",
+            "description": "Nvidia China Chip Export Controls: Kennedy's Proposal NeoTeo",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T17:28:28.000Z",
-            "fetchedAt": "2026-12-06T18:17:57.781Z",
-            "fetchStrategy": "rss",
+            "publishedAt": "2026-12-06T22:16:33.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "NeoTeo",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+            "summary": "Nvidia China Chip Export Controls: Kennedy's Proposal NeoTeo",
             "id": "a3"
           },
           {
-            "title": "Europe faces chip export control risk as U.S. pressure on ASML grows - Traders Union",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjROWDdWN3pOS1laMlUtTERBT0NwQ214enljem1DRURwdWE4d0RqYlNuejU2LTBPRFdWY2lvYVFIVFh6NG15TGZXcEh5U2p6VmlSQ3A0WVl5aV9IY0U2SlJxR3NVcE90YUwwOTN0czNoM3hLMWpHdkR5UldnejVBd1l2SnFMcUlCZEoyRUVYNUY1SlotaEIzeA?oc=5",
-            "description": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+            "title": "Sen. John Kennedy Says Congress May Need to Transfer Semiconductor Export Control Authority From Commerce Secretary Howard Lutnick to Scott Bessent or Marco Rubio Amid National Security Scrutiny of Nvidia — “Mr. Lutnick Has Some Explaining to D - NewsBreak: Local News & Alerts",
+            "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNYy12NkU1OU1jUDdybHlrUjU4MWJzMmxrSWV1TkZoeDRzY3RxdnoyZlhBd0hGNGZ6dlNrN2piVjVkLWJDeTdzUFdkRENxRHFnRTUxVnZlWXZCQVh6NWxhNDlZMFdoeWxlYkJVbDBYeDVzM2Z1SDdCWFhHMEFoMXFNZjhvNG9PdHNiUGRUaUstYk5mSG1rVTl5dVN6akVsWVJNb194Q2hqeHA5V1VYWk5Lcmp0SXZ0Q1pMRHJUMlczWEw4WmcwWEFnOFJQY05DbWlmd2ZBVkFidHNGdm5pNkVVZEZCVjZkQ3ZwMkZPUF96Z2daOV93Z0QtMzNyemZOTlZyZThLbG1TNVNoVTczUi1sY0xEY3AxLTM2dUZSQ0ZPcG5TX0RpbElXb1pfQ0xzeU5HMG9OZ2RyWVZGeTh0RmdfYmZscWZRU09QTW5GT211OEY4S012OVYwZ3hkZV85LUR0TUJwQlhSSUJocmhISWVucjlyVS1YbmxoYV94NjFvUkliU05RR0RIcEtETW5ESGt3RE9kcnkyM1FsaFdIY2ZBMnhRbHp5aklvZVk3bG5RbzU?oc=5",
+            "description": "Sen. John Kennedy Says Congress May Need to Transfer Semiconductor Export Control Authority From Commerce Secretary Howard Lutnick to Scott Bessent or Marco Rubio Amid National Security Scrutiny of Nvidia — “Mr. Lutnick Has Some Explaining to D NewsBreak: Local News & Alerts",
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T17:11:36.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
+            "publishedAt": "2026-12-06T21:13:52.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
             "fetchStrategy": "google-news",
-            "googleNewsSource": "Traders Union",
+            "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+            "summary": "John Kennedy Says Congress May Need to Transfer Semiconductor Export Control Authority From Commerce Secretary Howard Lutnick to Scott Bessent or Marco Rubio Amid National Security Scrutiny of Nvidia — “Mr. Lutnick Has Some Explaining to D NewsBreak: Local News & Alerts",
             "id": "a4"
           },
           {
-            "title": "America must not turn its chip controls on allies",
-            "url": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
-            "description": "A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML",
-            "source": "Financial Times",
-            "sourceId": "ft",
+            "title": "Sen. Tillis Calls for Howard Lutnick’s Removal Amid National Security Scrutiny of Nvidia as He Criticizes Trump Administration’s Response to Republican Midterm Election Losses — “He Needs to Go” - NewsBreak: Local News & Alerts",
+            "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNS3hpOGR1dWE1V0JhMjIzX1U2TDBubG5tRC1HMElpM2RqZFNYbWE5cHUwanJwbXh2cE11Y3dmWnRsakJoSDU4RTFYbE1ka19Sd3VEb2xyM3ZVd0lOTjRSaWlaNUR6T3Rsb0VyZS1CNzdobkVUWFJzMy1DMEdPNzk3NUlBejhMZkdDLU5RaE5WenMyalhrWW0xQkZsdW9NbmFpWHJoT3J2T0ZhcERWWGFQeDA2V2JPRFpYblF4VGZSam45dDNKdDBrMW5mVEE4ajAzNElNQUljeTJrYmJmYm5JSGlOclR0LW9wTGpWdmdnM1ZCdzE3ZDYzUU5NX2VsR3BLM1FCcHAyOW5zVGU1RV9vV1FtbFM0Nml6aW5XZWJzWEMtWWhqYk5HMUNGalA2Qmx0ZXJvYjFCSEIzekJfMFYxeko5Q3ppUVNybUtJUC1fTEtTYWJTMENtZHJSbjZoc0NmMnZsa1o4Q1NYZzlC?oc=5",
+            "description": "Sen. Tillis Calls for Howard Lutnick’s Removal Amid National Security Scrutiny of Nvidia as He Criticizes Trump Administration’s Response to Republican Midterm Election Losses — “He Needs to Go” NewsBreak: Local News & Alerts",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T16:00:08.000Z",
-            "fetchedAt": "2026-12-06T18:17:57.781Z",
+            "publishedAt": "2026-12-06T21:08:52.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Tillis Calls for Howard Lutnick’s Removal Amid National Security Scrutiny of Nvidia as He Criticizes Trump Administration’s Response to Republican Midterm Election Losses — “He Needs to Go” NewsBreak: Local News & Alerts",
+            "id": "a5"
+          },
+          {
+            "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+            "description": "American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders from Alibaba Group Holding Ltd. to Moonshot AI, Bloomberg Intelligence said in a report.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T21:04:00.000Z",
+            "fetchedAt": "2026-12-07T00:41:29.545Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33198,148 +32266,8 @@ export const NEWS_DATA = {
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML",
-            "id": "a5"
-          },
-          {
-            "title": "Taiwan mulling tighter export controls for chips - Taipei Times",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ldjl0dkpLTTRmRDh0dXFnczdVSGdIRjJJWnZvM0xtZnRRUWU1VG5BVmhMeEhrazFqTl90aG84c1FydGFBTkN4eXlZVllZTDBqMEZCOVZtSzA4SERVZ2FqLTViOWptbzl4VmI4Tkh2bk5xcnphQVdJUQ?oc=5",
-            "description": "Taiwan mulling tighter export controls for chips Taipei Times",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T16:00:00.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Taipei Times",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Taiwan mulling tighter export controls for chips Taipei Times",
+            "summary": "American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders from Alibaba Group Holding Ltd. to Moonshot AI, Bloomberg Intelligence said in a report.",
             "id": "a6"
-          },
-          {
-            "title": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony - Analytics Insight",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlhnYk45U2Z5Wnd0RGNkY1gxWGlYMEJBNGQ2UmRlclFraUlWZGJxMUFOQlAzaTZVRjRsZnk0RVRxeXpiZnNMTkVhcDVvb3dSR3R2Y1lkdVBzRjRzSzJuOHIyV0dybjZ1cVUtdW5xNHB5bGlCOE9DWHVlQzQ0YkdaaEVZbThMRWZhX1pEN2xVWDZ0LTJ1N2VUS0lUNE5sODZaTEdKbmlDMXVlcjd2WGVGZGN2ZTRZd9IBwwFBVV95cUxPVkhxNGh2Y284SHRxcXFpWTRlMVpzaTFaQVQzUVp4TGYyeHd0NmZWWm5ac3R2UERmQTJnLXdTSWI5cHBPRV9rYzdvZzU5cjR4M1hMdjZHOHctSUk1bVp6cEQyNFF2d2tlLXRfaTdmeXFBVzh0S2VhajNhSkdnU2ZweTlFcmJpaGstajNJMGRkUmxEWlNoYVFZNi0xdi00QlFfeDJ4YmZCWEZ0Yi10Vno1eDNhTTh5OURlY3FMNWVvV0lib0k?oc=5",
-            "description": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T15:30:00.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Analytics Insight",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
-            "id": "a7"
-          },
-          {
-            "title": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? - We Got This Covered",
-            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXRWelFLM3ZCVDBrTXFKX1FGZTBieXlJbURabklwQ09BUXVlLXhnYVdQUk8tMUFFTjRWaGxEU0RqWktINi1aQlJ0QWMyTzdkSnNxRjlQWkVXaHZ0YjN0MkIwbEUxVzRqV3pOVkJfWDlONjZUWVlfck5rcUNScE5TYklYaS1VS09UTThkM19remxrbVRSc21GYWs5bzdoRmRTM05uZVpyUThhWm8xRlhrT0RKQXVoU2xKN3E5bFJIRTRZYzdORy1LU1NOdXIzc1pKTVQ1NmRRVnNGR1JiS3ZFbXFaR08yYVRQMU9rS3RlcXA0M2NxRXJhM19IYk4xcHFjeDhValNrYlNBY1U5?oc=5",
-            "description": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? We Got This Covered",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T15:30:00.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "We Got This Covered",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China?",
-            "id": "a8"
-          },
-          {
-            "title": "Trump’s Commerce Department Faces Funding Threat Over Nvidia Scandal - Newsweek",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmxadF9UZW9BTU8wUDYwdmpRSVlBaWR6UmlqTGp6QlVCcWdOU3pJS2sxb2FxVGMxR1NvVEowYWRyREtWeXZtUHY0Um1IUnZRZE5tcldfejlvM1hGR3lzNFhwdTdIUm5jSXgwbXE0ZG5sZ3Y3Q1BuUllCdV92UmliQUdHanhLU0xJNUtDVFFoSnozRllkZTI3eUpfWV9fUQ?oc=5",
-            "description": "Trump’s Commerce Department Faces Funding Threat Over Nvidia Scandal Newsweek",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T15:15:00.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Newsweek",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump’s Commerce Department Faces Funding Threat Over Nvidia Scandal Newsweek",
-            "id": "a9"
-          },
-          {
-            "title": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says - TechStory",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2UtWk9yWGR0VkhHLVZqS2VaR200emZMcEcwbU5XeWRSS1J1cnd5UXRjUkpuSU83Wkt2N1lTWlppYjJhSXM4Vzg0T0VFY3lpMXBoTW5oMTh5a3B3cEN4NHFvVE9oQmU2TXU2WW1HejBNMDRtcG5nU2lmM2VmS0hSQ2RZVld5ZVV4LUpQOHVFNWVLdUF4NzBqcEwtczFMMUVD?oc=5",
-            "description": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T14:34:07.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "TechStory",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
-            "id": "a10"
-          },
-          {
-            "title": "Jensen Huang faces tough questions over Nvidia's China links - Bol News",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNENacGp4RkxnMWdBM3FvYWlFcTktcWU0NFVRLTRTMnhCb2l3Y1pFSEV2MGYxOWtwTE1KNmh0RVNWbWVwSV9YQW1uN19qc0R3S2tmZ3lzaVZXX3JUWk1HYmozR0Z1UzU3X0ozYUJ2M0F3d2FsOE15dHd1bmhpQmdpRTU4WG9jWVJERVhxVlRjaFVDTU0?oc=5",
-            "description": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T13:35:02.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Bol News",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
-            "id": "a11"
-          },
-          {
-            "title": "China Weighs Export Curbs on YMTC Xtacking Tech - CASRAI",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX19HSm9VcTdzbFNxUUNJZTFnRjYzOUFCSWx5bm5VZWw0NWhDWVJIMm9faG15YlAwdFdxd2V0Rkp2UnN1Zm9WeC10MU5SeVVRMUJNd3FoMWZqd2ZwN253WHpiWTBhcHlFSEVkMV9OaG1MQmliLVAySEhmSkdNYUlRb0NGcTU4OEVQbzJDR3FERzFfX0U?oc=5",
-            "description": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T12:07:16.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "CASRAI",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
-            "id": "a12"
           },
           {
             "title": "What Nvidia CEO Jensen Huang told US lawmakers about China, chip smuggling and political ties - The Business Standard",
@@ -33348,8 +32276,8 @@ export const NEWS_DATA = {
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T12:02:17.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
+            "publishedAt": "2026-12-06T21:00:01.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "The Business Standard",
             "geopoliticalBypass": true,
@@ -33359,7 +32287,323 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "What Nvidia CEO Jensen Huang told US lawmakers about China, chip smuggling and political ties The Business Standard",
+            "id": "a7"
+          },
+          {
+            "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+            "url": "https://www.tikr.com/blog/a-3-2-billion-fund-bought-these-3-dividend-stocks-last-quarter-2?ref=yahoofinancedividend&tlnk=yf-261206-j26366mm&.tsrc=rss",
+            "description": "Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T20:50:26.000Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
+            "id": "a8"
+          },
+          {
+            "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+            "description": "The US National Security Agency is weighing a set of broad restrictions on artificial intelligence-powered cryptography research by AI companies, Reuters reported, citing people familiar with the matter.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T20:32:02.000Z",
+            "fetchedAt": "2026-12-07T00:41:29.545Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The US National Security Agency is weighing a set of broad restrictions on artificial intelligence-powered cryptography research by AI companies, Reuters reported, citing people familiar with the matter.",
+            "id": "a9"
+          },
+          {
+            "title": "Republican Senator Says Biden Was Tough On Keeping Chips Out Of China As Trump Leaks Like A Sieve - The Daily",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yZHYwWldSbnYxNGhERU4ycXNMQnJManQ2aDZvXzFneGx6dXdCcGZiWDdMRllNYWxnZmIzY2h3SlNLUjFHUGFwVUswZ3dMRVFPZjRtN19oOHc0UWVZdGN3eGF4M1lmUllzWm5uUEhGN2QxRVgwRnNwTHdxQjk?oc=5",
+            "description": "Republican Senator Says Biden Was Tough On Keeping Chips Out Of China As Trump Leaks Like A Sieve The Daily",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T20:04:47.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Daily",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Republican Senator Says Biden Was Tough On Keeping Chips Out Of China As Trump Leaks Like A Sieve The Daily",
+            "id": "a10"
+          },
+          {
+            "title": "Van Hollen Prepared To Withhold Commerce Department Funding Ahead Of Lutnick's Testimony On Nvidia Scandal - RealClearPolitics",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVota2szNWs4aFc1MDJkZTZNdWd1RUp1QWZmMl9fdlZZSEt2eGJrcDBCVEx0eGRmOVRiQ2pZM0JxVkI5MU1VS0w3MTdlTHI5RUJIUDBBM3lLVXExbWV6dDJYLVVtQ3dkQ2xTMmRZOFd5RUlCcU1XelFqN2lqdGRNV0lwM0U0WXZfRENGcmNiTVN1MEFKemtMVGdVdVAta3dtQWZZQU8wczQ3VlhTYVJ6QzVLNlhLOE1hQmFDdVlLSjRQRHlZNWRvY2hBaEZYcUt2aHRJa0EtbGVQRkQ4WFBEdUJGdC1rMU1pSXhxejNPWFdLWTI1c2djRA?oc=5",
+            "description": "Van Hollen Prepared To Withhold Commerce Department Funding Ahead Of Lutnick's Testimony On Nvidia Scandal RealClearPolitics",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T19:07:49.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "RealClearPolitics",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Van Hollen Prepared To Withhold Commerce Department Funding Ahead Of Lutnick's Testimony On Nvidia Scandal RealClearPolitics",
+            "id": "a11"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over China - Dosya Haber",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUFZOEF3c0xXNmxQUGt3SGJpbzczaEdVb1hBbmlUVUI5OGZ6SHFLcm9oNDlSTDItX19YXzVnNjN1SDVUaFd5MlJQR3JPTWtPT2pHczNnZW14ZElGOXlzWm9OOTUydlFCY3k4QXlSQXlaa3lROHNDZ0tkbkxWRWNheFJxR0dEZ0lPdVAzZWJCdmF4UDAxZDljT3ZtTVlYV2NObEFLd1ltcVhTc3ZxUi1Z?oc=5",
+            "description": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over China Dosya Haber",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T18:28:22.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Dosya Haber",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over China Dosya Haber",
+            "id": "a12"
+          },
+          {
+            "title": "'No Evidence': US Attorney General Defends Nvidia CEO Jensen Huang Amid China Chip Probe - Times Now",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZml4d0NOZTJpYXRBYVk3dzJUSFpoTDNYWjhxRjRaSDJaY3lBSUNxNVVzWHJKZDFZZENlOC1rVnNxVTNuV2xObmFMX09jRzh0c1R3V1FRbjBWTHJ4WVJzOWstMTZ0NGhBTVNadld1X0N6QmJmRGxPaDRBYnF6ZWFpS1ZlYlpjeXdQYl9Ibk9tSE1BMl9aR1NZSkZHTHc3TG9pd1NrZk9SMno2aWlrUFJZa3d4N1gtNFptSEtxYkdqV2h6MlhlUGxZVGRrTG40SGpkczdON21ZQWx5N1g0bmtHTVJkSEF4MlNnNmVwTWRzajJ3Yk55YWfSAfsBQVVfeXFMT2RQRG5Zc3dmTXpyb05yaWFxYXQ0d1R2NldxdXdTTTdLdXl0cC1YeDJoWUduS1A5Tm9zbHZNX1ZpUzJhekhhSFRVUWpBSGZsNlM5ZENGLVhfSTU4NjVJTFN5VV93WGVDSGRJX2lmcTRHN3p0SG84QmdlS2pFOUpNT0RJdV95d0I5c2FRWl93a1FDZ0FzNDJUeXlvbnVMSzhvWnRkMHYycWUwX3dkZWk5MmdyTXlibTIzZERPMTNUYUpBcVpqTzhLWm9mMUZYM1RJVHhxVmxPZTJxeXpZT015SXlna2xGYmwxQlBoYUJjX2xVMkRxbDQ5RXUwTmM?oc=5",
+            "description": "'No Evidence': US Attorney General Defends Nvidia CEO Jensen Huang Amid China Chip Probe Times Now",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T18:10:29.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Times Now",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "'No Evidence': US Attorney General Defends Nvidia CEO Jensen Huang Amid China Chip Probe Times Now",
             "id": "a13"
+          },
+          {
+            "title": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge - BLiTZ - Fears None But God",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkp0NWR4aXBVUS0tbDREb3Uyd1o1RFpaeTlJOHAyQlV0VzRBMWdyUnRxUW0xdjNKZTZoV3ZqN0hmSXozZ2Q2dk5Damh6Q3p1c0o1bEdtV3F4a2w1VmZZekFQZEs4cWp3bjlxNTFlYzlzcV9FOXdfNnBNNWpOQVJoOHl0Yy0ydlVhSWdZODRDSGdiTktZTjFZMUhQbS1QNmN5bDBfaHd1dXlRUQ?oc=5",
+            "description": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T18:08:21.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "BLiTZ - Fears None But God",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Capitol Hill’s China obsession exposes a dangerous deficit of knowledge BLiTZ - Fears None But God",
+            "id": "a14"
+          },
+          {
+            "title": "12/6/26 National Security and Korean News and Commentary - Small Wars Journal",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWNXT3F4MzFOUVVLTm5CZmVQR2hxLWdldXViM2pjMnQtVTVuUG1ZdXVRWW1ZLTlHYVFxdWFjeHJiRTBsSHdMWnhOWmM4OUFaOUhXeW44U0d1aU9McV93eW1Xa1BFb0pTWkd5YW5IUWdxcGJsTlRoakZNNkF6MnZXRjRPZWM1ZjRxUXBFN1BuNFlqMzdMdFVlMjNXTXdtdw?oc=5",
+            "description": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T17:42:18.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Small Wars Journal",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "12/6/26 National Security and Korean News and Commentary Small Wars Journal",
+            "id": "a15"
+          },
+          {
+            "title": "Man City leaders rebuked in full misconduct ruling",
+            "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+            "description": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+            "source": "Financial Times",
+            "sourceId": "ft",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T17:28:28.000Z",
+            "fetchedAt": "2026-12-07T00:41:30.065Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+            "id": "a16"
+          },
+          {
+            "title": "Europe faces chip export control risk as U.S. pressure on ASML grows - Traders Union",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjROWDdWN3pOS1laMlUtTERBT0NwQ214enljem1DRURwdWE4d0RqYlNuejU2LTBPRFdWY2lvYVFIVFh6NG15TGZXcEh5U2p6VmlSQ3A0WVl5aV9IY0U2SlJxR3NVcE90YUwwOTN0czNoM3hLMWpHdkR5UldnejVBd1l2SnFMcUlCZEoyRUVYNUY1SlotaEIzeA?oc=5",
+            "description": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T17:11:36.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Traders Union",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Europe faces chip export control risk as U.S. pressure on ASML grows Traders Union",
+            "id": "a17"
+          },
+          {
+            "title": "Taiwan mulling tighter export controls for chips - Taipei Times",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ldjl0dkpLTTRmRDh0dXFnczdVSGdIRjJJWnZvM0xtZnRRUWU1VG5BVmhMeEhrazFqTl90aG84c1FydGFBTkN4eXlZVllZTDBqMEZCOVZtSzA4SERVZ2FqLTViOWptbzl4VmI4Tkh2bk5xcnphQVdJUQ?oc=5",
+            "description": "Taiwan mulling tighter export controls for chips Taipei Times",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T16:00:00.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Taipei Times",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Taiwan mulling tighter export controls for chips Taipei Times",
+            "id": "a18"
+          },
+          {
+            "title": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? - We Got This Covered",
+            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXRWelFLM3ZCVDBrTXFKX1FGZTBieXlJbURabklwQ09BUXVlLXhnYVdQUk8tMUFFTjRWaGxEU0RqWktINi1aQlJ0QWMyTzdkSnNxRjlQWkVXaHZ0YjN0MkIwbEUxVzRqV3pOVkJfWDlONjZUWVlfck5rcUNScE5TYklYaS1VS09UTThkM19remxrbVRSc21GYWs5bzdoRmRTM05uZVpyUThhWm8xRlhrT0RKQXVoU2xKN3E5bFJIRTRZYzdORy1LU1NOdXIzc1pKTVQ1NmRRVnNGR1JiS3ZFbXFaR08yYVRQMU9rS3RlcXA0M2NxRXJhM19IYk4xcHFjeDhValNrYlNBY1U5?oc=5",
+            "description": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China? We Got This Covered",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T15:30:00.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "We Got This Covered",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Did Trump ask for a 50 percent cut of Nvidia's chip sales in China?",
+            "id": "a19"
+          },
+          {
+            "title": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony - Analytics Insight",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlhnYk45U2Z5Wnd0RGNkY1gxWGlYMEJBNGQ2UmRlclFraUlWZGJxMUFOQlAzaTZVRjRsZnk0RVRxeXpiZnNMTkVhcDVvb3dSR3R2Y1lkdVBzRjRzSzJuOHIyV0dybjZ1cVUtdW5xNHB5bGlCOE9DWHVlQzQ0YkdaaEVZbThMRWZhX1pEN2xVWDZ0LTJ1N2VUS0lUNE5sODZaTEdKbmlDMXVlcjd2WGVGZGN2ZTRZd9IBwwFBVV95cUxPVkhxNGh2Y284SHRxcXFpWTRlMVpzaTFaQVQzUVp4TGYyeHd0NmZWWm5ac3R2UERmQTJnLXdTSWI5cHBPRV9rYzdvZzU5cjR4M1hMdjZHOHctSUk1bVp6cEQyNFF2d2tlLXRfaTdmeXFBVzh0S2VhajNhSkdnU2ZweTlFcmJpaGstajNJMGRkUmxEWlNoYVFZNi0xdi00QlFfeDJ4YmZCWEZ0Yi10Vno1eDNhTTh5OURlY3FMNWVvV0lib0k?oc=5",
+            "description": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T15:30:00.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Analytics Insight",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "NVIDIA CEO Jensen Huang Faces Scrutiny Over China AI Chip Smuggling Testimony Analytics Insight",
+            "id": "a20"
+          },
+          {
+            "title": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says - TechStory",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2UtWk9yWGR0VkhHLVZqS2VaR200emZMcEcwbU5XeWRSS1J1cnd5UXRjUkpuSU83Wkt2N1lTWlppYjJhSXM4Vzg0T0VFY3lpMXBoTW5oMTh5a3B3cEN4NHFvVE9oQmU2TXU2WW1HejBNMDRtcG5nU2lmM2VmS0hSQ2RZVld5ZVV4LUpQOHVFNWVLdUF4NzBqcEwtczFMMUVD?oc=5",
+            "description": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T14:34:07.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "TechStory",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Jensen Huang Says TechStory",
+            "id": "a21"
+          },
+          {
+            "title": "Jensen Huang faces tough questions over Nvidia's China links - Bol News",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNENacGp4RkxnMWdBM3FvYWlFcTktcWU0NFVRLTRTMnhCb2l3Y1pFSEV2MGYxOWtwTE1KNmh0RVNWbWVwSV9YQW1uN19qc0R3S2tmZ3lzaVZXX3JUWk1HYmozR0Z1UzU3X0ozYUJ2M0F3d2FsOE15dHd1bmhpQmdpRTU4WG9jWVJERVhxVlRjaFVDTU0?oc=5",
+            "description": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T13:35:02.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Bol News",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Jensen Huang faces tough questions over Nvidia's China links Bol News",
+            "id": "a22"
+          },
+          {
+            "title": "China Weighs Export Curbs on YMTC Xtacking Tech - CASRAI",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX19HSm9VcTdzbFNxUUNJZTFnRjYzOUFCSWx5bm5VZWw0NWhDWVJIMm9faG15YlAwdFdxd2V0Rkp2UnN1Zm9WeC10MU5SeVVRMUJNd3FoMWZqd2ZwN253WHpiWTBhcHlFSEVkMV9OaG1MQmliLVAySEhmSkdNYUlRb0NGcTU4OEVQbzJDR3FERzFfX0U?oc=5",
+            "description": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-06T12:07:16.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "CASRAI",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "China Weighs Export Curbs on YMTC Xtacking Tech CASRAI",
+            "id": "a23"
           },
           {
             "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
@@ -33369,7 +32613,7 @@ export const NEWS_DATA = {
             "sourceId": "bloomberg",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-06T09:41:25.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.960Z",
+            "fetchedAt": "2026-12-07T00:41:29.545Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33378,27 +32622,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
-            "id": "a15"
-          },
-          {
-            "title": "Republicans’ Hard Line on China Puts Trump’s Trade Truce to the Test - 매일경제",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02eHpvc2JMaXdIUVRaY2pRVGhLZVM3MUlPSV9kMVE3U1gydFVVMmlRRzZPX1pkT3JQZ1FfZmI2c24tUy1zWHJKZy14WF9tYzA?oc=5",
-            "description": "Republicans’ Hard Line on China Puts Trump’s Trade Truce to the Test 매일경제",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T08:34:29.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "매일경제",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Republicans’ Hard Line on China Puts Trump’s Trade Truce to the Test 매일경제",
-            "id": "a16"
+            "id": "a25"
           },
           {
             "title": "How export controls on Nvidia chips are supposed to work to protect US national security - OnlineKhabar English News",
@@ -33408,7 +32632,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-06T05:45:00.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "OnlineKhabar English News",
             "geopoliticalBypass": true,
@@ -33418,7 +32642,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "How export controls on Nvidia chips are supposed to work to protect US national security OnlineKhabar English News",
-            "id": "a18"
+            "id": "a27"
           },
           {
             "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
@@ -33428,7 +32652,7 @@ export const NEWS_DATA = {
             "sourceId": "bloomberg",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-06T05:35:14.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.960Z",
+            "fetchedAt": "2026-12-07T00:41:29.545Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33437,27 +32661,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "More than 60% of companies inspected by Chinese police had issues with the sourcing, labeling or use of artificial intelligence training data, exposing compliance gaps in the country’s AI industry.",
-            "id": "a19"
+            "id": "a28"
           },
           {
-            "title": "US chip export restrictions could affect tens of thousands of Malaysian workers - Newswav",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVVoS3VkMXlOMUtwbzhuYllCRGZQWnIzNkxuaGZfVmJ6aFB5aS1zYzdJVU1UVk5XNnVDMGQzT18tRW4yUEFfRDhNa0Y2V0pPaGxzSDMwVkJaQnhIeUNYSlFPNldtU0lrcE1UUlczWE5saGdKekZsZFYxbE9xeWsyNXNvdEdJaElmRTdPcXhuVFpRUEExa1lZNHlhckJ6dDByYm9weGlod3BWNU5WZkdwOXRkVVAxSkU?oc=5",
-            "description": "US chip export restrictions could affect tens of thousands of Malaysian workers Newswav",
+            "title": "China warns against 'overstretching' national security after Nvidia CEO's testimony - Awani International",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM0ttNXNNLVhhbUlNSjd2SjZRbWdMejBGQnVpYUhvNWZISVJISTQ4NER3NmxWTnF0bmFqeU1TcEVOdXR6am13NEZnLTNvOXlsV0EtX3hHWkJSazhkSEFpYl9HSjBHYlE1cEVJNEZTUU5faElYcXhrTnVVUS1QWFUxbUozUDZGN2EtQnRTUWx0cjRseUJ4TkxkMERtQVp6d3ZBeG5KVXFoekxpRlFxYTZMdU1HWU9RemRpMUxoQi1oVGJkVWduNlpsMg?oc=5",
+            "description": "China warns against 'overstretching' national security after Nvidia CEO's testimony Awani International",
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T05:02:10.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
+            "publishedAt": "2026-12-06T05:31:26.000Z",
+            "fetchedAt": "2026-12-07T00:41:36.683Z",
             "fetchStrategy": "google-news",
-            "googleNewsSource": "Newswav",
+            "googleNewsSource": "Awani International",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "US chip export restrictions could affect tens of thousands of Malaysian workers Newswav",
-            "id": "a20"
+            "summary": "China warns against 'overstretching' national security after Nvidia CEO's testimony Awani International",
+            "id": "a29"
           },
           {
             "title": "US senator urges biosecurity restrictions on 2 Chinese biotech firms - Chosunbiz",
@@ -33467,7 +32691,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-06T02:28:00.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
+            "fetchedAt": "2026-12-07T00:41:36.682Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Chosunbiz",
             "geopoliticalBypass": true,
@@ -33477,149 +32701,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "US senator urges biosecurity restrictions on 2 Chinese biotech firms Chosunbiz",
-            "id": "a21"
-          },
-          {
-            "title": "The Nvidia scandal is emboldening China hawks — and testing Trump’s truce - The Australian",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQkRMVjV5YkpnZWtjMDB2czFra0ZYS0F1XzZiVlhFc3VOZVFQUEc5dUlfWTJUV1NMOFF0cE10d3RTRlBCZkhyZmFYV0hYWkVka3IyaVdjZGM5alVDOWszTXU0STh6MFlzTW9NUHdOZENmeFBmRlBPcmxGdWNNeTRsTS1BX2hQZEo1RVM1V1oxN1JPTTQxTFFUWk9TX24zdWRfczk2TDdzZldWTGFxTjJIblpKeUJ5UUFMYzFjYy1XN3ZsQUhmYm9yQ19KRUtqN1lpcjhIYTN0ZFNPNFE4WV9ZSjROUHhoVmZz?oc=5",
-            "description": "The Nvidia scandal is emboldening China hawks — and testing Trump’s truce The Australian",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T00:18:02.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Australian",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "The Nvidia scandal is emboldening China hawks — and testing Trump’s truce The Australian",
-            "id": "a22"
-          },
-          {
-            "title": "Watch WSJ panel exposes national security risks in NVIDIA's China chip diversion - The Journal Editorial Report - FOX One",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUFRTQi00VnVtTkNHYkNUYlVwOWUyRy0tc0dxZkpWczY1S2dsWkI1VFVvWV90MXJ0WkpuVzAxa0IwZFlJUV9mazN6WFJhaWdMckJoZ1lFdUI2c0YwLXB4VFRsTG94MzlUdlIxcm1jU0d2anRRdDk2aXlnQUFTRUktWUdlakhiRmNGVWNJZy1CY0VGeVY3Y09jRXdTYTV0bzNxV1MzWXdBXzdGWEZDc1V0UURVSVRiZzI4a01nLWxuNnJOQjRL?oc=5",
-            "description": "Watch WSJ panel exposes national security risks in NVIDIA's China chip diversion - The Journal Editorial Report FOX One",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-05T23:39:35.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "FOX One",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Watch WSJ panel exposes national security risks in NVIDIA's China chip diversion - The Journal Editorial Report FOX One",
-            "id": "a23"
-          },
-          {
-            "title": "Sondland says Nvidia probes center on national security, not scandal - Crypto Briefing",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOUExU1ZlaE8zTEF4VFl3bmRmaWNROVV6SlNjVGR6V090ekJIbEhsZ256WGlPYWpRWUNTb1pfY3hEWWg5T0VHcThrMFA2Tk1oYmE3Mzc4Si12LTVEX2xhdlFndHR5SUJNblJCQXhRUFdPZXV6dzdHeDJySk90b2JSUTZR?oc=5",
-            "description": "Sondland says Nvidia probes center on national security, not scandal Crypto Briefing",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-05T23:20:19.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Crypto Briefing",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Sondland says Nvidia probes center on national security, not scandal Crypto Briefing",
-            "id": "a24"
-          },
-          {
-            "title": "AI, national security, and the Nvidia effect - The Sunday Guardian",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzRjNGdDVjJzdC00SFRqOGdVbnlQQzNKRHBDUmExZEhWcGJodEpkemJNOERTcXFON1pWOXpYcTlUMmNwS1VQUWlaYlprUzZ5eTY2dUh6c284Z1ZCOVZKcmFvNmxLWVVDMlc0aWF4OWc4djRVV3VGUmxuSC1kSnhpTFIzVm9WSUs0dmJ6Zk40VHRtZlZrODFyRUZB0gGaAUFVX3lxTFBLNGM0Z0NWMnN0LTRIVGo4Z1VueVBDM0pEcENSYTFkSFZwYmh0SmR6Yk04RFNxcU43WlY5elhxOVQyY3BLVVBRaVpiWmtTNnl5NjZ1SHpzbzhnVkI5VkpyYW82bEtZVUMyVzRpYXg5Zzh2NFVXdUZSbG5ILWRKeGlMUjNWb1ZJSzR2YnpmTjRUdG1mVms4MXJFRkE?oc=5",
-            "description": "AI, national security, and the Nvidia effect The Sunday Guardian",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-05T21:16:20.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Sunday Guardian",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "AI, national security, and the Nvidia effect The Sunday Guardian",
-            "id": "a25"
-          },
-          {
-            "title": "This is bigger than Jensen Huang or Nvidia. American national security cannot take a back seat to corporate interests. We need strong export controls, meaningful oversight, and accountability across the entire chip industry. https://t.co/Et4a03VER2 - Forth.News",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45MFBkYkxCdk52ZmN4YmhSTEtnS0lfRGl1UnMzMWVHQ1l4S2ZWVUdTV2tIQUJRRWJkRW1uRTVaSUpKR3RXZzhRb29JWXluT3JYNk11R0VWZEdWY3BNYnBtblpVUjdSVHJubEhfZUpZU3lPQQ?oc=5",
-            "description": "This is bigger than Jensen Huang or Nvidia. American national security cannot take a back seat to corporate interests. We need strong export controls, meaningful oversight, and accountability across the entire chip industry. https://t.co/Et4a03VER2 Forth.News",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-05T21:00:00.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.192Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Forth.News",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "This is bigger than Jensen Huang or Nvidia. American national security cannot take a back seat to corporate interests. We need strong export controls, meaningful oversight, and accountability across the entire chip industry. https://t.co/Et4a03VER2 Forth.News",
-            "id": "a26"
-          },
-          {
-            "title": "CHIP SCRUTINY Nvidia chief Jensen Huang faces congressional scrutiny over AI chip exports to China - UKNIP",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHFFRFQ4U1BBVUU3ZVRqSlZYaWo5NW9BdllpYm1FeVNlVG44ZWFsQXhycEhCVzZoazFEYXI3T3JoWFFsRkJmU3dvc2JVeVg2blNVOHphbjd5bzJDWlNhSlhfVjllVnJwNjBET2JNaUlLamxuZ3Y4VDlzQll4RGNnUTVaT21WWWlhY0VBLWh5VlBwdFB6X1hVb2dtNkJma0w4U0pQbDRHWXlNeGdtc0tLWERhRkZRTTI2SzdfQWR0YUNCX2E3T1NObVB3?oc=5",
-            "description": "CHIP SCRUTINY Nvidia chief Jensen Huang faces congressional scrutiny over AI chip exports to China UKNIP",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-05T19:14:51.000Z",
-            "fetchedAt": "2026-12-06T18:18:03.193Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "UKNIP",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "CHIP SCRUTINY Nvidia chief Jensen Huang faces congressional scrutiny over AI chip exports to China UKNIP",
-            "id": "a27"
-          },
-          {
-            "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-            "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-            "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home. I also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China. Oliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Odyssey CEO Oliver Cameron. Here we go. This interview has been lightly edited by length and clarity. Hey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey. It’s great to see you. All right. I have so many questions for you. Let’s begin. When are the robots going to take all of our jobs, Oliver? When are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars. We got into a lot of trouble putting dates on things. But I guess one way to look at it would be to look at the data sets that these models are training on and say, ‘’If you were to inspect 10,000 feet, all these data sets, what tasks are these models learning?” I guess if you looked enough at all those tasks, you’d probably assume it’s going to happen pretty soon. So you did come from driverless cars. You were at Cruise? VP of product at Cruise. This is the comparison that’s in my mind as I sat down to prepare to have a conversation with you. We did go through a pretty rough journey to, I don’t know, Zoox cars driving around Vegas. It’s still jagged. They can’t do everything, but we’ve arrived at a place where you can see there’s an inflection point in driverless cars. World models are in the same kind of pathway, right? Mm-hmm. Make the comparison. How should I evaluate what a world model that can control any arbitrary robot is and how close we are to that to the pathway we took to a different set of technologies that might be able to drive a car? With hindsight, we have been building driverless cars all wrong. Yeah? Arguably [we’ve been building] all robots all wrong for a long period of time. I don’t blame people because it was just what was known at the time, but if somehow now we could wipe from our memory self-driving cars and say, “With today’s technology, how would we build a car that can drive by itself?” it would definitely not be how they’re currently architected, albeit they’re still amazing and incredible things. I think we’d probably say, “How do we humans drive cars?” We grow up. We go through 17 years of experience. We fall over. We make mistakes. We watch our parents drive. We learn rules. We learn fear. We learn all these concepts, and then we get behind the wheel of a car for 30 hours. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. So how could an intelligence replicate that sort of behavior? If you were to look at a self-driving car today, what it really is, is effectively an intelligence that only knows how to drive and needs to be fed hundreds of thousands of hours of driving to drive a car, and it can’t do anything else, and it gets stuck in dumb situations from time to time. What this really represents is that most of robotics, most physical AI historically has been very narrow. You teach these models very narrow concepts. They learn the narrow concepts, but they miss the broader picture. World models really represent this idea that you can build a general physical intelligence, a very generally capable technology that has this broad understanding of the world. You can then place that into any physical embodiment, whether that’s a car, a robot, a humanoid, a drone, and it knows what to do and knows how to act. Let’s talk about Odyssey in that context. This is your company. You started it. Explain what the mission is. You started with building entertainment products and video models. You pivoted to world models. Talk about how you ended up at world models, and then specifically, for this audience, how the world model is different from the standard LLM models that we’re all familiar with at this point. Our mission is to learn about the world to better it. There is something about the world that we exist in that’s really fascinating, really beautiful, and amazing. If we just can learn it in a machine, that’s going to produce really interesting breakthroughs, scientific breakthroughs, cultural breakthroughs even, who knows? That’s our mission. That’s why we wake up every day. And our company got started with this idea that in driverless cars, we trained these relatively narrow models that could predict the world, that could predict the actions of humans in the world. That just seemed really cool, and these were what we’d now refer to as early world models, narrow world models. One of the beliefs we had is that that should be a general-purpose technology, that you could expand these narrow models to become more general. And at the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models. I think as we’ve grown the capabilities of these models, advanced them, we’ve just seen that inside them is all this knowledge and all of these potential new applications beyond just those. Now, we’re very much focused on those, but more increasingly on physical artificial intelligence. At this point we’re in an era of the large language model. We’ve ingested the internet. We’ve taken all the copyrighted work in the world, and we put it in these models, and we can do next-token prediction for words and images to do multimodal reasonably well. We can write a lot of software code. We can solve the Riemann hypothesis. A world model seems notably different to me. You can take any arbitrary mechanical device and control it to some amount of precision in the real world. How is the training of that different, and then how is the architecture of the model itself different? A language model, of course, learns from lots of text that exists on the internet and beyond, and a world model learns from lots of video. What a world model is learning during training time is what happens to that video over time, and if this video is of the world, then what it’s learning is how the world itself evolves over time. So take this bottle: I won’t do this, but if I was to push it over and there was a video of that, what is the model learning? It’s learning that I am a human, that I’m strong enough to push this bottle, that if I push it with this much force and it falls this way, gravity’s going to take it from here and it’s going to fall to the ground. Is it doing frame by frame analysis? Yes, correct. To say, “Okay, the bottle has moved this amount of time in this many frames.” Between this frame and this frame, what’s changed? Yeah. It learns all the patterns that exist in that change, and then what that can be used for after you train that model is to provide the model with what the world currently looks like and say, “Here’s an action I want to take.” [For example, say] I’m a robot now. I’m a humanoid. My action is I want to pick up this glass cup here, and what it’s going to predict is that action taking place and the consequences of the action and if the action is successful. And then it’s going to simulate that and roll that out, and what that really means is that you have this physical intelligence in the brain of a robot that can predict the consequences of its actions, and it’s trained directly on what the world is and how it unfolds over time. We believe it is this physical intelligence that understands the world, understands how it changes and has the capability of interacting within it. And you’ve trained three generations of a world model, right? Yeah. You’re on Odyssey-3? Yeah. What does that training look like? Where are you getting the data sets from? How compute intensive is it? Internet skill video, plus there is this marketplace of physical AI data companies that are— I’m sorry, what is a physical AI data company? That’s a strange term, I know. But in the last year, this almost new industry has sprouted of all of these companies that, to put it very simply, are putting cameras on people and — dystopian, I know — recording the tasks that they do. So take, I don’t know, a factory worker on a factory line. It’s recording from the perspective of the human, what they’re doing with their hands, the tasks that they’re doing, and that is one piece of training data that makes its way into models like ours. You sum all this up and what you have is this sort of gargantuan data set of the world from every angle you can think of. It’s tasks of humans, environments that humans are in, physics simulations — just everything that you could possibly want to describe. To me, this is an example of the comparison with lived experience. If we were to somehow be able to inspect our lived experience, I think it would look a lot like the data sets that these models are being trained on. I’m trying to imagine my lived experience of, like, “I really hate unloading the dishwasher.” This is useful information for a company that wants to be worth many, many millions of dollars. I think all you would get from me is, “I truly hate doing this task.” Make the comparison for me to the pathway that LLMs took, and then again to cars. Because I think we can experience the cars, but it feels like the cars are brittle in very specific ways. Yes. And you are describing something that might not be so brittle. With LLMs, we did next-token prediction. We got to, I don’t know, GPT-3. Everyone thought the computer was alive for five minutes. Bing tried to make out with my friend Kevin Roose on the front page of The New York Times — a very important moment for me personally as a consumer of The Times and Kevin’s friend. Then we did reinforcement learning. We built harnesses to get to agents. Are these all the same techniques you will use? Yeah. Because reinforcement learning for cars was like you had a safety driver. Right, right. Make the comparison here. They’re two totally different technological paths. In the driverless car example, and it’s a safety-critical system, it somewhat makes sense to say you have your input of your senses, and then you have this array of different models for different tasks. You have your perception model, your planning model, your prediction model, and each step of the way, really those models are implementing a bunch of heuristics of what the world looks like, how to behave and those sorts of things. You get this very… not quite deterministic system, but a more predictable system. And then you have steering commands that come out the other side. It is sort of very robotic, but not very intelligent. That’s driverless cars. Then language models are really what we would refer to as end-to-end systems. You put in text, big model outcomes text on the other side, and there are a whole bunch of capabilities that have been pioneered, reasoning, scaling, post-training, reinforcement learning and so on. World models get to benefit that sort of tech tree, too. There’ll be in the next six months a reasoning equivalent for world models. Should world models reason in physics and dynamics instead of text? Probably. We’re already on the journey of scale. World models are very tiny relative to language models today, and so we’re going to scale these things up to much bigger proportions. We already implement mid post-training reinforcement learning to these models today. Everything’s just going faster and faster because— What does reinforcement training look like in this context? Is it when the robot falls over and you say, “Bad job”? How does that work exactly? Not quite. There are definitely interesting research paths to have real-world feedback loops. A robot does a dumb thing, it learns from that, repeat. But you’ll find obviously that in the physical world, that loop is really slow. If GPT had to do their [reinforcement learning] in the physical world, that would take forever to do it. So it’s lots of stuff like how you can encourage the right rewards for these models. For example, we want to reward physics accuracy. How can we encourage a world model to be increasingly physics accurate? And what I mean by that is the model truly learning physics. You can expose it to environments, and those environments have rewards for physics. Even more rudimentary things like exposing it to properly written text. At its base level, maybe it’s not good at imagining text, but if you expose it to a reward of better text, it can learn those things. One of the things I’m really interested about, we’re in the middle of an endless debate about AI safety. Dario Amodei just published another blog post saying we should slow down. I saw. Which he mostly does whenever Google gets ahead. Just going to lay that out. Maybe. I know Mustafa Suleyman, CEO of Microsoft AI, who has been on Decoder several times, and what he will tell you is control is the most important thing right now, and we need interpretability. Yep. [Mustafa says] we should not allow models to speak in neuralese. You’re saying maybe world models shouldn’t reason in words. They should reason in physics or something else. How would you provide for interpretability in this context? I think that it’s important to know what world models are trained to do and what language models are trained to do and how they differ in that. How I think of this is that in our heads, we have cognitive intelligence and we have a world model, and the world model is kind of like our muscle memory. When you’re driving a car, you don’t think about driving a car. You just naturally have this incident. You’re in a flow state. In a flow state. Music on. You just know how to do it, right? Yeah. It’s very natural, but there are certain cognitive tasks where you have to say, “Okay, stop. Think about this. I’m going to reason through this. I’m going to think through this.” If you train a language model on lots of tasks that look like cyber attacks and that look like dangerous things, and then you allow models to reason and neuralese or whatever, that’s a very dangerous model. I think a world model’s training objective, on the other hand, is just different. We shouldn’t necessarily think of them as having the same risk profiles. But there are definitely risk profiles to world models. This is physical intelligence — it’s with us all, it’s physically in your proximity. It could do dangerous things. Yeah. I feel like the danger of the Terminator scenario is much higher. Yeah. Just because it’s physical. Yeah. It can manifest. We can’t just turn off the data center and everything disappears, there’s a physical robot here, although kill switches are becoming a thing and so on. It’s a really important and necessary new frontier of research into the safety of physical systems. Driverless cars were a great starting point for that. The complexity of deploying a car that can drive 60 to 70 miles an hour in proximity to other humans, that’s been done. We have some prior. But these are now becoming more general systems, more intelligent systems. We have to figure that out. I want to take one minute and ask you the Decoder questions and then I want to talk about putting all this into practice. How many people is Odyssey today? Just over 80 people. AI labs are some of the most interestingly structured companies in the entire world. How have you structured Odyssey? By interesting, you mean weird or— Weird. Weird. Truly, it’s like one guy, 50 agents, another guy. [Laughs] It’s true. It is exactly what’s happening. I wrote a memo called “Agents as Employees” very recently. So we may be one of the weird labs. What we have structurally is we have what we call frontier research, we have foundation model research and we have applied research. They all do things like they sound. Frontier research is working on very long time horizons. It’s working on very novel techniques, things like reasoning, for example. The foundation model research team is focused on how we can build a factory of foundation models that get increasingly capable over time. How can we scale these models to epic proportions? Applied research says these models are already really good at certain things, so let’s get that now into the hands of customers and have real world impact. Culturally, maybe we’re a little strange, but I think we’re also got a great bunch of folks. Of the 80 people, how is the split between those two tasks? How many people are on long-range stuff and how many people are trying to make it practical today? On the research team it’s probably almost an even split among all three. There is a ferocious competition for AI talent in this world. Is it just that “come work on robots” is a better pitch than “build the next vertical for Claude”? No, I don’t think so. There’s also been this incredible explosion of physical intelligence companies. What is important is that if folks want to do actual novel research that they’ll look back on, I don’t know, 20, 30, 40 years from now and say, “I was a part of that,” they have to be in a place and environment where they can actually do those types of research bets. We’ve got a good track record of providing that. There are going to be many places you can go work on language models, you can go work on tuning this model to deploy it and they’re cool companies. There are very few places where you can go work on general world models that learn reality and physics and crazy stuff. The other Decoder question I ask everybody is about decisions. You have an awful lot of decisions to make at the bleeding edge of society and culture and then just running a company, raising money and spending it. How do you make decisions? What’s your framework? How do I make decisions? “I ask the AI.” No, no, increasingly not. No, I think earlier in my career, everything was an existential decision. Do or die. We’ve got to get this right. Your mind is in overdrive. Increasingly as I’ve aged a little bit, I think it’s important to have this understanding of what decisions are truly a one way door. You cannot come back from it. It’s so important that you have to get it right. Versus, “This decision is important, but let’s see what the team thinks. Let’s in fact encourage them to make a decision on this.” And importantly, one of our mantras in the company is that it’s okay to make a mistake, just don’t make it twice. Go make those decisions you can come back from, and make them really fast. If you make a mistake, just make sure you share it, make sure you learn from it, and share it across the company so we don’t make it again. One of the things I’m really curious about when it comes to decisions, particularly for companies that are building models at the bleeding edge, is you have to spend a lot of capital on compute and on data. It sounds like there’s a burgeoning market for data. You have to evaluate a bunch of new data providers that appear to be showing up every day out of nowhere. Every day. How do you connect the dots between “we’re going to do a bunch of interesting research tasks that will enable new kinds of computing” and “I need to spend money today”? Because they don’t often seem in the same universe, but the practical reality is you have to deploy a lot of capital. One of the things that went — what’s the right word — under-reported about OpenAI’s $10 billion round, way back in the day with Microsoft, was that they weren’t really just telling Microsoft, “We have this cool idea, this GPT thing. Give us some money. We’ll make it cool.” They were really showing scaling laws that said, “Hey, we now have evidence that if we scale a model with this amount of compute to these proportions, here are the capabilities you should expect out of that spend.” It was a very rigorous scientific exercise. We do lots of small-scale experiments. We have a large cluster where people are running all types of experiments. When we’re ready to scale something to much bigger proportions, we expect to have scaling laws. We expect to have this understanding that with this amount of compute, what are we going to get out the other side? That rigor is a very important thing. That goes for data, too. You can’t just YOLO data spend. It’s very expensive. The same with compute time. So yeah, that’s how we think about it. The interesting part is about data being expensive now, because for the first set of models the data was free. Whether or not it should have been free is the subject of ongoing litigation. But they basically scraped the internet. There were a handful of data sets they used to train that first set of models. You have access to the same kinds of data. I know you train on video game footage, all this other stuff, but now it sounds like you need to fill out the gaps in your data set and the market for that is developing in all kinds of ways. Do you expect the cost of data to come down? Because if you have to contend with the cost of compute and the cost of data, then your inference charges are going to be very high. There are just economics here that I’m trying to understand. There is definitely, I would say, capitalism playing out. Big labs need data, and the ecosystem rises to the challenge. All these companies start sprouting up doing creative things. All these companies now start selling data, but they’re also competing with each other to sell more data for these tasks at this price point. Today, yes, lots of this data that we buy is really quite expensive, but you have this ecosystem that’s also filling this very important gap, which is that there are just certain tasks, certain things that you can’t— You put out requests? Do you say, “I need more videos of people knitting”? Yeah, that’s the thing. I could email three data companies right now and tomorrow they would be collecting whatever task you could possibly imagine. And is that just plausible deniability for you? You say, “I need videos of Grand Theft Auto VI and I don’t want to know how you’re going to get it,” and it just shows up at your doorstep? No, no. I mean, we license this data. They have to play by a whole set of rules on many facets of copyright and so on. But really it’s that these people, this ecosystem, can get really creative about this stuff. Because they’re all trying to win against each other, they’re all willing to do that. But again, you would just be able to inspect the model. If you were able to say what tasks and what things are now in distribution for the model that they weren’t before, you’d see all kinds of stuff — people on production lines that you’d never see on YouTube or anywhere. So that sort of stuff is just really, really valuable. One of the things I’m particularly curious about as world models develop is what those economics look like. This will be very reductive, but go with me for one minute. If I was starting a new company today, I would say one of the most lucrative things you could do is take a pretty cheap-to-run model, and just run around to a bunch of businesses and automate them with a cheap model. You would pay almost nothing for inference because the costs have come down and you would get a bunch of AI benefits and you would become some sort of automation vendor and that would be great. Our frontier AI companies are all trying to build AGI, so they’re not doing that. But someone might do that along the way. The fact that open-weight models are cheap to run or you can run the inference locally enables that potentially to exist. World models are not there yet. There’s no cheap-to-run open-weight world model that can just operate a robot. To make one, you have pretty enormous costs and just straightforwardly describing it. Is there going to be a point on the curve where there is an open-weight world model that is cheap to run that you have to compete with and what will that competition look like? Those exist today, meaning there are open-weight world models that can run on-device. Regardless of open-weight, it’s just that as long as you have this constraint of local hardware and you live with that constraint, you always just have one arm behind your back. Language models would not have turned out like language models have if they had to fit on a laptop at all times. So you think world models are going to have to be local at all times? No, no. World models can be local, but increasingly will be in the cloud. Meaning, robot brains beam down to robots from the cloud and data centers because we have Starlink now and we have big GPU clusters in close proximity to all these manufacturing facilities. I see no reason why you can’t have a big world model in the cloud doing all these tasks. The thing that’s most important is that even with our most powerful models, and I’m speaking generally that the language models, the world models, the era of robotics we’re in is a really basic era. It’s like “pick up spoon, place spoon here” versus dextrous tasks that take 10 to 20 minutes that require faster-than-human speed. The mental picture for me is a humanoid walks in the room, there’s Ikea furniture — 10 things from Ikea you’ve just bought. It’s all on the floor. It’s all disorganized. Can that humanoid just be told to build the furniture and it just does it? That’s the state and to do that skill I think is very important and we’re going to have to spend a lot of time and do a whole bunch of research to get there. Let me just ask you about that example because that’s the example that I think if you tell most people the robot is coming for your laptop job, that destabilizes the economy. If you tell most people a humanoid robot will do your dishes and build the furniture, okay, maybe we all look at that very differently. But just where will the model live? Where will the inference take place? You’re going to have to beam a lot of video to a data center. The latency is going to have to be almost zero. I do not think our 5G networks today operate at that level of latency, although whether or not we won the race to 5G with China is an open question. That’s a lot of ancillary technologies to enable the kinds of consumer products you’re describing. Whereas in an enterprise or manufacturing context, you can immediately control those variables. You can control the networking standard, you can control the latency, you can place the compute local. But then if you’re in a manufacturing context, why do you need a dextrous arbitrary task robot? Because you can control that as well. So how does that dynamic work? It is interesting, just as a point on that. Talking to lots of folks that have spent enormous amounts of money on robots to automate their industrial processes, they’ve automated tons of stuff and lots of the low-hanging fruit is now handled by big robot arms moving stuff around. But they’re now increasingly worried about this long tail of stuff. I was talking to someone today who said, “One of the things they have is this robot that can do a unit of work, pick and place things like that, but it doesn’t have the concept of moving to a new place to start a new task.” So a human, when it’s done doing that task, has to physically intervene, place work in front of the robot, and now the robot does the work again. So what is the gap between those things? You could argue it’s a sense of general physical intelligence that has more of an understanding than just “do the task.” It’s going to seek work, not just do the thing it’s told to do. You realize it’s just a jump from there to the Terminator scenario. I will seek John Connor. It’s like right there. Yeah, it’s a serious thing. I believe that this is alignment in lots of ways. To say “seek work and do no harm,” there’s a lot of work that needs to happen to make that work. But I generally think that it’s going to live in the cloud — big robot brains in the cloud — and that in industrial settings, if you are building an advanced industrial facility, you’re going to have ethernet, you’re going to have Wi-Fi, you’re going to have great connectivity. So the big robot brain can stream. In a home, you’re right, there are going to be dead spots and things like that. But in a home, I think people are very willing to have a robot that moves slowly, but does interesting and useful things. In a manufacturing facility, it needs to be fast and reliable. At home, I have my humanoid, I tell it to unload the dishes. If it takes 30 minutes, do I care? Probably not. You can relax the latency constraint just that little bit in certain environments. We’ll see how it plays out. What’s the connection between the models you’re building and the actual physical instantiation of the robot? Do you need to work closely with the robot vendors? Are your models able to control any arbitrary actuator? How does that work? Today our models are what we’d call few-shot, which means that we need to provide the model with some examples of the embodiment, the sort of camera angles to expect and maybe some of the tasks that the robot can do. And then the model can say, “Okay, you’ve given me some examples. I can now do this thing.” What we’ve done is do that for robot arms, for humanoids, for driverless cars. We’ve done that for drones. With just a few examples, the model’s adapted to that physical embodiment. That’s the way it is today. In a reasonably short amount of time, these models will begin to be either one-shot or zero-shot. One-shot would mean you just show a single example of what the robot perspective is and things like that. Zero-shot would be you could just place this world model in any physical embodiment and it would just figure it out. For example, let’s imagine we switched bodies for a second. Your body’s slightly different from mine. You’d know how to walk, you’d know how to interface with the world. Why should it be different for robots? Can we just sit in that example for one second? First of all, that’s the plot of several great movies. I’m just going through the greatest hits of my mind. That idea that you could put a model in any arbitrary piece of hardware, the thing that is just racing through my mind as I think about it is that those pieces of hardware have different physical limitations. Yes. The models we have today do a good job of faking learning through memory and [retrieval-augmented generation] and other techniques, but they don’t actually learn. You have to train another model to get the benefit of any learning it’s done. To me, this feels very brittle. This is the inherent brittleness of next-token prediction is that there’s no learning happening here. Whether the next model gets so much smarter doesn’t matter to me as part of the ongoing AGI debate. For world models, to me, it feels like they would have to learn. So if you and I switch bodies, I would have to learn to use your body in some way. If you take your model and put it in a different robot tomorrow, it would have to learn, “The motors to use whatever facility are stronger than the other motors here.” How does that process work? How does that learning work for a world model? Because the stakes feel even higher when you’re moving around in the physical world. Specifically there would be this control system that sits on the robot, and then the brain is telling the control system, “Actuate this, do this, do that.” On one hand, that control system is this universal interface. Today, it’s not very standard, and so when you integrate a model to the robot, you have to do all this custom work to hook the thing up. To zero-shot any physical embodiment, the model would just need to have learned from lots of physical embodiments and then spot patterns and things. I was talking to someone today about the build-out of robotics, and they don’t know what robots to buy because they keep being told that certain robots are good at certain things. You have to be very specific about the type of robot that you want. I can’t help but think that that is just a consequence of the intelligence being dumb today. If I put grippers on your hands right now and said you can only use these two grippers, you’d probably be able to do something useful. It might take you a few bits of practice, but you’d be able to figure it out. But in robots, it doesn’t really work. They have to be very specific. Most things in AI will be solved with data and scale. We have enough examples of enough embodiments. The model will just figure out how to work bodies of many different types. Have you seen examples in your labs or in prototypes that have been those moments for you where you know you’re on the right path? What does that look like? Yeah, there’s one in particular recently, which was this task of turning a lamp on. We put this lamp in front of the robot arms, two robot arms. There is a plug, but it’s unplugged. There is a plug socket on the table. There are two things that happen. One is that the model recognizes that to turn the lamp on, the lamp needs to be plugged into the plug socket. There’s no explicit instruction, just “I need to first plug this thing in.” That emerges from training, not from explicit instruction. The second thing though — it’s hard to visualize without the video — these are two robot grippers and the plug is picked up by one arm, and it realizes pretty quickly that it’s not going to be able to get the plug into the plug socket as it’s trying. So the other arm comes, takes the plug off this arm, and reorients the plug. This arm comes back, picks it up, and now can plug it in the plug socket. It looks very uncannily like a human would, which is you just manipulate things without thinking. You realize that this goes in here, and so you need to use your other arm to do this. We’re seeing lots of examples of this. To put it another way, we’re a long way ahead of the idea that robots are just like dumb “pick and place” machines. We’re seeing these emergent behaviors in these robots. Just to give me a sense of where we are on the curve, how long did that take? You said your robots can be very slow. And then how much compute did that cost you? This model was a 14-billion-parameter world model, which, on one hand, is quite big for a world model, but in the scheme of language models, it’s subscale. Language models, the largest, are five- to seven-trillion parameters. It costs a lot of R&D and money and training to train. That task I would bet is probably something like 20 cents — to plug in a lamp, which, on one hand, is really expensive. On the other hand, you ride the cost curve. If I asked my eight-year old to plug in a lamp, she would charge me more than 20 cents. [Laughs] Yeah, I think I would probably charge more than 20 cents. The reason I’m asking is, again, the economics at the end of the road are fascinating to me. Maybe we’re going to replace a whole bunch of physical labor with these robots, but maybe we won’t if it is so costly that it’s not worth it. There has to be a benefit or a benefit has to be very great in some other dimension [such as] reliability, amount of time the robot is willing to work. How do you think those economics will play out? First and foremost, you cannot compromise on intelligence. We’ve had industrial robots that can do basic tasks for a long time to many nines of accuracy. Let’s assume that the market is saturated for now. This next market is to solve intelligence. And then once you have big intelligence, what we’ve seen in language models is that that big intelligence trains the next generation of the small intelligence. And then you train the next big intelligence that trains the next generation of the small intelligence. You just keep going round and round. Plus every time you train, you get all these efficiency gains, training infrastructure, data infrastructure, deployment data, all makes this go faster. So anyway, the second thing would be yes, you’ve got big intelligence. Now make intelligence more efficient through serving, through inference, and then go train a big model again and just repeat that process. If you talk to leaders of the big labs, some of them will just casually tell you AGI is here. When [OpenAI’s] Greg Brockman introduced the last version of GPT, he was like, “Well, it’s AGI,” at the end of the call, and he hung up. It was literally the most casual declaration of AGI anyone’s ever heard. They’re brought in on RSI, recursive improvement. One of the reasons for that is because their models can write software code, which is just a very useful task. It’s an economically useful task, but it’s also useful in the journey to AGI. World models probably can’t write software code unless you get the model to type on a keyboard. What does your version of RSI look like? Our version is robots that can build robots. It’s a recursive loop. You train the model to be great at manufacturing, to be dextrous, to gather materials, to be intelligent. It can train to then manufacture the next generation of robots. You know what’s interesting about the AGI thing? Not to go back to self-driving cars, but in San Francisco, we have super intelligent drivers today. You can just look out in San Francisco, you’ll see Waymos everywhere, and Zoox now. There’s Tesla FSD everywhere. And then you go to, I don’t know, another town that bans self-driving cars and that doesn’t have them and you don’t have super intelligent drivers. On one hand, Greg’s right, there is a super intelligence that is incredible and amazing, but yeah, you go to some industries, no one’s using it. I don’t know, it reminds me of some of the driverless car debates I had where people dismissed driverless cars without realizing this local expansion. Maybe that’s industry by industry. I live in New York where there are test Waymos and people have very skittish reactions to them. My friends who live in San Francisco say, “I think people like AI here more.” They’re more open to it because they just have these experiences all the time. But I’m curious, are you AGI pilled? Are you a believer that AGI is here? Yeah, I am. I know you wrote a blog post talking about super intelligence and world models. There is a pretty big debate over whether you can get to, I don’t know, big AGI, the real AGI, without world models, without understanding the real world around you. My formulation of it is that I don’t believe that pure language is intelligence. This formulation is under a lot of pressure as the models do more and more. But I truly don’t believe that pure language is the sum total of intelligence. The world models might be what adds to it. Do you foresee a world in which the frontier LLMs are working in concert with world models? Do you foresee a world in which they expand and take some of your market? Demis Hassabis, DeepMind’s… I don’t know what his title is these days. Founder? Guy. [Laughs] Yeah. Demis has talked at length about the need for world models in language and the need for there to be this working in concert with one another. One way you can see this is that a language model today is exposed to all of these RL environments, all of these tasks it’s said to get great at, and all of these environments today are handcrafted. All these data companies, RL environment companies are cranking out tasks, like “here’s how to use Salesforce, here’s how to do this and that.” Language models get better at those tasks, but they’re very handcrafted, very specific. One way to see a world model is that it’s the ultimate RL environment. You can place a language model in a world model, and the language model can be exposed to any task and any reward from being in that world model. That makes sense to me. That would take language models beyond where they are today. But I think there’s a way that these two intelligences coexist. Using the human analogy, we have a world model in our mind that means muscle memory. We have cognitive intelligence. To be in the physical world, there is a connection between those two things sometimes. There’s a way they merge and live together for sure. Those live together to me. It feels like you have been wanting to talk about Freaky Friday, and I’ve been wanting to talk about Terminator this entire time. I haven’t seen Freaky Friday. It’s a body switch movie, right? Isn’t that a body switch? Yeah. We got a yes from the audience. Face Off is the other movie that’s in my mind. What you’re describing is I’m just going to talk to a robot and it will understand what I want. It will reason out what it needs to do in the digital world and what it might need to do in the physical world, and off it goes. It just occurs to me that the safety implications of that alone are off the charts because you have to solve alignment not in one domain, but in two. Yes. And in the physical domain, there might not be monitorability in a way that makes sense in the same way that it does in the language domain. How would you impose even any set of rules, not even a regulatory structure, but just a set of common sense rules? This, I believe, is this topic of alignment to human values, to human safety. And there are certain things you should say to the model, “You absolutely cannot do this,” just like you would to a language model to say— Do you think that kind of alignment works? I’ve had this debate with several people where infusing the model with a constitution Anthropic style, it might be effective, but it might have some very brittle limits. It works to the extent that language models today are safeguarded. The language models we use are heavily safeguarded against us doing the things the world model can do. I think that works. If I was to try with Claude or GPT today to create a cyber attack, I’m very, very, very confident that that would not be possible with the safeguards that they put in place. But I can go get some weird abliterated open weight model. You could. Right. We all live in that world today. I see in physical intelligence the need then to have, on the physical robot itself, some redundancy. We did this in driverless cars, that if it just so turned out that the connection between the steering wheel and the actuators was broken, that there is a separate connector that’s there to pull the vehicle over to the side of the road. There’s probably an equivalent in robots where on each robot, there is a physical constraint that prevents the robot from swinging their arms at a particular speed, from lifting mass that’s too heavy, and that’s physically constrained on the robot itself, regardless of our intelligence. You just need to solve this with a maraud of different things. The safeguards are not just one thing the language model companies have done. There’s a series of systems that means that it prevents you from doing things. The same would be true of physical, but it’s definitely a highest stakes topic and something to absolutely get right. As I talk to people who have lived and worked with humanoid robots, the fact that they’re heavy comes up a lot. Yeah, absolutely. There’s a lot of mass moving in your home. They can fall on pets, fall on kids. It’s a real thing, for sure. How do you account for that in the model itself? Or is that a separate control system as you’re describing? No, not to pass the buck, but that’s mostly on the robot itself because the robot can die anytime, the battery dies or something like that. The robot itself needs to have a series of redundancies to say, “Oh, all my power went. I’m not just going to collapse on the floor. I’m going to go to a safe state. That safe state I can be around humans in.” That’s necessary for the robot companies to build. That is an extra dimension because at least now when I use GPT or Claude, I’m just interfacing between GPT or Claude. With robots, you could be interfacing with multiple different systems. You have multiple manufacturers of robots in your house and different tasks and things like that makes it more complex. I feel like you can’t have a conversation about AI in 2026 without talking about China for at least five minutes. We’re talking a lot about robots. They’re all made in China. The actuator industry alone is dominant in China. Maybe some set of American industrial policies will boost manufacturing here over time. Who knows? But you’re describing a model that will ultimately control hardware that is by and large made in China. How does that work? Do you feel the same race with China pressure as the frontier AI labs? I think increasingly, in particular the last six months, there’s been this real surge of American and Western robotics companies building humanoids, building robot arms, building new types of robot. They have foreseen, and it didn’t take a genius really to foresee, that there are going to be limitations placed on the ability to buy Chinese hardware or utilize Chinese hardware. That makes sense. It’s a physical thing in homes with cameras. That sounds like something that should be built in the U.S. The ecosystem has risen to the challenge of that and now we have many options for other humanoids and things like that. I want to end by just trying to sketch a picture of a computer with you. I’m very curious what a computer looks like five years from now. The entire Verge is built on the idea that computers are going to be phones. We had desktop computers, we made smartphones, and everything will change around the smartphone. I knew what 15 years of our coverage looked like. I have no idea what a computer looks like five years from now. There’s some version of a computer that looks exactly the same as a MacBook today and I’m running deterministic code on an ARM processor and that’s great. There’s some version of a computer where every single thing that happens is sent to a frontier model to write bespoke code from scratch. That seems inefficient, but it also seems like what at least a dozen companies are building right now. There’s another version of a computer where I talk to a frontier LLM and it communicates with your world model to accomplish some task. Maybe that task is using a deterministic computer in the form of a manufacturing line. There’s something about the computer system right now that I don’t know where the logic lives. I don’t know where the processor lives. I don’t know where the data lives. And then you have a robot arm. In five years, what does the computer look like to you? I think it’s close to the Holodeck. Okay. The idea that we can simulate worlds that are useful, interactive, beautiful, inspirational. I think that’s increasingly likely how we interface with machines. So will I live in a virtual world? Or the machines will live in a virtual world? The machines will be in the physical world and this is not dystopian, like we’re… What’s the Pixar movie with the overweight, obese people? Wall-E. Wall-E. Or also the Metaverse, I believe was another version. It’s whatever we make it and we can make it amazing. I think on one hand, writing code superfast actually feels more Terminator to me than anything else. Really? The idea that it could mega-speed code of anything that you could possibly imagine. I agree with the sentiment that that doesn’t feel like the future, to architect a system that’s just rapidly spewing out code. We can bypass that. That’s why world models make sense to me. Our sensory inputs are the world, that’s what the world models are learning from, and thus they can simulate experiences that are useful, whether for robots or for humans. I see no reason why that shouldn’t exist. Let me push on this just one more time. I have this concept that I call “software brain” where anybody who interacts with a frontier model for long enough begins to see the world as a series of databases on the internet. Yeah, that’s true. [Google CEO] Sundar Pichai has looked at me and literally said, “The web is just a series of databases.” And then you could get rid of the front end. Demis Hassabis says, “Maybe we’ll get rid of all the front end interfaces and our agents will just go poke at databases online and then we’ll rule the world.” If you collapse humanity into a series of databases online, many things get flattened away. There’s some corollary to software brain in what you’re saying here, right? That the world model can simulate the next state in a digital simulation of the real world and then bring that into the real world and do something. Instead of “the world is a series of databases,” it’s like the world is a series of levers. The world model will go and push all the buttons in the appropriate order and that will be how we affect action in the real world. That’s still an abstraction. It still creates an abstraction layer over reality. Part of my question is where does the computer live? And to what abstraction do we operate the computer? And the other one is like, “…And then what are we going to do?” How do you see that playing out? I’m the biggest Apple fanboy in the world. I grew up idolizing Steve Jobs and every Macworld WWDC. The reason I did that is that there was all this craft in the software that Apple built. The difference between Windows and Mac was the fact you had this experience that felt beautiful, well-thought-out. I think what I do feel about software today, increasingly — I know it’s easy to characterize as “slop,” but everything’s just looking the same. Everyone’s building the same thing. You see the small caps and you know exactly where they came from. See the small caps, 001, 002, these tells, right? I think increasingly, those will be worked out by the models. We’ve seen this over time. But I just can’t help but feel that, again, it’s not the leap that we were hoping it would be when growing up. You picture sci-fi, and I don’t think you felt you wanted to be using software that is instantaneously generating websites. That doesn’t feel like the future. Again, I come back to the Holodeck as this more romantic, immersive, useful, new thing. That’s what I want, but I’m sure there’s lots of people that want [that]. This is my last question. When will we get to use a robot powered by one of your world models? You can actually use this right now. If you came to our office, you’d see robots doing interesting things. Just plugging in lamps all day long? Plugging in lamps. I mean out in the world, mainstream. 20 cents each time it does it. You should build a coin operated lamp machine. We should. Think about it. That’s a great idea. At a quarter, you’re going to make a tiny profit. You just look at AI historically, you go from a thing that can do things sort of intelligently to a thing that can do a thing reliably, very intelligently. The time spent for that now is something like three months. You just have to look at language models to see what they were bad at three months before and three months now. They’re very good at certain things. The same will play out now in world models. You’ll see things where it works, but it could be faster, it could be smarter, more reliable. But I have to ask you the version of the self-driving car question I asked everybody. Yep. That was always, when will I see a car without a steering wheel? Maybe that’s today. When will I see a robot just out in the world doing stuff, running on a world model? I think the true test of this is a humanoid in the home. It’s trust, it’s intelligence, all these things. In less than a year, you’ll have people in pockets of the country with a humanoid in their house, unloading dishwashers, cleaning up their kids’ rooms, tasks like that. Less than a year. All right. Well, I’m holding you to it because I want that robot. Please do. Oliver, thank you so much for being on Decoder. Thank you so much. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
-            "source": "The Verge",
-            "sourceId": "the-verge",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-12-05T15:00:00.000Z",
-            "fetchedAt": "2026-12-06T18:17:57.948Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "oem",
-              "platform-partner"
-            ],
-            "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
-            "id": "a28"
+            "id": "a30"
           },
           {
             "title": "IPR Petitioner Motive and Sanctions: Federal Circuit Protects a Meritorious Petition Filed for Money (VLSI v. OpenSky)",
@@ -33629,7 +32711,7 @@ export const NEWS_DATA = {
             "sourceId": "patently-o",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-04T22:02:47.000Z",
-            "fetchedAt": "2026-12-06T18:18:01.153Z",
+            "fetchedAt": "2026-12-07T00:41:34.082Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33638,7 +32720,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The Federal Circuit held that VLSI could not end the OpenSky and PQA IPRs over the petitioners' motives and affirmed cancellation of the claims behind its $2+ billion Intel verdict. Continue reading this post on Patently-O.",
-            "id": "a29"
+            "id": "a31"
           },
           {
             "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
@@ -33648,7 +32730,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-04T20:56:57.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33657,7 +32739,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Nvidia’s Huang admitted chips are being smuggled into China, while Su took a star turn alongside Trump onstage in Phoenix.",
-            "id": "a30"
+            "id": "a32"
           },
           {
             "title": "Europe urged to overcome defeatist tech narrative",
@@ -33667,7 +32749,7 @@ export const NEWS_DATA = {
             "sourceId": "mobile-world-live",
             "sourceGroup": "telecom",
             "publishedAt": "2026-12-04T15:31:56.000Z",
-            "fetchedAt": "2026-12-06T18:18:01.204Z",
+            "fetchedAt": "2026-12-07T00:41:34.200Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33676,7 +32758,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The European Central Bank argued the continent’s lawmakers must massively redirect resources towards digital infrastructure and enhanced R&D support to compete with China and the US in the global technology race. The post Europe urged to overcome defeatist tech narrative appeared first on Mobile World Live.",
-            "id": "a32"
+            "id": "a34"
           },
           {
             "title": "Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report?",
@@ -33686,7 +32768,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-04T15:30:11.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -33694,7 +32776,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm (QCOM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-            "id": "a33"
+            "id": "a35"
           },
           {
             "title": "RETN faces 'unprecedented' ban on US operations",
@@ -33704,7 +32786,7 @@ export const NEWS_DATA = {
             "sourceId": "light-reading",
             "sourceGroup": "telecom",
             "publishedAt": "2026-12-04T15:08:21.000Z",
-            "fetchedAt": "2026-12-06T18:18:01.439Z",
+            "fetchedAt": "2026-12-07T00:41:34.844Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33713,7 +32795,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "UK firm RETN vows to fight its exclusion from US peering and interconnection, which was imposed by the BIS due to unspecified supply chain risks.",
-            "id": "a35"
+            "id": "a37"
           },
           {
             "title": "China’s top court refines its global SEP rate-setting framework in VIPL v. Toyota, leaving for trial whether global rate-setting is “necessary and appropriate”",
@@ -33723,7 +32805,7 @@ export const NEWS_DATA = {
             "sourceId": "ip-fray",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-04T13:14:38.000Z",
-            "fetchedAt": "2026-12-06T18:18:01.571Z",
+            "fetchedAt": "2026-12-07T00:41:34.279Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33732,7 +32814,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "In a Korean non-practicing entity’s suit against Toyota, China’s top court upheld jurisdiction but left for trial whether worldwide terms were “necessary and appropriate,” giving the court room to address competing proceedings. We examine the implications for licensors and implementers as China’s rate-setting practice evolves.",
-            "id": "a38"
+            "id": "a40"
           },
           {
             "title": "Analysis: Senate grilling puts Huang on the defensive",
@@ -33742,7 +32824,7 @@ export const NEWS_DATA = {
             "sourceId": "mobile-world-live",
             "sourceGroup": "telecom",
             "publishedAt": "2026-12-04T09:58:22.000Z",
-            "fetchedAt": "2026-12-06T18:18:01.204Z",
+            "fetchedAt": "2026-12-07T00:41:34.200Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33751,87 +32833,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Nvidia CEO Jensen Huang faced sharp bipartisan questioning during a Senate Banking Committee hearing, conceding for the first time computers containing his company's chips were being smuggled into China. The post Analysis: Senate grilling puts Huang on the defensive appeared first on Mobile World Live.",
-            "id": "a39"
-          },
-          {
-            "title": "Federal Circuit Upholds Director Sanctions Against PQA for Refusing Mandated Discovery",
-            "url": "https://ipwatchdog.com/2026/12/03/federal-circuit-upholds-director-sanctions-against-pqa-for-refusing-mandated-discovery/",
-            "description": "The U.S. Court of Appeals for the Federal Circuit (CAFC) issued a long-awaited precedential decision today in Patent Quality Assurance LLC v. VLSI Technology LLC, affirming a sanctions determination by then-Director of the United States Patent and Trademark Office (USPTO) Kathi Vidal against Patent Quality Assurance, LLC (PQA) in an inter partes review (IPR) proceeding. The CAFC held that the Director possessed authority to require the discovery at issue, and that substantial evidence supported the Director’s finding that PQA misrepresented its engagement of an expert witness. The post Federal Circuit Upholds Director Sanctions Against PQA for Refusing Mandated Discovery appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-            "source": "IPWatchdog",
-            "sourceId": "ipwatchdog",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-12-03T23:15:09.000Z",
-            "fetchedAt": "2026-12-06T18:18:00.353Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Court of Appeals for the Federal Circuit (CAFC) issued a long-awaited precedential decision today in Patent Quality Assurance LLC v. VLSI Technology LLC, affirming a sanctions determination by then-Director of the United States Patent and Trademark Office (USPTO) Kathi Vidal against Patent Quality Assurance, LLC (PQA) in an inter partes review (IPR) proceeding. The CAFC held that the Director possessed authority to require the discovery at issue, and that substantial evidence supported the Director’s finding that PQA misrepresented its engagement of an expert witness. The post Federal Circuit Upholds Director Sanctions Against PQA for Refusing Mandated Discovery appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
             "id": "a41"
-          },
-          {
-            "title": "CAFC Remands Attorney’s Fees Award Against OpenSky, Denies VLSI Challenge to Sanctions Award",
-            "url": "https://ipwatchdog.com/2026/12/03/cafc-remands-attorneys-fees-award-against-opensky-denies-vlsi-challenge-to-sanctions-award/",
-            "description": "Today, the U.S. Court of Appeals for the Federal Circuit issued a pair of precedential decisions relating to inter partes review (IPR) proceedings at the Patent Trial and Appeal Board (PTAB) in which petitioner OpenSky Industries was sanctioned for misconduct regarding settlement negotiations with patent owner VLSI. The post CAFC Remands Attorney’s Fees Award Against OpenSky, Denies VLSI Challenge to Sanctions Award appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-            "source": "IPWatchdog",
-            "sourceId": "ipwatchdog",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-12-03T22:24:58.000Z",
-            "fetchedAt": "2026-12-06T18:18:00.353Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Court of Appeals for the Federal Circuit issued a pair of precedential decisions relating to inter partes review (IPR) proceedings at the Patent Trial and Appeal Board (PTAB) in which petitioner OpenSky Industries was sanctioned for misconduct regarding settlement negotiations with patent owner VLSI. The post CAFC Remands Attorney’s Fees Award Against OpenSky, Denies VLSI Challenge to Sanctions Award appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-            "id": "a42"
-          },
-          {
-            "title": "Protective Order Violations: Attorney Sanctioned for Showing Counsel-Only Discovery to His Client",
-            "url": "https://patentlyo.com/patent/2026/12/protective-order-violations-attorney-sanctioned-for-showing-counsel-only-discovery-to-his-client.html",
-            "description": "The Federal Circuit affirmed a Rule 37(b) sanction, capped at $25,000, against a patentee's lawyer who twice showed Lowe's counsel-only data to his client's president. Continue reading this post on Patently-O.",
-            "source": "Patently-O",
-            "sourceId": "patently-o",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-12-03T21:35:53.000Z",
-            "fetchedAt": "2026-12-06T18:18:01.153Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "The Federal Circuit affirmed a Rule 37(b) sanction, capped at $25,000, against a patentee's lawyer who twice showed Lowe's counsel-only data to his client's president. Continue reading this post on Patently-O.",
-            "id": "a43"
-          },
-          {
-            "title": "Is Qualcomm's Next Big Thing Already Shipping?",
-            "url": "https://www.trefis.com/stock/qcom/articles/630947/is-qualcomm-s-next-big-thing-already-shipping/2026-12-03?.tsrc=rss",
-            "description": "Qualcomm stock closed at $165.68 on Wednesday, about a third below its May 29 high. If you own it or are weighing it, the question is what could carry it meaningfully higher from here. We think the best candidate is a business that only started shipping in October. It could matter a lot, but only if the rest of Qualcomm holds up while it grows. So what is that business, and is it working yet.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-03T19:12:12.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm stock closed at $165.68 on Wednesday, about a third below its May 29 high. If you own it or are weighing it, the question is what could carry it meaningfully higher from here. We think the best candidate is a business that only started shipping in October. It could matter a lot, but only if the rest of Qualcomm holds up while it grows. So what is that business, and is it working yet.",
-            "id": "a44"
           }
         ]
       },
       "competitors": {
-        "generatedAt": "2026-12-06T18:18:03.239Z",
+        "generatedAt": "2026-12-07T00:41:36.725Z",
         "date": "2026-12-07",
         "section": "competitors",
         "sectionTitle": "Competitors",
@@ -33841,7 +32848,7 @@ export const NEWS_DATA = {
             {
               "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
               "articleIds": [
-                "a14"
+                "a24"
               ],
               "subCategory": "ip"
             }
@@ -33856,7 +32863,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-06T11:30:32.000Z",
-            "fetchedAt": "2026-12-06T18:17:59.583Z",
+            "fetchedAt": "2026-12-07T00:41:32.401Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33869,7 +32876,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-            "id": "a14"
+            "id": "a24"
           },
           {
             "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -33879,7 +32886,7 @@ export const NEWS_DATA = {
             "sourceId": "ipwatchdog",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-04T19:15:31.000Z",
-            "fetchedAt": "2026-12-06T18:18:00.352Z",
+            "fetchedAt": "2026-12-07T00:41:33.623Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33891,36 +32898,29 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-            "id": "a31"
+            "id": "a33"
           }
         ]
       },
       "stakeholders": {
-        "generatedAt": "2026-12-06T18:18:03.239Z",
+        "generatedAt": "2026-12-07T00:41:36.725Z",
         "date": "2026-12-07",
         "section": "stakeholders",
         "sectionTitle": "Key Stakeholders",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), Geopolitics & Export Controls (1 article), IoT & XR (1 article). A total of 4 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles), IoT & XR (1 article). A total of 3 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
               "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
               "articleIds": [
-                "a14"
+                "a24"
               ],
               "subCategory": "ip"
             },
             {
-              "text": "Geopolitics & Export Controls: We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
-              "articleIds": [
-                "a28"
-              ],
-              "subCategory": "geopolitics-export-controls"
-            },
-            {
               "text": "IoT & XR: AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE)",
               "articleIds": [
-                "a36"
+                "a38"
               ],
               "subCategory": "iot-xr"
             }
@@ -33935,7 +32935,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-06T11:30:32.000Z",
-            "fetchedAt": "2026-12-06T18:17:59.583Z",
+            "fetchedAt": "2026-12-07T00:41:32.401Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33948,29 +32948,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-            "id": "a14"
-          },
-          {
-            "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-            "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-            "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home. I also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China. Oliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Odyssey CEO Oliver Cameron. Here we go. This interview has been lightly edited by length and clarity. Hey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey. It’s great to see you. All right. I have so many questions for you. Let’s begin. When are the robots going to take all of our jobs, Oliver? When are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars. We got into a lot of trouble putting dates on things. But I guess one way to look at it would be to look at the data sets that these models are training on and say, ‘’If you were to inspect 10,000 feet, all these data sets, what tasks are these models learning?” I guess if you looked enough at all those tasks, you’d probably assume it’s going to happen pretty soon. So you did come from driverless cars. You were at Cruise? VP of product at Cruise. This is the comparison that’s in my mind as I sat down to prepare to have a conversation with you. We did go through a pretty rough journey to, I don’t know, Zoox cars driving around Vegas. It’s still jagged. They can’t do everything, but we’ve arrived at a place where you can see there’s an inflection point in driverless cars. World models are in the same kind of pathway, right? Mm-hmm. Make the comparison. How should I evaluate what a world model that can control any arbitrary robot is and how close we are to that to the pathway we took to a different set of technologies that might be able to drive a car? With hindsight, we have been building driverless cars all wrong. Yeah? Arguably [we’ve been building] all robots all wrong for a long period of time. I don’t blame people because it was just what was known at the time, but if somehow now we could wipe from our memory self-driving cars and say, “With today’s technology, how would we build a car that can drive by itself?” it would definitely not be how they’re currently architected, albeit they’re still amazing and incredible things. I think we’d probably say, “How do we humans drive cars?” We grow up. We go through 17 years of experience. We fall over. We make mistakes. We watch our parents drive. We learn rules. We learn fear. We learn all these concepts, and then we get behind the wheel of a car for 30 hours. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. So how could an intelligence replicate that sort of behavior? If you were to look at a self-driving car today, what it really is, is effectively an intelligence that only knows how to drive and needs to be fed hundreds of thousands of hours of driving to drive a car, and it can’t do anything else, and it gets stuck in dumb situations from time to time. What this really represents is that most of robotics, most physical AI historically has been very narrow. You teach these models very narrow concepts. They learn the narrow concepts, but they miss the broader picture. World models really represent this idea that you can build a general physical intelligence, a very generally capable technology that has this broad understanding of the world. You can then place that into any physical embodiment, whether that’s a car, a robot, a humanoid, a drone, and it knows what to do and knows how to act. Let’s talk about Odyssey in that context. This is your company. You started it. Explain what the mission is. You started with building entertainment products and video models. You pivoted to world models. Talk about how you ended up at world models, and then specifically, for this audience, how the world model is different from the standard LLM models that we’re all familiar with at this point. Our mission is to learn about the world to better it. There is something about the world that we exist in that’s really fascinating, really beautiful, and amazing. If we just can learn it in a machine, that’s going to produce really interesting breakthroughs, scientific breakthroughs, cultural breakthroughs even, who knows? That’s our mission. That’s why we wake up every day. And our company got started with this idea that in driverless cars, we trained these relatively narrow models that could predict the world, that could predict the actions of humans in the world. That just seemed really cool, and these were what we’d now refer to as early world models, narrow world models. One of the beliefs we had is that that should be a general-purpose technology, that you could expand these narrow models to become more general. And at the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models. I think as we’ve grown the capabilities of these models, advanced them, we’ve just seen that inside them is all this knowledge and all of these potential new applications beyond just those. Now, we’re very much focused on those, but more increasingly on physical artificial intelligence. At this point we’re in an era of the large language model. We’ve ingested the internet. We’ve taken all the copyrighted work in the world, and we put it in these models, and we can do next-token prediction for words and images to do multimodal reasonably well. We can write a lot of software code. We can solve the Riemann hypothesis. A world model seems notably different to me. You can take any arbitrary mechanical device and control it to some amount of precision in the real world. How is the training of that different, and then how is the architecture of the model itself different? A language model, of course, learns from lots of text that exists on the internet and beyond, and a world model learns from lots of video. What a world model is learning during training time is what happens to that video over time, and if this video is of the world, then what it’s learning is how the world itself evolves over time. So take this bottle: I won’t do this, but if I was to push it over and there was a video of that, what is the model learning? It’s learning that I am a human, that I’m strong enough to push this bottle, that if I push it with this much force and it falls this way, gravity’s going to take it from here and it’s going to fall to the ground. Is it doing frame by frame analysis? Yes, correct. To say, “Okay, the bottle has moved this amount of time in this many frames.” Between this frame and this frame, what’s changed? Yeah. It learns all the patterns that exist in that change, and then what that can be used for after you train that model is to provide the model with what the world currently looks like and say, “Here’s an action I want to take.” [For example, say] I’m a robot now. I’m a humanoid. My action is I want to pick up this glass cup here, and what it’s going to predict is that action taking place and the consequences of the action and if the action is successful. And then it’s going to simulate that and roll that out, and what that really means is that you have this physical intelligence in the brain of a robot that can predict the consequences of its actions, and it’s trained directly on what the world is and how it unfolds over time. We believe it is this physical intelligence that understands the world, understands how it changes and has the capability of interacting within it. And you’ve trained three generations of a world model, right? Yeah. You’re on Odyssey-3? Yeah. What does that training look like? Where are you getting the data sets from? How compute intensive is it? Internet skill video, plus there is this marketplace of physical AI data companies that are— I’m sorry, what is a physical AI data company? That’s a strange term, I know. But in the last year, this almost new industry has sprouted of all of these companies that, to put it very simply, are putting cameras on people and — dystopian, I know — recording the tasks that they do. So take, I don’t know, a factory worker on a factory line. It’s recording from the perspective of the human, what they’re doing with their hands, the tasks that they’re doing, and that is one piece of training data that makes its way into models like ours. You sum all this up and what you have is this sort of gargantuan data set of the world from every angle you can think of. It’s tasks of humans, environments that humans are in, physics simulations — just everything that you could possibly want to describe. To me, this is an example of the comparison with lived experience. If we were to somehow be able to inspect our lived experience, I think it would look a lot like the data sets that these models are being trained on. I’m trying to imagine my lived experience of, like, “I really hate unloading the dishwasher.” This is useful information for a company that wants to be worth many, many millions of dollars. I think all you would get from me is, “I truly hate doing this task.” Make the comparison for me to the pathway that LLMs took, and then again to cars. Because I think we can experience the cars, but it feels like the cars are brittle in very specific ways. Yes. And you are describing something that might not be so brittle. With LLMs, we did next-token prediction. We got to, I don’t know, GPT-3. Everyone thought the computer was alive for five minutes. Bing tried to make out with my friend Kevin Roose on the front page of The New York Times — a very important moment for me personally as a consumer of The Times and Kevin’s friend. Then we did reinforcement learning. We built harnesses to get to agents. Are these all the same techniques you will use? Yeah. Because reinforcement learning for cars was like you had a safety driver. Right, right. Make the comparison here. They’re two totally different technological paths. In the driverless car example, and it’s a safety-critical system, it somewhat makes sense to say you have your input of your senses, and then you have this array of different models for different tasks. You have your perception model, your planning model, your prediction model, and each step of the way, really those models are implementing a bunch of heuristics of what the world looks like, how to behave and those sorts of things. You get this very… not quite deterministic system, but a more predictable system. And then you have steering commands that come out the other side. It is sort of very robotic, but not very intelligent. That’s driverless cars. Then language models are really what we would refer to as end-to-end systems. You put in text, big model outcomes text on the other side, and there are a whole bunch of capabilities that have been pioneered, reasoning, scaling, post-training, reinforcement learning and so on. World models get to benefit that sort of tech tree, too. There’ll be in the next six months a reasoning equivalent for world models. Should world models reason in physics and dynamics instead of text? Probably. We’re already on the journey of scale. World models are very tiny relative to language models today, and so we’re going to scale these things up to much bigger proportions. We already implement mid post-training reinforcement learning to these models today. Everything’s just going faster and faster because— What does reinforcement training look like in this context? Is it when the robot falls over and you say, “Bad job”? How does that work exactly? Not quite. There are definitely interesting research paths to have real-world feedback loops. A robot does a dumb thing, it learns from that, repeat. But you’ll find obviously that in the physical world, that loop is really slow. If GPT had to do their [reinforcement learning] in the physical world, that would take forever to do it. So it’s lots of stuff like how you can encourage the right rewards for these models. For example, we want to reward physics accuracy. How can we encourage a world model to be increasingly physics accurate? And what I mean by that is the model truly learning physics. You can expose it to environments, and those environments have rewards for physics. Even more rudimentary things like exposing it to properly written text. At its base level, maybe it’s not good at imagining text, but if you expose it to a reward of better text, it can learn those things. One of the things I’m really interested about, we’re in the middle of an endless debate about AI safety. Dario Amodei just published another blog post saying we should slow down. I saw. Which he mostly does whenever Google gets ahead. Just going to lay that out. Maybe. I know Mustafa Suleyman, CEO of Microsoft AI, who has been on Decoder several times, and what he will tell you is control is the most important thing right now, and we need interpretability. Yep. [Mustafa says] we should not allow models to speak in neuralese. You’re saying maybe world models shouldn’t reason in words. They should reason in physics or something else. How would you provide for interpretability in this context? I think that it’s important to know what world models are trained to do and what language models are trained to do and how they differ in that. How I think of this is that in our heads, we have cognitive intelligence and we have a world model, and the world model is kind of like our muscle memory. When you’re driving a car, you don’t think about driving a car. You just naturally have this incident. You’re in a flow state. In a flow state. Music on. You just know how to do it, right? Yeah. It’s very natural, but there are certain cognitive tasks where you have to say, “Okay, stop. Think about this. I’m going to reason through this. I’m going to think through this.” If you train a language model on lots of tasks that look like cyber attacks and that look like dangerous things, and then you allow models to reason and neuralese or whatever, that’s a very dangerous model. I think a world model’s training objective, on the other hand, is just different. We shouldn’t necessarily think of them as having the same risk profiles. But there are definitely risk profiles to world models. This is physical intelligence — it’s with us all, it’s physically in your proximity. It could do dangerous things. Yeah. I feel like the danger of the Terminator scenario is much higher. Yeah. Just because it’s physical. Yeah. It can manifest. We can’t just turn off the data center and everything disappears, there’s a physical robot here, although kill switches are becoming a thing and so on. It’s a really important and necessary new frontier of research into the safety of physical systems. Driverless cars were a great starting point for that. The complexity of deploying a car that can drive 60 to 70 miles an hour in proximity to other humans, that’s been done. We have some prior. But these are now becoming more general systems, more intelligent systems. We have to figure that out. I want to take one minute and ask you the Decoder questions and then I want to talk about putting all this into practice. How many people is Odyssey today? Just over 80 people. AI labs are some of the most interestingly structured companies in the entire world. How have you structured Odyssey? By interesting, you mean weird or— Weird. Weird. Truly, it’s like one guy, 50 agents, another guy. [Laughs] It’s true. It is exactly what’s happening. I wrote a memo called “Agents as Employees” very recently. So we may be one of the weird labs. What we have structurally is we have what we call frontier research, we have foundation model research and we have applied research. They all do things like they sound. Frontier research is working on very long time horizons. It’s working on very novel techniques, things like reasoning, for example. The foundation model research team is focused on how we can build a factory of foundation models that get increasingly capable over time. How can we scale these models to epic proportions? Applied research says these models are already really good at certain things, so let’s get that now into the hands of customers and have real world impact. Culturally, maybe we’re a little strange, but I think we’re also got a great bunch of folks. Of the 80 people, how is the split between those two tasks? How many people are on long-range stuff and how many people are trying to make it practical today? On the research team it’s probably almost an even split among all three. There is a ferocious competition for AI talent in this world. Is it just that “come work on robots” is a better pitch than “build the next vertical for Claude”? No, I don’t think so. There’s also been this incredible explosion of physical intelligence companies. What is important is that if folks want to do actual novel research that they’ll look back on, I don’t know, 20, 30, 40 years from now and say, “I was a part of that,” they have to be in a place and environment where they can actually do those types of research bets. We’ve got a good track record of providing that. There are going to be many places you can go work on language models, you can go work on tuning this model to deploy it and they’re cool companies. There are very few places where you can go work on general world models that learn reality and physics and crazy stuff. The other Decoder question I ask everybody is about decisions. You have an awful lot of decisions to make at the bleeding edge of society and culture and then just running a company, raising money and spending it. How do you make decisions? What’s your framework? How do I make decisions? “I ask the AI.” No, no, increasingly not. No, I think earlier in my career, everything was an existential decision. Do or die. We’ve got to get this right. Your mind is in overdrive. Increasingly as I’ve aged a little bit, I think it’s important to have this understanding of what decisions are truly a one way door. You cannot come back from it. It’s so important that you have to get it right. Versus, “This decision is important, but let’s see what the team thinks. Let’s in fact encourage them to make a decision on this.” And importantly, one of our mantras in the company is that it’s okay to make a mistake, just don’t make it twice. Go make those decisions you can come back from, and make them really fast. If you make a mistake, just make sure you share it, make sure you learn from it, and share it across the company so we don’t make it again. One of the things I’m really curious about when it comes to decisions, particularly for companies that are building models at the bleeding edge, is you have to spend a lot of capital on compute and on data. It sounds like there’s a burgeoning market for data. You have to evaluate a bunch of new data providers that appear to be showing up every day out of nowhere. Every day. How do you connect the dots between “we’re going to do a bunch of interesting research tasks that will enable new kinds of computing” and “I need to spend money today”? Because they don’t often seem in the same universe, but the practical reality is you have to deploy a lot of capital. One of the things that went — what’s the right word — under-reported about OpenAI’s $10 billion round, way back in the day with Microsoft, was that they weren’t really just telling Microsoft, “We have this cool idea, this GPT thing. Give us some money. We’ll make it cool.” They were really showing scaling laws that said, “Hey, we now have evidence that if we scale a model with this amount of compute to these proportions, here are the capabilities you should expect out of that spend.” It was a very rigorous scientific exercise. We do lots of small-scale experiments. We have a large cluster where people are running all types of experiments. When we’re ready to scale something to much bigger proportions, we expect to have scaling laws. We expect to have this understanding that with this amount of compute, what are we going to get out the other side? That rigor is a very important thing. That goes for data, too. You can’t just YOLO data spend. It’s very expensive. The same with compute time. So yeah, that’s how we think about it. The interesting part is about data being expensive now, because for the first set of models the data was free. Whether or not it should have been free is the subject of ongoing litigation. But they basically scraped the internet. There were a handful of data sets they used to train that first set of models. You have access to the same kinds of data. I know you train on video game footage, all this other stuff, but now it sounds like you need to fill out the gaps in your data set and the market for that is developing in all kinds of ways. Do you expect the cost of data to come down? Because if you have to contend with the cost of compute and the cost of data, then your inference charges are going to be very high. There are just economics here that I’m trying to understand. There is definitely, I would say, capitalism playing out. Big labs need data, and the ecosystem rises to the challenge. All these companies start sprouting up doing creative things. All these companies now start selling data, but they’re also competing with each other to sell more data for these tasks at this price point. Today, yes, lots of this data that we buy is really quite expensive, but you have this ecosystem that’s also filling this very important gap, which is that there are just certain tasks, certain things that you can’t— You put out requests? Do you say, “I need more videos of people knitting”? Yeah, that’s the thing. I could email three data companies right now and tomorrow they would be collecting whatever task you could possibly imagine. And is that just plausible deniability for you? You say, “I need videos of Grand Theft Auto VI and I don’t want to know how you’re going to get it,” and it just shows up at your doorstep? No, no. I mean, we license this data. They have to play by a whole set of rules on many facets of copyright and so on. But really it’s that these people, this ecosystem, can get really creative about this stuff. Because they’re all trying to win against each other, they’re all willing to do that. But again, you would just be able to inspect the model. If you were able to say what tasks and what things are now in distribution for the model that they weren’t before, you’d see all kinds of stuff — people on production lines that you’d never see on YouTube or anywhere. So that sort of stuff is just really, really valuable. One of the things I’m particularly curious about as world models develop is what those economics look like. This will be very reductive, but go with me for one minute. If I was starting a new company today, I would say one of the most lucrative things you could do is take a pretty cheap-to-run model, and just run around to a bunch of businesses and automate them with a cheap model. You would pay almost nothing for inference because the costs have come down and you would get a bunch of AI benefits and you would become some sort of automation vendor and that would be great. Our frontier AI companies are all trying to build AGI, so they’re not doing that. But someone might do that along the way. The fact that open-weight models are cheap to run or you can run the inference locally enables that potentially to exist. World models are not there yet. There’s no cheap-to-run open-weight world model that can just operate a robot. To make one, you have pretty enormous costs and just straightforwardly describing it. Is there going to be a point on the curve where there is an open-weight world model that is cheap to run that you have to compete with and what will that competition look like? Those exist today, meaning there are open-weight world models that can run on-device. Regardless of open-weight, it’s just that as long as you have this constraint of local hardware and you live with that constraint, you always just have one arm behind your back. Language models would not have turned out like language models have if they had to fit on a laptop at all times. So you think world models are going to have to be local at all times? No, no. World models can be local, but increasingly will be in the cloud. Meaning, robot brains beam down to robots from the cloud and data centers because we have Starlink now and we have big GPU clusters in close proximity to all these manufacturing facilities. I see no reason why you can’t have a big world model in the cloud doing all these tasks. The thing that’s most important is that even with our most powerful models, and I’m speaking generally that the language models, the world models, the era of robotics we’re in is a really basic era. It’s like “pick up spoon, place spoon here” versus dextrous tasks that take 10 to 20 minutes that require faster-than-human speed. The mental picture for me is a humanoid walks in the room, there’s Ikea furniture — 10 things from Ikea you’ve just bought. It’s all on the floor. It’s all disorganized. Can that humanoid just be told to build the furniture and it just does it? That’s the state and to do that skill I think is very important and we’re going to have to spend a lot of time and do a whole bunch of research to get there. Let me just ask you about that example because that’s the example that I think if you tell most people the robot is coming for your laptop job, that destabilizes the economy. If you tell most people a humanoid robot will do your dishes and build the furniture, okay, maybe we all look at that very differently. But just where will the model live? Where will the inference take place? You’re going to have to beam a lot of video to a data center. The latency is going to have to be almost zero. I do not think our 5G networks today operate at that level of latency, although whether or not we won the race to 5G with China is an open question. That’s a lot of ancillary technologies to enable the kinds of consumer products you’re describing. Whereas in an enterprise or manufacturing context, you can immediately control those variables. You can control the networking standard, you can control the latency, you can place the compute local. But then if you’re in a manufacturing context, why do you need a dextrous arbitrary task robot? Because you can control that as well. So how does that dynamic work? It is interesting, just as a point on that. Talking to lots of folks that have spent enormous amounts of money on robots to automate their industrial processes, they’ve automated tons of stuff and lots of the low-hanging fruit is now handled by big robot arms moving stuff around. But they’re now increasingly worried about this long tail of stuff. I was talking to someone today who said, “One of the things they have is this robot that can do a unit of work, pick and place things like that, but it doesn’t have the concept of moving to a new place to start a new task.” So a human, when it’s done doing that task, has to physically intervene, place work in front of the robot, and now the robot does the work again. So what is the gap between those things? You could argue it’s a sense of general physical intelligence that has more of an understanding than just “do the task.” It’s going to seek work, not just do the thing it’s told to do. You realize it’s just a jump from there to the Terminator scenario. I will seek John Connor. It’s like right there. Yeah, it’s a serious thing. I believe that this is alignment in lots of ways. To say “seek work and do no harm,” there’s a lot of work that needs to happen to make that work. But I generally think that it’s going to live in the cloud — big robot brains in the cloud — and that in industrial settings, if you are building an advanced industrial facility, you’re going to have ethernet, you’re going to have Wi-Fi, you’re going to have great connectivity. So the big robot brain can stream. In a home, you’re right, there are going to be dead spots and things like that. But in a home, I think people are very willing to have a robot that moves slowly, but does interesting and useful things. In a manufacturing facility, it needs to be fast and reliable. At home, I have my humanoid, I tell it to unload the dishes. If it takes 30 minutes, do I care? Probably not. You can relax the latency constraint just that little bit in certain environments. We’ll see how it plays out. What’s the connection between the models you’re building and the actual physical instantiation of the robot? Do you need to work closely with the robot vendors? Are your models able to control any arbitrary actuator? How does that work? Today our models are what we’d call few-shot, which means that we need to provide the model with some examples of the embodiment, the sort of camera angles to expect and maybe some of the tasks that the robot can do. And then the model can say, “Okay, you’ve given me some examples. I can now do this thing.” What we’ve done is do that for robot arms, for humanoids, for driverless cars. We’ve done that for drones. With just a few examples, the model’s adapted to that physical embodiment. That’s the way it is today. In a reasonably short amount of time, these models will begin to be either one-shot or zero-shot. One-shot would mean you just show a single example of what the robot perspective is and things like that. Zero-shot would be you could just place this world model in any physical embodiment and it would just figure it out. For example, let’s imagine we switched bodies for a second. Your body’s slightly different from mine. You’d know how to walk, you’d know how to interface with the world. Why should it be different for robots? Can we just sit in that example for one second? First of all, that’s the plot of several great movies. I’m just going through the greatest hits of my mind. That idea that you could put a model in any arbitrary piece of hardware, the thing that is just racing through my mind as I think about it is that those pieces of hardware have different physical limitations. Yes. The models we have today do a good job of faking learning through memory and [retrieval-augmented generation] and other techniques, but they don’t actually learn. You have to train another model to get the benefit of any learning it’s done. To me, this feels very brittle. This is the inherent brittleness of next-token prediction is that there’s no learning happening here. Whether the next model gets so much smarter doesn’t matter to me as part of the ongoing AGI debate. For world models, to me, it feels like they would have to learn. So if you and I switch bodies, I would have to learn to use your body in some way. If you take your model and put it in a different robot tomorrow, it would have to learn, “The motors to use whatever facility are stronger than the other motors here.” How does that process work? How does that learning work for a world model? Because the stakes feel even higher when you’re moving around in the physical world. Specifically there would be this control system that sits on the robot, and then the brain is telling the control system, “Actuate this, do this, do that.” On one hand, that control system is this universal interface. Today, it’s not very standard, and so when you integrate a model to the robot, you have to do all this custom work to hook the thing up. To zero-shot any physical embodiment, the model would just need to have learned from lots of physical embodiments and then spot patterns and things. I was talking to someone today about the build-out of robotics, and they don’t know what robots to buy because they keep being told that certain robots are good at certain things. You have to be very specific about the type of robot that you want. I can’t help but think that that is just a consequence of the intelligence being dumb today. If I put grippers on your hands right now and said you can only use these two grippers, you’d probably be able to do something useful. It might take you a few bits of practice, but you’d be able to figure it out. But in robots, it doesn’t really work. They have to be very specific. Most things in AI will be solved with data and scale. We have enough examples of enough embodiments. The model will just figure out how to work bodies of many different types. Have you seen examples in your labs or in prototypes that have been those moments for you where you know you’re on the right path? What does that look like? Yeah, there’s one in particular recently, which was this task of turning a lamp on. We put this lamp in front of the robot arms, two robot arms. There is a plug, but it’s unplugged. There is a plug socket on the table. There are two things that happen. One is that the model recognizes that to turn the lamp on, the lamp needs to be plugged into the plug socket. There’s no explicit instruction, just “I need to first plug this thing in.” That emerges from training, not from explicit instruction. The second thing though — it’s hard to visualize without the video — these are two robot grippers and the plug is picked up by one arm, and it realizes pretty quickly that it’s not going to be able to get the plug into the plug socket as it’s trying. So the other arm comes, takes the plug off this arm, and reorients the plug. This arm comes back, picks it up, and now can plug it in the plug socket. It looks very uncannily like a human would, which is you just manipulate things without thinking. You realize that this goes in here, and so you need to use your other arm to do this. We’re seeing lots of examples of this. To put it another way, we’re a long way ahead of the idea that robots are just like dumb “pick and place” machines. We’re seeing these emergent behaviors in these robots. Just to give me a sense of where we are on the curve, how long did that take? You said your robots can be very slow. And then how much compute did that cost you? This model was a 14-billion-parameter world model, which, on one hand, is quite big for a world model, but in the scheme of language models, it’s subscale. Language models, the largest, are five- to seven-trillion parameters. It costs a lot of R&D and money and training to train. That task I would bet is probably something like 20 cents — to plug in a lamp, which, on one hand, is really expensive. On the other hand, you ride the cost curve. If I asked my eight-year old to plug in a lamp, she would charge me more than 20 cents. [Laughs] Yeah, I think I would probably charge more than 20 cents. The reason I’m asking is, again, the economics at the end of the road are fascinating to me. Maybe we’re going to replace a whole bunch of physical labor with these robots, but maybe we won’t if it is so costly that it’s not worth it. There has to be a benefit or a benefit has to be very great in some other dimension [such as] reliability, amount of time the robot is willing to work. How do you think those economics will play out? First and foremost, you cannot compromise on intelligence. We’ve had industrial robots that can do basic tasks for a long time to many nines of accuracy. Let’s assume that the market is saturated for now. This next market is to solve intelligence. And then once you have big intelligence, what we’ve seen in language models is that that big intelligence trains the next generation of the small intelligence. And then you train the next big intelligence that trains the next generation of the small intelligence. You just keep going round and round. Plus every time you train, you get all these efficiency gains, training infrastructure, data infrastructure, deployment data, all makes this go faster. So anyway, the second thing would be yes, you’ve got big intelligence. Now make intelligence more efficient through serving, through inference, and then go train a big model again and just repeat that process. If you talk to leaders of the big labs, some of them will just casually tell you AGI is here. When [OpenAI’s] Greg Brockman introduced the last version of GPT, he was like, “Well, it’s AGI,” at the end of the call, and he hung up. It was literally the most casual declaration of AGI anyone’s ever heard. They’re brought in on RSI, recursive improvement. One of the reasons for that is because their models can write software code, which is just a very useful task. It’s an economically useful task, but it’s also useful in the journey to AGI. World models probably can’t write software code unless you get the model to type on a keyboard. What does your version of RSI look like? Our version is robots that can build robots. It’s a recursive loop. You train the model to be great at manufacturing, to be dextrous, to gather materials, to be intelligent. It can train to then manufacture the next generation of robots. You know what’s interesting about the AGI thing? Not to go back to self-driving cars, but in San Francisco, we have super intelligent drivers today. You can just look out in San Francisco, you’ll see Waymos everywhere, and Zoox now. There’s Tesla FSD everywhere. And then you go to, I don’t know, another town that bans self-driving cars and that doesn’t have them and you don’t have super intelligent drivers. On one hand, Greg’s right, there is a super intelligence that is incredible and amazing, but yeah, you go to some industries, no one’s using it. I don’t know, it reminds me of some of the driverless car debates I had where people dismissed driverless cars without realizing this local expansion. Maybe that’s industry by industry. I live in New York where there are test Waymos and people have very skittish reactions to them. My friends who live in San Francisco say, “I think people like AI here more.” They’re more open to it because they just have these experiences all the time. But I’m curious, are you AGI pilled? Are you a believer that AGI is here? Yeah, I am. I know you wrote a blog post talking about super intelligence and world models. There is a pretty big debate over whether you can get to, I don’t know, big AGI, the real AGI, without world models, without understanding the real world around you. My formulation of it is that I don’t believe that pure language is intelligence. This formulation is under a lot of pressure as the models do more and more. But I truly don’t believe that pure language is the sum total of intelligence. The world models might be what adds to it. Do you foresee a world in which the frontier LLMs are working in concert with world models? Do you foresee a world in which they expand and take some of your market? Demis Hassabis, DeepMind’s… I don’t know what his title is these days. Founder? Guy. [Laughs] Yeah. Demis has talked at length about the need for world models in language and the need for there to be this working in concert with one another. One way you can see this is that a language model today is exposed to all of these RL environments, all of these tasks it’s said to get great at, and all of these environments today are handcrafted. All these data companies, RL environment companies are cranking out tasks, like “here’s how to use Salesforce, here’s how to do this and that.” Language models get better at those tasks, but they’re very handcrafted, very specific. One way to see a world model is that it’s the ultimate RL environment. You can place a language model in a world model, and the language model can be exposed to any task and any reward from being in that world model. That makes sense to me. That would take language models beyond where they are today. But I think there’s a way that these two intelligences coexist. Using the human analogy, we have a world model in our mind that means muscle memory. We have cognitive intelligence. To be in the physical world, there is a connection between those two things sometimes. There’s a way they merge and live together for sure. Those live together to me. It feels like you have been wanting to talk about Freaky Friday, and I’ve been wanting to talk about Terminator this entire time. I haven’t seen Freaky Friday. It’s a body switch movie, right? Isn’t that a body switch? Yeah. We got a yes from the audience. Face Off is the other movie that’s in my mind. What you’re describing is I’m just going to talk to a robot and it will understand what I want. It will reason out what it needs to do in the digital world and what it might need to do in the physical world, and off it goes. It just occurs to me that the safety implications of that alone are off the charts because you have to solve alignment not in one domain, but in two. Yes. And in the physical domain, there might not be monitorability in a way that makes sense in the same way that it does in the language domain. How would you impose even any set of rules, not even a regulatory structure, but just a set of common sense rules? This, I believe, is this topic of alignment to human values, to human safety. And there are certain things you should say to the model, “You absolutely cannot do this,” just like you would to a language model to say— Do you think that kind of alignment works? I’ve had this debate with several people where infusing the model with a constitution Anthropic style, it might be effective, but it might have some very brittle limits. It works to the extent that language models today are safeguarded. The language models we use are heavily safeguarded against us doing the things the world model can do. I think that works. If I was to try with Claude or GPT today to create a cyber attack, I’m very, very, very confident that that would not be possible with the safeguards that they put in place. But I can go get some weird abliterated open weight model. You could. Right. We all live in that world today. I see in physical intelligence the need then to have, on the physical robot itself, some redundancy. We did this in driverless cars, that if it just so turned out that the connection between the steering wheel and the actuators was broken, that there is a separate connector that’s there to pull the vehicle over to the side of the road. There’s probably an equivalent in robots where on each robot, there is a physical constraint that prevents the robot from swinging their arms at a particular speed, from lifting mass that’s too heavy, and that’s physically constrained on the robot itself, regardless of our intelligence. You just need to solve this with a maraud of different things. The safeguards are not just one thing the language model companies have done. There’s a series of systems that means that it prevents you from doing things. The same would be true of physical, but it’s definitely a highest stakes topic and something to absolutely get right. As I talk to people who have lived and worked with humanoid robots, the fact that they’re heavy comes up a lot. Yeah, absolutely. There’s a lot of mass moving in your home. They can fall on pets, fall on kids. It’s a real thing, for sure. How do you account for that in the model itself? Or is that a separate control system as you’re describing? No, not to pass the buck, but that’s mostly on the robot itself because the robot can die anytime, the battery dies or something like that. The robot itself needs to have a series of redundancies to say, “Oh, all my power went. I’m not just going to collapse on the floor. I’m going to go to a safe state. That safe state I can be around humans in.” That’s necessary for the robot companies to build. That is an extra dimension because at least now when I use GPT or Claude, I’m just interfacing between GPT or Claude. With robots, you could be interfacing with multiple different systems. You have multiple manufacturers of robots in your house and different tasks and things like that makes it more complex. I feel like you can’t have a conversation about AI in 2026 without talking about China for at least five minutes. We’re talking a lot about robots. They’re all made in China. The actuator industry alone is dominant in China. Maybe some set of American industrial policies will boost manufacturing here over time. Who knows? But you’re describing a model that will ultimately control hardware that is by and large made in China. How does that work? Do you feel the same race with China pressure as the frontier AI labs? I think increasingly, in particular the last six months, there’s been this real surge of American and Western robotics companies building humanoids, building robot arms, building new types of robot. They have foreseen, and it didn’t take a genius really to foresee, that there are going to be limitations placed on the ability to buy Chinese hardware or utilize Chinese hardware. That makes sense. It’s a physical thing in homes with cameras. That sounds like something that should be built in the U.S. The ecosystem has risen to the challenge of that and now we have many options for other humanoids and things like that. I want to end by just trying to sketch a picture of a computer with you. I’m very curious what a computer looks like five years from now. The entire Verge is built on the idea that computers are going to be phones. We had desktop computers, we made smartphones, and everything will change around the smartphone. I knew what 15 years of our coverage looked like. I have no idea what a computer looks like five years from now. There’s some version of a computer that looks exactly the same as a MacBook today and I’m running deterministic code on an ARM processor and that’s great. There’s some version of a computer where every single thing that happens is sent to a frontier model to write bespoke code from scratch. That seems inefficient, but it also seems like what at least a dozen companies are building right now. There’s another version of a computer where I talk to a frontier LLM and it communicates with your world model to accomplish some task. Maybe that task is using a deterministic computer in the form of a manufacturing line. There’s something about the computer system right now that I don’t know where the logic lives. I don’t know where the processor lives. I don’t know where the data lives. And then you have a robot arm. In five years, what does the computer look like to you? I think it’s close to the Holodeck. Okay. The idea that we can simulate worlds that are useful, interactive, beautiful, inspirational. I think that’s increasingly likely how we interface with machines. So will I live in a virtual world? Or the machines will live in a virtual world? The machines will be in the physical world and this is not dystopian, like we’re… What’s the Pixar movie with the overweight, obese people? Wall-E. Wall-E. Or also the Metaverse, I believe was another version. It’s whatever we make it and we can make it amazing. I think on one hand, writing code superfast actually feels more Terminator to me than anything else. Really? The idea that it could mega-speed code of anything that you could possibly imagine. I agree with the sentiment that that doesn’t feel like the future, to architect a system that’s just rapidly spewing out code. We can bypass that. That’s why world models make sense to me. Our sensory inputs are the world, that’s what the world models are learning from, and thus they can simulate experiences that are useful, whether for robots or for humans. I see no reason why that shouldn’t exist. Let me push on this just one more time. I have this concept that I call “software brain” where anybody who interacts with a frontier model for long enough begins to see the world as a series of databases on the internet. Yeah, that’s true. [Google CEO] Sundar Pichai has looked at me and literally said, “The web is just a series of databases.” And then you could get rid of the front end. Demis Hassabis says, “Maybe we’ll get rid of all the front end interfaces and our agents will just go poke at databases online and then we’ll rule the world.” If you collapse humanity into a series of databases online, many things get flattened away. There’s some corollary to software brain in what you’re saying here, right? That the world model can simulate the next state in a digital simulation of the real world and then bring that into the real world and do something. Instead of “the world is a series of databases,” it’s like the world is a series of levers. The world model will go and push all the buttons in the appropriate order and that will be how we affect action in the real world. That’s still an abstraction. It still creates an abstraction layer over reality. Part of my question is where does the computer live? And to what abstraction do we operate the computer? And the other one is like, “…And then what are we going to do?” How do you see that playing out? I’m the biggest Apple fanboy in the world. I grew up idolizing Steve Jobs and every Macworld WWDC. The reason I did that is that there was all this craft in the software that Apple built. The difference between Windows and Mac was the fact you had this experience that felt beautiful, well-thought-out. I think what I do feel about software today, increasingly — I know it’s easy to characterize as “slop,” but everything’s just looking the same. Everyone’s building the same thing. You see the small caps and you know exactly where they came from. See the small caps, 001, 002, these tells, right? I think increasingly, those will be worked out by the models. We’ve seen this over time. But I just can’t help but feel that, again, it’s not the leap that we were hoping it would be when growing up. You picture sci-fi, and I don’t think you felt you wanted to be using software that is instantaneously generating websites. That doesn’t feel like the future. Again, I come back to the Holodeck as this more romantic, immersive, useful, new thing. That’s what I want, but I’m sure there’s lots of people that want [that]. This is my last question. When will we get to use a robot powered by one of your world models? You can actually use this right now. If you came to our office, you’d see robots doing interesting things. Just plugging in lamps all day long? Plugging in lamps. I mean out in the world, mainstream. 20 cents each time it does it. You should build a coin operated lamp machine. We should. Think about it. That’s a great idea. At a quarter, you’re going to make a tiny profit. You just look at AI historically, you go from a thing that can do things sort of intelligently to a thing that can do a thing reliably, very intelligently. The time spent for that now is something like three months. You just have to look at language models to see what they were bad at three months before and three months now. They’re very good at certain things. The same will play out now in world models. You’ll see things where it works, but it could be faster, it could be smarter, more reliable. But I have to ask you the version of the self-driving car question I asked everybody. Yep. That was always, when will I see a car without a steering wheel? Maybe that’s today. When will I see a robot just out in the world doing stuff, running on a world model? I think the true test of this is a humanoid in the home. It’s trust, it’s intelligence, all these things. In less than a year, you’ll have people in pockets of the country with a humanoid in their house, unloading dishwashers, cleaning up their kids’ rooms, tasks like that. Less than a year. All right. Well, I’m holding you to it because I want that robot. Please do. Oliver, thank you so much for being on Decoder. Thank you so much. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
-            "source": "The Verge",
-            "sourceId": "the-verge",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-12-05T15:00:00.000Z",
-            "fetchedAt": "2026-12-06T18:17:57.948Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "oem",
-              "platform-partner"
-            ],
-            "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing.",
-            "id": "a28"
+            "id": "a24"
           },
           {
             "title": "Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
@@ -33980,7 +32958,7 @@ export const NEWS_DATA = {
             "sourceId": "ipwatchdog",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-04T19:15:31.000Z",
-            "fetchedAt": "2026-12-06T18:18:00.352Z",
+            "fetchedAt": "2026-12-07T00:41:33.623Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33992,7 +32970,7 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "This week in Other Barks & Bites: the Federal Circuit upholds the U.S. Patent and Trademark Office (USPTO) Director’s sanctions authority against OpenSky and PQA but affirms the invalidation of VLSI’s billion-dollar patent claims; the UK Supreme Court orders a new trial for damages determination in the 4G SEP infringement case ongoing between Optis Cellular and Apple; and more. The post Other Barks & Bites for Friday, December 4: IFI CLAIMS S&P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-            "id": "a31"
+            "id": "a33"
           },
           {
             "title": "Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption",
@@ -34002,7 +32980,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-04T15:03:00.000Z",
-            "fetchedAt": "2026-12-06T18:17:56.963Z",
+            "fetchedAt": "2026-12-07T00:41:29.504Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "iot-xr",
@@ -34012,12 +32990,12 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "AI and IoT integration, safety mandates, smart cities and autonomous vehicles drive opportunities to improve threat detection, efficiency and resource allocation.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Situation Awareness System - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Situation Awareness System market was valued at US$27.5 billion in 2025 and is projected to reach US$44.2 billion by 2032, expanding at a compound annual growth ra",
-            "id": "a36"
+            "id": "a38"
           }
         ]
       }
     },
-    "totalArticles": 50
+    "totalArticles": 47
   }
 };
 
