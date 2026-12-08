@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:20:26.410Z",
+  "generatedAt": "2026-12-08T08:37:43.194Z",
   "date": "2026-12-08",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
@@ -9,7 +9,7 @@
       {
         "text": "Data Center: Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
         "articleIds": [
-          "a39"
+          "a47"
         ],
         "subCategory": "data-center"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-06T07:04:23.000Z",
-      "fetchedAt": "2026-12-07T23:20:19.304Z",
+      "fetchedAt": "2026-12-08T08:37:36.969Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-      "id": "a39"
+      "id": "a47"
     }
   ]
 }

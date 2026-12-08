@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:20:26.410Z",
+  "generatedAt": "2026-12-08T08:37:43.194Z",
   "date": "2026-12-08",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,7 +9,7 @@
       {
         "text": "Semiconductors: QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move in",
         "articleIds": [
-          "a3"
+          "a25"
         ],
         "subCategory": "semiconductors"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-07T22:06:40.000Z",
-      "fetchedAt": "2026-12-07T23:20:19.304Z",
+      "fetchedAt": "2026-12-08T08:37:36.969Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
-      "id": "a3"
+      "id": "a25"
     }
   ]
 }

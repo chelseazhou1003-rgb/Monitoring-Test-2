@@ -2,7 +2,7 @@
 
 export const NEWS_DATA = {
   "competitors": {
-    "generatedAt": "2026-12-07T23:20:26.410Z",
+    "generatedAt": "2026-12-08T08:37:43.194Z",
     "date": "2026-12-08",
     "section": "competitors",
     "sectionTitle": "Competitors",
@@ -12,7 +12,7 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
           "articleIds": [
-            "a38"
+            "a46"
           ],
           "subCategory": "ip"
         }
@@ -27,7 +27,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-06T11:30:32.000Z",
-        "fetchedAt": "2026-12-07T23:20:21.976Z",
+        "fetchedAt": "2026-12-08T08:37:39.146Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -40,12 +40,12 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-        "id": "a38"
+        "id": "a46"
       }
     ]
   },
   "core-businesses": {
-    "generatedAt": "2026-12-07T23:20:26.410Z",
+    "generatedAt": "2026-12-08T08:37:43.194Z",
     "date": "2026-12-08",
     "section": "core-businesses",
     "sectionTitle": "Core Businesses",
@@ -55,7 +55,7 @@ export const NEWS_DATA = {
         {
           "text": "Semiconductors: QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move in",
           "articleIds": [
-            "a3"
+            "a25"
           ],
           "subCategory": "semiconductors"
         }
@@ -70,7 +70,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T22:06:40.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.304Z",
+        "fetchedAt": "2026-12-08T08:37:36.969Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -78,12 +78,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
-        "id": "a3"
+        "id": "a25"
       }
     ]
   },
   "growth-areas": {
-    "generatedAt": "2026-12-07T23:20:26.410Z",
+    "generatedAt": "2026-12-08T08:37:43.194Z",
     "date": "2026-12-08",
     "section": "growth-areas",
     "sectionTitle": "Growth Areas",
@@ -93,7 +93,7 @@ export const NEWS_DATA = {
         {
           "text": "Data Center: Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
           "articleIds": [
-            "a39"
+            "a47"
           ],
           "subCategory": "data-center"
         }
@@ -108,7 +108,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-06T07:04:23.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.304Z",
+        "fetchedAt": "2026-12-08T08:37:36.969Z",
         "fetchStrategy": "rss",
         "section": "growth-areas",
         "subCategory": "data-center",
@@ -116,12 +116,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-        "id": "a39"
+        "id": "a47"
       }
     ]
   },
   "ip-legal": {
-    "generatedAt": "2026-12-07T23:20:26.410Z",
+    "generatedAt": "2026-12-08T08:37:43.194Z",
     "date": "2026-12-08",
     "section": "ip-legal",
     "sectionTitle": "IP & Legal",
@@ -131,7 +131,7 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
           "articleIds": [
-            "a38"
+            "a46"
           ],
           "subCategory": "ip"
         }
@@ -146,7 +146,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-06T11:30:32.000Z",
-        "fetchedAt": "2026-12-07T23:20:21.976Z",
+        "fetchedAt": "2026-12-08T08:37:39.146Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -159,78 +159,92 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-        "id": "a38"
+        "id": "a46"
       }
     ]
   },
   "latest": {
-    "generatedAt": "2026-12-07T23:20:26.412Z",
+    "generatedAt": "2026-12-08T08:37:43.196Z",
     "date": "2026-12-08",
     "sections": {
       "core-businesses": {
         "title": "Core Businesses",
         "articleCount": 1,
         "topHeadline": "Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips",
-        "topHeadlineId": "a3",
+        "topHeadlineId": "a25",
         "briefingSummary": "One article today covering Semiconductors. QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pair"
       },
       "ip-legal": {
         "title": "IP & Legal",
         "articleCount": 1,
         "topHeadline": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-        "topHeadlineId": "a38",
+        "topHeadlineId": "a46",
         "briefingSummary": "One article today covering IP / Intellectual Property. Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days"
       },
       "growth-areas": {
         "title": "Growth Areas",
         "articleCount": 1,
         "topHeadline": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
-        "topHeadlineId": "a39",
+        "topHeadlineId": "a47",
         "briefingSummary": "One article today covering Data Center. Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure."
       },
       "macro-environment": {
         "title": "Macro",
-        "articleCount": 35,
-        "topHeadline": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens - Dailyhunt",
+        "articleCount": 43,
+        "topHeadline": "Japan to add 6 dual-use technologies to export control list - Japan Wire by Kyodo News",
         "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (32 articles), market-performance (3 articles). A total of 35 articles were aggregated from monitored sources."
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles), Supply Chain (1 article). A total of 43 articles were aggregated from monitored sources."
       },
       "competitors": {
         "title": "Competitors",
         "articleCount": 1,
         "topHeadline": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-        "topHeadlineId": "a38",
+        "topHeadlineId": "a46",
         "briefingSummary": "One article today covering IP / Intellectual Property. Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days"
       },
       "stakeholders": {
         "title": "Key Stakeholders",
         "articleCount": 2,
         "topHeadline": "Custom AI Accelerator Market Forecast to Grow from $15.7 Billion (2025) to $233 Billion by 2030 as Marvell and Qualcomm Grant Hyperscalers Stock Warrants for Second-Source Seats",
-        "topHeadlineId": "a18",
+        "topHeadlineId": "a35",
         "briefingSummary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (1 article), IP / Intellectual Property (1 article). A total of 2 articles were aggregated from monitored sources."
       }
     },
-    "totalArticles": 41
+    "totalArticles": 49
   },
   "macro-environment": {
-    "generatedAt": "2026-12-07T23:20:26.410Z",
+    "generatedAt": "2026-12-08T08:37:43.194Z",
     "date": "2026-12-08",
     "section": "macro-environment",
     "sectionTitle": "Macro",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (32 articles), market-performance (3 articles). A total of 35 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles), Supply Chain (1 article). A total of 43 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+          "text": "Geopolitics & Export Controls: Japan to add 6 dual-use technologies to export control list Japan Wire by Kyodo News",
           "articleIds": [
             "a1"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
+          "text": "Supply Chain: Washington seeks to expand domestic processing capacity to break China’s metals dominance",
+          "articleIds": [
+            "a4"
+          ],
+          "subCategory": "supply-chain"
+        },
+        {
+          "text": "Customers & Partners: Tim Teter rejects idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+          "articleIds": [
+            "a10"
+          ],
+          "subCategory": "customers-partners"
+        },
+        {
           "text": "market-performance: QUALCOMM Incorporated (QCOM.O) | Stock Price & Latest News Reuters",
           "articleIds": [
-            "a19"
+            "a36"
           ],
           "subCategory": "market-performance"
         }
@@ -238,24 +252,44 @@ export const NEWS_DATA = {
     },
     "articles": [
       {
-        "title": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens - Dailyhunt",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUVBidUlDZkExMVNmN0p1NjU2ZVpJUThzUE5ETUVHRUJzaXRfd09FWXRsVHFCVWVXTlJxYWxaSS1nUUtfV1I4ZHBybEpFZE1hYVdCUTNvaDRtUmJoT3V0eTVyMGdZQUZ5TlE1SmxWUV9xUkM3STEwYlo4bjA4MVU4RVNYZUdIak5oaVFOXzdNc3FnU0gxUk9ZR0NNRGhna2NXRFBEandBVjRldnJlcWlJMnd1MDJxUHg1Y0JudU5HWWtxSkt0TF9LYV9GeHByd1BpREMwZDM2N2JTNnVDZjJOeWVzcWhldWVzTXd5TjBZZWdCcUZXQldoUVp2bUQwM1JBcGt4dVhtVzhpVTVSNFRxMXExbHI?oc=5",
-        "description": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+        "title": "Japan to add 6 dual-use technologies to export control list - Japan Wire by Kyodo News",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kVFRFckNIbVM4Q2pPTGRVM0dIUERKeGJEemZvQ1AwSXdkbHpQSUNjSTFRWDVwbG1YYndPeXpnc1BEaDJUM3ZJQ3VkSjA0WUtOcjNtV3FkbkY2dw?oc=5",
+        "description": "Japan to add 6 dual-use technologies to export control list Japan Wire by Kyodo News",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T22:59:42.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "publishedAt": "2026-12-08T07:34:00.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "Dailyhunt",
+        "googleNewsSource": "Japan Wire by Kyodo News",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+        "summary": "Japan to add 6 dual-use technologies to export control list Japan Wire by Kyodo News",
         "id": "a1"
+      },
+      {
+        "title": "\"Jensen Huang Is Not Under Investigation\": JD Vance Urges Congress To Tighten AI Chip Export Control - Business Today",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVWVQdGhrSTE3aldpNlpvUjRMM0lGdkdBTVhZRE5nemFWdmVoV3VZR1Q4c09TbWdpeGlYb2RuRHl5RFh1UGtfU1BENGZ4ZHJ3TGhPenhuU3dwd3g3R0dRWTVzVEFaT0w3b1VvSHJ3X0JGTnVMSGtrZlNKLWVCUXJTbkFKOHVLOEpwMWJraXM2eUVJWXk5b2R5eXJ1Q1FHSHNaYzZvWlR3ZWV5Mi1NZ0NTdVVtalRVSWdwVFM0Wm54VDVrRmtabG9MLUU1Z21YelJaUDY5SHdJMmlaU3FQV2xJZWRUQ2pVTHpiS0dBS0dnUW9IcHgyNnN0aEtfcVpITmlDX3c?oc=5",
+        "description": "\"Jensen Huang Is Not Under Investigation\": JD Vance Urges Congress To Tighten AI Chip Export Control Business Today",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T06:50:24.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Business Today",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "\"Jensen Huang Is Not Under Investigation\": JD Vance Urges Congress To Tighten AI Chip Export Control Business Today",
+        "id": "a2"
       },
       {
         "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
@@ -264,8 +298,8 @@ export const NEWS_DATA = {
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T22:28:07.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
+        "publishedAt": "2026-12-08T06:05:03.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Just Security",
         "geopoliticalBypass": true,
@@ -275,7 +309,419 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It Just Security",
-        "id": "a2"
+        "id": "a3"
+      },
+      {
+        "title": "US in talks with Glencore and First Quantum to build copper smelter",
+        "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+        "description": "Washington seeks to expand domestic processing capacity to break China’s metals dominance",
+        "source": "Financial Times",
+        "sourceId": "ft",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T05:00:29.000Z",
+        "fetchedAt": "2026-12-08T08:37:37.194Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "supply-chain",
+        "subLabel": "Supply Chain",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Washington seeks to expand domestic processing capacity to break China’s metals dominance",
+        "id": "a4"
+      },
+      {
+        "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+        "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+        "description": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T04:22:53.000Z",
+        "fetchedAt": "2026-12-08T08:37:36.825Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+        "id": "a5"
+      },
+      {
+        "title": "Australia charges man who allegedly hired private investigator to spy for China",
+        "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+        "description": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T04:02:20.000Z",
+        "fetchedAt": "2026-12-08T08:37:36.825Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
+        "id": "a6"
+      },
+      {
+        "title": "Trump Facilitation of Nvidia A.I. Chip Sales to China ‘Shocking’ but not a ‘Surprise’: ‘BradCast’ 12/7/2026 - Daily Kos",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbnZ2blREakFNRC12QzhORU10V3JqLVhNNV83RU1jRnRYUjk1Q3JQUG4yRWEyaWVURDZhZXYyVUx3U2NPOWVQWkJTdGQ4TEtFY3I4eXFkVXdMV2FjVGpYWFJ1ZzdRWjJCX1E2MWpXdkZsUXlnWm0zQk9mWmdhY0NuRFp0VVhSVTZkNG5RUkJBMkJsMnFENlEzT1hlREtTME1IcWdWbnd0MzdDWFJuVWhCVUdqcExLU29ZZjlsSWpaOVExS3JQQU1ZYWFLalR2Zko1ZFZVSWFqczdQb0kxbnlKanViQllvWm9vVWFtSzRuYmhoN2MzMEE?oc=5",
+        "description": "Trump Facilitation of Nvidia A.I. Chip Sales to China ‘Shocking’ but not a ‘Surprise’: ‘BradCast’ 12/7/2026 Daily Kos",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T03:34:24.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Daily Kos",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Trump Facilitation of Nvidia A.I. Chip Sales to China ‘Shocking’ but not a ‘Surprise’: ‘BradCast’ 12/7/2026 Daily Kos",
+        "id": "a7"
+      },
+      {
+        "title": "The Ring child star David Dorfman, now a lawyer, grills Nvidia's Jensen Huang over alleged China ties - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUxxVzVzVThQTUpjSnVaaGNwdE1CVVlRaU9leTZUbnl2Tjl1X3dtVnZ3dkJNNzdZMXhqb3dlVlc0MER0OFl0aFptaWNSSDBoYlozQWpWVFp6T09xNFVoa29Vb3VuYnpLdFh4S0pxcUo3WXlZNEVlVlVIeGQ0QVhJQjE1enMza2NGcGRFWk5wZEZESTByVTNEY1B1QVN0WHJwdTBzNGd6QUJma0JuQlRrVW1qMHhRaERkSDdRVldIZkFhMjdxLUZBMFNiOWdLa05CRXhMT1BLdUV6N0YtUmfSAe4BQVVfeXFMUGNSbVhGTXVIZVhQal85NmVfOGlmLTFxZEJvd0p3MDFsTHpXZXRZWFFiM2dha2Y1NTNsSElOSk5EUkx0bVZMUXFseDVTRWtQc0pPcGVlUDQwWlFvSXZOeE42OVJsd3c2b0Q4dUNQaGZLSjV3blFhYnIxRnRJZUJicUFpTVp0LVEySWhoQTNOOFhJcUQ0T0llSGEteDZKZjF4dXktY0x4aGpzUEJyV1FDSU5yWVZZYU1EY0xESkp2SzBMR0h4WlRaYkpEQ25qcVk4NDJQRGZnWWtrbnhMZkZmNy16NDFzcUNHTFhKN1JLdw?oc=5",
+        "description": "The Ring child star David Dorfman, now a lawyer, grills Nvidia's Jensen Huang over alleged China ties Gulf News",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T03:32:40.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Gulf News",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "The Ring child star David Dorfman, now a lawyer, grills Nvidia's Jensen Huang over alleged China ties Gulf News",
+        "id": "a8"
+      },
+      {
+        "title": "China’s exports jump by a third despite pushback from EU and US",
+        "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+        "description": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
+        "source": "Financial Times",
+        "sourceId": "ft",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T03:14:05.000Z",
+        "fetchedAt": "2026-12-08T08:37:37.193Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
+        "id": "a9"
+      },
+      {
+        "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+        "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+        "description": "Tim Teter rejects idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+        "source": "Financial Times",
+        "sourceId": "ft",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T01:50:45.000Z",
+        "fetchedAt": "2026-12-08T08:37:37.193Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "customers-partners",
+        "subLabel": "Customers & Partners",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Tim Teter rejects idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+        "id": "a10"
+      },
+      {
+        "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+        "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+        "description": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T01:46:07.000Z",
+        "fetchedAt": "2026-12-08T08:37:36.825Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+        "id": "a11"
+      },
+      {
+        "title": "'Hard to believe': Alarm as lawyer stumbles over China's role in Trump chip laws - Raw Story",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTFWTzlqSDFWS1hMNkUxSVhJYjkwVzh1c25odnQzWXJwY1RqbEFRdnZjaWhkWnFDdkRZbHQwZW1vYmc4c0FZR0xyeldxN1JfbGFWdnlqd1g4SklZRkhtTWczalBFYTY5cTUzaGwxM1VCWUVrVDlkY3RyUjZMWFF4c1R5RnJ1Qm50cExsaHkyZURILXVlM0Z2cFhod3RwUdIBsAFBVV95cUxPcmYyMElZTjBLMm4ycDNvMGNwaTFhUWVkLVZxTmVxLTk4eXJ5bWc2bFJ4S21XTzBQWkNlcGFFZnpvNzNrWThOei1aOTVwem0zWnZ3SjVieUItWHViaHFtaHUzZ0NNQ1MtaTR0X19INTJiaDV5VXRDLU80SHR2dWxNN2Nyd3loSzlEZFA2ZFFnMU9WSFdFYk45Q2JNZ3RaTnpkMHY3X0hfdVBWVG5NVmx4aw?oc=5",
+        "description": "'Hard to believe': Alarm as lawyer stumbles over China's role in Trump chip laws Raw Story",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T01:08:00.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Raw Story",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "'Hard to believe': Alarm as lawyer stumbles over China's role in Trump chip laws Raw Story",
+        "id": "a12"
+      },
+      {
+        "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards - TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYlFvRzVhSkYySDdfcXhGMzZjNURybnZJX1BRTFpLSERxelhJWFp3WGZOcHFxQzFucElpeUh3ZjdhWkVEcTNCRWFvM2NsY29UT2VKQ0NUaF85eXpiVE5FU3oxejV2SW92OGVzb3F1U0R0U25oZTRhaTcxSHQ4WVVXRFN4UzN0YU1rWHQwZ1kxRVg1VUhPRlhGVzVNd1VUZ2g5UDlmc1JhX3lUV2pZcVN0SVdkZk91cjlBLVQzZ211ZmVnZw?oc=5",
+        "description": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards TIKR.com",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T01:06:52.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "TIKR.com",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards TIKR.com",
+        "id": "a13"
+      },
+      {
+        "title": "Former ‘The Ring’ actor questions Nvidia CEO Jensen Huang as lawmakers probe China chip ties - JournalArta",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGVZb1N2YlJ4SjZFRW5Yd0wwSGVHM29aYWNrX253bEZWaTNraGxZbTJHcHRRdVR6bDYtNVQyWWRuR1VVY1cwRjE5b1ltbEp6eFBldnVMeFlBNVFZNnQxcUY0SDJDdVh0dG9zWENuWVFZb1lFV0pJUHJORUsyN2lMaEZwQ21hck5ydE1qSERVVmpYMmhuQ3RvNFBVYXhZUXBFVS0ydldTTl9YMDJYYS1TaWhrS0xRZk9wam1xQWRVa1FtWGFLbXZlQg?oc=5",
+        "description": "Former ‘The Ring’ actor questions Nvidia CEO Jensen Huang as lawmakers probe China chip ties JournalArta",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T01:03:00.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "JournalArta",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Former ‘The Ring’ actor questions Nvidia CEO Jensen Huang as lawmakers probe China chip ties JournalArta",
+        "id": "a14"
+      },
+      {
+        "title": "Sen. Chris Van Hollen Says Trump Administration Has Been “Walking Back Important Regulations” Put in Place by Biden as Congress Investigates Semiconductor Export Practices and Potential Threats to U.S. National Security - NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPdXV3SEJ4UjltU3JieWcweWo4eVRsSjVDSXlfWjFORk84SW1iX1ZuQlNmR2ZMc0dQcnZIWFUxbkJIcmd6WTJaVm9NakpuWmdWWUluejc1QjRoRGtxb1FCbXhuV0tyOEVtN3psS3RDblNWOUMtMFBTdHl4TFd2VFV5VGJNUk1NdWpHZ1A4bnFFRjV2Z0U0Wk1DczFUMXowa1VWZnJqTUlLeWViMkJPM1ItQ1hrS0tCZFg3M1ZGeEc0MVZsYU5FbWlxc2NuVXNkd3JGMXBFeWxUUThDS2JIdGIyZGhXZ3BWUEhDZnFCUjFJbldWU2EteG8xNTBjUktGTkh1Q2pPbnROc1VscmduaGhYN0dZSDJfNzZPNVlCT0RzbmJiMDdHM3BUMlhDVDNia2d1QjdWclVucFpTaVplYjdvS1N1TWp2aXNaaXBjWlpmaklHdWZFOXVtb3I2bjZHSXNhaXFiMHhnVFZsSHJURGtuOGctcHIwM2s3dURLQ2t0cEw3MFpfZTBIWHJOOEd6TnM?oc=5",
+        "description": "Sen. Chris Van Hollen Says Trump Administration Has Been “Walking Back Important Regulations” Put in Place by Biden as Congress Investigates Semiconductor Export Practices and Potential Threats to U.S. National Security NewsBreak: Local News & Alerts",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T01:01:10.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Chris Van Hollen Says Trump Administration Has Been “Walking Back Important Regulations” Put in Place by Biden as Congress Investigates Semiconductor Export Practices and Potential Threats to U.S. National Security NewsBreak: Local News & Alerts",
+        "id": "a15"
+      },
+      {
+        "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+        "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+        "description": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T00:55:47.000Z",
+        "fetchedAt": "2026-12-08T08:37:36.825Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+        "id": "a16"
+      },
+      {
+        "title": "US House chairmen say Nvidia counsel’s testimony raises more questions about Megaspeed, China chip sales - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaUhpRGpySVp4OUZ1UE9pazB3YURuTVpSbU92akF6YW5FMFUzOGF5NjhOc014WE0zd09mREJmWEM4SjZKd3RGY1RqcWhCSDFHQ3ROcWRCT3k4Wkl2SkU5QS1JalBmZVR3RGJzaEFSeEUxVFd0OFlJcDl0UTRPNmNYdDdDRUM4T01jdGs3d0NNeDI4bGFIc0xrRjZjdDNudGhvWkM1LWZBbTBRb0w1YkFhM1YzWFBWOGMybTVtMW9HS292eTJnMXpKa1FvUXlER0gyaF9HYjNVVVE?oc=5",
+        "description": "US House chairmen say Nvidia counsel’s testimony raises more questions about Megaspeed, China chip sales Anadolu Ajansı",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T00:44:32.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Anadolu Ajansı",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "US House chairmen say Nvidia counsel’s testimony raises more questions about Megaspeed, China chip sales Anadolu Ajansı",
+        "id": "a17"
+      },
+      {
+        "title": "Chris Van Hollen Says He Is Prepared to Withhold Commerce Department Funding Over Secretary Howard Lutnick’s Handling of AI Chip Export Controls and National Security Concerns — “Absolutely” - NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNTnVwbTRRZDBQYUFTSGVNU2t2TGJWeWRYUmpyOVNvSWl5X0RITDZQY2pBWGdLbEpyNVJqTlc2Y3REWEF4U3FYc1Jtc0ZSdkNnTEVyRGtjbWxWVldTRmtPeURTejl4R3ROei1TcV9FT1lZVnUyY2JOX2VLUE1YejB0N1lGZVN2QTh4bVdzRm51bExQa0djT2pZRHJUbEVRY3dERWpwS2JKeU5ocEczclNNRzVvV3prbjBDZkRqdXJSb1hKUmMtRDZvMkhmbG1Xa1NYRmFzZEdpSDlCSzRzOE9DLUVSUlRCV0tEV3NqSGZGN0o4a1JKazZxbkt5N2RNcENob083NXNFdUsxazNBOWxOcmJoc1ZpaTk1cHVHUldpSWdRWVF3REhVY0YyYU9NQkFBNXd0c1E1WlQ2VmxqQXQxc1NBeGNINzJoVWxFWndVZ0l0RnU4VERzXzk1N0Z5UHRzakUtZ1QtRFA?oc=5",
+        "description": "Chris Van Hollen Says He Is Prepared to Withhold Commerce Department Funding Over Secretary Howard Lutnick’s Handling of AI Chip Export Controls and National Security Concerns — “Absolutely” NewsBreak: Local News & Alerts",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T00:31:59.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Chris Van Hollen Says He Is Prepared to Withhold Commerce Department Funding Over Secretary Howard Lutnick’s Handling of AI Chip Export Controls and National Security Concerns — “Absolutely” NewsBreak: Local News & Alerts",
+        "id": "a18"
+      },
+      {
+        "title": "Nvidia lawyer's testimony contradicts CEO Jensen Huang's account of Megaspeed chip ban | Hindustan Times - Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSC1RWjdZZkI1ZmlaZTZJZC1xMUM5aXNqdUNmcXdqZlZ6OGRTTUNMbE43MUdsblJxUTF5ZDM5NVo4bUxTMmJKVExSWTlLZVhCYk5TNzBUcWgweGpsTzREdm5CMlpaMGJfSk9DSDE0dUdERkwyVUpoZThVRXBqQ1NvT1RvNnBNUkFRUVJHVTQ5dG1Zc09CYXhTbXJFalU3VW15UDJlM2hleE5iWFFCUXlJemNfNmpHUzFvbERBQW1uaEZvVG5lZEN4ejRGRW5qaTdzSTFtVDRtTUtBRDJRQmdUY1pIRGRxZmp5Q2JIY3pfQdIB9AFBVV95cUxPTXlFeWs2UlN5YVhQTE1hWGNrRDE3aHZhRzI1YlUtT1pPSjA0aG8wMmx6cUYyUnR3Q0VOMkRqYnpwSXEyY3VVclNpR2lMUWFHclM5VnJJc3ZTTGRxZEptcG5ZTmhNZl93dXlDU29fQ3c5eTlrNzBlWHBQTWxCN2ZRci1TSms5Tjl6UTF6OGtEcFNaQ3lMaFF2VFRnd01lRC05dXVZTEtyYVliZnFtZG5ySDJTQ2tGUjI1ejZha0JBUWpDU2stMHF3Zk1rVDZiY2JyVHBvOU9RU3pDWXp6TWJwdWhlWG1RSWtEZmxGYkJKdjEyVDUt?oc=5",
+        "description": "Nvidia lawyer's testimony contradicts CEO Jensen Huang's account of Megaspeed chip ban | Hindustan Times Hindustan Times",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-08T00:14:01.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Hindustan Times",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia lawyer's testimony contradicts CEO Jensen Huang's account of Megaspeed chip ban | Hindustan Times Hindustan Times",
+        "id": "a19"
+      },
+      {
+        "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+        "description": "Nvidia Corp. secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
+        "source": "Bloomberg",
+        "sourceId": "bloomberg",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-07T23:44:44.000Z",
+        "fetchedAt": "2026-12-08T08:37:36.921Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
+        "id": "a20"
+      },
+      {
+        "title": "Nvidia Faces US Scrutiny Over Hidden China Chip Agreement - SuaraGarut.ID",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05VHZiYzRsYzB6Mkg1R05XcnpBSHZvbE5WTnJKTWw0VzREVTVodmRpYW90ZnpBUlpCbW1BcG4zbnk5TmlXRjgzQTFwYUlYSkp0TXN2T09mREJpNlFVZzdwQkJPS1p5R0U?oc=5",
+        "description": "Nvidia Faces US Scrutiny Over Hidden China Chip Agreement SuaraGarut.ID",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-07T23:38:00.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "SuaraGarut.ID",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia Faces US Scrutiny Over Hidden China Chip Agreement SuaraGarut.ID",
+        "id": "a21"
+      },
+      {
+        "title": "Nvidia Faces Export Control Scrutiny Over China Deal - Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qbE9XLUxQTmlQR3Nxc080OWt0U3V2OWtaOEpkTGtnRkh1MTNFUUZEWEp0bEtpTFFEWkphRnM1Vm9xcURrYUplLWtmQWFXRlMzLXhEQW5VajZwdEJkSUZ2QUNJbmRrNnpHbV9vNlJ3?oc=5",
+        "description": "Nvidia Faces Export Control Scrutiny Over China Deal Demokratis.co.id",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-07T23:37:00.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Demokratis.co.id",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia Faces Export Control Scrutiny Over China Deal Demokratis.co.id",
+        "id": "a22"
+      },
+      {
+        "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows - Idaho State Journal",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZEN2NGJhaEpKMEY0Ulk1QjE4OE9EOWVCWExSYV9hQUk5LUtqWGhLOXdoMXRkNmZ6T3h4SkE0MzBwZUVJWngtNk5rdTIyWWVnVldPVFhxSHNKQ01xaUMwRm1SNEhrTVZoRDJiWVZkdkJORDZIenFKd1JaNUlqUnNxNmF5d2hhQjhPQlVtTWlBckxEa0ZfYlh6VTBIclNlS0RJaHRySXVVaHdKaUljc2Z5SUNpTjNMSmlmd3VjRHFSbThoXy11OUE0MjZJYjY3Vll5YlV4bm9xNnNmcVl5VUM2NzFZUFVIcnRQT3R6Q191Q2FuTmpPRjRlclotMUJka3oyRkxJZGs3cDQ2cUtUQkRZN3BB?oc=5",
+        "description": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows Idaho State Journal",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-07T23:05:26.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Idaho State Journal",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows Idaho State Journal",
+        "id": "a23"
+      },
+      {
+        "title": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens - Dailyhunt",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRTJwYm9RRjh2UEZIdGp1MlJ4QU1GM1RzUjFEdTlpRG4tYlRjMk92RXBRcGlYSW5SaFRUU0ZIT0h6UW5aTWlSM3NGMTNKd3ZESDRrZ09SNmQxVTNaZ2JPelJwTWVoeVo1TXFHbHRyVHMwVkhjZWRPSmU1dF83X1VGNXRRV2lkRVJpRzNVRnRTeENQLXgxVEY3QWtoM21aNzdtWDJ1ZElRLURrTW42d0dGOHVoVGJhb0FTdXpFOGdzcURrakdYbVNWQkw4eWI3cnBmeGxva3NLNWw2b0RwaFRXU3ZrQjBLam5ReENMeXRvb0t6TEppLWQ1WUpSR1Q0QUlsYVM0akw3UHVBV2ZIR0szWUVSOVRLQQ?oc=5",
+        "description": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-07T23:02:42.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Dailyhunt",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+        "id": "a24"
       },
       {
         "title": "Nvidia’s Mellanox agreement with China faces sc... - Pluang",
@@ -285,7 +731,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T21:56:25.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Pluang",
         "geopoliticalBypass": true,
@@ -295,7 +741,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Nvidia’s Mellanox agreement with China faces sc...",
-        "id": "a4"
+        "id": "a26"
       },
       {
         "title": "Vance Pushes Export Control Overhaul After Huang Testimony - The Tech Buzz",
@@ -305,7 +751,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T20:00:11.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "The Tech Buzz",
         "geopoliticalBypass": true,
@@ -315,7 +761,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Vance Pushes Export Control Overhaul After Huang Testimony The Tech Buzz",
-        "id": "a5"
+        "id": "a27"
       },
       {
         "title": "Chip export controls gain momentum after tough week for Nvidia’s Huang - The Hill",
@@ -325,7 +771,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T20:00:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "The Hill",
         "geopoliticalBypass": true,
@@ -335,7 +781,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Chip export controls gain momentum after tough week for Nvidia’s Huang The Hill",
-        "id": "a6"
+        "id": "a28"
       },
       {
         "title": "Trump celebrates Arizona chip boom, claiming credit the CHIPS Act earned - Tucson Sentinel",
@@ -345,7 +791,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T19:46:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Tucson Sentinel",
         "geopoliticalBypass": true,
@@ -355,65 +801,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Trump celebrates Arizona chip boom, claiming credit the CHIPS Act earned Tucson Sentinel",
-        "id": "a7"
-      },
-      {
-        "title": "Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-tech-12-07-2026-video",
-        "description": "Bloomberg's Ed Ludlow breaks down the factors that led to the collapse of merger talks between SpaceX and Tesla. Plus, Nvidia's crisis deepens as CEO Jensen Huang is set to face more questions on Capitol Hill this week, while the chipmaker races to address concerns over its financial controls. And, Anthropic CEO Dario Amodei says the US shouldn't pause AI development unless China does too. (Source: Bloomberg)",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T19:39:57.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.507Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Bloomberg's Ed Ludlow breaks down the factors that led to the collapse of merger talks between SpaceX and Tesla. Plus, Nvidia's crisis deepens as CEO Jensen Huang is set to face more questions on Capitol Hill this week, while the chipmaker races to address concerns over its financial controls. And, Anthropic CEO Dario Amodei says the US shouldn't pause AI development unless China does too.",
-        "id": "a8"
-      },
-      {
-        "title": "'Can't Afford' AI Gaps in National Security, Says Miriam Vogel",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-07/-can-t-afford-ai-gaps-in-national-security-says-vogel-video",
-        "description": "Miriam Vogel, CEO of EqualAI, said that she is seeing a 'gap' in national security in the AI industry, where key tenants of national security are entrusted to one individual in a company such as Nvidia's Jensen Huang. Vogel said that's 'not a place we can afford to be in' and described the current crisis around export controls and chips as 'a reckoning.' (Source: Bloomberg)",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T19:37:42.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.507Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Miriam Vogel, CEO of EqualAI, said that she is seeing a 'gap' in national security in the AI industry, where key tenants of national security are entrusted to one individual in a company such as Nvidia's Jensen Huang. Vogel said that's 'not a place we can afford to be in' and described the current crisis around export controls and chips as 'a reckoning.' (Source: Bloomberg)",
-        "id": "a9"
-      },
-      {
-        "title": "AMD Faces China Revenue Questions as Export Scrutiny Spreads - The Tech Buzz",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZldmZElRdlVSVldOMkZzQnN5OVo2ZjY1aGdYdkRKYV8weUFnN3QzTFRlVS1FLVNrb2Vwd3UtYmlSNUk1SkV2emZuR25NN0t1SjcyZVpVUmV5bEd4dFdlbDd0eUJBWkNoZURBOUs5UE1YZl92djg1WnllSXBrMUV4S1dmcnV6R09BNHd5MzJOWTNyWVRuRWgwdw?oc=5",
-        "description": "AMD Faces China Revenue Questions as Export Scrutiny Spreads The Tech Buzz",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T19:35:06.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Tech Buzz",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "AMD Faces China Revenue Questions as Export Scrutiny Spreads The Tech Buzz",
-        "id": "a10"
+        "id": "a29"
       },
       {
         "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
@@ -423,7 +811,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T19:34:51.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.310Z",
+        "fetchedAt": "2026-12-08T08:37:36.825Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -432,27 +820,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-        "id": "a11"
+        "id": "a30"
       },
       {
-        "title": "Nvidia's secret agreement with Beijing raises fresh questions over China chip exports as probe advances: Re... - Firstpost",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT1poNnpQd2MxdjNRMU16UTFtYUQwYlJNWl9NVEdkUkU2N2stYmd1VkFGcjlRTk5Beml6aFcwQmN1bmdtbkszbjc3OS1ackcxV3ZIQy1lRXBqTzRwYTNhcmxvdlA1MWJ1U0cwSDRfdHhYMWVidTFoUEprQzhZYjZINTR1MFY4VkpyLVZteC04bEtnNmdwZUVPWlFyN1YwWVhpNUFhMncxby1vZERSc09hX0NvSnQ0RUJKWjFoZk5FS005ODZLc050MVJCUWRsVlNuNXl2OGNVTktXdXFCb0ZxaklrOTFxVlVCbmZIX0J5b9IB7wFBVV95cUxNT1poNnpQd2MxdjNRMU16UTFtYUQwYlJNWl9NVEdkUkU2N2stYmd1VkFGcjlRTk5Beml6aFcwQmN1bmdtbkszbjc3OS1ackcxV3ZIQy1lRXBqTzRwYTNhcmxvdlA1MWJ1U0cwSDRfdHhYMWVidTFoUEprQzhZYjZINTR1MFY4VkpyLVZteC04bEtnNmdwZUVPWlFyN1YwWVhpNUFhMncxby1vZERSc09hX0NvSnQ0RUJKWjFoZk5FS005ODZLc050MVJCUWRsVlNuNXl2OGNVTktXdXFCb0ZxaklrOTFxVlVCbmZIX0J5bw?oc=5",
-        "description": "Nvidia's secret agreement with Beijing raises fresh questions over China chip exports as probe advances: Re... Firstpost",
+        "title": "Huang admits US export control failures occurred within Nvidia chip chain - MLex",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFZSeUk3NzFwOHhmM3JiR0tyS0tHOHdTTUFId1o2aVRvcTd3Snh2VndxUFBTaVdPN05fXzVFSFZpS1JQTC1WUU1ac2JCZ3d3WHRtQ1R1ald2T0M0ZWtvanFteGdWZjIzaDJSVUllaC0tanV5UHRGVmZWODFscGdqN2h6dUh2YmhFQUlzbDNqcFJELUp0dVQ3bjNTSFFuYTNWSi1vVm1kakdBQ3NSVVpZVHNpV0daZFnSAVpBVV95cUxNMl9SdldvZWV3TlZ4X013RHRMODdYaERvdWpnUnA1cDhSM3l2alZMekM0eVd2clluMHQ5cUkxVmx6LWVFZmxaOVpHUjE4dXJJMXgtZk9DTnJYZUE?oc=5",
+        "description": "Huang admits US export control failures occurred within Nvidia chip chain MLex",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T19:16:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "publishedAt": "2026-12-07T19:27:22.000Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "Firstpost",
+        "googleNewsSource": "MLex",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Nvidia's secret agreement with Beijing raises fresh questions over China chip exports as probe advances: Re...",
-        "id": "a12"
+        "summary": "Huang admits US export control failures occurred within Nvidia chip chain MLex",
+        "id": "a31"
       },
       {
         "title": "The PlayStation 5 is back in stock",
@@ -462,7 +850,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-07T19:04:46.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.948Z",
+        "fetchedAt": "2026-12-08T08:37:37.284Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -471,7 +859,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The PS5 Pro and the original PS5 next to each other. | Photo: Vjeran Pavic / The Verge The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. You can place a preorder for a refurbished version (launching December 18th).",
-        "id": "a13"
+        "id": "a32"
       },
       {
         "title": "Nvidia Faces Congress Over Secret China Chip Agreement - Peradaban.id",
@@ -481,7 +869,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T17:51:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Peradaban.id",
         "geopoliticalBypass": true,
@@ -491,26 +879,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Nvidia Faces Congress Over Secret China Chip Agreement Peradaban.id",
-        "id": "a14"
-      },
-      {
-        "title": "Reddit is now using age prediction globally",
-        "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
-        "description": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account is and the email address tied to it, as well as a user's posts, comments, and subscriptions. The restrictions already applied to users who self-reported being under 18. Reddit said in its blog post that \"The vast majority of Reddit users are adults who will not see any impact to their experience\" with requests … Read the full story at The Verge.",
-        "source": "The Verge",
-        "sourceId": "the-verge",
-        "sourceGroup": "tech",
-        "publishedAt": "2026-12-07T17:00:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.948Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account is and the email address tied to it, as well as a user's posts, comments, and subscriptions. The restrictions already applied to users who self-reported being under 18. Reddit said in its blog post that \"The vast majority of Reddit users are adults who will not see any impact to their experience\" with requests … Read the full story at The Verge.",
-        "id": "a15"
+        "id": "a33"
       },
       {
         "title": "OpenSky misconduct fails to derail IPR in VLSI’s $2.1 billion Intel dispute",
@@ -520,7 +889,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-07T16:42:57.000Z",
-        "fetchedAt": "2026-12-07T23:20:21.976Z",
+        "fetchedAt": "2026-12-08T08:37:39.146Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -529,26 +898,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The three precedential rulings give patent owners and challengers a playbook for documenting IPR misconduct, pursuing sanctions and navigating PTAB discovery and settlement",
-        "id": "a16"
-      },
-      {
-        "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-        "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-        "description": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-        "source": "CNBC",
-        "sourceId": "cnbc",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T16:36:35.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.310Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-        "id": "a17"
+        "id": "a34"
       },
       {
         "title": "QUALCOMM Incorporated (QCOM.O) | Stock Price & Latest News - Reuters",
@@ -558,7 +908,7 @@ export const NEWS_DATA = {
         "sourceId": "reuters",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T14:09:35.000Z",
-        "fetchedAt": "2026-12-07T23:20:25.255Z",
+        "fetchedAt": "2026-12-08T08:37:41.913Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Reuters",
         "section": "macro-environment",
@@ -567,17 +917,17 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "QUALCOMM Incorporated (QCOM.O) | Stock Price & Latest News Reuters",
-        "id": "a19"
+        "id": "a36"
       },
       {
         "title": "Nvidia-China Chip Row: US Lawmakers Turn Up Heat On Howard Lutnick - Outlook India",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckpjbnVZekJ5Yi1qMjVLSlJQSUxRb0UybEQtWUR6b1NpUzhJNXV5Q2hIVTN5SkZQRzNIYzhUbGJuakF2NklKOTZQTFZsZ0hlZkdTM2Q4Y05kam9wQkdWUUtuSjRVMzZxVGRvMU9xMHBQS1BGNUk3NGpaRm1mQ0ZSOUVndDNDNjFPUC1tNjVGN050dUVNV09SWE9TOVdGNmE4czI1cTBPelYxOUljc3U3RXlWcmFuU03SAcQBQVVfeXFMTnJFVkdDNGdnMm1XSjJONVFKektvTTZzV2IyZmt2c2RpYjMtaXU1SEJ5bkpVV05NLUVGYUpFZDg3OVBjdHhVdGttSnExdThhTkpsREtEcUd6Z0RaUnRpbjlHUDRobDlZeDR0MUdXOWxhaU0zSGoyTW9faVVpWjNwU0QyOWdndWUwTEF3WjFlY1ZUSXF4REVkaWFfR1c4QV9CYmJIVWY4LV9waGF5SWQzbzFsUjktN05IOFZhaDZKTWJCSVZRNg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOckVWR0M0Z2cybVdKMk41UUp6S29NNnNXYjJma3ZzZGliMy1pdTVIQnluSlVXTk0tRUZhSkVkODc5UGN0eFV0a21KcTF1OGFOSmxES0RxR3pnRFpSdGluOUdQNGhsOVl4NHQxR1c5bGFpTTNIajJNb19pVWlaM3BTRDI5Z2d1ZTBMQXdaMWVjVlRJcXhERWRpYV9HVzhBX0JiYkhVZjgtX3BoYXlJZDNvMWxSOS03Tkg4VmFoNkpNYkJJVlE20gHEAUFVX3lxTE5yRVZHQzRnZzJtV0oyTjVRSnpLb002c1diMmZrdnNkaWIzLWl1NUhCeW5KVVdOTS1FRmFKRWQ4NzlQY3R4VXRrbUpxMXU4YU5KbERLRHFHemdEWlJ0aW45R1A0aGw5WXg0dDFHVzlsYWlNM0hqMk1vX2lVaVozcFNEMjlnZ3VlMExBd1oxZWNWVElxeERFZGlhX0dXOEFfQmJiSFVmOC1fcGhheUlkM28xbFI5LTdOSDhWYWg2Sk1iQklWUTY?oc=5",
         "description": "Nvidia-China Chip Row: US Lawmakers Turn Up Heat On Howard Lutnick Outlook India",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T13:36:16.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Outlook India",
         "geopoliticalBypass": true,
@@ -587,7 +937,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Nvidia-China Chip Row: US Lawmakers Turn Up Heat On Howard Lutnick Outlook India",
-        "id": "a20"
+        "id": "a37"
       },
       {
         "title": "Republicans Challenge US Chip Exports to China - Demokratis.co.id",
@@ -597,7 +947,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T13:11:04.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Demokratis.co.id",
         "geopoliticalBypass": true,
@@ -607,7 +957,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Republicans Challenge US Chip Exports to China Demokratis.co.id",
-        "id": "a21"
+        "id": "a38"
       },
       {
         "title": "Departing Republicans Criticize Nvidia Chip Exports to China - Limapagi",
@@ -617,7 +967,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T12:46:58.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Limapagi",
         "geopoliticalBypass": true,
@@ -627,7 +977,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Departing Republicans Criticize Nvidia Chip Exports to China Limapagi",
-        "id": "a22"
+        "id": "a39"
       },
       {
         "title": "Republican Lawmakers Press for Answers on China Chip Exports - SuaraGarut.ID",
@@ -637,7 +987,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T12:46:02.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "SuaraGarut.ID",
         "geopoliticalBypass": true,
@@ -647,7 +997,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Republican Lawmakers Press for Answers on China Chip Exports SuaraGarut.ID",
-        "id": "a23"
+        "id": "a40"
       },
       {
         "title": "Republican Lawmakers Demand Answers on Nvidia Chip Sales to China - Peradaban.id",
@@ -657,7 +1007,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T12:35:47.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Peradaban.id",
         "geopoliticalBypass": true,
@@ -667,7 +1017,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Republican Lawmakers Demand Answers on Nvidia Chip Sales to China Peradaban.id",
-        "id": "a24"
+        "id": "a41"
       },
       {
         "title": "Khanna Criticizes Nvidia CEO's Sway Over China Chip Policy - Wisevoter",
@@ -677,7 +1027,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T12:34:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Wisevoter",
         "geopoliticalBypass": true,
@@ -687,26 +1037,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Khanna Criticizes Nvidia CEO's Sway Over China Chip Policy Wisevoter",
-        "id": "a25"
-      },
-      {
-        "title": "How US-China rivalry makes AI more dangerous",
-        "url": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1",
-        "description": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
-        "source": "Financial Times",
-        "sourceId": "ft",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T12:29:58.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.905Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
-        "id": "a26"
+        "id": "a42"
       },
       {
         "title": "SK Hynix Scraps $45B New York NAND Fab as U.S. Export Controls and Market Pressures Mount - News and Statistics - IndexBox",
@@ -716,7 +1047,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T11:03:37.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
+        "fetchedAt": "2026-12-08T08:37:43.135Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "IndexBox",
         "geopoliticalBypass": true,
@@ -726,7 +1057,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "SK Hynix Scraps $45B New York NAND Fab as U.S. Export Controls and Market Pressures Mount - News and Statistics IndexBox",
-        "id": "a27"
+        "id": "a43"
       },
       {
         "title": "Weekly Recap: Apex Entity List addition and data-center target review - TradingView",
@@ -736,7 +1067,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T11:00:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
+        "fetchedAt": "2026-12-08T08:37:43.134Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "TradingView",
         "geopoliticalBypass": true,
@@ -746,167 +1077,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Weekly Recap: Apex Entity List addition and data-center target review TradingView",
-        "id": "a28"
-      },
-      {
-        "title": "Taiwan Seeks to Expand Advanced Semiconductor Export Controls in Alignment With US Regulations on China - news.sbs.co.kr",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VYmp4ajZ2TS1OcVdhMW5NYS1RRi0xc05nbVhRTkZRdURYcXJLaEZSaVhNMkVXRklnTlFqRjBYaWJvRzNNUFhINXk3TWFmNDJzWnZnenNhZ0NNM05HNXBqT3hhU2dJMkZuR3J1SHZR?oc=5",
-        "description": "Taiwan Seeks to Expand Advanced Semiconductor Export Controls in Alignment With US Regulations on China news.sbs.co.kr",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T08:02:22.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "news.sbs.co.kr",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Taiwan Seeks to Expand Advanced Semiconductor Export Controls in Alignment With US Regulations on China news.sbs.co.kr",
-        "id": "a29"
-      },
-      {
-        "title": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China - The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmdsTHBOaUxHd09XUEpoZ0dKLWh6Q1c3czcxN0k0eFYwYUhsN2FpNFZsUEhXcjFQLXlIdVhTbm9qOFdBaUc1ZXBic01lS2Z1VWk1UUZRekxxTFVweFZoTHllTzFuWmVpa2ZpTTllSWdTVEFLYVk0MnF3U2RqTUNwUk5JaElJWGMtVFdJTXhoUmhPaUFqRWkyT29Kc25MUi16YTA2OXpycEVlUkN1a1VDbi1TaGFWb3BMMUtqNkVyVmV1T1ZQa1dWQU44YXV0X18wZ09yZGEtTVhTZ2ozRXd0Q3UyaUlGOEZs0gHuAUFVX3lxTE9oZFRsRmdTUHhHdGNUU2ctMmxQVU9tQU5uNVcxNTVGejYtTTNSaFRnM2V2RHFKRmYwOVdDV0tNZXVzaF8tXzkxRXdyOUlOaGtWNThOSVBkZk5XenRnOVljazVwTXVXQUREeWJtYTV2Z1Zkc3o1MkJ5NGc3Zmk1ZG9XM3pTUkR1SmIxNlBnV28yUlBmOHRTTG1weEFnb0ItS2tzWXE4R3lPdVpWWFJIVktEQVNDakVOdF81LWk0dDhaZVpFZEdfV2g3dTNPd2FLQ284M000amRJbnlLQTlmaWlOeHZHYWttWFktMUpDSHc?oc=5",
-        "description": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China The Times of India",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T07:28:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Times of India",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China The Times of India",
-        "id": "a30"
-      },
-      {
-        "title": "Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns - Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSUF5NVBXTDhCTEtOMXlGNlhZdndqRzFWcGFlTXM2MFpuNVpRdlBILTV4S1MwVnBOaGdVaW5tOVRmWkh2cFJtNHhoUzdFanR4RzlSWXE1M0szR2Y5NGFzdmVsQlNVaEQtTlhwbGVNWWczRGlETVNUSV81a2x4UlVMc0g5UElqZnFCSnJId3hRcXNEclJCcmJBdmtTbDNZZE41eWtMRm5UUkFVTHJlVnJMNzJfUnVUWU5rX3B3UFFFQld5RnJCOTJ5NnVEN0tyQ1dMSnJjRmF1ZTB4NEo2RzJWaHB3?oc=5",
-        "description": "Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns Kotak Neo",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T06:09:50.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Kotak Neo",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "market-performance",
-        "subLabel": "market-performance",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns Kotak Neo",
-        "id": "a31"
-      },
-      {
-        "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNM2RHVFo0VUFJTHRIcnJHY1R4UnktX1NMLWRGNVdYTXprSEZPNXRZS281MVp3eWhPTjdFTGVIRGRoX0c5UV9aMVFHLVlIajIxUUxrUm5ELUdWMkZsQ3R2WTNKbTIxMHNnZ0kzbVgyejEtbzcxTHVFWlZOcEdhNHVqMHpWU3BoVDlzM0J6X212WWo4dno1dU9laENGQXlqYmJqeTkxekk1eWlELWhFdEhLMEdDdzJQSUlackxnU2VnZUFhRzJMVUFWNzNacGlCUVh1dS1RR3ptZkFRVXFaWVNOaGNlWmVEU2xDVUtFOTBJRTljeGFNXzdSRTNubEJXUkhxQlQ3MUVzd1Q2ejhpQUtrOHFrVQ?oc=5",
-        "description": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ TradingView",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T05:55:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.373Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "TradingView",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ TradingView",
-        "id": "a32"
-      },
-      {
-        "title": "Lutnick faces resignation calls over China chip exports despite Trump defense - Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaEhnTHNZNVBTZ3hDcGN6VEpWNDgwckJnQlFSaTItQTVEa2xMYkdaSnoyVmljNWw3T01jWDVpUkpDc2gxYUdKQTZyZVZNTWVveXNmT3BqcDhZVThRazljQ0xSekFxbnBsSEwxUjNoMnlXakRNdlZmYWdmaGVCZFVVcFk0X0JvQjVi0gGcAUFVX3lxTFBLM0hqYWRKN2FhRjlheElwdHI0M2Y3OVFBWkxuMHBFdThfenppS0RmbHZ1MmhKSU5iLUNqUVQzangwc0M5WDd3Zkg2dmVHUW9veEdqUFBoRkRvbXlIQy1aRnl3TmVqYlloZUZjQmJZUldVNjJ4ZXMtTGFxb05pSFRFNmx4YmhxNTFHaXU1aUpGZVExSE4zejZGbF90dQ?oc=5",
-        "description": "Lutnick faces resignation calls over China chip exports despite Trump defense Chosunbiz",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T02:30:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Chosunbiz",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick faces resignation calls over China chip exports despite Trump defense Chosunbiz",
-        "id": "a33"
-      },
-      {
-        "title": "NVIDIA CEO admits AI chips are being smuggled into China. - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXFlaFZmcnhxLTJEalAzMFNCOGF2ZUJ5VWtYbzlmSDR2ZmI0WGR4Z3RLcTVpUkg2d0U3c0VTY3lKcDRrOXpKMlBsWlFkR0tjRkQwVkxQTklyX0R0UV9KUmlhT29ZNGR1X2ZMNTNlUnFhX1ZDODdQU2xuWUVubGZsTi10ODc?oc=5",
-        "description": "NVIDIA CEO admits AI chips are being smuggled into China. Vietnam.vn",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T02:08:50.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Vietnam.vn",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "NVIDIA CEO admits AI chips are being smuggled into China.",
-        "id": "a34"
-      },
-      {
-        "title": "Todd Blanche makes wild claim about Nvidia CEO Jensen Huang's status as a national security risk - TAG24 NEWS USA INC",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ0NBMGFUS000UGNSaTRWaXVlS3pUYnJxcWhvZUlUVXk2RVk4X2FxZTR6SUU4S01OZTdjdlFhMTZGd2tQcnYySlNnTjRqY3VrNVpkWS0xaEtzMWFyRUNTaHdibDYza2pja2pRZzhwczVLUWw1bXNGUjIwSEF6bVdtVndOZ2plTWRNVllPcU9LNWxzSGRaUGhPSFFyNVp1V0JKVFJMT08zSTUxbkFXOFdNaVNoYnoyZ1NxVjNKcFpSWW1QamhlZHhMejNHOS1jZy1vRGQ2MnpEVHk1MXBNZ0RiSXBscW5DMS1fS0HSAe8BQVVfeXFMUEJ1VS04MUU3UXVhU1F1RTB0UTFsUHRaVW1zYm9HMDFwcDY1d0N4d3MwVlN6QnFjNHpoZ09BeE91Z1VVLWJBOF9YN1J4T2ZGY1hUU2FoTm5ZZGtOTDZBV0lEZUhYWEJFbGdmTDhEVDlTdzdGbWpZTmtIZmpoMldsNExNX2NuNlE3dGt5VkVmdHlKcU9yNDBwbjVsVzFJc183Y3BIamg0T1kyMDFiSkV0WmZ1S2FhUDJPMWR0ajhtaEhSeXVqY05qRG5MRFJ0ZUVtMDJINU1lNGY2MnZOSVRIdjRJV1lYVEtIWWhyT1J4ZXM?oc=5",
-        "description": "Todd Blanche makes wild claim about Nvidia CEO Jensen Huang's status as a national security risk TAG24 NEWS USA INC",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-07T01:47:05.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "TAG24 NEWS USA INC",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Todd Blanche makes wild claim about Nvidia CEO Jensen Huang's status as a national security risk TAG24 NEWS USA INC",
-        "id": "a35"
-      },
-      {
-        "title": "US defends Nvidia boss as China chip-smuggling investigation intensifies - RNZ",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN19tMWRuMlh4Zl9KLXI4WXBlbzRycjdUWUdueXhhRllPcjQ5YzFjMVlfQkxUcXRkazIxeXFjWDlPLUhSSGlHQUl2Y3pUVTV3ZFVQZXFpVDBlQlpkc3pWX3lTc0Q3MjFPa2c2bGxxMHhmYlBhRDhlM09HZ19uT0YwalF2ajU4ZURhajFpZEFMUFlEaTFCVTFWdFdyNzZQSkl2QlJtb3o4bmNHYkR6bHlWemdnSQ?oc=5",
-        "description": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-06T23:38:33.000Z",
-        "fetchedAt": "2026-12-07T23:20:26.374Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "RNZ",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
-        "id": "a36"
+        "id": "a44"
       },
       {
         "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
@@ -916,7 +1087,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-06T20:50:26.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.304Z",
+        "fetchedAt": "2026-12-08T08:37:36.969Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -924,7 +1095,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
-        "id": "a37"
+        "id": "a45"
       }
     ]
   },
@@ -1120,7 +1291,7 @@ export const NEWS_DATA = {
     }
   ],
   "stakeholders": {
-    "generatedAt": "2026-12-07T23:20:26.410Z",
+    "generatedAt": "2026-12-08T08:37:43.194Z",
     "date": "2026-12-08",
     "section": "stakeholders",
     "sectionTitle": "Key Stakeholders",
@@ -1130,14 +1301,14 @@ export const NEWS_DATA = {
         {
           "text": "Platform & Ecosystem Partners: The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and Ope",
           "articleIds": [
-            "a18"
+            "a35"
           ],
           "subCategory": "platform-partner"
         },
         {
           "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
           "articleIds": [
-            "a38"
+            "a46"
           ],
           "subCategory": "ip"
         }
@@ -1152,7 +1323,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-07T15:58:00.000Z",
-        "fetchedAt": "2026-12-07T23:20:19.304Z",
+        "fetchedAt": "2026-12-08T08:37:36.969Z",
         "fetchStrategy": "rss",
         "section": "stakeholders",
         "subCategory": "platform-partner",
@@ -1162,7 +1333,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and OpenAI.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Custom AI Accelerator Market Size and Forecast 2025-2030: A $15.7 Billion Market in 2025 Where Chip Suppliers Pay Hyperscalers in Stock for Second-Source Seats\" has been added to ResearchAndMarkets.com's offering. Custom AI Accelerator Market Forecast t",
-        "id": "a18"
+        "id": "a35"
       },
       {
         "title": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
@@ -1172,7 +1343,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-06T11:30:32.000Z",
-        "fetchedAt": "2026-12-07T23:20:21.976Z",
+        "fetchedAt": "2026-12-08T08:37:39.146Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -1185,1019 +1356,9 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-        "id": "a38"
+        "id": "a46"
       }
     ]
-  },
-  "archive-2026-11-07": {
-    "generatedAt": "2026-11-07T10:42:23.472Z",
-    "date": "2026-11-07",
-    "sections": {
-      "core-businesses": {
-        "generatedAt": "2026-11-07T10:42:23.469Z",
-        "date": "2026-11-07",
-        "section": "core-businesses",
-        "sectionTitle": "Core Businesses",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (5 articles), Semiconductors (3 articles), Wireless Communication (3 articles). A total of 11 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Mobile Chips: SpaceX has declared that it’s going to make Starlink Mobile a “major” mobile carrier. The Elon Musk-owned company has already deployed thousands of direct-to-cell satellites, but its next big challeng",
-              "articleIds": [
-                "a10"
-              ],
-              "subCategory": "mobile-chips"
-            },
-            {
-              "text": "Semiconductors: Executives of major tech companies are largely projecting optimism about continued growth in the artificial intelligence sector despite a post-midterm sell-off.",
-              "articleIds": [
-                "a16"
-              ],
-              "subCategory": "semiconductors"
-            },
-            {
-              "text": "Wireless Communication: QUALCOMM (NasdaqGS:QCOM) and SpaceX have agreed a multiyear partnership to power the new Starlink Mobile nationwide 5G network. The project uses Qualcomm 5G infrastructure technology at national scale",
-              "articleIds": [
-                "a19"
-              ],
-              "subCategory": "wireless"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Starlink Mobile: All the news on SpaceX&#8217;s major mobile carrier ambitions",
-            "url": "https://www.theverge.com/science/1029162/spacex-starlink-mobile-elon-musk-news",
-            "description": "SpaceX has declared that it’s going to make Starlink Mobile a “major” mobile carrier. The Elon Musk-owned company has already deployed thousands of direct-to-cell satellites, but its next big challenge is building out its 5G network here on Earth. As part of its plans to rival AT&T, Verizon, and T-Mobile, SpaceX has inked a deal with Qualcomm, which will deploy its cellular technology across tens of thousands of 5G cell sites starting in 2027. SpaceX is also reportedly in talks to buy Boost Mobile, potentially allowing it to launch Starlink Mobile through the service. Another report suggests SpaceX may tap into 80,000 cell sites across the US to build out its network. SpaceX’s big plans have garnered some reactions in the telecom industry. Tim Höttges, the CEO of T-Mobile’s parent company Deutsche Telekom, said he takes SpaceX’s plans “super serious” but that it could cost Musk more than $200 billion to pull off. Follow along for the latest updates on Starlink’s major mobile carrier ambitions. What will it take for SpaceX to launch its “major” mobile network? SpaceX is working with Qualcomm to build its Starlink Mobile 5G network SpaceX could buy Boost Mobile as part of its big mobile carrier plans SpaceX’s mobile carrier push reportedly involves tapping into 80,000 cell sites SpaceX announces plan to become a ‘major mobile carrier’ SpaceX is coming for T-Mobile, AT&T and Verizon",
-            "source": "The Verge",
-            "sourceId": "the-verge",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-06T22:45:43.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.940Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "SpaceX has declared that it’s going to make Starlink Mobile a “major” mobile carrier. The Elon Musk-owned company has already deployed thousands of direct-to-cell satellites, but its next big challenge is building out its 5G network here on Earth. As part of its plans to rival AT&T, Verizon, and T-Mobile, SpaceX has inked a deal with Qualcomm, which will deploy its cellular technology across tens of thousands of 5G cell sites starting in 2027. SpaceX is also reportedly in talks to buy Boost Mobile, potentially allowing it to launch Starlink Mobile through the service. Another report suggests SpaceX may tap into 80,000 cell sites across the US to build out its network.",
-            "id": "a10"
-          },
-          {
-            "title": "OpenAI, Arm and Qualcomm executives react to post-midterm AI sell-off",
-            "url": "https://www.cnbc.com/2026/11/06/tech-executives-ai-data-center-selloff-midterms.html",
-            "description": "Executives of major tech companies are largely projecting optimism about continued growth in the artificial intelligence sector despite a post-midterm sell-off.",
-            "source": "CNBC",
-            "sourceId": "cnbc",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T18:35:08.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.319Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Executives of major tech companies are largely projecting optimism about continued growth in the artificial intelligence sector despite a post-midterm sell-off.",
-            "id": "a16"
-          },
-          {
-            "title": "Qualcomm Faces Worst Day Since 2020 as Chips Crater",
-            "url": "https://finance.yahoo.com/technology/articles/qualcomm-faces-worst-day-since-181632192.html?.tsrc=rss",
-            "description": "Qualcomm's handset miss collided with a much broader AI-chip de-rating.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T18:16:32.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm's handset miss collided with a much broader AI-chip de-rating.",
-            "id": "a18"
-          },
-          {
-            "title": "What Does QUALCOMM (QCOM) Winning A Nationwide 5G Buildout Mean For Investors?",
-            "url": "https://finance.yahoo.com/technology/articles/does-qualcomm-qcom-winning-nationwide-181422645.html?.tsrc=rss",
-            "description": "QUALCOMM (NasdaqGS:QCOM) and SpaceX have agreed a multiyear partnership to power the new Starlink Mobile nationwide 5G network. The project uses Qualcomm 5G infrastructure technology at national scale, taking the chip designer beyond its traditional smartphone-focused business. Starlink Mobile aims to offer a satellite-backed 5G service across the U.S., creating a new competitor to existing wireless carriers. This Starlink Mobile 5G infrastructure deal with SpaceX is a big swing for Qualcomm...",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T18:14:22.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "QUALCOMM (NasdaqGS:QCOM) and SpaceX have agreed a multiyear partnership to power the new Starlink Mobile nationwide 5G network. The project uses Qualcomm 5G infrastructure technology at national scale, taking the chip designer beyond its traditional smartphone-focused business. Starlink Mobile aims to offer a satellite-backed 5G service across the U.S., creating a new competitor to existing wireless carriers. This Starlink Mobile 5G infrastructure deal with SpaceX is a big swing for Qualcomm...",
-            "id": "a19"
-          },
-          {
-            "title": "There's a 'disconnect' between the market, rate of AI build-out: Qualcomm CEO",
-            "url": "https://finance.yahoo.com/video/theres-a-disconnect-between-the-market-rate-of-ai-build-out-qualcomm-ceo-153628313.html?.tsrc=rss",
-            "description": "Qualcomm (QCOM) CEO Cristiano Amon spoke to Yahoo Finance about the company's position in the AI marketplace and how it is adjusting to semiconductor shortages.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T15:36:28.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm (QCOM) CEO Cristiano Amon spoke to Yahoo Finance about the company's position in the AI marketplace and how it is adjusting to semiconductor shortages.",
-            "id": "a22"
-          },
-          {
-            "title": "Alphabet reveals $548M Qualcomm stake",
-            "url": "https://www.mobileworldlive.com/google/alphabet-reveals-548m-qualcomm-stake/",
-            "description": "Google parent Alphabet disclosed a $548 million stake in Qualcomm, a long-time partner, which is trying to build a data centre business while its smartphone chip sales slump. The post Alphabet reveals $548M Qualcomm stake appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-06T15:14:19.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.405Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [
-              "platform-partner"
-            ],
-            "summary": "Google parent Alphabet disclosed a $548 million stake in Qualcomm, a long-time partner, which is trying to build a data centre business while its smartphone chip sales slump. The post Alphabet reveals $548M Qualcomm stake appeared first on Mobile World Live.",
-            "id": "a25"
-          },
-          {
-            "title": "Is Qualcomm Stock Worth Buying After Mixed Q4 Results?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-worth-buying-mixed-151000647.html?.tsrc=rss",
-            "description": "QCOM's fiscal Q4 earnings fall 28% as handset weakness and rising costs offset automotive growth. Can diversification revive QCOM's prospects amid margin pressures?",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T15:10:00.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "QCOM's fiscal Q4 earnings fall 28% as handset weakness and rising costs offset automotive growth. Can diversification revive QCOM's prospects amid margin pressures?",
-            "id": "a26"
-          },
-          {
-            "title": "The Friday File: SpaceX; UK cyberattacks; Nokia",
-            "url": "https://www.mobileworldlive.com/ai-cloud/the-friday-file-spacex-uk-cyberattacks-nokia/",
-            "description": "Mobile World Live (MWL) brings you our top three picks of the week as SpaceX tapped Qualcomm to power its US mobile network, experts warned the UK could face a growing wave of AI-powered cyberattacks and Nokia forecast AI to drive almost half of global network traffic by 2035. The post The Friday File: SpaceX; UK cyberattacks; Nokia appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-06T09:17:57.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.405Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Mobile World Live (MWL) brings you our top three picks of the week as SpaceX tapped Qualcomm to power its US mobile network, experts warned the UK could face a growing wave of AI-powered cyberattacks and Nokia forecast AI to drive almost half of global network traffic by 2035. The post The Friday File: SpaceX; UK cyberattacks; Nokia appeared first on Mobile World Live.",
-            "id": "a30"
-          },
-          {
-            "title": "Qualcomm’s annual licensing revenue of nearly $5.6B fueled by Apple, Huawei, Transsion patent agreement renewals",
-            "url": "https://ipfray.com/qualcomms-annual-licensing-revenue-of-nearly-5-6b-fueled-by-apple-huawei-transsion-patent-agreement-renewals/",
-            "description": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-05T08:28:31.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.541Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [
-              "apple",
-              "huawei"
-            ],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "id": "a33"
-          },
-          {
-            "title": "SpaceX taps Qualcomm to power Starlink Mobile in US",
-            "url": "https://www.mobileworldlive.com/network-tech/spacex-taps-qualcomm-to-power-starlink-mobile-in-us/",
-            "description": "SpaceX signed a deal with Qualcomm to use the chipmaker’s Dragwing Cellular Infrastructure offering for Starlink Mobile’s nationwide mobile network rollout in the US, while agreeing to collaborate on AI-native 6G infrastructure. The post SpaceX taps Qualcomm to power Starlink Mobile in US appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-04T14:48:00.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.405Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "SpaceX signed a deal with Qualcomm to use the chipmaker’s Dragwing Cellular Infrastructure offering for Starlink Mobile’s nationwide mobile network rollout in the US, while agreeing to collaborate on AI-native 6G infrastructure. The post SpaceX taps Qualcomm to power Starlink Mobile in US appeared first on Mobile World Live.",
-            "id": "a35"
-          },
-          {
-            "title": "SpaceX boldly goes into 'huge' 5G network rollout with Qualcomm",
-            "url": "https://www.lightreading.com/5g/spacex-boldly-goes-into-huge-5g-network-rollout-with-qualcomm",
-            "description": "After trying satellites and small cells, Elon Musk's SpaceX is to build a terrestrial mobile network across tens of thousands of sites with Qualcomm.",
-            "source": "Light Reading",
-            "sourceId": "light-reading",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-04T13:30:00.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.839Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "After trying satellites and small cells, Elon Musk's SpaceX is to build a terrestrial mobile network across tens of thousands of sites with Qualcomm.",
-            "id": "a36"
-          }
-        ]
-      },
-      "ip-legal": {
-        "generatedAt": "2026-11-07T10:42:23.469Z",
-        "date": "2026-11-07",
-        "section": "ip-legal",
-        "sectionTitle": "IP & Legal",
-        "briefing": {
-          "summary": "One article today covering FRAND & Licensing. Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in f",
-          "keyTakeaways": [
-            {
-              "text": "FRAND & Licensing: Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-              "articleIds": [
-                "a34"
-              ],
-              "subCategory": "frand-licensing"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Qualcomm completes 5G licence renewals as annual licensing revenue holds near $5.6 billion",
-            "url": "https://www.iam-media.com/article/qualcomm-completes-5g-licence-renewals-annual-licensing-revenue-holds-near-56-billion",
-            "description": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "source": "IAM",
-            "sourceId": "iam",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-04T23:12:13.000Z",
-            "fetchedAt": "2026-11-07T10:42:19.022Z",
-            "fetchStrategy": "rss",
-            "section": "ip-legal",
-            "subCategory": "frand-licensing",
-            "subLabel": "FRAND & Licensing",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "id": "a34"
-          }
-        ]
-      },
-      "growth-areas": {
-        "generatedAt": "2026-11-07T10:42:23.469Z",
-        "date": "2026-11-07",
-        "section": "growth-areas",
-        "sectionTitle": "Growth Areas",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Data Center (3 articles). A total of 3 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Data Center: Key TakeawaysQualcomm stock fell about 11% this week after its earnings guidance for the December quarter came in below expectations. CEO Cristiano Amon says supply is the only thing limiting the comp",
-              "articleIds": [
-                "a15"
-              ],
-              "subCategory": "data-center"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Qualcomm CEO: Its Data Center Ramp Is “All Supply Bound,” Not Demand Bound",
-            "url": "https://www.tikr.com/blog/qualcomm-ceo-its-data-center-ramp-is-all-supply-bound-not-demand-bound?ref=yahoofinance&tlnk=yf-261106-qh2fx6f3&.tsrc=rss",
-            "description": "Key TakeawaysQualcomm stock fell about 11% this week after its earnings guidance for the December quarter came in below expectations. CEO Cristiano Amon says supply is the only thing limiting the company’s $5 billion data center revenue target for fiscal 2027.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T19:25:20.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "growth-areas",
-            "subCategory": "data-center",
-            "subLabel": "Data Center",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Key TakeawaysQualcomm stock fell about 11% this week after its earnings guidance for the December quarter came in below expectations. CEO Cristiano Amon says supply is the only thing limiting the company’s $5 billion data center revenue target for fiscal 2027.",
-            "id": "a15"
-          },
-          {
-            "title": "Qualcomm Rises 5% on Alphabet’s $548 Million Stake as CEO Sees a “Disconnect” on AI",
-            "url": "https://www.tikr.com/blog/qualcomm-rises-5-on-alphabets-548-million-stake-as-ceo-sees-a-disconnect-on-ai?ref=yahoofinance&tlnk=yf-261106-3hf3776h&.tsrc=rss",
-            "description": "Key TakeawaysQualcomm shares rose 5% today on Alphabet’s nearly $548 million stake. The stake backs Qualcomm’s data center push, still targeting $5 billion of revenue in fiscal 2027.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T18:20:50.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "growth-areas",
-            "subCategory": "data-center",
-            "subLabel": "Data Center",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Key TakeawaysQualcomm shares rose 5% today on Alphabet’s nearly $548 million stake. The stake backs Qualcomm’s data center push, still targeting $5 billion of revenue in fiscal 2027.",
-            "id": "a17"
-          },
-          {
-            "title": "Alphabet takes $548 million stake in partner Qualcomm in data center push - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlYcFdWcV9JU25ST013NGFEdWszTUFKS0xKNG5vYVhnVm1fbHFoa2lUWk16RGhqMmVXdzFkQ0NwRGcwaTdSdl82VjdUZWREdnhJZ1VIYXJUQzdWbVJCUTlySUJHVFFzc0M1QlNieFRSTU81bkF2MWpfbUlWQUxnUEhsUzdnUlBwRGo1a0hPcWh3VkFmYnJOX3E2UnE?oc=5",
-            "description": "Alphabet takes $548 million stake in partner Qualcomm in data center push Reuters",
-            "source": "Reuters",
-            "sourceId": "reuters",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T16:44:46.000Z",
-            "fetchedAt": "2026-11-07T10:42:22.300Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Reuters",
-            "section": "growth-areas",
-            "subCategory": "data-center",
-            "subLabel": "Data Center",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Alphabet takes $548 million stake in partner Qualcomm in data center push Reuters",
-            "id": "a21"
-          }
-        ]
-      },
-      "macro-environment": {
-        "generatedAt": "2026-11-07T10:42:23.469Z",
-        "date": "2026-11-07",
-        "section": "macro-environment",
-        "sectionTitle": "Macro",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (17 articles), market-performance (2 articles), Supply Chain (1 article). A total of 20 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Geopolitics & Export Controls: SoftBank, ABB explore China carve-out to salvage robotics deal, Bloomberg News reports Reuters",
-              "articleIds": [
-                "a1"
-              ],
-              "subCategory": "geopolitics-export-controls"
-            },
-            {
-              "text": "market-performance: Yahoo Finance Executive Editor Brian Sozzi gives his thoughts on the recent tech sell-off and what a bear market means for the AI trade. Plus, what the Qualcomm (QCOM) CEO and other business leaders a",
-              "articleIds": [
-                "a23"
-              ],
-              "subCategory": "market-performance"
-            },
-            {
-              "text": "Supply Chain: HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semicondu",
-              "articleIds": [
-                "a31"
-              ],
-              "subCategory": "supply-chain"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "SoftBank, ABB explore China carve-out to salvage robotics deal, Bloomberg News reports - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMV9yYXBHcG8tbzdLTG85N2NjSlNJTmgwUlVFSmU5eEM2WVdpQUtfY2U1SXJ0VkxJSWV6RXpDVnEtR0dHdzZQWnlmd2ZnRjZjdnZndzlOMzJqUjNwNmN1Y2tGQVBSUkdualpEdnNaRWRVbzV2cnR2YnJYaVR2amdURkZ4WHdGbENYN2QyYUd6UjlDTGZVUTVFQ0lKdExaZkNrM2NJYlhSZXRjY0N1aFNjcGJqVjM5ZlpfaHg2OXdCWmF0OHYwd0FndXo1dXI?oc=5",
-            "description": "SoftBank, ABB explore China carve-out to salvage robotics deal, Bloomberg News reports Reuters",
-            "source": "Reuters",
-            "sourceId": "reuters",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-07T09:55:43.000Z",
-            "fetchedAt": "2026-11-07T10:42:22.300Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Reuters",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "SoftBank, ABB explore China carve-out to salvage robotics deal, Bloomberg News reports Reuters",
-            "id": "a1"
-          },
-          {
-            "title": "A new Congress, a new opportunity to protect American inventors",
-            "url": "https://www.iam-media.com/article/new-congress-new-opportunity-protect-american-inventors",
-            "description": "Saturday Opinion: The new Congress must resist litigation funding restriction proposals that would weaken inventors’ ability to enforce their patents",
-            "source": "IAM",
-            "sourceId": "iam",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-07T09:30:00.000Z",
-            "fetchedAt": "2026-11-07T10:42:19.022Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Saturday Opinion: The new Congress must resist litigation funding restriction proposals that would weaken inventors’ ability to enforce their patents",
-            "id": "a2"
-          },
-          {
-            "title": "SoftBank, ABB Consider China Carve-Out to Salvage Robotics Deal",
-            "url": "https://www.bloomberg.com/news/articles/2026-11-07/softbank-abb-weigh-china-carve-out-to-salvage-robotics-deal",
-            "description": "SoftBank Group Corp. and ABB Ltd. are looking at carving out the Chinese part of a giant robotics deal as they explore ways to salvage a transaction blocked by Beijing, according to people familiar with the matter.",
-            "source": "Bloomberg",
-            "sourceId": "bloomberg",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-07T08:39:26.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.697Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "are looking at carving out the Chinese part of a giant robotics deal as they explore ways to salvage a transaction blocked by Beijing, according to people familiar with the matter.",
-            "id": "a3"
-          },
-          {
-            "title": "US lawmakers call Jensen Huang to closed-door briefing over China spying allegations and national security risks - 联合早报",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3luaUxtcmMwcktVR3BZMVRNR3Fqenk4MXNrQmUzeUhSaUN0WS1IRWZEcE9TMkprY1Zza2tidnpRczhjM1BzYUJkUmNfVDhLUUZHUy1YRm1TUVN3NUk1QUVPZ2ZIWnJIOTNDcmRlRjNISEFFWEhjZWc0NW0zNXN1cXFHSGVHZUk4bUNRbTZ6bktXYlFsQ1k1TEhNejV4UFpvNG1zaFVtdHk5STc1dXIyMEZYUjZxeHpHMmpJcVppVWhjSWxGM0dPbUh2SWQ1YXM?oc=5",
-            "description": "US lawmakers call Jensen Huang to closed-door briefing over China spying allegations and national security risks 联合早报",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-07T05:12:13.000Z",
-            "fetchedAt": "2026-11-07T10:42:23.420Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "联合早报",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "US lawmakers call Jensen Huang to closed-door briefing over China spying allegations and national security risks 联合早报",
-            "id": "a4"
-          },
-          {
-            "title": "Trump’s defeat heralds a US retreat",
-            "url": "https://www.ft.com/content/f80ff605-6f6e-4b5d-9fab-20276b78e9b7?syn-25a6b1a6=1",
-            "description": "American retrenchment could change Middle East balance of power and signify opportunities for China",
-            "source": "Financial Times",
-            "sourceId": "ft",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-07T05:00:34.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.894Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "American retrenchment could change Middle East balance of power and signify opportunities for China",
-            "id": "a5"
-          },
-          {
-            "title": "US believes Nvidia’s Huang had romantic relationship with alleged Chinese spy",
-            "url": "https://www.ft.com/content/a55a2a22-4479-4f93-a445-6147a5c6d790?syn-25a6b1a6=1",
-            "description": "American intelligence warned the tech boss was involved with executive recruited by China to gather information on US group",
-            "source": "Financial Times",
-            "sourceId": "ft",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-07T02:33:26.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.894Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "American intelligence warned the tech boss was involved with executive recruited by China to gather information on US group",
-            "id": "a6"
-          },
-          {
-            "title": "How the CHIPS Act Accelerates the Semiconductor Ecosystem - Mexico Business News",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSE5zQjhUY1AzN21UZHgtejlac3RKaGYtSlRMbVlxMm83NmFiQ0U5aUZHb2ZIWFRNa25ieVRZdDJZbllidmdrRlJZWG5aeUc1cmI3OVBaZFNUYW5qYzB4eTdWTUdwVFgzYWk0UFBfaGMxNDZ2SDRXemJlMnBlMTdvanN6YVlWX1NWZHNySDA3Q0p5TlB4Z3hwVjVDTEFBc0l1R0dGb093?oc=5",
-            "description": "How the CHIPS Act Accelerates the Semiconductor Ecosystem Mexico Business News",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T23:18:16.000Z",
-            "fetchedAt": "2026-11-07T10:42:23.420Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Mexico Business News",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "How the CHIPS Act Accelerates the Semiconductor Ecosystem Mexico Business News",
-            "id": "a7"
-          },
-          {
-            "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-            "url": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-            "description": "China's intelligence agency recruited Megaspeed executive Alice Huang to spy on Nvidia CEO Jensen Huang, according to The New York Times. The Ministry of State Security (MSS) enlisted her to glean information about American AI chips and \"potentially influence the company to push for its most advanced chips to be made available to China.\" Megaspeed is a customer of Nvidia's, and Alice Huang also has \"relationships with executives at the highest levels of the A.I. chip industry,\" including leaders at Gigabyte, the NYT says. Last week, the NYT reported that Jensen Huang was seen as the target of a \"Chinese spy plot\" and shared details about Al … Read the full story at The Verge.",
-            "source": "The Verge",
-            "sourceId": "the-verge",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-06T23:00:44.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.940Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "China's intelligence agency recruited Megaspeed executive Alice Huang to spy on Nvidia CEO Jensen Huang, according to The New York Times. The Ministry of State Security (MSS) enlisted her to glean information about American AI chips and \"potentially influence the company to push for its most advanced chips to be made available to China.\" Megaspeed is a customer of Nvidia's, and Alice Huang also has \"relationships with executives at the highest levels of the A.I. chip industry,\" including leaders at Gigabyte, the NYT says. Last week, the NYT reported that Jensen Huang was seen as the target of a \"Chinese spy plot\" and shared details about Al … Read the full story at The Verge.",
-            "id": "a8"
-          },
-          {
-            "title": "US warns China it must ‘immediately’ meet terms of Busan trade deal",
-            "url": "https://www.ft.com/content/391bb785-0247-4c39-b53b-35007187d603?syn-25a6b1a6=1",
-            "description": "Washington says Beijing is not fulfilling commitments to increase supply of rare earths and other critical products",
-            "source": "Financial Times",
-            "sourceId": "ft",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T22:53:51.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.894Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Washington says Beijing is not fulfilling commitments to increase supply of rare earths and other critical products",
-            "id": "a9"
-          },
-          {
-            "title": "OpenAI will keep investing in AI data centers despite election results, CFO tells CNBC",
-            "url": "https://www.cnbc.com/2026/11/06/open-ai-data-centers-election.html",
-            "description": "Voters across the country on Tuesday voiced their support for candidates who have pledged to place restrictions on data center development.",
-            "source": "CNBC",
-            "sourceId": "cnbc",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T22:25:58.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.319Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Voters across the country on Tuesday voiced their support for candidates who have pledged to place restrictions on data center development.",
-            "id": "a11"
-          },
-          {
-            "title": "Chinese AI Firm Slips Past US Chip Ban Through European Back Door - The Daily Caller",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRWEyS1F5dTBTSFViUTBYU0FJQTgzZG9xN093ZnA4d1h2VF9jRlY3eXFBbklDOTE1LWdiZm1PUF9mVC1YN2RXTkRrYTg1UFcxR21aQkJCVy03b0NKcnBVTTBVaGc4T3Mxc1NWTXJjQTBUSTB3MUVORWIzMmNKQW9LSTc3RVk3bEYyUGo2d2lMaTZUZ0hL?oc=5",
-            "description": "Chinese AI Firm Slips Past US Chip Ban Through European Back Door The Daily Caller",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T20:55:00.000Z",
-            "fetchedAt": "2026-11-07T10:42:23.420Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Daily Caller",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Chinese AI Firm Slips Past US Chip Ban Through European Back Door The Daily Caller",
-            "id": "a13"
-          },
-          {
-            "title": "All the latest updates on AI data centers",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
-            "description": "Massive new data centers are the physical foundation for tech companies’ hopes and dreams for AI. But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the world over their impact on power grids, utility bills, nearby communities, and the environment. Data centers were a major bipartisan issue ahead of the 2026 midterms, and voters largely opposed data center expansion at the polls. Tech giants like OpenAI and Amazon are promising to work more closely with local communities and cover their data center energy costs. But following the election, Democratic leaders are calling for further data center restrictions and slowdowns that the AI companies will have to grapple with. From audacious plans about data centers into space, heated local battles over buildouts, and potential environmental impacts, here’s The Verge’s news, coverage, and reporting surrounding data centers and the companies that are building them. Lame-duck Congress might actually do something: speed up energy projects “We are a data center first company,” AMD CEO Lisa Su says. OpenAI is stepping back from NDAs for data center projects This week in the big AI data center buildout. Data centers lost the midterms Maine Republican Susan Collins concedes Senate seat in a tech-fueled race. Democrat projected to win Ohio seat that Republicans warned could spell trouble for data centers. Data center-dense Texas turns blue. OpenAI is quietly renaming data centers ‘compute campuses’ OpenAI pitches data center power plants as a way to protect nearby areas Could data center backlash flip Florida? Prop 45 in California could be hiding a loophole for data centers Maine’s data center revolt will decide who controls the Senate Data centers could send US climate pollution skyrocketing AI has come for Arizona’s water This week in the big AI data center buildout. Voters in Texas agree: They hate data centers Highway robbers are targeting trucks carrying data center components. Data center backlash is uniting America Anthropic is burning gas to feed the AI boom It’s a good time to sell gray paint. Data centers could erase decades of air quality gains This week in the big AI data center buildout. Trump says paying communities a “dividend” could make data centers more popular. Texas is still permitting data centers despite a supposed statewide moratorium. The fossil fuel comeback is here Microsoft abandons the UK’s largest data center project. Amazon is funding a new nuclear plant in Indiana You’ve got to hear both sides? Neocloud CoreWeave’s bonds are distressed, and so am I. This week in the big AI data center buildout. A bipartisan bill aims to hold data centers accountable for their energy use. This week in the big AI data center buildout. Google’s power-hungry data centers crave nuclear energy A Japanese real estate company is building a data center in an underground tunnel. If a data center is camouflaged in the woods, will anyone hate it? Amazon writes scary blog warning communities not to block data centers The People of Utah vs. Kevin O’Leary South Park has a data center infestation. This week in the big AI data center buildout. Trump: “You’re going to see — data centers are going to be very popular.” Google is sending an AI satellite into space next week Data centers are black boxes, but California wants to change that Americans sour even more on data centers. California tightens rules on AI data center energy and water use Virginia governor creates an AI task force and moves to restrain data centers The AI data center e-waste problem is huge — and getting bigger This week in the big AI data center buildout. AI and data centers are incredibly unpopular in every poll This week in the big AI data center buildout. Is this the future of America? A Microsoft-backed data center has reportedly been running on unpermitted generators. Trump’s EPA wants to let data centers hide their air pollution This week in the big AI data center buildout. Now OpenAI’s former head of data centers is out. There’s a surge of new gas projects being built to power data centers in the US. The latest turn in the data center debate. This week in the big AI data center buildout. Nvidia guarantees up to $105 billion to support an OpenAI data center. This week in the big AI data center buildout. An Amazon data center could have the worst polluting power plant in the country The left and right agree on one thing: no data centers This week in the big AI data center buildout. AMD’s data center business is booming while gaming takes a backseat At least 37 people have reportedly been arrested for protesting data centers. Texas says data centers must pass an audit before connecting to the grid This week in the big AI data center buildout. Willie Nelson is pushing back against data centers in his hometown. Meta and BlackRock are building a data center campus together. The right-wing boomers protesting data centers have a lot in common with the left Utility companies promise to spare us from AI’s energy bill Meta reportedly considers leasing computing power to Anthropic. This week in the big AI data center buildout. AI’s power bill is here. New York becomes the first state to enact a data center moratorium The fight against AI data centers is just beginning Would you host part of an AI data center in your home? This week in the big AI data center buildout. Anthropic signs 20-year lease agreement for an AI data center in Kentucky. This week in the big AI data center buildout. Meta might launch its own cloud computing business. This week in the big AI data center buildout. Nvidia says its AI data center design runs hotter to use a lot less water Amazon employees say they’re facing termination for backing data center limits This week in the big AI data center buildout. xAI’s gas-powered data center is necessary for national security, DOJ argues. SpaceX reportedly rented out Colossus 1 AI data center after it ran into latency issues. Amazon’s data centers used 2.5 billion gallons of water last year This week in the big AI data center buildout. GM thinks EVs can help offset AI’s energy suck with vehicle-to-grid tech Amazon employees ask Seattle to put the brakes on new data centers The mayor of Shelbyville, Indiana, says only people who live in ‘shitty houses’ oppose data center New York lawmakers pass one-year ban on new data centers Kevin O’Leary agrees to downsize massive Utah data center This week in the big AI data center buildout. AI has a water problem — Google thinks it has a fix This week in the big AI data center buildout. Erin Brockovich created a map of data centers in the US. Anthropic is paying $15 billion a year for access to Elon Musk’s data centers What’s your score on the WSJ’s data center quiz? This week in the big AI data center buildout. The biggest data center ever is becoming a huge problem in Utah Use this map to find the data centers in your backyard Americans do not want AI data centers in their backyards This week in the big AI data center buildout. Data centers are coming for rural America Google may work with SpaceX to launch data centers into space. 43 percent of Americans blame data centers as a major reason for rising power bills. A 40,000-acre data center project was just approved in Utah, despite outcry from the community. A political battleground is forming around data centers. Are AI data centers coming to your area? Data centers will soon have to complete “mandatory” energy usage surveys. “A data center should not be a potential death sentence for a community’s health.” Iran threatens OpenAI’s Stargate data center in Abu Dhabi Senators are pushing to find out how much electricity data centers actually use Arm’s first CPU ever will plug into Meta’s AI data centers later this year Lake Tahoe has to look for a new power source as data center demand soars. How the spiraling Iran conflict could affect data centers and electricity costs Seven tech giants signed Trump’s pledge to keep electricity costs from spiking around data centers Trump claims tech companies will sign deals next week to pay for their own power supply Anthropic says it’ll try to keep its data centers from raising electricity costs How an ‘icepocalypse’ raises more questions about Meta’s biggest data center project Microsoft wants to rewire data centers to save space New York is considering two bills to rein in the AI industry Elon Musk is merging SpaceX and xAI to build data centers in space — or so he says It’s a new heyday for gas thanks to data centers Microsoft gets approval to build 15 data centers in Mount Pleasant, Wisconsin. Meta is spending millions to convince people that data centers are cool and you like them The winter storm tested power grids straining to accommodate AI data centers Microsoft wants to build 15 data centers in Mount Pleasant, Wisconsin. OpenAI says its data centers will pay for their own energy and limit water usage ICE hits Meta data center project. Amazon is buying copper harvested by bacteria for its data centers Microsoft scrambles to quell fury around its new AI data centers Data center projects are dropping like flies. That’s a lot of money for just one data center job. Alphabet is acquiring a data center company. Communities are rising up against data centers — and winning Democratic lawmakers are investigating data centers’ impact on electricity costs Billionaires want data centers everywhere, including space AI’s water and electricity use soars in 2025 Racks of AI chips are too damn heavy The scramble to launch data centers into space is heating up Data center construction moratorium is gaining steam Satya Nadella acknowledged that data centers are “putting a lot of pressure” on power grids. The largest power grid system in the US is considering rolling blackouts because of energy-hungry data centers. Data centers in Oregon might be helping to drive an increase in cancer and miscarriages Nvidia says some AI GPUs are ‘sold out,’ grows data center business by $10B in just three months Data centers are already influencing the global forecast for clean energy. Anthropic will invest $50 billion in building AI data centers in the US Google has a ‘moonshot’ plan for AI data centers in space Google is turning on the gas for its data centers Why data centers are building their own power plants Electricity costs are up to 267 percent higher than they used to be in communities near data centers. Microsoft says this new cooling method could enable more powerful chips and efficient data centers OpenAI, Oracle, and SoftBank announced five new AI data centers as part of Stargate. Microsoft is turning Foxconn’s empty buildings into the ‘world’s most powerful’ AI data center Nvidia invests $5 billion into Intel to jointly develop PC and data center chips Tech companies ‘be on alert,’ NAACP says with new guiding principles for data centers Meta faces Democratic probe into plans to power a giant data center with gas Amazon is investing billions more into its Mississippi data centers. Mark Zuckerberg wants you to know he has a big AI data center, too Bill Gates’ nuclear energy startup inks new data center deal OpenAI and SoftBank are starting a $500 billion AI data center company CBS News reports OpenAI, Oracle, and Softbank will announce a “Stargate” AI data center project. Joe Biden signs executive order to speed AI data center construction Go read this report on Arizona data centers and those without power in the state. Google’s future data centers will be built next to solar and wind farms Meta is putting a $10 billion AI data center in Louisiana. xAI competitors are flying spy planes over the ‘Colossus’ data center. New AI data centers could raise Americans’ electricity bills. Some Memphis residents are pissed about xAI’s new data center. Can Meta clean up its data centers with geothermal energy? xAI faces accusations its data center is polluting the air. This climate tech startup wants to capture carbon and help data centers cool down Google plans to reuse heat after expanding a data center for AI AI and crypto mining are driving up data centers’ energy use Google’s new geothermal energy project is up and running The environmental impact of the AI revolution is starting to come into focus How data centers at public pools can keep swimmers warm Can hydrogen fuel cells power Microsoft data centers?",
-            "source": "The Verge",
-            "sourceId": "the-verge",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-06T20:02:22.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.940Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "regulators",
-              "platform-partner"
-            ],
-            "summary": "Massive new data centers are the physical foundation for tech companies’ hopes and dreams for AI. But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the world over their impact on power grids, utility bills, nearby communities, and the environment. Data centers were a major bipartisan issue ahead of the 2026 midterms, and voters largely opposed data center expansion at the polls. Tech giants like OpenAI and Amazon are promising to work more closely with local communities and cover their data center energy costs. But following the election, Democratic leaders are calling for further data center restrictions and slowdowns that the AI companies will have to grapple with.",
-            "id": "a14"
-          },
-          {
-            "title": "After the midterms, is the AI industry in for a rough two years?",
-            "url": "https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/",
-            "description": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center development. And even when data centers weren’t on the ballot directly, they were a […]",
-            "source": "TechCrunch",
-            "sourceId": "techcrunch",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-06T17:23:52.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.356Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center development. And even when data centers weren’t on the ballot directly, they were a […]",
-            "id": "a20"
-          },
-          {
-            "title": "$3 trillion wipe-out, CEOs on the volatility of politics, and the status of the AI trade",
-            "url": "https://finance.yahoo.com/video/3-trillion-wipe-out-ceos-on-the-volatility-of-politics-and-the-status-of-the-ai-trade-151554253.html?.tsrc=rss",
-            "description": "Yahoo Finance Executive Editor Brian Sozzi gives his thoughts on the recent tech sell-off and what a bear market means for the AI trade. Plus, what the Qualcomm (QCOM) CEO and other business leaders are saying about the volatile state of politics. Sozzi sits down for a 1-on-1 with Affirm (AFRM) CEO Max Levchin to discuss the company's earnings and the midterm results.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T15:15:54.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Yahoo Finance Executive Editor Brian Sozzi gives his thoughts on the recent tech sell-off and what a bear market means for the AI trade. Plus, what the Qualcomm (QCOM) CEO and other business leaders are saying about the volatile state of politics. Sozzi sits down for a 1-on-1 with Affirm (AFRM) CEO Max Levchin to discuss the company's earnings and the midterm results.",
-            "id": "a23"
-          },
-          {
-            "title": "A $25 Billion Fund Just Bought These 3 Stocks",
-            "url": "https://www.tikr.com/blog/arga-investment-management-bought-nokia-qualcomm-alphabet?ref=yahoofinance&tlnk=yf-261106-xw2jhg8h&.tsrc=rss",
-            "description": "Key TakeawaysA $25 billion fund made Nokia (NOK), Qualcomm (QCOM:NASDAQ), and Alphabet (GOOGL:NASDAQ) its three biggest new or added positions in Q3. All three stocks have fallen since Sept.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T15:15:04.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.446Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Key TakeawaysA $25 billion fund made Nokia (NOK), Qualcomm (QCOM:NASDAQ), and Alphabet (GOOGL:NASDAQ) its three biggest new or added positions in Q3. All three stocks have fallen since Sept.",
-            "id": "a24"
-          },
-          {
-            "title": "Expected Decoupling Fails: Why BTC Returns to the Shadow of US Stocks Amid the AI Sell-Off Wave - 深潮TechFlow",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SZU9wbVhkTF9FMWI5Rl9Vd0dONlk1MjROelpYaFdIckJselc0aXUwYzVRcllBX0ZROU1GWFBNWnd2Y2xiX2kxWGhBaUtUcXJ2bG1Xd1dBQmxJZDdM?oc=5",
-            "description": "Expected Decoupling Fails: Why BTC Returns to the Shadow of US Stocks Amid the AI Sell-Off Wave 深潮TechFlow",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T15:04:02.000Z",
-            "fetchedAt": "2026-11-07T10:42:23.420Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "深潮TechFlow",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Expected Decoupling Fails: Why BTC Returns to the Shadow of US Stocks Amid the AI Sell-Off Wave 深潮TechFlow",
-            "id": "a27"
-          },
-          {
-            "title": "Deepest pockets set EU chip priorities, warns Chips Act negotiator - EU Perspectives",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGRZVm4ybVRNQXczbFUzZU9QVmh0d01rTUZ4Wl9Ecm03WjJobjN5MEZkaC02YUhubXp3aHViQzVtWXh1LUFrRkF6VnpXcUpINDRfUUh1U095RDQwVXRPT1pTNlFoM2dxTHlwekVoYXhOd293SUxuT1p4RTdIZGhtTWRjc0RRd2FnamRtYm5FeXQ1d1pYbS1OM0dpcGdwZ21FTVE?oc=5",
-            "description": "Deepest pockets set EU chip priorities, warns Chips Act negotiator EU Perspectives",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T11:39:01.000Z",
-            "fetchedAt": "2026-11-07T10:42:23.420Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "EU Perspectives",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Deepest pockets set EU chip priorities, warns Chips Act negotiator EU Perspectives",
-            "id": "a28"
-          },
-          {
-            "title": "House Republicans Summon Nvidia's Jensen Huang for Closed-Door Briefing on Alleged China Spy Ties - BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tT0MySXBvejZjdHZ1SmNZMVVfWHB2NHhRUHh3bHpoWGNGSXoxUXN4QW5PMTh4aTB3eENvelA5RFNHOVAxc1BMUURWMVdsX1M4VVZjaE52LUxoYTJmaHJaUE9yal9ZZWxwQVlrR1lCY3JFbi1UWlE?oc=5",
-            "description": "House Republicans Summon Nvidia's Jensen Huang for Closed-Door Briefing on Alleged China Spy Ties BigGo Finance",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-06T11:05:00.000Z",
-            "fetchedAt": "2026-11-07T10:42:23.420Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "BigGo Finance",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "House Republicans Summon Nvidia's Jensen Huang for Closed-Door Briefing on Alleged China Spy Ties BigGo Finance",
-            "id": "a29"
-          },
-          {
-            "title": "Chip Industry Week In Review",
-            "url": "https://semiengineering.com/chip-industry-week-in-review-163/",
-            "description": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "source": "Semiconductor Engineering",
-            "sourceId": "semiconductor-engineering",
-            "sourceGroup": "semiconductor",
-            "publishedAt": "2026-11-06T08:01:01.000Z",
-            "fetchedAt": "2026-11-07T10:42:18.029Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "supply-chain",
-            "subLabel": "Supply Chain",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "id": "a31"
-          },
-          {
-            "title": "China blocks SoftBank, ABB robotics deal",
-            "url": "https://www.mobileworldlive.com/ai-cloud/china-blocks-softbank-abb-robotics-deal/",
-            "description": "SoftBank Group’s proposed $5.4 billion deal to acquire ABB’s industrial robot business has been blocked by Chinese regulators, in a major blow to the Japanese company’s well-publicised ambitions around physical AI. The post China blocks SoftBank, ABB robotics deal appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-05T13:48:41.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.405Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "SoftBank Group’s proposed $5.4 billion deal to acquire ABB’s industrial robot business has been blocked by Chinese regulators, in a major blow to the Japanese company’s well-publicised ambitions around physical AI. The post China blocks SoftBank, ABB robotics deal appeared first on Mobile World Live.",
-            "id": "a32"
-          }
-        ]
-      },
-      "competitors": {
-        "generatedAt": "2026-11-07T10:42:23.469Z",
-        "date": "2026-11-07",
-        "section": "competitors",
-        "sectionTitle": "Competitors",
-        "briefing": {
-          "summary": "One article today covering Wireless Communication. The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-          "keyTakeaways": [
-            {
-              "text": "Wireless Communication: The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-              "articleIds": [
-                "a33"
-              ],
-              "subCategory": "wireless"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Qualcomm’s annual licensing revenue of nearly $5.6B fueled by Apple, Huawei, Transsion patent agreement renewals",
-            "url": "https://ipfray.com/qualcomms-annual-licensing-revenue-of-nearly-5-6b-fueled-by-apple-huawei-transsion-patent-agreement-renewals/",
-            "description": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-05T08:28:31.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.541Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [
-              "apple",
-              "huawei"
-            ],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "id": "a33"
-          }
-        ]
-      },
-      "stakeholders": {
-        "generatedAt": "2026-11-07T10:42:23.469Z",
-        "date": "2026-11-07",
-        "section": "stakeholders",
-        "sectionTitle": "Key Stakeholders",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (1 article), Geopolitics & Export Controls (1 article), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Platform & Ecosystem Partners: Google Acquires Qualcomm Stake Through Modular Purchase The Information",
-              "articleIds": [
-                "a12"
-              ],
-              "subCategory": "platform-partner"
-            },
-            {
-              "text": "Geopolitics & Export Controls: Massive new data centers are the physical foundation for tech companies’ hopes and dreams for AI. But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the w",
-              "articleIds": [
-                "a14"
-              ],
-              "subCategory": "geopolitics-export-controls"
-            },
-            {
-              "text": "Mobile Chips: Google parent Alphabet disclosed a $548 million stake in Qualcomm, a long-time partner, which is trying to build a data centre business while its smartphone chip sales slump. The post Alphabet reveals",
-              "articleIds": [
-                "a25"
-              ],
-              "subCategory": "mobile-chips"
-            },
-            {
-              "text": "Supply Chain: HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semicondu",
-              "articleIds": [
-                "a31"
-              ],
-              "subCategory": "supply-chain"
-            },
-            {
-              "text": "Wireless Communication: The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-              "articleIds": [
-                "a33"
-              ],
-              "subCategory": "wireless"
-            },
-            {
-              "text": "FRAND & Licensing: Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-              "articleIds": [
-                "a34"
-              ],
-              "subCategory": "frand-licensing"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Google Acquires Qualcomm Stake Through Modular Purchase - The Information",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQjlTcXZtdTBHZTdNa2U4bk9lbWR2UTVCYjQxa1RocHBMdnZqS2w2NnlPRXZGQnVGYmZpYlJ1cHY2VVl2OXFzQldMdDdiQVhpQjlaekJSOHBkUDU3VEZ1VnpDLXBId05SSnNiZUpYZUhUSXlwVFFKSGI5NXE0QllvVXZKdFpXbXM?oc=5",
-            "description": "Google Acquires Qualcomm Stake Through Modular Purchase The Information",
-            "source": "The Information",
-            "sourceId": "the-information",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-06T21:15:00.000Z",
-            "fetchedAt": "2026-11-07T10:42:23.350Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Information",
-            "section": "stakeholders",
-            "subCategory": "platform-partner",
-            "subLabel": "Platform & Ecosystem Partners",
-            "competitors": [],
-            "stakeholders": [
-              "platform-partner"
-            ],
-            "summary": "Google Acquires Qualcomm Stake Through Modular Purchase The Information",
-            "id": "a12"
-          },
-          {
-            "title": "All the latest updates on AI data centers",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
-            "description": "Massive new data centers are the physical foundation for tech companies’ hopes and dreams for AI. But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the world over their impact on power grids, utility bills, nearby communities, and the environment. Data centers were a major bipartisan issue ahead of the 2026 midterms, and voters largely opposed data center expansion at the polls. Tech giants like OpenAI and Amazon are promising to work more closely with local communities and cover their data center energy costs. But following the election, Democratic leaders are calling for further data center restrictions and slowdowns that the AI companies will have to grapple with. From audacious plans about data centers into space, heated local battles over buildouts, and potential environmental impacts, here’s The Verge’s news, coverage, and reporting surrounding data centers and the companies that are building them. Lame-duck Congress might actually do something: speed up energy projects “We are a data center first company,” AMD CEO Lisa Su says. OpenAI is stepping back from NDAs for data center projects This week in the big AI data center buildout. Data centers lost the midterms Maine Republican Susan Collins concedes Senate seat in a tech-fueled race. Democrat projected to win Ohio seat that Republicans warned could spell trouble for data centers. Data center-dense Texas turns blue. OpenAI is quietly renaming data centers ‘compute campuses’ OpenAI pitches data center power plants as a way to protect nearby areas Could data center backlash flip Florida? Prop 45 in California could be hiding a loophole for data centers Maine’s data center revolt will decide who controls the Senate Data centers could send US climate pollution skyrocketing AI has come for Arizona’s water This week in the big AI data center buildout. Voters in Texas agree: They hate data centers Highway robbers are targeting trucks carrying data center components. Data center backlash is uniting America Anthropic is burning gas to feed the AI boom It’s a good time to sell gray paint. Data centers could erase decades of air quality gains This week in the big AI data center buildout. Trump says paying communities a “dividend” could make data centers more popular. Texas is still permitting data centers despite a supposed statewide moratorium. The fossil fuel comeback is here Microsoft abandons the UK’s largest data center project. Amazon is funding a new nuclear plant in Indiana You’ve got to hear both sides? Neocloud CoreWeave’s bonds are distressed, and so am I. This week in the big AI data center buildout. A bipartisan bill aims to hold data centers accountable for their energy use. This week in the big AI data center buildout. Google’s power-hungry data centers crave nuclear energy A Japanese real estate company is building a data center in an underground tunnel. If a data center is camouflaged in the woods, will anyone hate it? Amazon writes scary blog warning communities not to block data centers The People of Utah vs. Kevin O’Leary South Park has a data center infestation. This week in the big AI data center buildout. Trump: “You’re going to see — data centers are going to be very popular.” Google is sending an AI satellite into space next week Data centers are black boxes, but California wants to change that Americans sour even more on data centers. California tightens rules on AI data center energy and water use Virginia governor creates an AI task force and moves to restrain data centers The AI data center e-waste problem is huge — and getting bigger This week in the big AI data center buildout. AI and data centers are incredibly unpopular in every poll This week in the big AI data center buildout. Is this the future of America? A Microsoft-backed data center has reportedly been running on unpermitted generators. Trump’s EPA wants to let data centers hide their air pollution This week in the big AI data center buildout. Now OpenAI’s former head of data centers is out. There’s a surge of new gas projects being built to power data centers in the US. The latest turn in the data center debate. This week in the big AI data center buildout. Nvidia guarantees up to $105 billion to support an OpenAI data center. This week in the big AI data center buildout. An Amazon data center could have the worst polluting power plant in the country The left and right agree on one thing: no data centers This week in the big AI data center buildout. AMD’s data center business is booming while gaming takes a backseat At least 37 people have reportedly been arrested for protesting data centers. Texas says data centers must pass an audit before connecting to the grid This week in the big AI data center buildout. Willie Nelson is pushing back against data centers in his hometown. Meta and BlackRock are building a data center campus together. The right-wing boomers protesting data centers have a lot in common with the left Utility companies promise to spare us from AI’s energy bill Meta reportedly considers leasing computing power to Anthropic. This week in the big AI data center buildout. AI’s power bill is here. New York becomes the first state to enact a data center moratorium The fight against AI data centers is just beginning Would you host part of an AI data center in your home? This week in the big AI data center buildout. Anthropic signs 20-year lease agreement for an AI data center in Kentucky. This week in the big AI data center buildout. Meta might launch its own cloud computing business. This week in the big AI data center buildout. Nvidia says its AI data center design runs hotter to use a lot less water Amazon employees say they’re facing termination for backing data center limits This week in the big AI data center buildout. xAI’s gas-powered data center is necessary for national security, DOJ argues. SpaceX reportedly rented out Colossus 1 AI data center after it ran into latency issues. Amazon’s data centers used 2.5 billion gallons of water last year This week in the big AI data center buildout. GM thinks EVs can help offset AI’s energy suck with vehicle-to-grid tech Amazon employees ask Seattle to put the brakes on new data centers The mayor of Shelbyville, Indiana, says only people who live in ‘shitty houses’ oppose data center New York lawmakers pass one-year ban on new data centers Kevin O’Leary agrees to downsize massive Utah data center This week in the big AI data center buildout. AI has a water problem — Google thinks it has a fix This week in the big AI data center buildout. Erin Brockovich created a map of data centers in the US. Anthropic is paying $15 billion a year for access to Elon Musk’s data centers What’s your score on the WSJ’s data center quiz? This week in the big AI data center buildout. The biggest data center ever is becoming a huge problem in Utah Use this map to find the data centers in your backyard Americans do not want AI data centers in their backyards This week in the big AI data center buildout. Data centers are coming for rural America Google may work with SpaceX to launch data centers into space. 43 percent of Americans blame data centers as a major reason for rising power bills. A 40,000-acre data center project was just approved in Utah, despite outcry from the community. A political battleground is forming around data centers. Are AI data centers coming to your area? Data centers will soon have to complete “mandatory” energy usage surveys. “A data center should not be a potential death sentence for a community’s health.” Iran threatens OpenAI’s Stargate data center in Abu Dhabi Senators are pushing to find out how much electricity data centers actually use Arm’s first CPU ever will plug into Meta’s AI data centers later this year Lake Tahoe has to look for a new power source as data center demand soars. How the spiraling Iran conflict could affect data centers and electricity costs Seven tech giants signed Trump’s pledge to keep electricity costs from spiking around data centers Trump claims tech companies will sign deals next week to pay for their own power supply Anthropic says it’ll try to keep its data centers from raising electricity costs How an ‘icepocalypse’ raises more questions about Meta’s biggest data center project Microsoft wants to rewire data centers to save space New York is considering two bills to rein in the AI industry Elon Musk is merging SpaceX and xAI to build data centers in space — or so he says It’s a new heyday for gas thanks to data centers Microsoft gets approval to build 15 data centers in Mount Pleasant, Wisconsin. Meta is spending millions to convince people that data centers are cool and you like them The winter storm tested power grids straining to accommodate AI data centers Microsoft wants to build 15 data centers in Mount Pleasant, Wisconsin. OpenAI says its data centers will pay for their own energy and limit water usage ICE hits Meta data center project. Amazon is buying copper harvested by bacteria for its data centers Microsoft scrambles to quell fury around its new AI data centers Data center projects are dropping like flies. That’s a lot of money for just one data center job. Alphabet is acquiring a data center company. Communities are rising up against data centers — and winning Democratic lawmakers are investigating data centers’ impact on electricity costs Billionaires want data centers everywhere, including space AI’s water and electricity use soars in 2025 Racks of AI chips are too damn heavy The scramble to launch data centers into space is heating up Data center construction moratorium is gaining steam Satya Nadella acknowledged that data centers are “putting a lot of pressure” on power grids. The largest power grid system in the US is considering rolling blackouts because of energy-hungry data centers. Data centers in Oregon might be helping to drive an increase in cancer and miscarriages Nvidia says some AI GPUs are ‘sold out,’ grows data center business by $10B in just three months Data centers are already influencing the global forecast for clean energy. Anthropic will invest $50 billion in building AI data centers in the US Google has a ‘moonshot’ plan for AI data centers in space Google is turning on the gas for its data centers Why data centers are building their own power plants Electricity costs are up to 267 percent higher than they used to be in communities near data centers. Microsoft says this new cooling method could enable more powerful chips and efficient data centers OpenAI, Oracle, and SoftBank announced five new AI data centers as part of Stargate. Microsoft is turning Foxconn’s empty buildings into the ‘world’s most powerful’ AI data center Nvidia invests $5 billion into Intel to jointly develop PC and data center chips Tech companies ‘be on alert,’ NAACP says with new guiding principles for data centers Meta faces Democratic probe into plans to power a giant data center with gas Amazon is investing billions more into its Mississippi data centers. Mark Zuckerberg wants you to know he has a big AI data center, too Bill Gates’ nuclear energy startup inks new data center deal OpenAI and SoftBank are starting a $500 billion AI data center company CBS News reports OpenAI, Oracle, and Softbank will announce a “Stargate” AI data center project. Joe Biden signs executive order to speed AI data center construction Go read this report on Arizona data centers and those without power in the state. Google’s future data centers will be built next to solar and wind farms Meta is putting a $10 billion AI data center in Louisiana. xAI competitors are flying spy planes over the ‘Colossus’ data center. New AI data centers could raise Americans’ electricity bills. Some Memphis residents are pissed about xAI’s new data center. Can Meta clean up its data centers with geothermal energy? xAI faces accusations its data center is polluting the air. This climate tech startup wants to capture carbon and help data centers cool down Google plans to reuse heat after expanding a data center for AI AI and crypto mining are driving up data centers’ energy use Google’s new geothermal energy project is up and running The environmental impact of the AI revolution is starting to come into focus How data centers at public pools can keep swimmers warm Can hydrogen fuel cells power Microsoft data centers?",
-            "source": "The Verge",
-            "sourceId": "the-verge",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-06T20:02:22.000Z",
-            "fetchedAt": "2026-11-07T10:42:16.940Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "regulators",
-              "platform-partner"
-            ],
-            "summary": "Massive new data centers are the physical foundation for tech companies’ hopes and dreams for AI. But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the world over their impact on power grids, utility bills, nearby communities, and the environment. Data centers were a major bipartisan issue ahead of the 2026 midterms, and voters largely opposed data center expansion at the polls. Tech giants like OpenAI and Amazon are promising to work more closely with local communities and cover their data center energy costs. But following the election, Democratic leaders are calling for further data center restrictions and slowdowns that the AI companies will have to grapple with.",
-            "id": "a14"
-          },
-          {
-            "title": "Alphabet reveals $548M Qualcomm stake",
-            "url": "https://www.mobileworldlive.com/google/alphabet-reveals-548m-qualcomm-stake/",
-            "description": "Google parent Alphabet disclosed a $548 million stake in Qualcomm, a long-time partner, which is trying to build a data centre business while its smartphone chip sales slump. The post Alphabet reveals $548M Qualcomm stake appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-06T15:14:19.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.405Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [
-              "platform-partner"
-            ],
-            "summary": "Google parent Alphabet disclosed a $548 million stake in Qualcomm, a long-time partner, which is trying to build a data centre business while its smartphone chip sales slump. The post Alphabet reveals $548M Qualcomm stake appeared first on Mobile World Live.",
-            "id": "a25"
-          },
-          {
-            "title": "Chip Industry Week In Review",
-            "url": "https://semiengineering.com/chip-industry-week-in-review-163/",
-            "description": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "source": "Semiconductor Engineering",
-            "sourceId": "semiconductor-engineering",
-            "sourceGroup": "semiconductor",
-            "publishedAt": "2026-11-06T08:01:01.000Z",
-            "fetchedAt": "2026-11-07T10:42:18.029Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "supply-chain",
-            "subLabel": "Supply Chain",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "HBM smuggling routes into China; Nvidia H200s held in Hong Kong; Micron pauses Taiwan fab work; Samsung expands HBM base-die capacity; Oracle-Tencent AI chip deal collapses; Bosch builds out semiconductors; S. Korea boosts AI and chip spending; Marvell-Lumentum deal draws scrutiny; more acquisitions, market reports and earnings. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "id": "a31"
-          },
-          {
-            "title": "Qualcomm’s annual licensing revenue of nearly $5.6B fueled by Apple, Huawei, Transsion patent agreement renewals",
-            "url": "https://ipfray.com/qualcomms-annual-licensing-revenue-of-nearly-5-6b-fueled-by-apple-huawei-transsion-patent-agreement-renewals/",
-            "description": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-05T08:28:31.000Z",
-            "fetchedAt": "2026-11-07T10:42:21.541Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "wireless",
-            "subLabel": "Wireless Communication",
-            "competitors": [
-              "apple",
-              "huawei"
-            ],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The company’s 5G renewal cycle has come to an end and will restart in FY 2030, with FY 2027 marking the start of its non-handset revenue inflection.",
-            "id": "a33"
-          },
-          {
-            "title": "Qualcomm completes 5G licence renewals as annual licensing revenue holds near $5.6 billion",
-            "url": "https://www.iam-media.com/article/qualcomm-completes-5g-licence-renewals-annual-licensing-revenue-holds-near-56-billion",
-            "description": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "source": "IAM",
-            "sourceId": "iam",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-04T23:12:13.000Z",
-            "fetchedAt": "2026-11-07T10:42:19.022Z",
-            "fetchStrategy": "rss",
-            "section": "ip-legal",
-            "subCategory": "frand-licensing",
-            "subLabel": "FRAND & Licensing",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "Agreements with Apple, Huawei and Transsion maintain royalty rates, its finance chief says, and provide stability ahead of the next renewal cycle in fiscal 2030 to 2033",
-            "id": "a34"
-          }
-        ]
-      }
-    },
-    "totalArticles": 42
   },
   "archive-2026-11-08": {
     "generatedAt": "2026-11-08T13:54:53.174Z",
@@ -32929,11 +32090,11 @@ export const NEWS_DATA = {
     "totalArticles": 51
   },
   "archive-2026-12-08": {
-    "generatedAt": "2026-12-07T23:20:26.412Z",
+    "generatedAt": "2026-12-08T08:37:43.196Z",
     "date": "2026-12-08",
     "sections": {
       "core-businesses": {
-        "generatedAt": "2026-12-07T23:20:26.410Z",
+        "generatedAt": "2026-12-08T08:37:43.194Z",
         "date": "2026-12-08",
         "section": "core-businesses",
         "sectionTitle": "Core Businesses",
@@ -32943,7 +32104,7 @@ export const NEWS_DATA = {
             {
               "text": "Semiconductors: QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move in",
               "articleIds": [
-                "a3"
+                "a25"
               ],
               "subCategory": "semiconductors"
             }
@@ -32958,7 +32119,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T22:06:40.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.304Z",
+            "fetchedAt": "2026-12-08T08:37:36.969Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -32966,12 +32127,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
-            "id": "a3"
+            "id": "a25"
           }
         ]
       },
       "ip-legal": {
-        "generatedAt": "2026-12-07T23:20:26.410Z",
+        "generatedAt": "2026-12-08T08:37:43.194Z",
         "date": "2026-12-08",
         "section": "ip-legal",
         "sectionTitle": "IP & Legal",
@@ -32981,7 +32142,7 @@ export const NEWS_DATA = {
             {
               "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
               "articleIds": [
-                "a38"
+                "a46"
               ],
               "subCategory": "ip"
             }
@@ -32996,7 +32157,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-06T11:30:32.000Z",
-            "fetchedAt": "2026-12-07T23:20:21.976Z",
+            "fetchedAt": "2026-12-08T08:37:39.146Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33009,12 +32170,12 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-            "id": "a38"
+            "id": "a46"
           }
         ]
       },
       "growth-areas": {
-        "generatedAt": "2026-12-07T23:20:26.410Z",
+        "generatedAt": "2026-12-08T08:37:43.194Z",
         "date": "2026-12-08",
         "section": "growth-areas",
         "sectionTitle": "Growth Areas",
@@ -33024,7 +32185,7 @@ export const NEWS_DATA = {
             {
               "text": "Data Center: Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
               "articleIds": [
-                "a39"
+                "a47"
               ],
               "subCategory": "data-center"
             }
@@ -33039,7 +32200,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-06T07:04:23.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.304Z",
+            "fetchedAt": "2026-12-08T08:37:36.969Z",
             "fetchStrategy": "rss",
             "section": "growth-areas",
             "subCategory": "data-center",
@@ -33047,29 +32208,43 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-            "id": "a39"
+            "id": "a47"
           }
         ]
       },
       "macro-environment": {
-        "generatedAt": "2026-12-07T23:20:26.410Z",
+        "generatedAt": "2026-12-08T08:37:43.194Z",
         "date": "2026-12-08",
         "section": "macro-environment",
         "sectionTitle": "Macro",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (32 articles), market-performance (3 articles). A total of 35 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles), Supply Chain (1 article). A total of 43 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "Geopolitics & Export Controls: Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+              "text": "Geopolitics & Export Controls: Japan to add 6 dual-use technologies to export control list Japan Wire by Kyodo News",
               "articleIds": [
                 "a1"
               ],
               "subCategory": "geopolitics-export-controls"
             },
             {
+              "text": "Supply Chain: Washington seeks to expand domestic processing capacity to break China’s metals dominance",
+              "articleIds": [
+                "a4"
+              ],
+              "subCategory": "supply-chain"
+            },
+            {
+              "text": "Customers & Partners: Tim Teter rejects idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+              "articleIds": [
+                "a10"
+              ],
+              "subCategory": "customers-partners"
+            },
+            {
               "text": "market-performance: QUALCOMM Incorporated (QCOM.O) | Stock Price & Latest News Reuters",
               "articleIds": [
-                "a19"
+                "a36"
               ],
               "subCategory": "market-performance"
             }
@@ -33077,24 +32252,44 @@ export const NEWS_DATA = {
         },
         "articles": [
           {
-            "title": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens - Dailyhunt",
-            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUVBidUlDZkExMVNmN0p1NjU2ZVpJUThzUE5ETUVHRUJzaXRfd09FWXRsVHFCVWVXTlJxYWxaSS1nUUtfV1I4ZHBybEpFZE1hYVdCUTNvaDRtUmJoT3V0eTVyMGdZQUZ5TlE1SmxWUV9xUkM3STEwYlo4bjA4MVU4RVNYZUdIak5oaVFOXzdNc3FnU0gxUk9ZR0NNRGhna2NXRFBEandBVjRldnJlcWlJMnd1MDJxUHg1Y0JudU5HWWtxSkt0TF9LYV9GeHByd1BpREMwZDM2N2JTNnVDZjJOeWVzcWhldWVzTXd5TjBZZWdCcUZXQldoUVp2bUQwM1JBcGt4dVhtVzhpVTVSNFRxMXExbHI?oc=5",
-            "description": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+            "title": "Japan to add 6 dual-use technologies to export control list - Japan Wire by Kyodo News",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kVFRFckNIbVM4Q2pPTGRVM0dIUERKeGJEemZvQ1AwSXdkbHpQSUNjSTFRWDVwbG1YYndPeXpnc1BEaDJUM3ZJQ3VkSjA0WUtOcjNtV3FkbkY2dw?oc=5",
+            "description": "Japan to add 6 dual-use technologies to export control list Japan Wire by Kyodo News",
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T22:59:42.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "publishedAt": "2026-12-08T07:34:00.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
             "fetchStrategy": "google-news",
-            "googleNewsSource": "Dailyhunt",
+            "googleNewsSource": "Japan Wire by Kyodo News",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+            "summary": "Japan to add 6 dual-use technologies to export control list Japan Wire by Kyodo News",
             "id": "a1"
+          },
+          {
+            "title": "\"Jensen Huang Is Not Under Investigation\": JD Vance Urges Congress To Tighten AI Chip Export Control - Business Today",
+            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVWVQdGhrSTE3aldpNlpvUjRMM0lGdkdBTVhZRE5nemFWdmVoV3VZR1Q4c09TbWdpeGlYb2RuRHl5RFh1UGtfU1BENGZ4ZHJ3TGhPenhuU3dwd3g3R0dRWTVzVEFaT0w3b1VvSHJ3X0JGTnVMSGtrZlNKLWVCUXJTbkFKOHVLOEpwMWJraXM2eUVJWXk5b2R5eXJ1Q1FHSHNaYzZvWlR3ZWV5Mi1NZ0NTdVVtalRVSWdwVFM0Wm54VDVrRmtabG9MLUU1Z21YelJaUDY5SHdJMmlaU3FQV2xJZWRUQ2pVTHpiS0dBS0dnUW9IcHgyNnN0aEtfcVpITmlDX3c?oc=5",
+            "description": "\"Jensen Huang Is Not Under Investigation\": JD Vance Urges Congress To Tighten AI Chip Export Control Business Today",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T06:50:24.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Business Today",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "\"Jensen Huang Is Not Under Investigation\": JD Vance Urges Congress To Tighten AI Chip Export Control Business Today",
+            "id": "a2"
           },
           {
             "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
@@ -33103,8 +32298,8 @@ export const NEWS_DATA = {
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T22:28:07.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
+            "publishedAt": "2026-12-08T06:05:03.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Just Security",
             "geopoliticalBypass": true,
@@ -33114,7 +32309,419 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It Just Security",
-            "id": "a2"
+            "id": "a3"
+          },
+          {
+            "title": "US in talks with Glencore and First Quantum to build copper smelter",
+            "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+            "description": "Washington seeks to expand domestic processing capacity to break China’s metals dominance",
+            "source": "Financial Times",
+            "sourceId": "ft",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T05:00:29.000Z",
+            "fetchedAt": "2026-12-08T08:37:37.194Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "supply-chain",
+            "subLabel": "Supply Chain",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Washington seeks to expand domestic processing capacity to break China’s metals dominance",
+            "id": "a4"
+          },
+          {
+            "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+            "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+            "description": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T04:22:53.000Z",
+            "fetchedAt": "2026-12-08T08:37:36.825Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+            "id": "a5"
+          },
+          {
+            "title": "Australia charges man who allegedly hired private investigator to spy for China",
+            "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+            "description": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T04:02:20.000Z",
+            "fetchedAt": "2026-12-08T08:37:36.825Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
+            "id": "a6"
+          },
+          {
+            "title": "Trump Facilitation of Nvidia A.I. Chip Sales to China ‘Shocking’ but not a ‘Surprise’: ‘BradCast’ 12/7/2026 - Daily Kos",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbnZ2blREakFNRC12QzhORU10V3JqLVhNNV83RU1jRnRYUjk1Q3JQUG4yRWEyaWVURDZhZXYyVUx3U2NPOWVQWkJTdGQ4TEtFY3I4eXFkVXdMV2FjVGpYWFJ1ZzdRWjJCX1E2MWpXdkZsUXlnWm0zQk9mWmdhY0NuRFp0VVhSVTZkNG5RUkJBMkJsMnFENlEzT1hlREtTME1IcWdWbnd0MzdDWFJuVWhCVUdqcExLU29ZZjlsSWpaOVExS3JQQU1ZYWFLalR2Zko1ZFZVSWFqczdQb0kxbnlKanViQllvWm9vVWFtSzRuYmhoN2MzMEE?oc=5",
+            "description": "Trump Facilitation of Nvidia A.I. Chip Sales to China ‘Shocking’ but not a ‘Surprise’: ‘BradCast’ 12/7/2026 Daily Kos",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T03:34:24.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Daily Kos",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Trump Facilitation of Nvidia A.I. Chip Sales to China ‘Shocking’ but not a ‘Surprise’: ‘BradCast’ 12/7/2026 Daily Kos",
+            "id": "a7"
+          },
+          {
+            "title": "The Ring child star David Dorfman, now a lawyer, grills Nvidia's Jensen Huang over alleged China ties - Gulf News",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUxxVzVzVThQTUpjSnVaaGNwdE1CVVlRaU9leTZUbnl2Tjl1X3dtVnZ3dkJNNzdZMXhqb3dlVlc0MER0OFl0aFptaWNSSDBoYlozQWpWVFp6T09xNFVoa29Vb3VuYnpLdFh4S0pxcUo3WXlZNEVlVlVIeGQ0QVhJQjE1enMza2NGcGRFWk5wZEZESTByVTNEY1B1QVN0WHJwdTBzNGd6QUJma0JuQlRrVW1qMHhRaERkSDdRVldIZkFhMjdxLUZBMFNiOWdLa05CRXhMT1BLdUV6N0YtUmfSAe4BQVVfeXFMUGNSbVhGTXVIZVhQal85NmVfOGlmLTFxZEJvd0p3MDFsTHpXZXRZWFFiM2dha2Y1NTNsSElOSk5EUkx0bVZMUXFseDVTRWtQc0pPcGVlUDQwWlFvSXZOeE42OVJsd3c2b0Q4dUNQaGZLSjV3blFhYnIxRnRJZUJicUFpTVp0LVEySWhoQTNOOFhJcUQ0T0llSGEteDZKZjF4dXktY0x4aGpzUEJyV1FDSU5yWVZZYU1EY0xESkp2SzBMR0h4WlRaYkpEQ25qcVk4NDJQRGZnWWtrbnhMZkZmNy16NDFzcUNHTFhKN1JLdw?oc=5",
+            "description": "The Ring child star David Dorfman, now a lawyer, grills Nvidia's Jensen Huang over alleged China ties Gulf News",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T03:32:40.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Gulf News",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The Ring child star David Dorfman, now a lawyer, grills Nvidia's Jensen Huang over alleged China ties Gulf News",
+            "id": "a8"
+          },
+          {
+            "title": "China’s exports jump by a third despite pushback from EU and US",
+            "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+            "description": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
+            "source": "Financial Times",
+            "sourceId": "ft",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T03:14:05.000Z",
+            "fetchedAt": "2026-12-08T08:37:37.193Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
+            "id": "a9"
+          },
+          {
+            "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+            "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+            "description": "Tim Teter rejects idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+            "source": "Financial Times",
+            "sourceId": "ft",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T01:50:45.000Z",
+            "fetchedAt": "2026-12-08T08:37:37.193Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "customers-partners",
+            "subLabel": "Customers & Partners",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Tim Teter rejects idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+            "id": "a10"
+          },
+          {
+            "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+            "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+            "description": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T01:46:07.000Z",
+            "fetchedAt": "2026-12-08T08:37:36.825Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+            "id": "a11"
+          },
+          {
+            "title": "'Hard to believe': Alarm as lawyer stumbles over China's role in Trump chip laws - Raw Story",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTFWTzlqSDFWS1hMNkUxSVhJYjkwVzh1c25odnQzWXJwY1RqbEFRdnZjaWhkWnFDdkRZbHQwZW1vYmc4c0FZR0xyeldxN1JfbGFWdnlqd1g4SklZRkhtTWczalBFYTY5cTUzaGwxM1VCWUVrVDlkY3RyUjZMWFF4c1R5RnJ1Qm50cExsaHkyZURILXVlM0Z2cFhod3RwUdIBsAFBVV95cUxPcmYyMElZTjBLMm4ycDNvMGNwaTFhUWVkLVZxTmVxLTk4eXJ5bWc2bFJ4S21XTzBQWkNlcGFFZnpvNzNrWThOei1aOTVwem0zWnZ3SjVieUItWHViaHFtaHUzZ0NNQ1MtaTR0X19INTJiaDV5VXRDLU80SHR2dWxNN2Nyd3loSzlEZFA2ZFFnMU9WSFdFYk45Q2JNZ3RaTnpkMHY3X0hfdVBWVG5NVmx4aw?oc=5",
+            "description": "'Hard to believe': Alarm as lawyer stumbles over China's role in Trump chip laws Raw Story",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T01:08:00.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Raw Story",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "'Hard to believe': Alarm as lawyer stumbles over China's role in Trump chip laws Raw Story",
+            "id": "a12"
+          },
+          {
+            "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards - TIKR.com",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYlFvRzVhSkYySDdfcXhGMzZjNURybnZJX1BRTFpLSERxelhJWFp3WGZOcHFxQzFucElpeUh3ZjdhWkVEcTNCRWFvM2NsY29UT2VKQ0NUaF85eXpiVE5FU3oxejV2SW92OGVzb3F1U0R0U25oZTRhaTcxSHQ4WVVXRFN4UzN0YU1rWHQwZ1kxRVg1VUhPRlhGVzVNd1VUZ2g5UDlmc1JhX3lUV2pZcVN0SVdkZk91cjlBLVQzZ211ZmVnZw?oc=5",
+            "description": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards TIKR.com",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T01:06:52.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "TIKR.com",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards TIKR.com",
+            "id": "a13"
+          },
+          {
+            "title": "Former ‘The Ring’ actor questions Nvidia CEO Jensen Huang as lawmakers probe China chip ties - JournalArta",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGVZb1N2YlJ4SjZFRW5Yd0wwSGVHM29aYWNrX253bEZWaTNraGxZbTJHcHRRdVR6bDYtNVQyWWRuR1VVY1cwRjE5b1ltbEp6eFBldnVMeFlBNVFZNnQxcUY0SDJDdVh0dG9zWENuWVFZb1lFV0pJUHJORUsyN2lMaEZwQ21hck5ydE1qSERVVmpYMmhuQ3RvNFBVYXhZUXBFVS0ydldTTl9YMDJYYS1TaWhrS0xRZk9wam1xQWRVa1FtWGFLbXZlQg?oc=5",
+            "description": "Former ‘The Ring’ actor questions Nvidia CEO Jensen Huang as lawmakers probe China chip ties JournalArta",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T01:03:00.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "JournalArta",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Former ‘The Ring’ actor questions Nvidia CEO Jensen Huang as lawmakers probe China chip ties JournalArta",
+            "id": "a14"
+          },
+          {
+            "title": "Sen. Chris Van Hollen Says Trump Administration Has Been “Walking Back Important Regulations” Put in Place by Biden as Congress Investigates Semiconductor Export Practices and Potential Threats to U.S. National Security - NewsBreak: Local News & Alerts",
+            "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPdXV3SEJ4UjltU3JieWcweWo4eVRsSjVDSXlfWjFORk84SW1iX1ZuQlNmR2ZMc0dQcnZIWFUxbkJIcmd6WTJaVm9NakpuWmdWWUluejc1QjRoRGtxb1FCbXhuV0tyOEVtN3psS3RDblNWOUMtMFBTdHl4TFd2VFV5VGJNUk1NdWpHZ1A4bnFFRjV2Z0U0Wk1DczFUMXowa1VWZnJqTUlLeWViMkJPM1ItQ1hrS0tCZFg3M1ZGeEc0MVZsYU5FbWlxc2NuVXNkd3JGMXBFeWxUUThDS2JIdGIyZGhXZ3BWUEhDZnFCUjFJbldWU2EteG8xNTBjUktGTkh1Q2pPbnROc1VscmduaGhYN0dZSDJfNzZPNVlCT0RzbmJiMDdHM3BUMlhDVDNia2d1QjdWclVucFpTaVplYjdvS1N1TWp2aXNaaXBjWlpmaklHdWZFOXVtb3I2bjZHSXNhaXFiMHhnVFZsSHJURGtuOGctcHIwM2s3dURLQ2t0cEw3MFpfZTBIWHJOOEd6TnM?oc=5",
+            "description": "Sen. Chris Van Hollen Says Trump Administration Has Been “Walking Back Important Regulations” Put in Place by Biden as Congress Investigates Semiconductor Export Practices and Potential Threats to U.S. National Security NewsBreak: Local News & Alerts",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T01:01:10.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Chris Van Hollen Says Trump Administration Has Been “Walking Back Important Regulations” Put in Place by Biden as Congress Investigates Semiconductor Export Practices and Potential Threats to U.S. National Security NewsBreak: Local News & Alerts",
+            "id": "a15"
+          },
+          {
+            "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+            "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+            "description": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T00:55:47.000Z",
+            "fetchedAt": "2026-12-08T08:37:36.825Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+            "id": "a16"
+          },
+          {
+            "title": "US House chairmen say Nvidia counsel’s testimony raises more questions about Megaspeed, China chip sales - Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaUhpRGpySVp4OUZ1UE9pazB3YURuTVpSbU92akF6YW5FMFUzOGF5NjhOc014WE0zd09mREJmWEM4SjZKd3RGY1RqcWhCSDFHQ3ROcWRCT3k4Wkl2SkU5QS1JalBmZVR3RGJzaEFSeEUxVFd0OFlJcDl0UTRPNmNYdDdDRUM4T01jdGs3d0NNeDI4bGFIc0xrRjZjdDNudGhvWkM1LWZBbTBRb0w1YkFhM1YzWFBWOGMybTVtMW9HS292eTJnMXpKa1FvUXlER0gyaF9HYjNVVVE?oc=5",
+            "description": "US House chairmen say Nvidia counsel’s testimony raises more questions about Megaspeed, China chip sales Anadolu Ajansı",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T00:44:32.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Anadolu Ajansı",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "US House chairmen say Nvidia counsel’s testimony raises more questions about Megaspeed, China chip sales Anadolu Ajansı",
+            "id": "a17"
+          },
+          {
+            "title": "Chris Van Hollen Says He Is Prepared to Withhold Commerce Department Funding Over Secretary Howard Lutnick’s Handling of AI Chip Export Controls and National Security Concerns — “Absolutely” - NewsBreak: Local News & Alerts",
+            "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNTnVwbTRRZDBQYUFTSGVNU2t2TGJWeWRYUmpyOVNvSWl5X0RITDZQY2pBWGdLbEpyNVJqTlc2Y3REWEF4U3FYc1Jtc0ZSdkNnTEVyRGtjbWxWVldTRmtPeURTejl4R3ROei1TcV9FT1lZVnUyY2JOX2VLUE1YejB0N1lGZVN2QTh4bVdzRm51bExQa0djT2pZRHJUbEVRY3dERWpwS2JKeU5ocEczclNNRzVvV3prbjBDZkRqdXJSb1hKUmMtRDZvMkhmbG1Xa1NYRmFzZEdpSDlCSzRzOE9DLUVSUlRCV0tEV3NqSGZGN0o4a1JKazZxbkt5N2RNcENob083NXNFdUsxazNBOWxOcmJoc1ZpaTk1cHVHUldpSWdRWVF3REhVY0YyYU9NQkFBNXd0c1E1WlQ2VmxqQXQxc1NBeGNINzJoVWxFWndVZ0l0RnU4VERzXzk1N0Z5UHRzakUtZ1QtRFA?oc=5",
+            "description": "Chris Van Hollen Says He Is Prepared to Withhold Commerce Department Funding Over Secretary Howard Lutnick’s Handling of AI Chip Export Controls and National Security Concerns — “Absolutely” NewsBreak: Local News & Alerts",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T00:31:59.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Chris Van Hollen Says He Is Prepared to Withhold Commerce Department Funding Over Secretary Howard Lutnick’s Handling of AI Chip Export Controls and National Security Concerns — “Absolutely” NewsBreak: Local News & Alerts",
+            "id": "a18"
+          },
+          {
+            "title": "Nvidia lawyer's testimony contradicts CEO Jensen Huang's account of Megaspeed chip ban | Hindustan Times - Hindustan Times",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSC1RWjdZZkI1ZmlaZTZJZC1xMUM5aXNqdUNmcXdqZlZ6OGRTTUNMbE43MUdsblJxUTF5ZDM5NVo4bUxTMmJKVExSWTlLZVhCYk5TNzBUcWgweGpsTzREdm5CMlpaMGJfSk9DSDE0dUdERkwyVUpoZThVRXBqQ1NvT1RvNnBNUkFRUVJHVTQ5dG1Zc09CYXhTbXJFalU3VW15UDJlM2hleE5iWFFCUXlJemNfNmpHUzFvbERBQW1uaEZvVG5lZEN4ejRGRW5qaTdzSTFtVDRtTUtBRDJRQmdUY1pIRGRxZmp5Q2JIY3pfQdIB9AFBVV95cUxPTXlFeWs2UlN5YVhQTE1hWGNrRDE3aHZhRzI1YlUtT1pPSjA0aG8wMmx6cUYyUnR3Q0VOMkRqYnpwSXEyY3VVclNpR2lMUWFHclM5VnJJc3ZTTGRxZEptcG5ZTmhNZl93dXlDU29fQ3c5eTlrNzBlWHBQTWxCN2ZRci1TSms5Tjl6UTF6OGtEcFNaQ3lMaFF2VFRnd01lRC05dXVZTEtyYVliZnFtZG5ySDJTQ2tGUjI1ejZha0JBUWpDU2stMHF3Zk1rVDZiY2JyVHBvOU9RU3pDWXp6TWJwdWhlWG1RSWtEZmxGYkJKdjEyVDUt?oc=5",
+            "description": "Nvidia lawyer's testimony contradicts CEO Jensen Huang's account of Megaspeed chip ban | Hindustan Times Hindustan Times",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-08T00:14:01.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Hindustan Times",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia lawyer's testimony contradicts CEO Jensen Huang's account of Megaspeed chip ban | Hindustan Times Hindustan Times",
+            "id": "a19"
+          },
+          {
+            "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+            "description": "Nvidia Corp. secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-07T23:44:44.000Z",
+            "fetchedAt": "2026-12-08T08:37:36.921Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
+            "id": "a20"
+          },
+          {
+            "title": "Nvidia Faces US Scrutiny Over Hidden China Chip Agreement - SuaraGarut.ID",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05VHZiYzRsYzB6Mkg1R05XcnpBSHZvbE5WTnJKTWw0VzREVTVodmRpYW90ZnpBUlpCbW1BcG4zbnk5TmlXRjgzQTFwYUlYSkp0TXN2T09mREJpNlFVZzdwQkJPS1p5R0U?oc=5",
+            "description": "Nvidia Faces US Scrutiny Over Hidden China Chip Agreement SuaraGarut.ID",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-07T23:38:00.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "SuaraGarut.ID",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia Faces US Scrutiny Over Hidden China Chip Agreement SuaraGarut.ID",
+            "id": "a21"
+          },
+          {
+            "title": "Nvidia Faces Export Control Scrutiny Over China Deal - Demokratis.co.id",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qbE9XLUxQTmlQR3Nxc080OWt0U3V2OWtaOEpkTGtnRkh1MTNFUUZEWEp0bEtpTFFEWkphRnM1Vm9xcURrYUplLWtmQWFXRlMzLXhEQW5VajZwdEJkSUZ2QUNJbmRrNnpHbV9vNlJ3?oc=5",
+            "description": "Nvidia Faces Export Control Scrutiny Over China Deal Demokratis.co.id",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-07T23:37:00.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Demokratis.co.id",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia Faces Export Control Scrutiny Over China Deal Demokratis.co.id",
+            "id": "a22"
+          },
+          {
+            "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows - Idaho State Journal",
+            "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZEN2NGJhaEpKMEY0Ulk1QjE4OE9EOWVCWExSYV9hQUk5LUtqWGhLOXdoMXRkNmZ6T3h4SkE0MzBwZUVJWngtNk5rdTIyWWVnVldPVFhxSHNKQ01xaUMwRm1SNEhrTVZoRDJiWVZkdkJORDZIenFKd1JaNUlqUnNxNmF5d2hhQjhPQlVtTWlBckxEa0ZfYlh6VTBIclNlS0RJaHRySXVVaHdKaUljc2Z5SUNpTjNMSmlmd3VjRHFSbThoXy11OUE0MjZJYjY3Vll5YlV4bm9xNnNmcVl5VUM2NzFZUFVIcnRQT3R6Q191Q2FuTmpPRjRlclotMUJka3oyRkxJZGs3cDQ2cUtUQkRZN3BB?oc=5",
+            "description": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows Idaho State Journal",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-07T23:05:26.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Idaho State Journal",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows Idaho State Journal",
+            "id": "a23"
+          },
+          {
+            "title": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens - Dailyhunt",
+            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRTJwYm9RRjh2UEZIdGp1MlJ4QU1GM1RzUjFEdTlpRG4tYlRjMk92RXBRcGlYSW5SaFRUU0ZIT0h6UW5aTWlSM3NGMTNKd3ZESDRrZ09SNmQxVTNaZ2JPelJwTWVoeVo1TXFHbHRyVHMwVkhjZWRPSmU1dF83X1VGNXRRV2lkRVJpRzNVRnRTeENQLXgxVEY3QWtoM21aNzdtWDJ1ZElRLURrTW42d0dGOHVoVGJhb0FTdXpFOGdzcURrakdYbVNWQkw4eWI3cnBmeGxva3NLNWw2b0RwaFRXU3ZrQjBLam5ReENMeXRvb0t6TEppLWQ1WUpSR1Q0QUlsYVM0akw3UHVBV2ZIR0szWUVSOVRLQQ?oc=5",
+            "description": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-07T23:02:42.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Dailyhunt",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Jensen Huang faces another US Congress grilling as Nvidia's China chip controversy deepens Dailyhunt",
+            "id": "a24"
           },
           {
             "title": "Nvidia’s Mellanox agreement with China faces sc... - Pluang",
@@ -33124,7 +32731,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T21:56:25.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Pluang",
             "geopoliticalBypass": true,
@@ -33134,7 +32741,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Nvidia’s Mellanox agreement with China faces sc...",
-            "id": "a4"
+            "id": "a26"
           },
           {
             "title": "Vance Pushes Export Control Overhaul After Huang Testimony - The Tech Buzz",
@@ -33144,7 +32751,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T20:00:11.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "The Tech Buzz",
             "geopoliticalBypass": true,
@@ -33154,7 +32761,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Vance Pushes Export Control Overhaul After Huang Testimony The Tech Buzz",
-            "id": "a5"
+            "id": "a27"
           },
           {
             "title": "Chip export controls gain momentum after tough week for Nvidia’s Huang - The Hill",
@@ -33164,7 +32771,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T20:00:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "The Hill",
             "geopoliticalBypass": true,
@@ -33174,7 +32781,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Chip export controls gain momentum after tough week for Nvidia’s Huang The Hill",
-            "id": "a6"
+            "id": "a28"
           },
           {
             "title": "Trump celebrates Arizona chip boom, claiming credit the CHIPS Act earned - Tucson Sentinel",
@@ -33184,7 +32791,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T19:46:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Tucson Sentinel",
             "geopoliticalBypass": true,
@@ -33194,65 +32801,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Trump celebrates Arizona chip boom, claiming credit the CHIPS Act earned Tucson Sentinel",
-            "id": "a7"
-          },
-          {
-            "title": "Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-tech-12-07-2026-video",
-            "description": "Bloomberg's Ed Ludlow breaks down the factors that led to the collapse of merger talks between SpaceX and Tesla. Plus, Nvidia's crisis deepens as CEO Jensen Huang is set to face more questions on Capitol Hill this week, while the chipmaker races to address concerns over its financial controls. And, Anthropic CEO Dario Amodei says the US shouldn't pause AI development unless China does too. (Source: Bloomberg)",
-            "source": "Bloomberg",
-            "sourceId": "bloomberg",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T19:39:57.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.507Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Bloomberg's Ed Ludlow breaks down the factors that led to the collapse of merger talks between SpaceX and Tesla. Plus, Nvidia's crisis deepens as CEO Jensen Huang is set to face more questions on Capitol Hill this week, while the chipmaker races to address concerns over its financial controls. And, Anthropic CEO Dario Amodei says the US shouldn't pause AI development unless China does too.",
-            "id": "a8"
-          },
-          {
-            "title": "'Can't Afford' AI Gaps in National Security, Says Miriam Vogel",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-07/-can-t-afford-ai-gaps-in-national-security-says-vogel-video",
-            "description": "Miriam Vogel, CEO of EqualAI, said that she is seeing a 'gap' in national security in the AI industry, where key tenants of national security are entrusted to one individual in a company such as Nvidia's Jensen Huang. Vogel said that's 'not a place we can afford to be in' and described the current crisis around export controls and chips as 'a reckoning.' (Source: Bloomberg)",
-            "source": "Bloomberg",
-            "sourceId": "bloomberg",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T19:37:42.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.507Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Miriam Vogel, CEO of EqualAI, said that she is seeing a 'gap' in national security in the AI industry, where key tenants of national security are entrusted to one individual in a company such as Nvidia's Jensen Huang. Vogel said that's 'not a place we can afford to be in' and described the current crisis around export controls and chips as 'a reckoning.' (Source: Bloomberg)",
-            "id": "a9"
-          },
-          {
-            "title": "AMD Faces China Revenue Questions as Export Scrutiny Spreads - The Tech Buzz",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZldmZElRdlVSVldOMkZzQnN5OVo2ZjY1aGdYdkRKYV8weUFnN3QzTFRlVS1FLVNrb2Vwd3UtYmlSNUk1SkV2emZuR25NN0t1SjcyZVpVUmV5bEd4dFdlbDd0eUJBWkNoZURBOUs5UE1YZl92djg1WnllSXBrMUV4S1dmcnV6R09BNHd5MzJOWTNyWVRuRWgwdw?oc=5",
-            "description": "AMD Faces China Revenue Questions as Export Scrutiny Spreads The Tech Buzz",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T19:35:06.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Tech Buzz",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "AMD Faces China Revenue Questions as Export Scrutiny Spreads The Tech Buzz",
-            "id": "a10"
+            "id": "a29"
           },
           {
             "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
@@ -33262,7 +32811,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T19:34:51.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.310Z",
+            "fetchedAt": "2026-12-08T08:37:36.825Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33271,27 +32820,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-            "id": "a11"
+            "id": "a30"
           },
           {
-            "title": "Nvidia's secret agreement with Beijing raises fresh questions over China chip exports as probe advances: Re... - Firstpost",
-            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT1poNnpQd2MxdjNRMU16UTFtYUQwYlJNWl9NVEdkUkU2N2stYmd1VkFGcjlRTk5Beml6aFcwQmN1bmdtbkszbjc3OS1ackcxV3ZIQy1lRXBqTzRwYTNhcmxvdlA1MWJ1U0cwSDRfdHhYMWVidTFoUEprQzhZYjZINTR1MFY4VkpyLVZteC04bEtnNmdwZUVPWlFyN1YwWVhpNUFhMncxby1vZERSc09hX0NvSnQ0RUJKWjFoZk5FS005ODZLc050MVJCUWRsVlNuNXl2OGNVTktXdXFCb0ZxaklrOTFxVlVCbmZIX0J5b9IB7wFBVV95cUxNT1poNnpQd2MxdjNRMU16UTFtYUQwYlJNWl9NVEdkUkU2N2stYmd1VkFGcjlRTk5Beml6aFcwQmN1bmdtbkszbjc3OS1ackcxV3ZIQy1lRXBqTzRwYTNhcmxvdlA1MWJ1U0cwSDRfdHhYMWVidTFoUEprQzhZYjZINTR1MFY4VkpyLVZteC04bEtnNmdwZUVPWlFyN1YwWVhpNUFhMncxby1vZERSc09hX0NvSnQ0RUJKWjFoZk5FS005ODZLc050MVJCUWRsVlNuNXl2OGNVTktXdXFCb0ZxaklrOTFxVlVCbmZIX0J5bw?oc=5",
-            "description": "Nvidia's secret agreement with Beijing raises fresh questions over China chip exports as probe advances: Re... Firstpost",
+            "title": "Huang admits US export control failures occurred within Nvidia chip chain - MLex",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFZSeUk3NzFwOHhmM3JiR0tyS0tHOHdTTUFId1o2aVRvcTd3Snh2VndxUFBTaVdPN05fXzVFSFZpS1JQTC1WUU1ac2JCZ3d3WHRtQ1R1ald2T0M0ZWtvanFteGdWZjIzaDJSVUllaC0tanV5UHRGVmZWODFscGdqN2h6dUh2YmhFQUlzbDNqcFJELUp0dVQ3bjNTSFFuYTNWSi1vVm1kakdBQ3NSVVpZVHNpV0daZFnSAVpBVV95cUxNMl9SdldvZWV3TlZ4X013RHRMODdYaERvdWpnUnA1cDhSM3l2alZMekM0eVd2clluMHQ5cUkxVmx6LWVFZmxaOVpHUjE4dXJJMXgtZk9DTnJYZUE?oc=5",
+            "description": "Huang admits US export control failures occurred within Nvidia chip chain MLex",
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T19:16:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "publishedAt": "2026-12-07T19:27:22.000Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
             "fetchStrategy": "google-news",
-            "googleNewsSource": "Firstpost",
+            "googleNewsSource": "MLex",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "Nvidia's secret agreement with Beijing raises fresh questions over China chip exports as probe advances: Re...",
-            "id": "a12"
+            "summary": "Huang admits US export control failures occurred within Nvidia chip chain MLex",
+            "id": "a31"
           },
           {
             "title": "The PlayStation 5 is back in stock",
@@ -33301,7 +32850,7 @@ export const NEWS_DATA = {
             "sourceId": "the-verge",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-07T19:04:46.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.948Z",
+            "fetchedAt": "2026-12-08T08:37:37.284Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33310,7 +32859,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The PS5 Pro and the original PS5 next to each other. | Photo: Vjeran Pavic / The Verge The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. You can place a preorder for a refurbished version (launching December 18th).",
-            "id": "a13"
+            "id": "a32"
           },
           {
             "title": "Nvidia Faces Congress Over Secret China Chip Agreement - Peradaban.id",
@@ -33320,7 +32869,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T17:51:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Peradaban.id",
             "geopoliticalBypass": true,
@@ -33330,26 +32879,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Nvidia Faces Congress Over Secret China Chip Agreement Peradaban.id",
-            "id": "a14"
-          },
-          {
-            "title": "Reddit is now using age prediction globally",
-            "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
-            "description": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account is and the email address tied to it, as well as a user's posts, comments, and subscriptions. The restrictions already applied to users who self-reported being under 18. Reddit said in its blog post that \"The vast majority of Reddit users are adults who will not see any impact to their experience\" with requests … Read the full story at The Verge.",
-            "source": "The Verge",
-            "sourceId": "the-verge",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-12-07T17:00:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.948Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account is and the email address tied to it, as well as a user's posts, comments, and subscriptions. The restrictions already applied to users who self-reported being under 18. Reddit said in its blog post that \"The vast majority of Reddit users are adults who will not see any impact to their experience\" with requests … Read the full story at The Verge.",
-            "id": "a15"
+            "id": "a33"
           },
           {
             "title": "OpenSky misconduct fails to derail IPR in VLSI’s $2.1 billion Intel dispute",
@@ -33359,7 +32889,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-07T16:42:57.000Z",
-            "fetchedAt": "2026-12-07T23:20:21.976Z",
+            "fetchedAt": "2026-12-08T08:37:39.146Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -33368,26 +32898,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The three precedential rulings give patent owners and challengers a playbook for documenting IPR misconduct, pursuing sanctions and navigating PTAB discovery and settlement",
-            "id": "a16"
-          },
-          {
-            "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-            "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-            "description": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-            "source": "CNBC",
-            "sourceId": "cnbc",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T16:36:35.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.310Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-            "id": "a17"
+            "id": "a34"
           },
           {
             "title": "QUALCOMM Incorporated (QCOM.O) | Stock Price & Latest News - Reuters",
@@ -33397,7 +32908,7 @@ export const NEWS_DATA = {
             "sourceId": "reuters",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T14:09:35.000Z",
-            "fetchedAt": "2026-12-07T23:20:25.255Z",
+            "fetchedAt": "2026-12-08T08:37:41.913Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Reuters",
             "section": "macro-environment",
@@ -33406,17 +32917,17 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "QUALCOMM Incorporated (QCOM.O) | Stock Price & Latest News Reuters",
-            "id": "a19"
+            "id": "a36"
           },
           {
             "title": "Nvidia-China Chip Row: US Lawmakers Turn Up Heat On Howard Lutnick - Outlook India",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckpjbnVZekJ5Yi1qMjVLSlJQSUxRb0UybEQtWUR6b1NpUzhJNXV5Q2hIVTN5SkZQRzNIYzhUbGJuakF2NklKOTZQTFZsZ0hlZkdTM2Q4Y05kam9wQkdWUUtuSjRVMzZxVGRvMU9xMHBQS1BGNUk3NGpaRm1mQ0ZSOUVndDNDNjFPUC1tNjVGN050dUVNV09SWE9TOVdGNmE4czI1cTBPelYxOUljc3U3RXlWcmFuU03SAcQBQVVfeXFMTnJFVkdDNGdnMm1XSjJONVFKektvTTZzV2IyZmt2c2RpYjMtaXU1SEJ5bkpVV05NLUVGYUpFZDg3OVBjdHhVdGttSnExdThhTkpsREtEcUd6Z0RaUnRpbjlHUDRobDlZeDR0MUdXOWxhaU0zSGoyTW9faVVpWjNwU0QyOWdndWUwTEF3WjFlY1ZUSXF4REVkaWFfR1c4QV9CYmJIVWY4LV9waGF5SWQzbzFsUjktN05IOFZhaDZKTWJCSVZRNg?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOckVWR0M0Z2cybVdKMk41UUp6S29NNnNXYjJma3ZzZGliMy1pdTVIQnluSlVXTk0tRUZhSkVkODc5UGN0eFV0a21KcTF1OGFOSmxES0RxR3pnRFpSdGluOUdQNGhsOVl4NHQxR1c5bGFpTTNIajJNb19pVWlaM3BTRDI5Z2d1ZTBMQXdaMWVjVlRJcXhERWRpYV9HVzhBX0JiYkhVZjgtX3BoYXlJZDNvMWxSOS03Tkg4VmFoNkpNYkJJVlE20gHEAUFVX3lxTE5yRVZHQzRnZzJtV0oyTjVRSnpLb002c1diMmZrdnNkaWIzLWl1NUhCeW5KVVdOTS1FRmFKRWQ4NzlQY3R4VXRrbUpxMXU4YU5KbERLRHFHemdEWlJ0aW45R1A0aGw5WXg0dDFHVzlsYWlNM0hqMk1vX2lVaVozcFNEMjlnZ3VlMExBd1oxZWNWVElxeERFZGlhX0dXOEFfQmJiSFVmOC1fcGhheUlkM28xbFI5LTdOSDhWYWg2Sk1iQklWUTY?oc=5",
             "description": "Nvidia-China Chip Row: US Lawmakers Turn Up Heat On Howard Lutnick Outlook India",
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T13:36:16.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Outlook India",
             "geopoliticalBypass": true,
@@ -33426,7 +32937,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Nvidia-China Chip Row: US Lawmakers Turn Up Heat On Howard Lutnick Outlook India",
-            "id": "a20"
+            "id": "a37"
           },
           {
             "title": "Republicans Challenge US Chip Exports to China - Demokratis.co.id",
@@ -33436,7 +32947,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T13:11:04.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Demokratis.co.id",
             "geopoliticalBypass": true,
@@ -33446,7 +32957,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Republicans Challenge US Chip Exports to China Demokratis.co.id",
-            "id": "a21"
+            "id": "a38"
           },
           {
             "title": "Departing Republicans Criticize Nvidia Chip Exports to China - Limapagi",
@@ -33456,7 +32967,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T12:46:58.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Limapagi",
             "geopoliticalBypass": true,
@@ -33466,7 +32977,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Departing Republicans Criticize Nvidia Chip Exports to China Limapagi",
-            "id": "a22"
+            "id": "a39"
           },
           {
             "title": "Republican Lawmakers Press for Answers on China Chip Exports - SuaraGarut.ID",
@@ -33476,7 +32987,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T12:46:02.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "SuaraGarut.ID",
             "geopoliticalBypass": true,
@@ -33486,7 +32997,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Republican Lawmakers Press for Answers on China Chip Exports SuaraGarut.ID",
-            "id": "a23"
+            "id": "a40"
           },
           {
             "title": "Republican Lawmakers Demand Answers on Nvidia Chip Sales to China - Peradaban.id",
@@ -33496,7 +33007,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T12:35:47.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Peradaban.id",
             "geopoliticalBypass": true,
@@ -33506,7 +33017,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Republican Lawmakers Demand Answers on Nvidia Chip Sales to China Peradaban.id",
-            "id": "a24"
+            "id": "a41"
           },
           {
             "title": "Khanna Criticizes Nvidia CEO's Sway Over China Chip Policy - Wisevoter",
@@ -33516,7 +33027,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T12:34:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Wisevoter",
             "geopoliticalBypass": true,
@@ -33526,26 +33037,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Khanna Criticizes Nvidia CEO's Sway Over China Chip Policy Wisevoter",
-            "id": "a25"
-          },
-          {
-            "title": "How US-China rivalry makes AI more dangerous",
-            "url": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1",
-            "description": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
-            "source": "Financial Times",
-            "sourceId": "ft",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T12:29:58.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.905Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
-            "id": "a26"
+            "id": "a42"
           },
           {
             "title": "SK Hynix Scraps $45B New York NAND Fab as U.S. Export Controls and Market Pressures Mount - News and Statistics - IndexBox",
@@ -33555,7 +33047,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T11:03:37.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
+            "fetchedAt": "2026-12-08T08:37:43.135Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "IndexBox",
             "geopoliticalBypass": true,
@@ -33565,7 +33057,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "SK Hynix Scraps $45B New York NAND Fab as U.S. Export Controls and Market Pressures Mount - News and Statistics IndexBox",
-            "id": "a27"
+            "id": "a43"
           },
           {
             "title": "Weekly Recap: Apex Entity List addition and data-center target review - TradingView",
@@ -33575,7 +33067,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T11:00:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
+            "fetchedAt": "2026-12-08T08:37:43.134Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "TradingView",
             "geopoliticalBypass": true,
@@ -33585,167 +33077,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Weekly Recap: Apex Entity List addition and data-center target review TradingView",
-            "id": "a28"
-          },
-          {
-            "title": "Taiwan Seeks to Expand Advanced Semiconductor Export Controls in Alignment With US Regulations on China - news.sbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VYmp4ajZ2TS1OcVdhMW5NYS1RRi0xc05nbVhRTkZRdURYcXJLaEZSaVhNMkVXRklnTlFqRjBYaWJvRzNNUFhINXk3TWFmNDJzWnZnenNhZ0NNM05HNXBqT3hhU2dJMkZuR3J1SHZR?oc=5",
-            "description": "Taiwan Seeks to Expand Advanced Semiconductor Export Controls in Alignment With US Regulations on China news.sbs.co.kr",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T08:02:22.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "news.sbs.co.kr",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Taiwan Seeks to Expand Advanced Semiconductor Export Controls in Alignment With US Regulations on China news.sbs.co.kr",
-            "id": "a29"
-          },
-          {
-            "title": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China - The Times of India",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmdsTHBOaUxHd09XUEpoZ0dKLWh6Q1c3czcxN0k0eFYwYUhsN2FpNFZsUEhXcjFQLXlIdVhTbm9qOFdBaUc1ZXBic01lS2Z1VWk1UUZRekxxTFVweFZoTHllTzFuWmVpa2ZpTTllSWdTVEFLYVk0MnF3U2RqTUNwUk5JaElJWGMtVFdJTXhoUmhPaUFqRWkyT29Kc25MUi16YTA2OXpycEVlUkN1a1VDbi1TaGFWb3BMMUtqNkVyVmV1T1ZQa1dWQU44YXV0X18wZ09yZGEtTVhTZ2ozRXd0Q3UyaUlGOEZs0gHuAUFVX3lxTE9oZFRsRmdTUHhHdGNUU2ctMmxQVU9tQU5uNVcxNTVGejYtTTNSaFRnM2V2RHFKRmYwOVdDV0tNZXVzaF8tXzkxRXdyOUlOaGtWNThOSVBkZk5XenRnOVljazVwTXVXQUREeWJtYTV2Z1Zkc3o1MkJ5NGc3Zmk1ZG9XM3pTUkR1SmIxNlBnV28yUlBmOHRTTG1weEFnb0ItS2tzWXE4R3lPdVpWWFJIVktEQVNDakVOdF81LWk0dDhaZVpFZEdfV2g3dTNPd2FLQ284M000amRJbnlLQTlmaWlOeHZHYWttWFktMUpDSHc?oc=5",
-            "description": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China The Times of India",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T07:28:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Times of India",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China The Times of India",
-            "id": "a30"
-          },
-          {
-            "title": "Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns - Kotak Neo",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSUF5NVBXTDhCTEtOMXlGNlhZdndqRzFWcGFlTXM2MFpuNVpRdlBILTV4S1MwVnBOaGdVaW5tOVRmWkh2cFJtNHhoUzdFanR4RzlSWXE1M0szR2Y5NGFzdmVsQlNVaEQtTlhwbGVNWWczRGlETVNUSV81a2x4UlVMc0g5UElqZnFCSnJId3hRcXNEclJCcmJBdmtTbDNZZE41eWtMRm5UUkFVTHJlVnJMNzJfUnVUWU5rX3B3UFFFQld5RnJCOTJ5NnVEN0tyQ1dMSnJjRmF1ZTB4NEo2RzJWaHB3?oc=5",
-            "description": "Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns Kotak Neo",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T06:09:50.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Kotak Neo",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns Kotak Neo",
-            "id": "a31"
-          },
-          {
-            "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNM2RHVFo0VUFJTHRIcnJHY1R4UnktX1NMLWRGNVdYTXprSEZPNXRZS281MVp3eWhPTjdFTGVIRGRoX0c5UV9aMVFHLVlIajIxUUxrUm5ELUdWMkZsQ3R2WTNKbTIxMHNnZ0kzbVgyejEtbzcxTHVFWlZOcEdhNHVqMHpWU3BoVDlzM0J6X212WWo4dno1dU9laENGQXlqYmJqeTkxekk1eWlELWhFdEhLMEdDdzJQSUlackxnU2VnZUFhRzJMVUFWNzNacGlCUVh1dS1RR3ptZkFRVXFaWVNOaGNlWmVEU2xDVUtFOTBJRTljeGFNXzdSRTNubEJXUkhxQlQ3MUVzd1Q2ejhpQUtrOHFrVQ?oc=5",
-            "description": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ TradingView",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T05:55:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.373Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "TradingView",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ TradingView",
-            "id": "a32"
-          },
-          {
-            "title": "Lutnick faces resignation calls over China chip exports despite Trump defense - Chosunbiz",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaEhnTHNZNVBTZ3hDcGN6VEpWNDgwckJnQlFSaTItQTVEa2xMYkdaSnoyVmljNWw3T01jWDVpUkpDc2gxYUdKQTZyZVZNTWVveXNmT3BqcDhZVThRazljQ0xSekFxbnBsSEwxUjNoMnlXakRNdlZmYWdmaGVCZFVVcFk0X0JvQjVi0gGcAUFVX3lxTFBLM0hqYWRKN2FhRjlheElwdHI0M2Y3OVFBWkxuMHBFdThfenppS0RmbHZ1MmhKSU5iLUNqUVQzangwc0M5WDd3Zkg2dmVHUW9veEdqUFBoRkRvbXlIQy1aRnl3TmVqYlloZUZjQmJZUldVNjJ4ZXMtTGFxb05pSFRFNmx4YmhxNTFHaXU1aUpGZVExSE4zejZGbF90dQ?oc=5",
-            "description": "Lutnick faces resignation calls over China chip exports despite Trump defense Chosunbiz",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T02:30:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Chosunbiz",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Lutnick faces resignation calls over China chip exports despite Trump defense Chosunbiz",
-            "id": "a33"
-          },
-          {
-            "title": "NVIDIA CEO admits AI chips are being smuggled into China. - Vietnam.vn",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXFlaFZmcnhxLTJEalAzMFNCOGF2ZUJ5VWtYbzlmSDR2ZmI0WGR4Z3RLcTVpUkg2d0U3c0VTY3lKcDRrOXpKMlBsWlFkR0tjRkQwVkxQTklyX0R0UV9KUmlhT29ZNGR1X2ZMNTNlUnFhX1ZDODdQU2xuWUVubGZsTi10ODc?oc=5",
-            "description": "NVIDIA CEO admits AI chips are being smuggled into China. Vietnam.vn",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T02:08:50.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Vietnam.vn",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "NVIDIA CEO admits AI chips are being smuggled into China.",
-            "id": "a34"
-          },
-          {
-            "title": "Todd Blanche makes wild claim about Nvidia CEO Jensen Huang's status as a national security risk - TAG24 NEWS USA INC",
-            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ0NBMGFUS000UGNSaTRWaXVlS3pUYnJxcWhvZUlUVXk2RVk4X2FxZTR6SUU4S01OZTdjdlFhMTZGd2tQcnYySlNnTjRqY3VrNVpkWS0xaEtzMWFyRUNTaHdibDYza2pja2pRZzhwczVLUWw1bXNGUjIwSEF6bVdtVndOZ2plTWRNVllPcU9LNWxzSGRaUGhPSFFyNVp1V0JKVFJMT08zSTUxbkFXOFdNaVNoYnoyZ1NxVjNKcFpSWW1QamhlZHhMejNHOS1jZy1vRGQ2MnpEVHk1MXBNZ0RiSXBscW5DMS1fS0HSAe8BQVVfeXFMUEJ1VS04MUU3UXVhU1F1RTB0UTFsUHRaVW1zYm9HMDFwcDY1d0N4d3MwVlN6QnFjNHpoZ09BeE91Z1VVLWJBOF9YN1J4T2ZGY1hUU2FoTm5ZZGtOTDZBV0lEZUhYWEJFbGdmTDhEVDlTdzdGbWpZTmtIZmpoMldsNExNX2NuNlE3dGt5VkVmdHlKcU9yNDBwbjVsVzFJc183Y3BIamg0T1kyMDFiSkV0WmZ1S2FhUDJPMWR0ajhtaEhSeXVqY05qRG5MRFJ0ZUVtMDJINU1lNGY2MnZOSVRIdjRJV1lYVEtIWWhyT1J4ZXM?oc=5",
-            "description": "Todd Blanche makes wild claim about Nvidia CEO Jensen Huang's status as a national security risk TAG24 NEWS USA INC",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-07T01:47:05.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "TAG24 NEWS USA INC",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Todd Blanche makes wild claim about Nvidia CEO Jensen Huang's status as a national security risk TAG24 NEWS USA INC",
-            "id": "a35"
-          },
-          {
-            "title": "US defends Nvidia boss as China chip-smuggling investigation intensifies - RNZ",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN19tMWRuMlh4Zl9KLXI4WXBlbzRycjdUWUdueXhhRllPcjQ5YzFjMVlfQkxUcXRkazIxeXFjWDlPLUhSSGlHQUl2Y3pUVTV3ZFVQZXFpVDBlQlpkc3pWX3lTc0Q3MjFPa2c2bGxxMHhmYlBhRDhlM09HZ19uT0YwalF2ajU4ZURhajFpZEFMUFlEaTFCVTFWdFdyNzZQSkl2QlJtb3o4bmNHYkR6bHlWemdnSQ?oc=5",
-            "description": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-06T23:38:33.000Z",
-            "fetchedAt": "2026-12-07T23:20:26.374Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "RNZ",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "US defends Nvidia boss as China chip-smuggling investigation intensifies RNZ",
-            "id": "a36"
+            "id": "a44"
           },
           {
             "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
@@ -33755,7 +33087,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-06T20:50:26.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.304Z",
+            "fetchedAt": "2026-12-08T08:37:36.969Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -33763,12 +33095,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysSound Shore Management, a $3. 2 billion fund, added to Qualcomm and Oracle and opened a new position in Viatris in the third quarter.",
-            "id": "a37"
+            "id": "a45"
           }
         ]
       },
       "competitors": {
-        "generatedAt": "2026-12-07T23:20:26.410Z",
+        "generatedAt": "2026-12-08T08:37:43.194Z",
         "date": "2026-12-08",
         "section": "competitors",
         "sectionTitle": "Competitors",
@@ -33778,7 +33110,7 @@ export const NEWS_DATA = {
             {
               "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
               "articleIds": [
-                "a38"
+                "a46"
               ],
               "subCategory": "ip"
             }
@@ -33793,7 +33125,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-06T11:30:32.000Z",
-            "fetchedAt": "2026-12-07T23:20:21.976Z",
+            "fetchedAt": "2026-12-08T08:37:39.146Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33806,12 +33138,12 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-            "id": "a38"
+            "id": "a46"
           }
         ]
       },
       "stakeholders": {
-        "generatedAt": "2026-12-07T23:20:26.410Z",
+        "generatedAt": "2026-12-08T08:37:43.194Z",
         "date": "2026-12-08",
         "section": "stakeholders",
         "sectionTitle": "Key Stakeholders",
@@ -33821,14 +33153,14 @@ export const NEWS_DATA = {
             {
               "text": "Platform & Ecosystem Partners: The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and Ope",
               "articleIds": [
-                "a18"
+                "a35"
               ],
               "subCategory": "platform-partner"
             },
             {
               "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
               "articleIds": [
-                "a38"
+                "a46"
               ],
               "subCategory": "ip"
             }
@@ -33843,7 +33175,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-07T15:58:00.000Z",
-            "fetchedAt": "2026-12-07T23:20:19.304Z",
+            "fetchedAt": "2026-12-08T08:37:36.969Z",
             "fetchStrategy": "rss",
             "section": "stakeholders",
             "subCategory": "platform-partner",
@@ -33853,7 +33185,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and OpenAI.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Custom AI Accelerator Market Size and Forecast 2025-2030: A $15.7 Billion Market in 2025 Where Chip Suppliers Pay Hyperscalers in Stock for Second-Source Seats\" has been added to ResearchAndMarkets.com's offering. Custom AI Accelerator Market Forecast t",
-            "id": "a18"
+            "id": "a35"
           },
           {
             "title": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
@@ -33863,7 +33195,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-06T11:30:32.000Z",
-            "fetchedAt": "2026-12-07T23:20:21.976Z",
+            "fetchedAt": "2026-12-08T08:37:39.146Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -33876,12 +33208,12 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-            "id": "a38"
+            "id": "a46"
           }
         ]
       }
     },
-    "totalArticles": 41
+    "totalArticles": 49
   }
 };
 

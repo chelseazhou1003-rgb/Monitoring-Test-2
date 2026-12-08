@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:20:26.410Z",
+  "generatedAt": "2026-12-08T08:37:43.194Z",
   "date": "2026-12-08",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,14 +9,14 @@
       {
         "text": "Platform & Ecosystem Partners: The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and Ope",
         "articleIds": [
-          "a18"
+          "a35"
         ],
         "subCategory": "platform-partner"
       },
       {
         "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
         "articleIds": [
-          "a38"
+          "a46"
         ],
         "subCategory": "ip"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-07T15:58:00.000Z",
-      "fetchedAt": "2026-12-07T23:20:19.304Z",
+      "fetchedAt": "2026-12-08T08:37:36.969Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -41,7 +41,7 @@
         "platform-partner"
       ],
       "summary": "The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and OpenAI.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Custom AI Accelerator Market Size and Forecast 2025-2030: A $15.7 Billion Market in 2025 Where Chip Suppliers Pay Hyperscalers in Stock for Second-Source Seats\" has been added to ResearchAndMarkets.com's offering. Custom AI Accelerator Market Forecast t",
-      "id": "a18"
+      "id": "a35"
     },
     {
       "title": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
@@ -51,7 +51,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-06T11:30:32.000Z",
-      "fetchedAt": "2026-12-07T23:20:21.976Z",
+      "fetchedAt": "2026-12-08T08:37:39.146Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -64,7 +64,7 @@
         "platform-partner"
       ],
       "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-      "id": "a38"
+      "id": "a46"
     }
   ]
 }
