@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-08T08:37:43.196Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T20:54:37.875Z",
+  "date": "2026-12-09",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 1,
-      "topHeadline": "Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips",
-      "topHeadlineId": "a25",
-      "briefingSummary": "One article today covering Semiconductors. QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pair"
+      "articleCount": 3,
+      "topHeadline": "Terminal AI Chip Market Forecast to Grow from $2.5 Billion (2027) to $13.9 Billion by 2035, Profiling Intel, Qualcomm, Advanced Micro Devices, Huawei & 3 Other Key Players",
+      "topHeadlineId": "a12",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
       "articleCount": 1,
       "topHeadline": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-      "topHeadlineId": "a46",
+      "topHeadlineId": "a44",
       "briefingSummary": "One article today covering IP / Intellectual Property. Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days"
     },
     "growth-areas": {
       "title": "Growth Areas",
-      "articleCount": 1,
-      "topHeadline": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
-      "topHeadlineId": "a47",
-      "briefingSummary": "One article today covering Data Center. Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure."
+      "articleCount": 2,
+      "topHeadline": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
+      "topHeadlineId": "a16",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Data Center (2 articles). A total of 2 articles were aggregated from monitored sources."
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 43,
-      "topHeadline": "Japan to add 6 dual-use technologies to export control list - Japan Wire by Kyodo News",
+      "articleCount": 37,
+      "topHeadline": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles), Supply Chain (1 article). A total of 43 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (2 articles), Customers & Partners (1 article). A total of 37 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
       "articleCount": 1,
       "topHeadline": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-      "topHeadlineId": "a46",
+      "topHeadlineId": "a44",
       "briefingSummary": "One article today covering IP / Intellectual Property. Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 2,
-      "topHeadline": "Custom AI Accelerator Market Forecast to Grow from $15.7 Billion (2025) to $233 Billion by 2030 as Marvell and Qualcomm Grant Hyperscalers Stock Warrants for Second-Source Seats",
-      "topHeadlineId": "a35",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (1 article), IP / Intellectual Property (1 article). A total of 2 articles were aggregated from monitored sources."
+      "articleCount": 8,
+      "topHeadline": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Platform & Ecosystem Partners (2 articles), market-performance (1 article). A total of 8 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 49
+  "totalArticles": 52
 }

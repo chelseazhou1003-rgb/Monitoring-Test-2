@@ -1,21 +1,41 @@
 {
-  "generatedAt": "2026-12-08T08:37:43.194Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T20:54:37.873Z",
+  "date": "2026-12-09",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "One article today covering Data Center. Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
+    "summary": "Today's Qualcomm coverage in this section spans Data Center (2 articles). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Data Center: Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
+        "text": "Data Center: Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stoc",
         "articleIds": [
-          "a47"
+          "a16"
         ],
         "subCategory": "data-center"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
+      "url": "https://247wallst.com/investing/2026/12/08/qualcomm-stock-could-gain-25-as-ai-demand-expands/?.tsrc=rss",
+      "description": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-08T13:03:42.000Z",
+      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchStrategy": "rss",
+      "section": "growth-areas",
+      "subCategory": "data-center",
+      "subLabel": "Data Center",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?",
+      "id": "a16"
+    },
     {
       "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
       "url": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
@@ -24,7 +44,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-06T07:04:23.000Z",
-      "fetchedAt": "2026-12-08T08:37:36.969Z",
+      "fetchedAt": "2026-12-08T20:54:32.399Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -32,7 +52,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-      "id": "a47"
+      "id": "a45"
     }
   ]
 }
