@@ -1,43 +1,11 @@
 {
-  "generatedAt": "2026-12-09T06:11:45.031Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T21:46:35.565Z",
+  "date": "2026-12-10",
   "section": "competitors",
   "sectionTitle": "Competitors",
   "briefing": {
-    "summary": "One article today covering IP / Intellectual Property. Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-    "keyTakeaways": [
-      {
-        "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-        "articleIds": [
-          "a55"
-        ],
-        "subCategory": "ip"
-      }
-    ]
+    "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
+    "keyTakeaways": []
   },
-  "articles": [
-    {
-      "title": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
-      "url": "https://www.iam-media.com/article/ipbc-asia-highlights-google-inks-velos-licence-apple-v-optis-october-patent-transactions-qualcomms-john-han-valuation-plus-much-more",
-      "description": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-      "source": "IAM",
-      "sourceId": "iam",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-06T11:30:32.000Z",
-      "fetchedAt": "2026-12-09T06:11:35.396Z",
-      "fetchStrategy": "rss",
-      "section": "ip-legal",
-      "subCategory": "ip",
-      "subLabel": "IP / Intellectual Property",
-      "competitors": [
-        "apple"
-      ],
-      "stakeholders": [
-        "oem",
-        "platform-partner"
-      ],
-      "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-      "id": "a55"
-    }
-  ]
+  "articles": []
 }

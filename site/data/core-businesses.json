@@ -1,28 +1,118 @@
 {
-  "generatedAt": "2026-12-09T06:11:45.031Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T21:46:35.564Z",
+  "date": "2026-12-10",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), Mobile Chips (2 articles). A total of 8 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Mobile Chips: Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12.",
+        "text": "Semiconductors: Applied Materials sells the equipment behind chipmaking, while Qualcomm's patents and processors power billions of phones; the article weighs which fits your portfolio.",
         "articleIds": [
-          "a21"
-        ],
-        "subCategory": "mobile-chips"
-      },
-      {
-        "text": "Semiconductors: Demand for on-device AI in smartphones, vehicles and robotics drives growth, with ASICs, mobile phones and APAC expected to record the highest growth over the forecast period.Dublin, Dec. 08, 2026 (GL",
-        "articleIds": [
-          "a38"
+          "a9"
         ],
         "subCategory": "semiconductors"
+      },
+      {
+        "text": "Mobile Chips: Key TakeawaysPhotronics fell 22% after guiding first-quarter revenue and EPS well below estimates, despite a fourth-quarter beat. Its CEO blamed tight memory conditions in emerging markets, the same s",
+        "articleIds": [
+          "a18"
+        ],
+        "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "description": "Applied Materials sells the equipment behind chipmaking, while Qualcomm's patents and processors power billions of phones; the article weighs which fits your portfolio.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-09T19:48:59.000Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Applied Materials sells the equipment behind chipmaking, while Qualcomm's patents and processors power billions of phones; the article weighs which fits your portfolio.",
+      "id": "a9"
+    },
+    {
+      "title": "Photronics Sinks 22% on Weak Outlook as CEO Blames “Tight Memory Conditions”",
+      "url": "https://www.tikr.com/blog/photronics-sinks-22-on-weak-outlook-as-ceo-blames-tight-memory-conditions?ref=yahoofinance&tlnk=yf-261209-8x9jj7cm&.tsrc=rss",
+      "description": "Key TakeawaysPhotronics fell 22% after guiding first-quarter revenue and EPS well below estimates, despite a fourth-quarter beat. Its CEO blamed tight memory conditions in emerging markets, the same squeeze hitting Qualcomm’s handset business.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-09T17:08:23.000Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "subLabel": "Mobile Chips",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Key TakeawaysPhotronics fell 22% after guiding first-quarter revenue and EPS well below estimates, despite a fourth-quarter beat. Its CEO blamed tight memory conditions in emerging markets, the same squeeze hitting Qualcomm’s handset business.",
+      "id": "a18"
+    },
+    {
+      "title": "Should You Buy Qualcomm Stock Now Or Wait?",
+      "url": "https://www.trefis.com/stock/qcom/articles/632470/should-you-buy-qualcomm-stock-now-or-wait-2/2026-12-09?.tsrc=rss",
+      "description": "Qualcomm stock closed on Tuesday, December 8, more than a third below its best close of the past year, reached on May 29. If you have wanted to own the company at a lower price, you now have one. The open question is whether buying now is early, before Qualcomm shows that new businesses can replace the phone chip sales it is losing.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-09T15:22:19.000Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm stock closed on Tuesday, December 8, more than a third below its best close of the past year, reached on May 29. If you have wanted to own the company at a lower price, you now have one. The open question is whether buying now is early, before Qualcomm shows that new businesses can replace the phone chip sales it is losing.",
+      "id": "a23"
+    },
+    {
+      "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
+      "description": "On-device AI for smart TVs, voice assistants, vehicles and surveillance drives demand, with AI audio SoCs forecast to reach $66.1 billion by 2032 and China set to reach $42.7 billion.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI Audio and Video SoC - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. Global AI Audio and Video SoC Market Forecast to Reach US$160 Billion by 2032 The global artificial intelligence (AI) audio and video system-on-chip (SoC) market",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-09T14:38:00.000Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "On-device AI for smart TVs, voice assistants, vehicles and surveillance drives demand, with AI audio SoCs forecast to reach $66.1 billion by 2032 and China set to reach $42.7 billion.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI Audio and Video SoC - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. Global AI Audio and Video SoC Market Forecast to Reach US$160 Billion by 2032 The global artificial intelligence (AI) audio and video system-on-chip (SoC) market",
+      "id": "a27"
+    },
+    {
+      "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential?",
+      "url": "https://finance.yahoo.com/technology/articles/tsm-vs-qualcomm-chip-stock-133700304.html?.tsrc=rss",
+      "description": "Taiwan Semiconductor's AI demand and manufacturing expansion may offer stronger growth potential than Qualcomm's diversification push.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-09T13:37:00.000Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Taiwan Semiconductor's AI demand and manufacturing expansion may offer stronger growth potential than Qualcomm's diversification push.",
+      "id": "a29"
+    },
     {
       "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
       "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8&.tsrc=rss",
@@ -31,7 +121,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T22:50:35.000Z",
-      "fetchedAt": "2026-12-09T06:11:33.346Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -39,7 +129,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12.",
-      "id": "a21"
+      "id": "a53"
     },
     {
       "title": "Terminal AI Chip Market Forecast to Grow from $2.5 Billion (2027) to $13.9 Billion by 2035, Profiling Intel, Qualcomm, Advanced Micro Devices, Huawei & 3 Other Key Players",
@@ -49,7 +139,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T14:45:00.000Z",
-      "fetchedAt": "2026-12-09T06:11:33.346Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +147,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Demand for on-device AI in smartphones, vehicles and robotics drives growth, with ASICs, mobile phones and APAC expected to record the highest growth over the forecast period.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Terminal AI Chip Market Report: Trends, Forecast and Competitive Analysis to 2035\" has been added to ResearchAndMarkets.com's offering. The global terminal AI chip market is expected to reach an estimated $13.9 billion by 2035, up from $2.5 billion in 2027, at a CAGR of 24.3% from",
-      "id": "a38"
+      "id": "a58"
     },
     {
       "title": "What Will Decide Qualcomm Stock Over The Next Six Months?",
@@ -67,7 +157,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T14:10:22.000Z",
-      "fetchedAt": "2026-12-09T06:11:33.346Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -75,25 +165,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "For questions about this article or underlying research, email help@trefis.com.",
-      "id": "a40"
-    },
-    {
-      "title": "Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips",
-      "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-faces-rising-pressure-220640205.html?.tsrc=rss",
-      "description": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-07T22:06:40.000Z",
-      "fetchedAt": "2026-12-09T06:11:33.346Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
-      "id": "a51"
+      "id": "a60"
     }
   ]
 }

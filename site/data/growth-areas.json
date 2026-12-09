@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T06:11:45.031Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T21:46:35.564Z",
+  "date": "2026-12-10",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
@@ -9,7 +9,7 @@
       {
         "text": "Data Center: Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stoc",
         "articleIds": [
-          "a42"
+          "a61"
         ],
         "subCategory": "data-center"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T13:03:42.000Z",
-      "fetchedAt": "2026-12-09T06:11:33.346Z",
+      "fetchedAt": "2026-12-09T21:46:24.039Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -34,7 +34,7 @@
         "platform-partner"
       ],
       "summary": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?",
-      "id": "a42"
+      "id": "a61"
     }
   ]
 }
