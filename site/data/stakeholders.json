@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:54:37.873Z",
+  "generatedAt": "2026-12-09T06:11:45.031Z",
   "date": "2026-12-09",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -7,43 +7,86 @@
     "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Platform & Ecosystem Partners (2 articles), market-performance (1 article). A total of 8 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "market-performance: QUALCOMM (QCOM) stepped into the spotlight at AWS re:Invent 2026 in Las Vegas, using the cloud conference to showcase its AI centric chips just as its share price has been under pressure. Recent tradi",
+        "text": "Geopolitics & Export Controls: Jensen Huang Says 'I Don't Remember' Over 100 Times in Congressional Testimony as Foreign Media Flags TSMC as New Risk in U.S.-China Power Struggle BigGo Finance",
         "articleIds": [
-          "a1"
-        ],
-        "subCategory": "market-performance"
-      },
-      {
-        "text": "Geopolitics & Export Controls: Bloomberg's Ed Ludlow breaks down Justice Department allegations that a Chinese executive conspired with other businessmen to divert Nvidia chips to China on behalf of Megaspeed. Plus, conflicting tes",
-        "articleIds": [
-          "a4"
+          "a10"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
+        "text": "market-performance: QUALCOMM (QCOM) stepped into the spotlight at AWS re:Invent 2026 in Las Vegas, using the cloud conference to showcase its AI centric chips just as its share price has been under pressure. Recent tradi",
+        "articleIds": [
+          "a28"
+        ],
+        "subCategory": "market-performance"
+      },
+      {
         "text": "Platform & Ecosystem Partners: Autonomous vehicles, drones and robotics drive demand for camera-and-inertial-sensor fusion that enables precise navigation in GPS-limited environments.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Visua",
         "articleIds": [
-          "a13"
+          "a39"
         ],
         "subCategory": "platform-partner"
       },
       {
         "text": "Data Center: Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stoc",
         "articleIds": [
-          "a16"
+          "a42"
         ],
         "subCategory": "data-center"
       },
       {
         "text": "IP / Intellectual Property: Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
         "articleIds": [
-          "a44"
+          "a55"
         ],
         "subCategory": "ip"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Jensen Huang Says 'I Don't Remember' Over 100 Times in Congressional Testimony as Foreign Media Flags TSMC as New Risk in U.S.-China Power Struggle - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hU3czakxHSDVKb0RqU09ZMFBhS0JKOTB0YXoteU1nMGtveXF1bDdWbU5zeGZQcmx6RkFpaVNoaklkRDc3STN4X21lcWY2SzZhYzJOUnByWWctZG1MaW5FMGNiVl9NbmpnMDBLZm4xcGN4MXVQSEE?oc=5",
+      "description": "Jensen Huang Says 'I Don't Remember' Over 100 Times in Congressional Testimony as Foreign Media Flags TSMC as New Risk in U.S.-China Power Struggle BigGo Finance",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-09T03:26:00.000Z",
+      "fetchedAt": "2026-12-09T06:11:44.983Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "BigGo Finance",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "foundry"
+      ],
+      "summary": "Jensen Huang Says 'I Don't Remember' Over 100 Times in Congressional Testimony as Foreign Media Flags TSMC as New Risk in U.S.-China Power Struggle BigGo Finance",
+      "id": "a10"
+    },
+    {
+      "title": "DOJ Case Ups Focus on What Nvidia Knew About ‘Beautiful Boss’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss",
+      "description": "A freshly unsealed indictment by the US Justice Department is amplifying lawmakers’ concerns that Nvidia Corp.’s chips were being smuggled into China right under the noses of its senior leaders.",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-09T00:39:00.000Z",
+      "fetchedAt": "2026-12-09T06:11:33.260Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "regulators"
+      ],
+      "summary": "A freshly unsealed indictment by the US Justice Department is amplifying lawmakers’ concerns that Nvidia Corp.’s chips were being smuggled into China right under the noses of its senior leaders.",
+      "id": "a17"
+    },
     {
       "title": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
       "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-could-16-undervalued-200913359.html?.tsrc=rss",
@@ -52,7 +95,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T20:09:13.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "macro-environment",
       "subCategory": "market-performance",
@@ -62,28 +105,7 @@
         "platform-partner"
       ],
       "summary": "QUALCOMM (QCOM) stepped into the spotlight at AWS re:Invent 2026 in Las Vegas, using the cloud conference to showcase its AI centric chips just as its share price has been under pressure. Recent trading has been rough for QUALCOMM, with the share price falling 3.73% over the last day and 8.67% across the past week, leaving the stock about 9.86% lower year to date even though the 3 year total shareholder return remains positive at 21.99%. The slump over the past quarter, with a 90 day share...",
-      "id": "a1"
-    },
-    {
-      "title": "Nvidia Faces New Questions Over China Chip Smuggling",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-tech-12-08-2026-video",
-      "description": "Bloomberg's Ed Ludlow breaks down Justice Department allegations that a Chinese executive conspired with other businessmen to divert Nvidia chips to China on behalf of Megaspeed. Plus, conflicting testimony from CEO Jensen Huang and the company's top lawyer raises new questions about Nvidia's oversight. And Microsoft sounds the alarm on AI safety, calling for new laws to restrict the most dangerous AI capabilities. (Source: Bloomberg)",
-      "source": "Bloomberg",
-      "sourceId": "bloomberg",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-08T19:43:53.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.377Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "Bloomberg's Ed Ludlow breaks down Justice Department allegations that a Chinese executive conspired with other businessmen to divert Nvidia chips to China on behalf of Megaspeed. Plus, conflicting testimony from CEO Jensen Huang and the company's top lawyer raises new questions about Nvidia's oversight. And Microsoft sounds the alarm on AI safety, calling for new laws to restrict the most dangerous AI capabilities.",
-      "id": "a4"
+      "id": "a28"
     },
     {
       "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
@@ -93,7 +115,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-08T19:40:46.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.747Z",
+      "fetchedAt": "2026-12-09T06:11:33.569Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -104,7 +126,7 @@
         "regulators"
       ],
       "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re … Read the full story at The Verge.",
-      "id": "a6"
+      "id": "a30"
     },
     {
       "title": "Visual-Inertial Odometry AI Market Forecast to Grow from $1.93 Billion (2026) to $4.12 Billion by 2030, Profiling Apple, Google, Microsoft, NVIDIA, Qualcomm & 19 Other Key Players",
@@ -114,7 +136,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T14:22:00.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -125,7 +147,7 @@
         "platform-partner"
       ],
       "summary": "Autonomous vehicles, drones and robotics drive demand for camera-and-inertial-sensor fusion that enables precise navigation in GPS-limited environments.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Visual-Inertial Odometry AI Global Market Report 2026\" has been added to ResearchAndMarkets.com's offering. Visual-Inertial Odometry AI Market to Reach $4.12 Billion by 2030 as Autonomous Navigation Adoption Accelerates The global visual-inertial odometry artificial intelligence (AI) market is experienci",
-      "id": "a13"
+      "id": "a39"
     },
     {
       "title": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
@@ -135,7 +157,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T13:03:42.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -145,29 +167,7 @@
         "platform-partner"
       ],
       "summary": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?",
-      "id": "a16"
-    },
-    {
-      "title": "Vance Says Huang Is Not Under DOJ Investigation and Urges Congress to Tighten Chip Export Controls - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemJIOS1KZTJTZy1YWjZmSy1SaFoyX2kxZVZDdUV1UUhMa1hEWDc3Q0UzNG15MGU1SVRkdWFqZkNTX1pJYjI5ejNPVGJpY3h3NUUyVVJGV3FXdzNRZzV0ZWxvSFNRXy1LaFBrVG1fWTF5X05QaWFCa3FhOWhTTS1JcC1KQ0FQd0Zfd1QzemF4MWl6U3ZVeDYwdW1tc0dmbWZBbEE?oc=5",
-      "description": "Vance Says Huang Is Not Under DOJ Investigation and Urges Congress to Tighten Chip Export Controls CASRAI",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-07T22:02:47.000Z",
-      "fetchedAt": "2026-12-08T20:54:37.815Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "CASRAI",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "regulators"
-      ],
-      "summary": "Vance Says Huang Is Not Under DOJ Investigation and Urges Congress to Tighten Chip Export Controls CASRAI",
-      "id": "a39"
+      "id": "a42"
     },
     {
       "title": "Custom AI Accelerator Market Forecast to Grow from $15.7 Billion (2025) to $233 Billion by 2030 as Marvell and Qualcomm Grant Hyperscalers Stock Warrants for Second-Source Seats",
@@ -177,7 +177,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-07T15:58:00.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -187,7 +187,7 @@
         "platform-partner"
       ],
       "summary": "The report sizes custom AI accelerator supplier revenue by workload, supplier and supplier type, profiling Broadcom, Marvell, Qualcomm, MediaTek and program owners Google, AWS, Meta, Microsoft and OpenAI.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Custom AI Accelerator Market Size and Forecast 2025-2030: A $15.7 Billion Market in 2025 Where Chip Suppliers Pay Hyperscalers in Stock for Second-Source Seats\" has been added to ResearchAndMarkets.com's offering. Custom AI Accelerator Market Forecast t",
-      "id": "a42"
+      "id": "a53"
     },
     {
       "title": "IPBC Asia highlights; Google inks Velos licence; Apple v Optis; October patent transactions; Qualcomm’s John Han on valuation; plus much more",
@@ -197,7 +197,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-06T11:30:32.000Z",
-      "fetchedAt": "2026-12-08T20:54:34.334Z",
+      "fetchedAt": "2026-12-09T06:11:35.396Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -210,7 +210,7 @@
         "platform-partner"
       ],
       "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
-      "id": "a44"
+      "id": "a55"
     }
   ]
 }

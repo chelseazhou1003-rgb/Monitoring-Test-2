@@ -1,21 +1,46 @@
 {
-  "generatedAt": "2026-12-08T20:54:37.873Z",
+  "generatedAt": "2026-12-09T06:11:45.031Z",
   "date": "2026-12-09",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Mobile Chips: Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12.",
+        "articleIds": [
+          "a21"
+        ],
+        "subCategory": "mobile-chips"
+      },
       {
         "text": "Semiconductors: Demand for on-device AI in smartphones, vehicles and robotics drives growth, with ASICs, mobile phones and APAC expected to record the highest growth over the forecast period.Dublin, Dec. 08, 2026 (GL",
         "articleIds": [
-          "a12"
+          "a38"
         ],
         "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
+      "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8&.tsrc=rss",
+      "description": "Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-08T22:50:35.000Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "subLabel": "Mobile Chips",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12.",
+      "id": "a21"
+    },
     {
       "title": "Terminal AI Chip Market Forecast to Grow from $2.5 Billion (2027) to $13.9 Billion by 2035, Profiling Intel, Qualcomm, Advanced Micro Devices, Huawei & 3 Other Key Players",
       "url": "https://finance.yahoo.com/technology/ai/articles/terminal-ai-chip-market-forecast-144500626.html?.tsrc=rss",
@@ -24,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T14:45:00.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -32,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Demand for on-device AI in smartphones, vehicles and robotics drives growth, with ASICs, mobile phones and APAC expected to record the highest growth over the forecast period.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Terminal AI Chip Market Report: Trends, Forecast and Competitive Analysis to 2035\" has been added to ResearchAndMarkets.com's offering. The global terminal AI chip market is expected to reach an estimated $13.9 billion by 2035, up from $2.5 billion in 2027, at a CAGR of 24.3% from",
-      "id": "a12"
+      "id": "a38"
     },
     {
       "title": "What Will Decide Qualcomm Stock Over The Next Six Months?",
@@ -42,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T14:10:22.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -50,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "For questions about this article or underlying research, email help@trefis.com.",
-      "id": "a14"
+      "id": "a40"
     },
     {
       "title": "Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips",
@@ -60,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-07T22:06:40.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -68,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "QUALCOMM (NasdaqGS:QCOM) faces rising competition in automotive chips as Chinese EV maker Xpeng advances its in-house Turing processors. Xpeng is pairing its custom silicon push with a broader move into robotics and advanced electronics, announced alongside its Turing chip plans. QUALCOMM is expanding its own embedded platforms for robotics and automation as it seeks new uses for its chip technology beyond autos. The shift by Xpeng to Turing chips matters, and QUALCOMM's broader robotics and...",
-      "id": "a38"
+      "id": "a51"
     }
   ]
 }

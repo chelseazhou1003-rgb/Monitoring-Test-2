@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T20:54:37.873Z",
+  "generatedAt": "2026-12-09T06:11:45.031Z",
   "date": "2026-12-09",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Data Center (2 articles). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "One article today covering Data Center. Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Str",
     "keyTakeaways": [
       {
         "text": "Data Center: Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stoc",
         "articleIds": [
-          "a16"
+          "a42"
         ],
         "subCategory": "data-center"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-08T13:03:42.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
+      "fetchedAt": "2026-12-09T06:11:33.346Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -34,25 +34,7 @@
         "platform-partner"
       ],
       "summary": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?",
-      "id": "a16"
-    },
-    {
-      "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "description": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-06T07:04:23.000Z",
-      "fetchedAt": "2026-12-08T20:54:32.399Z",
-      "fetchStrategy": "rss",
-      "section": "growth-areas",
-      "subCategory": "data-center",
-      "subLabel": "Data Center",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Data center is now one of management's top strategic priorities, and the company is pacing investment against near-term margin pressure.",
-      "id": "a45"
+      "id": "a42"
     }
   ]
 }
