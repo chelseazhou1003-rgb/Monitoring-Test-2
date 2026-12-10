@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T21:46:35.566Z",
+  "generatedAt": "2026-12-10T10:50:29.158Z",
   "date": "2026-12-10",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 8,
       "topHeadline": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-      "topHeadlineId": "a9",
+      "topHeadlineId": "a26",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), Mobile Chips (2 articles). A total of 8 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
-      "topHeadlineId": "a61",
+      "topHeadlineId": "a53",
       "briefingSummary": "One article today covering Data Center. Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Str"
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 53,
-      "topHeadline": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "articleCount": 45,
+      "topHeadline": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (51 articles), market-performance (1 article), Customers & Partners (1 article). A total of 53 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (42 articles), market-performance (2 articles), Customers & Partners (1 article). A total of 45 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 6,
-      "topHeadline": "U.S. Defense Authorization Bill Blocks AI Chip Exports to China for 18 Months; Samsung, SK China Plants Exempt - BigGo Finance",
-      "topHeadlineId": "a41",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Platform & Ecosystem Partners (1 article). A total of 6 articles were aggregated from monitored sources."
+      "articleCount": 4,
+      "topHeadline": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "topHeadlineId": "a10",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), market-performance (1 article), Platform & Ecosystem Partners (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 68
+  "totalArticles": 58
 }
