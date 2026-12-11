@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T04:47:05.219Z",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T22:27:14.328Z",
+  "date": "2026-12-12",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 11,
-      "topHeadline": "HP Inc. Names George Davis to Board of Directors",
-      "topHeadlineId": "a19",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Mobile Chips (6 articles), Semiconductors (4 articles), Wireless Communication (1 article). A total of 11 articles were aggregated from monitored sources."
+      "articleCount": 9,
+      "topHeadline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 9 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Qualcomm Sees Automotive AI Growth Despite Memory Crunch, Targets Data Centers and Robotics",
-      "topHeadlineId": "a22",
+      "topHeadlineId": "a45",
       "briefingSummary": "One article today covering Embodied AI & Robotics. Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high "
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 44,
-      "topHeadline": "'Protect our national security': Nvidia CEO Jensen Huang plans major business overhaul to prevent AI chip smuggling - شبكة تواصل الإخبارية",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (43 articles), market-performance (1 article). A total of 44 articles were aggregated from monitored sources."
+      "articleCount": 41,
+      "topHeadline": "New UK and EU Semiconductor and Computing Tech Export Controls: Five Steps for Businesses - JD Supra",
+      "topHeadlineId": "a2",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles). A total of 41 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 3,
-      "topHeadline": "GlobalFoundries Finalizes $300 Million CHIPS R&D Award for U.S. Photonics Technology Center",
-      "topHeadlineId": "a14",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Wireless Communication (1 article), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources."
+      "articleCount": 4,
+      "topHeadline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 59
+  "totalArticles": 55
 }

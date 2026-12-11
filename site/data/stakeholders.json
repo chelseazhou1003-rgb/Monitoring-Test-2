@@ -1,35 +1,62 @@
 {
-  "generatedAt": "2026-12-11T04:47:05.217Z",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T22:27:14.325Z",
+  "date": "2026-12-12",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Wireless Communication (1 article), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Semiconductors: Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen ",
+        "articleIds": [
+          "a1"
+        ],
+        "subCategory": "semiconductors"
+      },
       {
         "text": "Geopolitics & Export Controls: GlobalFoundries today announced it has finalized a definitive agreement with the U.S. Department of Commerce's CHIPS Research and Development Office for a $300 million research and development award t",
         "articleIds": [
-          "a14"
+          "a42"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Wireless Communication: PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Execu",
         "articleIds": [
-          "a19"
+          "a44"
         ],
         "subCategory": "wireless"
       },
       {
         "text": "Mobile Chips: Qualcomm has highlighted a sharp 26% drop in handset revenue and used recent conferences with AWS and Barclays to showcase its push into automotive, AI and data center chips, including a collaboration",
         "articleIds": [
-          "a33"
+          "a47"
         ],
         "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+      "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
+      "description": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-11T21:12:00.000Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
+      "id": "a1"
+    },
     {
       "title": "GlobalFoundries Finalizes $300 Million CHIPS R&D Award for U.S. Photonics Technology Center",
       "url": "https://www.semiconductor-digest.com/globalfoundries-finalizes-300-million-chips-rd-award-for-u-s-photonics-technology-center/?utm_source=rss&utm_medium=rss&utm_campaign=globalfoundries-finalizes-300-million-chips-rd-award-for-u-s-photonics-technology-center",
@@ -38,7 +65,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-10T22:58:55.000Z",
-      "fetchedAt": "2026-12-11T04:47:03.094Z",
+      "fetchedAt": "2026-12-11T22:27:12.059Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -49,7 +76,7 @@
         "foundry"
       ],
       "summary": "GlobalFoundries today announced it has finalized a definitive agreement with the U.S. Department of Commerce's CHIPS Research and Development Office for a $300 million research and development award to establish the U.S. Photonics Technology Center and accelerate next-generation silicon photonics technologies and advanced packaging in the United States. The post GlobalFoundries Finalizes $300 Million CHIPS R&D Award for U.S. Photonics Technology Center appeared first on Semiconductor Digest.",
-      "id": "a14"
+      "id": "a42"
     },
     {
       "title": "HP Inc. Names George Davis to Board of Directors",
@@ -59,7 +86,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T21:15:00.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -69,7 +96,7 @@
         "oem"
       ],
       "summary": "PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Executive Vice President and Chief Financial Officer of Intel Corporation and previously served as Executive Vice President and Chief Financial Officer of Qualcomm Incorporated and Applied Materials, Inc. “George brings more than three decades of leadership at the intersection of technology, finance",
-      "id": "a19"
+      "id": "a44"
     },
     {
       "title": "Is Handset Weakness Altering The Investment Case For Qualcomm (QCOM)?",
@@ -79,7 +106,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T16:09:08.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -89,7 +116,7 @@
         "platform-partner"
       ],
       "summary": "Qualcomm has highlighted a sharp 26% drop in handset revenue and used recent conferences with AWS and Barclays to showcase its push into automotive, AI and data center chips, including a collaboration with Amazon on AI data centers and custom accelerators. The firm is signaling a major business mix reset. It is targeting strong non handset revenue growth by 2027 as smartphone demand softens and more customers build chips in house. Next, the focus shifts to how Qualcomm's acceleration in AI...",
-      "id": "a33"
+      "id": "a47"
     }
   ]
 }

@@ -1,35 +1,134 @@
 {
-  "generatedAt": "2026-12-11T04:47:05.217Z",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T22:27:14.325Z",
+  "date": "2026-12-12",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (6 articles), Semiconductors (4 articles), Wireless Communication (1 article). A total of 11 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 9 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Semiconductors: Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen ",
+        "articleIds": [
+          "a1"
+        ],
+        "subCategory": "semiconductors"
+      },
+      {
+        "text": "IoT & XR: Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixi",
+        "articleIds": [
+          "a9"
+        ],
+        "subCategory": "iot-xr"
+      },
       {
         "text": "Wireless Communication: PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Execu",
         "articleIds": [
-          "a19"
+          "a44"
         ],
         "subCategory": "wireless"
       },
       {
         "text": "Mobile Chips: Handset sales are sliding 26% while Qualcomm quietly posts record numbers somewhere else entirely. The market still prices it like a phone chipmaker, and that gap may be the whole story.",
         "articleIds": [
-          "a30"
+          "a46"
         ],
         "subCategory": "mobile-chips"
-      },
-      {
-        "text": "Semiconductors: Applied Materials sells the equipment behind chipmaking, while Qualcomm's patents and processors power billions of phones; the article weighs which fits your portfolio.",
-        "articleIds": [
-          "a48"
-        ],
-        "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+      "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
+      "description": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-11T21:12:00.000Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
+      "id": "a1"
+    },
+    {
+      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
+      "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+      "description": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but designed and assembled the Specs with seemingly no intent to make its internal components easy to access, replace, or repair. Inside each of the arms on the Specs AR smart glasses you'll find critical components like Qualcomm Snapdragon AR2 Gen 1 multi-chip processors, storage, RAM, and rechargeable batteries. But disas … Read the full story at The Verge.",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "sourceGroup": "tech",
+      "publishedAt": "2026-12-11T18:02:18.000Z",
+      "fetchedAt": "2026-12-11T22:27:09.072Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "iot-xr",
+      "subLabel": "IoT & XR",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but designed and assembled the Specs with seemingly no intent to make its internal components easy to access, replace, or repair. Inside each of the arms on the Specs AR smart glasses you'll find critical components like Qualcomm Snapdragon AR2 Gen 1 multi-chip processors, storage, RAM, and rechargeable batteries. But disas … Read the full story at The Verge.",
+      "id": "a9"
+    },
+    {
+      "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/amd-vs-qualcomm-as-ai-bubble-fears-grow-which-semiconductor-stock-offers-better-value-for-2027/?.tsrc=rss",
+      "description": "Recent volatility has raised fresh questions about the sustainability of the AI boom, putting AMD and Qualcomm under the microscope heading into 2027.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-11T17:05:02.000Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Recent volatility has raised fresh questions about the sustainability of the AI boom, putting AMD and Qualcomm under the microscope heading into 2027.",
+      "id": "a11"
+    },
+    {
+      "title": "Why Did Qualcomm Stock Fall?",
+      "url": "https://www.trefis.com/stock/qcom/articles/634237/why-did-qualcomm-stock-fall/2026-12-11?.tsrc=rss",
+      "description": "Today's big story: Why Love The Yo-Yo Economy.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-11T13:32:05.000Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+      "id": "a18"
+    },
+    {
+      "title": "Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year",
+      "url": "https://stocktwits.com/news-articles/markets/equity/memory-tightness-qualcomm-exec-sees-some-demand-reduction-next-year/cN58GiWR9Uw?.tsrc=rss",
+      "description": "Qualcomm EVP Nakul Dugga said memory demand could see some reduction as prices remain \"very, very high.”",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-11T06:46:18.000Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm EVP Nakul Dugga said memory demand could see some reduction as prices remain \"very, very high.”",
+      "id": "a26"
+    },
     {
       "title": "HP Inc. Names George Davis to Board of Directors",
       "url": "https://finance.yahoo.com/technology/articles/hp-inc-names-george-davis-211500046.html?.tsrc=rss",
@@ -38,7 +137,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T21:15:00.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -48,7 +147,7 @@
         "oem"
       ],
       "summary": "PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Executive Vice President and Chief Financial Officer of Intel Corporation and previously served as Executive Vice President and Chief Financial Officer of Qualcomm Incorporated and Applied Materials, Inc. “George brings more than three decades of leadership at the intersection of technology, finance",
-      "id": "a19"
+      "id": "a44"
     },
     {
       "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
@@ -58,7 +157,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T18:47:46.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -66,7 +165,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Handset sales are sliding 26% while Qualcomm quietly posts record numbers somewhere else entirely. The market still prices it like a phone chipmaker, and that gap may be the whole story.",
-      "id": "a30"
+      "id": "a46"
     },
     {
       "title": "Is Handset Weakness Altering The Investment Case For Qualcomm (QCOM)?",
@@ -76,7 +175,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T16:09:08.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -86,7 +185,7 @@
         "platform-partner"
       ],
       "summary": "Qualcomm has highlighted a sharp 26% drop in handset revenue and used recent conferences with AWS and Barclays to showcase its push into automotive, AI and data center chips, including a collaboration with Amazon on AI data centers and custom accelerators. The firm is signaling a major business mix reset. It is targeting strong non handset revenue growth by 2027 as smartphone demand softens and more customers build chips in house. Next, the focus shifts to how Qualcomm's acceleration in AI...",
-      "id": "a33"
+      "id": "a47"
     },
     {
       "title": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
@@ -96,7 +195,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T14:30:00.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
+      "fetchedAt": "2026-12-11T22:27:08.774Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -104,133 +203,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm is strengthening its automotive footprint with advanced AI, connectivity and Snapdragon Digital Chassis technologies as demand for software-defined vehicles grows.",
-      "id": "a35"
-    },
-    {
-      "title": "Qualcomm Is 38% Below Its High. Fiscal 2027 Needs Its $5 Billion Data Center Bet to Land",
-      "url": "https://www.tikr.com/blog/qualcomm-is-38-below-its-high-fiscal-2027-needs-its-5-billion-data-center-bet-to-land?ref=yahoofinance&tlnk=yf-261210-98f9prg6&.tsrc=rss",
-      "description": "Key TakeawaysQualcomm closed at $160. 97 on December 9, about 38% below its 52-week high, as handset sales shrink faster than new businesses grow.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-10T14:13:38.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Key TakeawaysQualcomm closed at $160. 97 on December 9, about 38% below its 52-week high, as handset sales shrink faster than new businesses grow.",
-      "id": "a36"
-    },
-    {
-      "title": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "description": "Applied Materials sells the equipment behind chipmaking, while Qualcomm's patents and processors power billions of phones; the article weighs which fits your portfolio.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-09T19:48:59.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Applied Materials sells the equipment behind chipmaking, while Qualcomm's patents and processors power billions of phones; the article weighs which fits your portfolio.",
       "id": "a48"
-    },
-    {
-      "title": "Photronics Sinks 22% on Weak Outlook as CEO Blames “Tight Memory Conditions”",
-      "url": "https://www.tikr.com/blog/photronics-sinks-22-on-weak-outlook-as-ceo-blames-tight-memory-conditions?ref=yahoofinance&tlnk=yf-261209-8x9jj7cm&.tsrc=rss",
-      "description": "Key TakeawaysPhotronics fell 22% after guiding first-quarter revenue and EPS well below estimates, despite a fourth-quarter beat. Its CEO blamed tight memory conditions in emerging markets, the same squeeze hitting Qualcomm’s handset business.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-09T17:08:23.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Key TakeawaysPhotronics fell 22% after guiding first-quarter revenue and EPS well below estimates, despite a fourth-quarter beat. Its CEO blamed tight memory conditions in emerging markets, the same squeeze hitting Qualcomm’s handset business.",
-      "id": "a49"
-    },
-    {
-      "title": "Should You Buy Qualcomm Stock Now Or Wait?",
-      "url": "https://www.trefis.com/stock/qcom/articles/632470/should-you-buy-qualcomm-stock-now-or-wait-2/2026-12-09?.tsrc=rss",
-      "description": "Qualcomm stock closed on Tuesday, December 8, more than a third below its best close of the past year, reached on May 29. If you have wanted to own the company at a lower price, you now have one. The open question is whether buying now is early, before Qualcomm shows that new businesses can replace the phone chip sales it is losing.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-09T15:22:19.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Qualcomm stock closed on Tuesday, December 8, more than a third below its best close of the past year, reached on May 29. If you have wanted to own the company at a lower price, you now have one. The open question is whether buying now is early, before Qualcomm shows that new businesses can replace the phone chip sales it is losing.",
-      "id": "a50"
-    },
-    {
-      "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
-      "description": "On-device AI for smart TVs, voice assistants, vehicles and surveillance drives demand, with AI audio SoCs forecast to reach $66.1 billion by 2032 and China set to reach $42.7 billion.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI Audio and Video SoC - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. Global AI Audio and Video SoC Market Forecast to Reach US$160 Billion by 2032 The global artificial intelligence (AI) audio and video system-on-chip (SoC) market",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-09T14:38:00.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "On-device AI for smart TVs, voice assistants, vehicles and surveillance drives demand, with AI audio SoCs forecast to reach $66.1 billion by 2032 and China set to reach $42.7 billion.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI Audio and Video SoC - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. Global AI Audio and Video SoC Market Forecast to Reach US$160 Billion by 2032 The global artificial intelligence (AI) audio and video system-on-chip (SoC) market",
-      "id": "a51"
-    },
-    {
-      "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential?",
-      "url": "https://finance.yahoo.com/technology/articles/tsm-vs-qualcomm-chip-stock-133700304.html?.tsrc=rss",
-      "description": "Taiwan Semiconductor's AI demand and manufacturing expansion may offer stronger growth potential than Qualcomm's diversification push.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-09T13:37:00.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Taiwan Semiconductor's AI demand and manufacturing expansion may offer stronger growth potential than Qualcomm's diversification push.",
-      "id": "a52"
-    },
-    {
-      "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
-      "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8&.tsrc=rss",
-      "description": "Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-08T22:50:35.000Z",
-      "fetchedAt": "2026-12-11T04:46:59.129Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12.",
-      "id": "a55"
     }
   ]
 }
