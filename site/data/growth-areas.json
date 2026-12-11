@@ -1,40 +1,38 @@
 {
-  "generatedAt": "2026-12-10T10:50:29.156Z",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T04:47:05.217Z",
+  "date": "2026-12-11",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "One article today covering Data Center. Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Str",
+    "summary": "One article today covering Embodied AI & Robotics. Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high ",
     "keyTakeaways": [
       {
-        "text": "Data Center: Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stoc",
+        "text": "Embodied AI & Robotics: Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high memory prices challenge the industry, executive Na",
         "articleIds": [
-          "a53"
+          "a22"
         ],
-        "subCategory": "data-center"
+        "subCategory": "embodied-ai-robotics"
       }
     ]
   },
   "articles": [
     {
-      "title": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
-      "url": "https://247wallst.com/investing/2026/12/08/qualcomm-stock-could-gain-25-as-ai-demand-expands/?.tsrc=rss",
-      "description": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?",
+      "title": "Qualcomm Sees Automotive AI Growth Despite Memory Crunch, Targets Data Centers and Robotics",
+      "url": "https://www.marketbeat.com/instant-alerts/event-qualcomm-sees-automotive-ai-growth-despite-memory-crunch-targets-data-centers-and-robotics-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "description": "Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high memory prices challenge the industry, executive Nakul Duggal said at the Barclays Global Tech Conference. Duggal, executive vice president and group",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
-      "publishedAt": "2026-12-08T13:03:42.000Z",
-      "fetchedAt": "2026-12-10T10:50:22.033Z",
+      "publishedAt": "2026-12-10T20:12:46.000Z",
+      "fetchedAt": "2026-12-11T04:46:59.129Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
-      "subCategory": "data-center",
-      "subLabel": "Data Center",
+      "subCategory": "embodied-ai-robotics",
+      "subLabel": "Embodied AI & Robotics",
       "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?",
-      "id": "a53"
+      "stakeholders": [],
+      "summary": "Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high memory prices challenge the industry, executive Nakul Duggal said at the Barclays Global Tech Conference. Duggal, executive vice president and group",
+      "id": "a22"
     }
   ]
 }

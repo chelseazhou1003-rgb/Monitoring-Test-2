@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T10:50:29.158Z",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T04:47:05.219Z",
+  "date": "2026-12-11",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 8,
-      "topHeadline": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-      "topHeadlineId": "a26",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), Mobile Chips (2 articles). A total of 8 articles were aggregated from monitored sources."
+      "articleCount": 11,
+      "topHeadline": "HP Inc. Names George Davis to Board of Directors",
+      "topHeadlineId": "a19",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Mobile Chips (6 articles), Semiconductors (4 articles), Wireless Communication (1 article). A total of 11 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -19,16 +19,16 @@
     "growth-areas": {
       "title": "Growth Areas",
       "articleCount": 1,
-      "topHeadline": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
-      "topHeadlineId": "a53",
-      "briefingSummary": "One article today covering Data Center. Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Str"
+      "topHeadline": "Qualcomm Sees Automotive AI Growth Despite Memory Crunch, Targets Data Centers and Robotics",
+      "topHeadlineId": "a22",
+      "briefingSummary": "One article today covering Embodied AI & Robotics. Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high "
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 45,
-      "topHeadline": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+      "articleCount": 44,
+      "topHeadline": "'Protect our national security': Nvidia CEO Jensen Huang plans major business overhaul to prevent AI chip smuggling - شبكة تواصل الإخبارية",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (42 articles), market-performance (2 articles), Customers & Partners (1 article). A total of 45 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (43 articles), market-performance (1 article). A total of 44 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 4,
-      "topHeadline": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "topHeadlineId": "a10",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), market-performance (1 article), Platform & Ecosystem Partners (1 article). A total of 4 articles were aggregated from monitored sources."
+      "articleCount": 3,
+      "topHeadline": "GlobalFoundries Finalizes $300 Million CHIPS R&D Award for U.S. Photonics Technology Center",
+      "topHeadlineId": "a14",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Wireless Communication (1 article), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 58
+  "totalArticles": 59
 }
