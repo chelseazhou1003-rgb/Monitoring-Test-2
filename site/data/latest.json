@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T22:27:14.328Z",
+  "generatedAt": "2026-12-12T11:59:30.640Z",
   "date": "2026-12-12",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 9,
-      "topHeadline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 9 articles were aggregated from monitored sources."
+      "articleCount": 8,
+      "topHeadline": "Kraft Heinz or Qualcomm: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+      "topHeadlineId": "a13",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 8 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Qualcomm Sees Automotive AI Growth Despite Memory Crunch, Targets Data Centers and Robotics",
-      "topHeadlineId": "a45",
+      "topHeadlineId": "a41",
       "briefingSummary": "One article today covering Embodied AI & Robotics. Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high "
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 41,
-      "topHeadline": "New UK and EU Semiconductor and Computing Tech Export Controls: Five Steps for Businesses - JD Supra",
-      "topHeadlineId": "a2",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (2 articles). A total of 41 articles were aggregated from monitored sources."
+      "articleCount": 34,
+      "topHeadline": "Washington officials split over NVIDIA chip export failures to China - NewsBytes",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (31 articles), market-performance (3 articles). A total of 34 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -40,10 +40,10 @@
     "stakeholders": {
       "title": "Key Stakeholders",
       "articleCount": 4,
-      "topHeadline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources."
+      "topHeadline": "Year in review: China sharpens its approach to global SEP disputes",
+      "topHeadlineId": "a5",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 55
+  "totalArticles": 47
 }

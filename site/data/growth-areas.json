@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:27:14.325Z",
+  "generatedAt": "2026-12-12T11:59:30.638Z",
   "date": "2026-12-12",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
@@ -9,7 +9,7 @@
       {
         "text": "Embodied AI & Robotics: Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high memory prices challenge the industry, executive Na",
         "articleIds": [
-          "a45"
+          "a41"
         ],
         "subCategory": "embodied-ai-robotics"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T20:12:46.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "embodied-ai-robotics",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm (NASDAQ:QCOM) expects automakers to continue modernizing vehicles with more computing and artificial intelligence capabilities, even as high memory prices challenge the industry, executive Nakul Duggal said at the Barclays Global Tech Conference. Duggal, executive vice president and group",
-      "id": "a45"
+      "id": "a41"
     }
   ]
 }

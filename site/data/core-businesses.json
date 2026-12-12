@@ -1,42 +1,71 @@
 {
-  "generatedAt": "2026-12-11T22:27:14.325Z",
+  "generatedAt": "2026-12-12T11:59:30.638Z",
   "date": "2026-12-12",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 9 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 8 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen ",
+        "text": "Semiconductors: Key TakeawaysKraft Heinz yields 6.",
         "articleIds": [
-          "a1"
+          "a13"
         ],
         "subCategory": "semiconductors"
       },
       {
-        "text": "IoT & XR: Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixi",
-        "articleIds": [
-          "a9"
-        ],
-        "subCategory": "iot-xr"
-      },
-      {
         "text": "Wireless Communication: PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Execu",
         "articleIds": [
-          "a44"
+          "a40"
         ],
         "subCategory": "wireless"
       },
       {
         "text": "Mobile Chips: Handset sales are sliding 26% while Qualcomm quietly posts record numbers somewhere else entirely. The market still prices it like a phone chipmaker, and that gap may be the whole story.",
         "articleIds": [
-          "a46"
+          "a42"
         ],
         "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Kraft Heinz or Qualcomm: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+      "url": "https://www.tikr.com/blog/kraft-heinz-or-qualcomm-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261211-h265hf8g&.tsrc=rss",
+      "description": "Key TakeawaysKraft Heinz yields 6. 5% on a $1.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-11T23:36:14.000Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Key TakeawaysKraft Heinz yields 6.",
+      "id": "a13"
+    },
+    {
+      "title": "Top Analyst Reports for Arista, Alibaba & Qualcomm",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-arista-alibaba-215500952.html?.tsrc=rss",
+      "description": "Zacks Research Daily highlights Arista, Alibaba and QUALCOMM, exploring AI-driven growth opportunities, business challenges and investment risks.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-11T21:55:00.000Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Zacks Research Daily highlights Arista, Alibaba and QUALCOMM, exploring AI-driven growth opportunities, business challenges and investment risks.",
+      "id": "a16"
+    },
     {
       "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
       "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
@@ -45,7 +74,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T21:12:00.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -55,25 +84,7 @@
         "oem"
       ],
       "summary": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
-      "id": "a1"
-    },
-    {
-      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-      "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-      "description": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but designed and assembled the Specs with seemingly no intent to make its internal components easy to access, replace, or repair. Inside each of the arms on the Specs AR smart glasses you'll find critical components like Qualcomm Snapdragon AR2 Gen 1 multi-chip processors, storage, RAM, and rechargeable batteries. But disas … Read the full story at The Verge.",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "sourceGroup": "tech",
-      "publishedAt": "2026-12-11T18:02:18.000Z",
-      "fetchedAt": "2026-12-11T22:27:09.072Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "iot-xr",
-      "subLabel": "IoT & XR",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but designed and assembled the Specs with seemingly no intent to make its internal components easy to access, replace, or repair. Inside each of the arms on the Specs AR smart glasses you'll find critical components like Qualcomm Snapdragon AR2 Gen 1 multi-chip processors, storage, RAM, and rechargeable batteries. But disas … Read the full story at The Verge.",
-      "id": "a9"
+      "id": "a17"
     },
     {
       "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027?",
@@ -83,7 +94,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T17:05:02.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -91,7 +102,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Recent volatility has raised fresh questions about the sustainability of the AI boom, putting AMD and Qualcomm under the microscope heading into 2027.",
-      "id": "a11"
+      "id": "a25"
     },
     {
       "title": "Why Did Qualcomm Stock Fall?",
@@ -101,7 +112,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T13:32:05.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -109,7 +120,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-      "id": "a18"
+      "id": "a34"
     },
     {
       "title": "Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year",
@@ -119,7 +130,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T06:46:18.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -127,7 +138,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm EVP Nakul Dugga said memory demand could see some reduction as prices remain \"very, very high.”",
-      "id": "a26"
+      "id": "a36"
     },
     {
       "title": "HP Inc. Names George Davis to Board of Directors",
@@ -137,7 +148,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T21:15:00.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -147,7 +158,7 @@
         "oem"
       ],
       "summary": "PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Executive Vice President and Chief Financial Officer of Intel Corporation and previously served as Executive Vice President and Chief Financial Officer of Qualcomm Incorporated and Applied Materials, Inc. “George brings more than three decades of leadership at the intersection of technology, finance",
-      "id": "a44"
+      "id": "a40"
     },
     {
       "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
@@ -157,7 +168,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T18:47:46.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
+      "fetchedAt": "2026-12-12T11:59:24.144Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -165,45 +176,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Handset sales are sliding 26% while Qualcomm quietly posts record numbers somewhere else entirely. The market still prices it like a phone chipmaker, and that gap may be the whole story.",
-      "id": "a46"
-    },
-    {
-      "title": "Is Handset Weakness Altering The Investment Case For Qualcomm (QCOM)?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/handset-weakness-altering-investment-case-160908489.html?.tsrc=rss",
-      "description": "Qualcomm has highlighted a sharp 26% drop in handset revenue and used recent conferences with AWS and Barclays to showcase its push into automotive, AI and data center chips, including a collaboration with Amazon on AI data centers and custom accelerators. The firm is signaling a major business mix reset. It is targeting strong non handset revenue growth by 2027 as smartphone demand softens and more customers build chips in house. Next, the focus shifts to how Qualcomm's acceleration in AI...",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-10T16:09:08.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "Qualcomm has highlighted a sharp 26% drop in handset revenue and used recent conferences with AWS and Barclays to showcase its push into automotive, AI and data center chips, including a collaboration with Amazon on AI data centers and custom accelerators. The firm is signaling a major business mix reset. It is targeting strong non handset revenue growth by 2027 as smartphone demand softens and more customers build chips in house. Next, the focus shifts to how Qualcomm's acceleration in AI...",
-      "id": "a47"
-    },
-    {
-      "title": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
-      "url": "https://finance.yahoo.com/technology/articles/qcoms-automotive-technology-shape-future-143000124.html?.tsrc=rss",
-      "description": "Qualcomm is strengthening its automotive footprint with advanced AI, connectivity and Snapdragon Digital Chassis technologies as demand for software-defined vehicles grows.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-10T14:30:00.000Z",
-      "fetchedAt": "2026-12-11T22:27:08.774Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Qualcomm is strengthening its automotive footprint with advanced AI, connectivity and Snapdragon Digital Chassis technologies as demand for software-defined vehicles grows.",
-      "id": "a48"
+      "id": "a42"
     }
   ]
 }
