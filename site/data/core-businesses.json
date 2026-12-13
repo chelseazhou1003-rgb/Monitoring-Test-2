@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T04:56:11.367Z",
-  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T20:24:35.646Z",
+  "date": "2026-12-14",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
@@ -9,14 +9,14 @@
       {
         "text": "Semiconductors: Key TakeawaysExxonMobil raised its quarterly dividend 3.",
         "articleIds": [
-          "a10"
+          "a32"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Execu",
         "articleIds": [
-          "a48"
+          "a47"
         ],
         "subCategory": "wireless"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-12T18:22:07.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.939Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysExxonMobil raised its quarterly dividend 3.",
-      "id": "a10"
+      "id": "a32"
     },
     {
       "title": "BP or Qualcomm: Only One Gets My Dividend Dollars for the Next 10 Years",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-12T14:20:37.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.939Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysBP and Qualcomm both held their quarterly dividends flat this fall, at 8.",
-      "id": "a16"
+      "id": "a33"
     },
     {
       "title": "Kraft Heinz or Qualcomm: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
@@ -67,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T23:36:14.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.939Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -75,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysKraft Heinz yields 6.",
-      "id": "a36"
+      "id": "a35"
     },
     {
       "title": "Top Analyst Reports for Arista, Alibaba & Qualcomm",
@@ -85,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T21:55:00.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.940Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -93,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Zacks Research Daily highlights Arista, Alibaba and QUALCOMM, exploring AI-driven growth opportunities, business challenges and investment risks.",
-      "id": "a38"
+      "id": "a37"
     },
     {
       "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
@@ -103,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T21:12:00.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.939Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -113,7 +113,7 @@
         "oem"
       ],
       "summary": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
-      "id": "a39"
+      "id": "a38"
     },
     {
       "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027?",
@@ -123,7 +123,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T17:05:02.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.939Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -131,7 +131,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Recent volatility has raised fresh questions about the sustainability of the AI boom, putting AMD and Qualcomm under the microscope heading into 2027.",
-      "id": "a41"
+      "id": "a40"
     },
     {
       "title": "Why Did Qualcomm Stock Fall?",
@@ -141,7 +141,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T13:32:05.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.939Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -149,7 +149,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-      "id": "a43"
+      "id": "a42"
     },
     {
       "title": "Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year",
@@ -159,7 +159,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T06:46:18.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.939Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -167,7 +167,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm EVP Nakul Dugga said memory demand could see some reduction as prices remain \"very, very high.”",
-      "id": "a44"
+      "id": "a43"
     },
     {
       "title": "HP Inc. Names George Davis to Board of Directors",
@@ -177,7 +177,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T21:15:00.000Z",
-      "fetchedAt": "2026-12-13T04:56:04.457Z",
+      "fetchedAt": "2026-12-13T20:24:28.940Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -187,7 +187,7 @@
         "oem"
       ],
       "summary": "PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Executive Vice President and Chief Financial Officer of Intel Corporation and previously served as Executive Vice President and Chief Financial Officer of Qualcomm Incorporated and Applied Materials, Inc. “George brings more than three decades of leadership at the intersection of technology, finance",
-      "id": "a48"
+      "id": "a47"
     }
   ]
 }
