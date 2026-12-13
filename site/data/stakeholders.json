@@ -1,35 +1,56 @@
 {
-  "generatedAt": "2026-12-12T11:59:30.638Z",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T04:56:11.367Z",
+  "date": "2026-12-13",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), Wireless Communication (1 article). A total of 5 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
+        "text": "Geopolitics & Export Controls: The news is ostensibly unrelated to accusations about Mercor's business in China.",
         "articleIds": [
-          "a5"
+          "a7"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Semiconductors: Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen ",
         "articleIds": [
-          "a17"
+          "a39"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Execu",
         "articleIds": [
-          "a40"
+          "a48"
         ],
         "subCategory": "wireless"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "sourceGroup": "tech",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "fetchedAt": "2026-12-13T04:56:04.296Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "id": "a7"
+    },
     {
       "title": "Year in review: China sharpens its approach to global SEP disputes",
       "url": "https://www.iam-media.com/article/year-in-review-china-sharpens-its-approach-global-sep-disputes",
@@ -38,7 +59,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-12T09:30:00.000Z",
-      "fetchedAt": "2026-12-12T11:59:26.606Z",
+      "fetchedAt": "2026-12-13T04:56:07.159Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -49,7 +70,7 @@
         "oem"
       ],
       "summary": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
-      "id": "a5"
+      "id": "a29"
     },
     {
       "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
@@ -59,7 +80,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-11T21:12:00.000Z",
-      "fetchedAt": "2026-12-12T11:59:24.144Z",
+      "fetchedAt": "2026-12-13T04:56:04.457Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -69,7 +90,7 @@
         "oem"
       ],
       "summary": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
-      "id": "a17"
+      "id": "a39"
     },
     {
       "title": "GlobalFoundries Finalizes $300 Million CHIPS R&D Award for U.S. Photonics Technology Center",
@@ -79,7 +100,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-10T22:58:55.000Z",
-      "fetchedAt": "2026-12-12T11:59:28.275Z",
+      "fetchedAt": "2026-12-13T04:56:08.829Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -90,7 +111,7 @@
         "foundry"
       ],
       "summary": "GlobalFoundries today announced it has finalized a definitive agreement with the U.S. Department of Commerce's CHIPS Research and Development Office for a $300 million research and development award to establish the U.S. Photonics Technology Center and accelerate next-generation silicon photonics technologies and advanced packaging in the United States. The post GlobalFoundries Finalizes $300 Million CHIPS R&D Award for U.S. Photonics Technology Center appeared first on Semiconductor Digest.",
-      "id": "a38"
+      "id": "a46"
     },
     {
       "title": "HP Inc. Names George Davis to Board of Directors",
@@ -100,7 +121,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-10T21:15:00.000Z",
-      "fetchedAt": "2026-12-12T11:59:24.144Z",
+      "fetchedAt": "2026-12-13T04:56:04.457Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -110,7 +131,7 @@
         "oem"
       ],
       "summary": "PALO ALTO, Calif., Dec. 10, 2026 (GLOBE NEWSWIRE) -- HP Inc. (NYSE: HPQ) today announced the appointment of George Davis to its Board of Directors, effective January 4, 2027. Davis is the former Executive Vice President and Chief Financial Officer of Intel Corporation and previously served as Executive Vice President and Chief Financial Officer of Qualcomm Incorporated and Applied Materials, Inc. “George brings more than three decades of leadership at the intersection of technology, finance",
-      "id": "a40"
+      "id": "a48"
     }
   ]
 }
