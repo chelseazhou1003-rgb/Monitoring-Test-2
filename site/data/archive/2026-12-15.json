@@ -1,0 +1,601 @@
+{
+  "generatedAt": "2026-12-15T07:06:13.705Z",
+  "date": "2026-12-15",
+  "sections": {
+    "core-businesses": {
+      "generatedAt": "2026-12-15T07:06:13.702Z",
+      "date": "2026-12-15",
+      "section": "core-businesses",
+      "sectionTitle": "Core Businesses",
+      "briefing": {
+        "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles). A total of 5 articles were aggregated from monitored sources.",
+        "keyTakeaways": [
+          {
+            "text": "Semiconductors: Key TakeawaysMicron shipped what it calls the first qualified automotive-grade LPDDR6 samples, and its stock rose 6.",
+            "articleIds": [
+              "a13"
+            ],
+            "subCategory": "semiconductors"
+          }
+        ]
+      },
+      "articles": [
+        {
+          "title": "Qualcomm and MediaTek Are “Already Designing Around” Micron’s Car Memory, per Shay Boloor. Micron Claims the Robot Slot Early",
+          "url": "https://www.tikr.com/blog/qualcomm-and-mediatek-are-already-designing-around-microns-car-memory-per-shay-boloor-micron-claims-the-robot-slot-early?ref=yahoofinance&tlnk=yf-261214-hxr3wcvc&.tsrc=rss",
+          "description": "Key TakeawaysMicron shipped what it calls the first qualified automotive-grade LPDDR6 samples, and its stock rose 6. 6% on Dec.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-14T13:06:12.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.352Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "semiconductors",
+          "subLabel": "Semiconductors",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Key TakeawaysMicron shipped what it calls the first qualified automotive-grade LPDDR6 samples, and its stock rose 6.",
+          "id": "a13"
+        },
+        {
+          "title": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/14/asml-vs-qualcomm-as-ai-bubble-fears-grow-which-semiconductor-giant-is-the-smarter-buy-for-2027/?.tsrc=rss",
+          "description": "ASML and Qualcomm are pursuing different opportunities in the semiconductor industry as surging AI demand, valuation concerns, and ambitious expansion plans reshape their investment prospects.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-14T10:38:01.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.352Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "semiconductors",
+          "subLabel": "Semiconductors",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "ASML and Qualcomm are pursuing different opportunities in the semiconductor industry as surging AI demand, valuation concerns, and ambitious expansion plans reshape their investment prospects.",
+          "id": "a14"
+        },
+        {
+          "title": "The Zacks Analyst Blog Highlights Arista Networks, Alibaba, Qualcomm and F & M Bank",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-arista-101600495.html?.tsrc=rss",
+          "description": "Arista Networks, Alibaba, Qualcomm and F & M Bank face distinct growth opportunities and challenges amid AI expansion and evolving market dynamics.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-14T10:16:00.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.352Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "semiconductors",
+          "subLabel": "Semiconductors",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Arista Networks, Alibaba, Qualcomm and F & M Bank face distinct growth opportunities and challenges amid AI expansion and evolving market dynamics.",
+          "id": "a15"
+        },
+        {
+          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Exxon",
+          "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-exxon?ref=yahoofinancedividend&tlnk=yf-261212-pxh3335m&.tsrc=rss",
+          "description": "Key TakeawaysExxonMobil raised its quarterly dividend 3. 9% to $1.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-12T18:22:07.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.352Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "semiconductors",
+          "subLabel": "Semiconductors",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Key TakeawaysExxonMobil raised its quarterly dividend 3.",
+          "id": "a18"
+        },
+        {
+          "title": "BP or Qualcomm: Only One Gets My Dividend Dollars for the Next 10 Years",
+          "url": "https://www.tikr.com/blog/bp-or-qualcomm-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261212-q27rpp25&.tsrc=rss",
+          "description": "Key TakeawaysBP and Qualcomm both held their quarterly dividends flat this fall, at 8. 660 cents and $0.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-12T14:20:37.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.352Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "semiconductors",
+          "subLabel": "Semiconductors",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Key TakeawaysBP and Qualcomm both held their quarterly dividends flat this fall, at 8.",
+          "id": "a19"
+        }
+      ]
+    },
+    "ip-legal": {
+      "generatedAt": "2026-12-15T07:06:13.702Z",
+      "date": "2026-12-15",
+      "section": "ip-legal",
+      "sectionTitle": "IP & Legal",
+      "briefing": {
+        "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
+        "keyTakeaways": []
+      },
+      "articles": []
+    },
+    "growth-areas": {
+      "generatedAt": "2026-12-15T07:06:13.702Z",
+      "date": "2026-12-15",
+      "section": "growth-areas",
+      "sectionTitle": "Growth Areas",
+      "briefing": {
+        "summary": "One article today covering Data Center. AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside hig",
+        "keyTakeaways": [
+          {
+            "text": "Data Center: AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readin",
+            "articleIds": [
+              "a12"
+            ],
+            "subCategory": "data-center"
+          }
+        ]
+      },
+      "articles": [
+        {
+          "title": "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/ai/articles/data-center-accelerator-market-forecast-140900162.html?.tsrc=rss",
+          "description": "AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readiness.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Data Center Accelerator Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Data Center Accelerator Market research report provides a strategic assessment of the technologies, workloads, infrastructure requiremen",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-14T14:09:00.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.352Z",
+          "fetchStrategy": "rss",
+          "section": "growth-areas",
+          "subCategory": "data-center",
+          "subLabel": "Data Center",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readiness.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Data Center Accelerator Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Data Center Accelerator Market research report provides a strategic assessment of the technologies, workloads, infrastructure requiremen",
+          "id": "a12"
+        }
+      ]
+    },
+    "macro-environment": {
+      "generatedAt": "2026-12-15T07:06:13.702Z",
+      "date": "2026-12-15",
+      "section": "macro-environment",
+      "sectionTitle": "Macro",
+      "briefing": {
+        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (12 articles), Customers & Partners (1 article), market-performance (1 article). A total of 14 articles were aggregated from monitored sources.",
+        "keyTakeaways": [
+          {
+            "text": "Customers & Partners: A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figur",
+            "articleIds": [
+              "a1"
+            ],
+            "subCategory": "customers-partners"
+          },
+          {
+            "text": "Geopolitics & Export Controls: A US-based provider of satellite navigation technology said it had no links to China’s military after Taiwan warned its residents against installing its equipment, highlighting rising national securit",
+            "articleIds": [
+              "a2"
+            ],
+            "subCategory": "geopolitics-export-controls"
+          },
+          {
+            "text": "market-performance: Key TakeawaysAt today’s prices, $1,000 a month in dividends takes 3,261 Qualcomm shares (about $507,600) or 6,594 Microchip Technology shares (about $392,300).",
+            "articleIds": [
+              "a16"
+            ],
+            "subCategory": "market-performance"
+          }
+        ]
+      },
+      "articles": [
+        {
+          "title": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
+          "description": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-15T06:36:00.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.517Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "customers-partners",
+          "subLabel": "Customers & Partners",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figures of investigations into diversion of Nvidia Corp.",
+          "id": "a1"
+        },
+        {
+          "title": "US Satellite Firm Denies China Military Link After Taiwan Claims",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-satellite-navigation-firm-china-military-link-taiwan-claims-geospatial-security",
+          "description": "A US-based provider of satellite navigation technology said it had no links to China’s military after Taiwan warned its residents against installing its equipment, highlighting rising national security concerns around geospatial data in tensions between Taipei and Beijing.",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-15T05:53:46.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.517Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "A US-based provider of satellite navigation technology said it had no links to China’s military after Taiwan warned its residents against installing its equipment, highlighting rising national security concerns around geospatial data in tensions between Taipei and Beijing.",
+          "id": "a2"
+        },
+        {
+          "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+          "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+          "description": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-15T05:34:32.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.274Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+          "id": "a3"
+        },
+        {
+          "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
+          "url": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
+          "description": "Ten-year yields have hit 1.5% as China defies global bond sell-off",
+          "source": "Financial Times",
+          "sourceId": "ft",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-15T05:00:17.000Z",
+          "fetchedAt": "2026-12-15T07:06:07.051Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Ten-year yields have hit 1.5% as China defies global bond sell-off",
+          "id": "a4"
+        },
+        {
+          "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+          "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+          "description": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-15T04:43:03.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.275Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+          "id": "a5"
+        },
+        {
+          "title": "China’s economic activity falters in November",
+          "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+          "description": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model",
+          "source": "Financial Times",
+          "sourceId": "ft",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-15T04:15:18.000Z",
+          "fetchedAt": "2026-12-15T07:06:07.051Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model",
+          "id": "a6"
+        },
+        {
+          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+          "description": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-15T03:30:00.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.274Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+          "id": "a7"
+        },
+        {
+          "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
+          "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
+          "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+          "source": "IPWatchdog",
+          "sourceId": "ipwatchdog",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-14T22:15:49.000Z",
+          "fetchedAt": "2026-12-15T07:06:08.511Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [
+            "apple"
+          ],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+          "id": "a8"
+        },
+        {
+          "title": "Europe Looks to China’s Xi to Manage Global AI Risks Together",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand",
+          "description": "European leaders discussed artificial intelligence governance with Chinese President Xi Jinping at a Group of 20 summit, where they delivered stark warnings about the technology.",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-14T20:11:05.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.517Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "European leaders discussed artificial intelligence governance with Chinese President Xi Jinping at a Group of 20 summit, where they delivered stark warnings about the technology.",
+          "id": "a9"
+        },
+        {
+          "title": "Apple denied U.S. Supreme Court review of ITC import ban as Masimo award reaches $818M",
+          "url": "https://ipfray.com/apple-denied-u-s-supreme-court-review-of-itc-smartwatch-import-ban-as-masimo-award-reaches-818m/",
+          "description": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+          "source": "IP Fray",
+          "sourceId": "ip-fray",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-14T18:41:41.000Z",
+          "fetchedAt": "2026-12-15T07:06:11.189Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+          "id": "a10"
+        },
+        {
+          "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+          "description": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-14T14:32:45.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.275Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+          "id": "a11"
+        },
+        {
+          "title": "How Many Shares of Qualcomm or Microchip Pay $1,000 a Month in Dividends?",
+          "url": "https://www.tikr.com/blog/how-many-shares-of-qualcomm-or-microchip-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261213-5f4vm95f&.tsrc=rss",
+          "description": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes 3,261 Qualcomm shares (about $507,600) or 6,594 Microchip Technology shares (about $392,300). Microchip’s 3.",
+          "source": "Yahoo Finance",
+          "sourceId": "yahoo-finance",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-13T14:06:37.000Z",
+          "fetchedAt": "2026-12-15T07:06:06.352Z",
+          "fetchStrategy": "rss",
+          "section": "macro-environment",
+          "subCategory": "market-performance",
+          "subLabel": "market-performance",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes 3,261 Qualcomm shares (about $507,600) or 6,594 Microchip Technology shares (about $392,300).",
+          "id": "a16"
+        },
+        {
+          "title": "DivX-Netflix settlement; US judge interview exclusive; EPO president reappointment bid; Getty v Stability AI; China year in review; plus much more",
+          "url": "https://www.iam-media.com/article/divx-netflix-settlement-us-judge-interview-exclusive-epo-president-reappointment-bid-getty-v-stability-ai-china-year-in-review-plus-much-more",
+          "description": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
+          "source": "IAM",
+          "sourceId": "iam",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-13T11:30:58.000Z",
+          "fetchedAt": "2026-12-15T07:06:09.125Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Get ready for the new working week with a summary of all the stories posted on the IAM platform over the past seven days",
+          "id": "a17"
+        },
+        {
+          "title": "Year in review: China sharpens its approach to global SEP disputes",
+          "url": "https://www.iam-media.com/article/year-in-review-china-sharpens-its-approach-global-sep-disputes",
+          "description": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
+          "source": "IAM",
+          "sourceId": "iam",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-12T09:30:00.000Z",
+          "fetchedAt": "2026-12-15T07:06:09.125Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
+          "id": "a20"
+        }
+      ]
+    },
+    "competitors": {
+      "generatedAt": "2026-12-15T07:06:13.703Z",
+      "date": "2026-12-15",
+      "section": "competitors",
+      "sectionTitle": "Competitors",
+      "briefing": {
+        "summary": "One article today covering Geopolitics & Export Controls. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysi",
+        "keyTakeaways": [
+          {
+            "text": "Geopolitics & Export Controls: Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Sectio",
+            "articleIds": [
+              "a8"
+            ],
+            "subCategory": "geopolitics-export-controls"
+          }
+        ]
+      },
+      "articles": [
+        {
+          "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
+          "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
+          "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+          "source": "IPWatchdog",
+          "sourceId": "ipwatchdog",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-14T22:15:49.000Z",
+          "fetchedAt": "2026-12-15T07:06:08.511Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [
+            "apple"
+          ],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+          "id": "a8"
+        }
+      ]
+    },
+    "stakeholders": {
+      "generatedAt": "2026-12-15T07:06:13.703Z",
+      "date": "2026-12-15",
+      "section": "stakeholders",
+      "sectionTitle": "Key Stakeholders",
+      "briefing": {
+        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles). A total of 3 articles were aggregated from monitored sources.",
+        "keyTakeaways": [
+          {
+            "text": "Geopolitics & Export Controls: Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Sectio",
+            "articleIds": [
+              "a8"
+            ],
+            "subCategory": "geopolitics-export-controls"
+          }
+        ]
+      },
+      "articles": [
+        {
+          "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
+          "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
+          "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+          "source": "IPWatchdog",
+          "sourceId": "ipwatchdog",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-14T22:15:49.000Z",
+          "fetchedAt": "2026-12-15T07:06:08.511Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [
+            "apple"
+          ],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+          "id": "a8"
+        },
+        {
+          "title": "Apple denied U.S. Supreme Court review of ITC import ban as Masimo award reaches $818M",
+          "url": "https://ipfray.com/apple-denied-u-s-supreme-court-review-of-itc-smartwatch-import-ban-as-masimo-award-reaches-818m/",
+          "description": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+          "source": "IP Fray",
+          "sourceId": "ip-fray",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-14T18:41:41.000Z",
+          "fetchedAt": "2026-12-15T07:06:11.189Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+          "id": "a10"
+        },
+        {
+          "title": "Year in review: China sharpens its approach to global SEP disputes",
+          "url": "https://www.iam-media.com/article/year-in-review-china-sharpens-its-approach-global-sep-disputes",
+          "description": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
+          "source": "IAM",
+          "sourceId": "iam",
+          "sourceGroup": "ip",
+          "publishedAt": "2026-12-12T09:30:00.000Z",
+          "fetchedAt": "2026-12-15T07:06:09.125Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
+          "id": "a20"
+        }
+      ]
+    }
+  },
+  "totalArticles": 24
+}

@@ -1,37 +1,53 @@
 {
-  "generatedAt": "2026-12-14T09:11:11.078Z",
-  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T07:06:13.703Z",
+  "date": "2026-12-15",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "text": "Geopolitics & Export Controls: Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Sectio",
         "articleIds": [
-          "a42"
+          "a8"
         ],
         "subCategory": "geopolitics-export-controls"
-      },
-      {
-        "text": "Semiconductors: Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen ",
-        "articleIds": [
-          "a50"
-        ],
-        "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceGroup": "tech",
-      "publishedAt": "2026-12-12T20:50:56.000Z",
-      "fetchedAt": "2026-12-14T09:11:04.497Z",
+      "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
+      "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
+      "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+      "source": "IPWatchdog",
+      "sourceId": "ipwatchdog",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-14T22:15:49.000Z",
+      "fetchedAt": "2026-12-15T07:06:08.511Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [
+        "apple"
+      ],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+      "id": "a8"
+    },
+    {
+      "title": "Apple denied U.S. Supreme Court review of ITC import ban as Masimo award reaches $818M",
+      "url": "https://ipfray.com/apple-denied-u-s-supreme-court-review-of-itc-smartwatch-import-ban-as-masimo-award-reaches-818m/",
+      "description": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+      "source": "IP Fray",
+      "sourceId": "ip-fray",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-14T18:41:41.000Z",
+      "fetchedAt": "2026-12-15T07:06:11.189Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -39,10 +55,10 @@
       "subLabel": "Geopolitics & Export Controls",
       "competitors": [],
       "stakeholders": [
-        "platform-partner"
+        "oem"
       ],
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "id": "a42"
+      "summary": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+      "id": "a10"
     },
     {
       "title": "Year in review: China sharpens its approach to global SEP disputes",
@@ -52,7 +68,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-12T09:30:00.000Z",
-      "fetchedAt": "2026-12-14T09:11:07.149Z",
+      "fetchedAt": "2026-12-15T07:06:09.125Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -63,27 +79,7 @@
         "oem"
       ],
       "summary": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
-      "id": "a46"
-    },
-    {
-      "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
-      "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
-      "description": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-11T21:12:00.000Z",
-      "fetchedAt": "2026-12-14T09:11:04.584Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker’s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm’s heavy reliance on smartphone shipments, Apple Inc.’s (AAPL) push toward in-house chip production, and margin pressure from mas",
-      "id": "a50"
+      "id": "a20"
     }
   ]
 }
