@@ -1,21 +1,46 @@
 {
-  "generatedAt": "2026-12-16T14:55:10.854Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T22:47:21.424Z",
+  "date": "2026-12-17",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "One article today covering Data Center. AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside hig",
+    "summary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), Data Center (1 article). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Infotainment & ADAS: Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
+        "articleIds": [
+          "a16"
+        ],
+        "subCategory": "in-vehicle-infotainment-adas"
+      },
       {
         "text": "Data Center: AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readin",
         "articleIds": [
-          "a58"
+          "a51"
         ],
         "subCategory": "data-center"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qcoms-aimotive-deal-accelerate-autonomous-145800273.html?.tsrc=rss",
+      "description": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-16T14:58:00.000Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
+      "fetchStrategy": "rss",
+      "section": "growth-areas",
+      "subCategory": "in-vehicle-infotainment-adas",
+      "subLabel": "Infotainment & ADAS",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
+      "id": "a16"
+    },
     {
       "title": "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
       "url": "https://finance.yahoo.com/technology/ai/articles/data-center-accelerator-market-forecast-140900162.html?.tsrc=rss",
@@ -24,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-14T14:09:00.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -32,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readiness.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Data Center Accelerator Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Data Center Accelerator Market research report provides a strategic assessment of the technologies, workloads, infrastructure requiremen",
-      "id": "a58"
+      "id": "a51"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T14:55:10.854Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T22:47:21.424Z",
+  "date": "2026-12-17",
   "section": "ip-legal",
   "sectionTitle": "IP & Legal",
   "briefing": {
@@ -9,7 +9,7 @@
       {
         "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
         "articleIds": [
-          "a13"
+          "a25"
         ],
         "subCategory": "ip"
       }
@@ -24,7 +24,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-16T10:20:00.000Z",
-      "fetchedAt": "2026-12-16T14:55:06.098Z",
+      "fetchedAt": "2026-12-16T22:47:17.186Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -36,7 +36,7 @@
         "oem"
       ],
       "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-      "id": "a13"
+      "id": "a25"
     }
   ]
 }

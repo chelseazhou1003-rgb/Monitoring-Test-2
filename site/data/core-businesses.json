@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T14:55:10.854Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T22:47:21.424Z",
+  "date": "2026-12-17",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (2 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (2 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
         "articleIds": [
-          "a5"
+          "a20"
         ],
         "subCategory": "iot-xr"
       },
@@ -23,7 +23,7 @@
       {
         "text": "Semiconductors: Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promis",
         "articleIds": [
-          "a47"
+          "a44"
         ],
         "subCategory": "semiconductors"
       }
@@ -38,7 +38,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-16T12:56:29.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -46,7 +46,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-      "id": "a5"
+      "id": "a20"
     },
     {
       "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
@@ -56,7 +56,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T21:10:12.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -74,7 +74,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T17:13:22.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -82,7 +82,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
-      "id": "a47"
+      "id": "a44"
     },
     {
       "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
@@ -92,7 +92,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T14:51:00.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -100,7 +100,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
-      "id": "a52"
+      "id": "a45"
     },
     {
       "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”?",
@@ -110,7 +110,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T13:52:53.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -118,7 +118,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm stock is down 13% in 2026, all of it since its Nov. 4 report showed handset chip revenue fell 26% in its fiscal fourth quarter.",
-      "id": "a54"
+      "id": "a47"
     },
     {
       "title": "Qualcomm and MediaTek Are “Already Designing Around” Micron’s Car Memory, per Shay Boloor. Micron Claims the Robot Slot Early",
@@ -128,7 +128,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-14T13:06:12.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchedAt": "2026-12-16T22:47:14.158Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -136,43 +136,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysMicron shipped what it calls the first qualified automotive-grade LPDDR6 samples, and its stock rose 6.",
-      "id": "a59"
-    },
-    {
-      "title": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/14/asml-vs-qualcomm-as-ai-bubble-fears-grow-which-semiconductor-giant-is-the-smarter-buy-for-2027/?.tsrc=rss",
-      "description": "ASML and Qualcomm are pursuing different opportunities in the semiconductor industry as surging AI demand, valuation concerns, and ambitious expansion plans reshape their investment prospects.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-14T10:38:01.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.872Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "ASML and Qualcomm are pursuing different opportunities in the semiconductor industry as surging AI demand, valuation concerns, and ambitious expansion plans reshape their investment prospects.",
-      "id": "a60"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights Arista Networks, Alibaba, Qualcomm and F & M Bank",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-arista-101600495.html?.tsrc=rss",
-      "description": "Arista Networks, Alibaba, Qualcomm and F & M Bank face distinct growth opportunities and challenges amid AI expansion and evolving market dynamics.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-14T10:16:00.000Z",
-      "fetchedAt": "2026-12-16T14:55:03.873Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Arista Networks, Alibaba, Qualcomm and F & M Bank face distinct growth opportunities and challenges amid AI expansion and evolving market dynamics.",
-      "id": "a61"
+      "id": "a52"
     }
   ]
 }
