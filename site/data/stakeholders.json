@@ -1,44 +1,21 @@
 {
-  "generatedAt": "2026-12-15T07:06:13.703Z",
-  "date": "2026-12-15",
+  "generatedAt": "2026-12-16T03:14:13.318Z",
+  "date": "2026-12-16",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "One article today covering Geopolitics & Export Controls. Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Sectio",
+        "text": "Geopolitics & Export Controls: Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
         "articleIds": [
-          "a8"
+          "a48"
         ],
         "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
-    {
-      "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
-      "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
-      "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "source": "IPWatchdog",
-      "sourceId": "ipwatchdog",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-14T22:15:49.000Z",
-      "fetchedAt": "2026-12-15T07:06:08.511Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [
-        "apple"
-      ],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "id": "a8"
-    },
     {
       "title": "Apple denied U.S. Supreme Court review of ITC import ban as Masimo award reaches $818M",
       "url": "https://ipfray.com/apple-denied-u-s-supreme-court-review-of-itc-smartwatch-import-ban-as-masimo-award-reaches-818m/",
@@ -47,7 +24,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-14T18:41:41.000Z",
-      "fetchedAt": "2026-12-15T07:06:11.189Z",
+      "fetchedAt": "2026-12-16T03:14:11.328Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -58,28 +35,7 @@
         "oem"
       ],
       "summary": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
-      "id": "a10"
-    },
-    {
-      "title": "Year in review: China sharpens its approach to global SEP disputes",
-      "url": "https://www.iam-media.com/article/year-in-review-china-sharpens-its-approach-global-sep-disputes",
-      "description": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
-      "source": "IAM",
-      "sourceId": "iam",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-12T09:30:00.000Z",
-      "fetchedAt": "2026-12-15T07:06:09.125Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Rulings in ZTE-Samsung, VIPL-Toyota and Crystal Clear Codec-Oppo show Chinese courts increasingly asserting authority in the international FRAND arena",
-      "id": "a20"
+      "id": "a48"
     }
   ]
 }
