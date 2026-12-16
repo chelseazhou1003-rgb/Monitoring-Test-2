@@ -1,21 +1,98 @@
 {
-  "generatedAt": "2026-12-16T03:14:13.318Z",
+  "generatedAt": "2026-12-16T14:55:10.854Z",
   "date": "2026-12-16",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "One article today covering Geopolitics & Export Controls. Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Platform & Ecosystem Partners (1 article), IP / Intellectual Property (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
+        "text": "Platform & Ecosystem Partners: One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each comp",
         "articleIds": [
-          "a48"
+          "a7"
+        ],
+        "subCategory": "platform-partner"
+      },
+      {
+        "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
+        "articleIds": [
+          "a13"
+        ],
+        "subCategory": "ip"
+      },
+      {
+        "text": "Geopolitics & Export Controls: New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in add",
+        "articleIds": [
+          "a27"
         ],
         "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
+      "url": "https://247wallst.com/investing/2026/12/16/meta-vs-qualcomm-brad-gerstners-full-exit-reveals-where-ai-margins-live/?.tsrc=rss",
+      "description": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-16T12:15:44.000Z",
+      "fetchedAt": "2026-12-16T14:55:03.872Z",
+      "fetchStrategy": "rss",
+      "section": "stakeholders",
+      "subCategory": "platform-partner",
+      "subLabel": "Platform & Ecosystem Partners",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
+      "id": "a7"
+    },
+    {
+      "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
+      "url": "https://www.iam-media.com/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
+      "description": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+      "source": "IAM",
+      "sourceId": "iam",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-16T10:20:00.000Z",
+      "fetchedAt": "2026-12-16T14:55:06.098Z",
+      "fetchStrategy": "rss",
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [
+        "huawei"
+      ],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+      "id": "a13"
+    },
+    {
+      "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
+      "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
+      "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
+      "source": "IP Fray",
+      "sourceId": "ip-fray",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-16T05:31:11.000Z",
+      "fetchedAt": "2026-12-16T14:55:08.699Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "regulators"
+      ],
+      "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
+      "id": "a27"
+    },
     {
       "title": "Apple denied U.S. Supreme Court review of ITC import ban as Masimo award reaches $818M",
       "url": "https://ipfray.com/apple-denied-u-s-supreme-court-review-of-itc-smartwatch-import-ban-as-masimo-award-reaches-818m/",
@@ -24,7 +101,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-14T18:41:41.000Z",
-      "fetchedAt": "2026-12-16T03:14:11.328Z",
+      "fetchedAt": "2026-12-16T14:55:08.699Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -35,7 +112,7 @@
         "oem"
       ],
       "summary": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
-      "id": "a48"
+      "id": "a57"
     }
   ]
 }
