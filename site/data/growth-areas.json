@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:57:42.326Z",
+  "generatedAt": "2026-12-17T21:31:21.517Z",
   "date": "2026-12-18",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
@@ -9,7 +9,7 @@
       {
         "text": "Infotainment & ADAS: Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
         "articleIds": [
-          "a36"
+          "a18"
         ],
         "subCategory": "in-vehicle-infotainment-adas"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-16T14:58:00.000Z",
-      "fetchedAt": "2026-12-17T16:57:35.329Z",
+      "fetchedAt": "2026-12-17T21:31:14.291Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "in-vehicle-infotainment-adas",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
-      "id": "a36"
+      "id": "a18"
     }
   ]
 }
