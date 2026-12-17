@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:33:44.635Z",
+  "generatedAt": "2026-12-17T10:36:55.198Z",
   "date": "2026-12-17",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
@@ -9,14 +9,14 @@
       {
         "text": "Infotainment & ADAS: Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
         "articleIds": [
-          "a22"
+          "a34"
         ],
         "subCategory": "in-vehicle-infotainment-adas"
       },
       {
         "text": "Data Center: AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readin",
         "articleIds": [
-          "a55"
+          "a53"
         ],
         "subCategory": "data-center"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-16T14:58:00.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "in-vehicle-infotainment-adas",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
-      "id": "a22"
+      "id": "a34"
     },
     {
       "title": "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-14T14:09:00.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readiness.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Data Center Accelerator Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Data Center Accelerator Market research report provides a strategic assessment of the technologies, workloads, infrastructure requiremen",
-      "id": "a55"
+      "id": "a53"
     }
   ]
 }

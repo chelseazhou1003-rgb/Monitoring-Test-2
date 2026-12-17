@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:33:44.635Z",
+  "generatedAt": "2026-12-17T10:36:55.198Z",
   "date": "2026-12-17",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,14 +9,14 @@
       {
         "text": "Mobile Chips: Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing t",
         "articleIds": [
-          "a5"
+          "a20"
         ],
         "subCategory": "mobile-chips"
       },
       {
         "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
         "articleIds": [
-          "a26"
+          "a38"
         ],
         "subCategory": "iot-xr"
       },
@@ -38,7 +38,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T00:17:39.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -46,7 +46,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-      "id": "a5"
+      "id": "a20"
     },
     {
       "title": "Qualcomm wraps up acquisition of aiMotive from Stellantis",
@@ -56,7 +56,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-16T12:56:29.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -64,7 +64,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-      "id": "a26"
+      "id": "a38"
     },
     {
       "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
@@ -74,7 +74,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T21:10:12.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -92,7 +92,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T17:13:22.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -110,7 +110,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T14:51:00.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -128,7 +128,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T13:52:53.000Z",
-      "fetchedAt": "2026-12-17T03:33:38.503Z",
+      "fetchedAt": "2026-12-17T10:36:47.460Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -136,7 +136,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm stock is down 13% in 2026, all of it since its Nov. 4 report showed handset chip revenue fell 26% in its fiscal fourth quarter.",
-      "id": "a51"
+      "id": "a50"
     }
   ]
 }
