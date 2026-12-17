@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:47:21.424Z",
+  "generatedAt": "2026-12-17T03:33:44.635Z",
   "date": "2026-12-17",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,21 +9,21 @@
       {
         "text": "Platform & Ecosystem Partners: One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each comp",
         "articleIds": [
-          "a22"
+          "a30"
         ],
         "subCategory": "platform-partner"
       },
       {
         "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
         "articleIds": [
-          "a25"
+          "a33"
         ],
         "subCategory": "ip"
       },
       {
         "text": "Geopolitics & Export Controls: New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in add",
         "articleIds": [
-          "a33"
+          "a42"
         ],
         "subCategory": "geopolitics-export-controls"
       }
@@ -38,7 +38,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-16T12:15:44.000Z",
-      "fetchedAt": "2026-12-16T22:47:14.158Z",
+      "fetchedAt": "2026-12-17T03:33:38.503Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -48,7 +48,7 @@
         "platform-partner"
       ],
       "summary": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
-      "id": "a22"
+      "id": "a30"
     },
     {
       "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
@@ -58,7 +58,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-16T10:20:00.000Z",
-      "fetchedAt": "2026-12-16T22:47:17.186Z",
+      "fetchedAt": "2026-12-17T03:33:40.759Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -70,7 +70,7 @@
         "oem"
       ],
       "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-      "id": "a25"
+      "id": "a33"
     },
     {
       "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
@@ -80,7 +80,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-16T05:31:11.000Z",
-      "fetchedAt": "2026-12-16T22:47:19.195Z",
+      "fetchedAt": "2026-12-17T03:33:42.974Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -91,7 +91,7 @@
         "regulators"
       ],
       "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-      "id": "a33"
+      "id": "a42"
     },
     {
       "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
@@ -101,7 +101,7 @@
       "sourceId": "ipwatchdog",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-14T22:15:49.000Z",
-      "fetchedAt": "2026-12-16T22:47:16.347Z",
+      "fetchedAt": "2026-12-17T03:33:40.158Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -114,7 +114,7 @@
         "oem"
       ],
       "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-      "id": "a49"
+      "id": "a53"
     },
     {
       "title": "Apple denied U.S. Supreme Court review of ITC import ban as Masimo award reaches $818M",
@@ -124,7 +124,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-14T18:41:41.000Z",
-      "fetchedAt": "2026-12-16T22:47:19.195Z",
+      "fetchedAt": "2026-12-17T03:33:42.974Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -135,7 +135,7 @@
         "oem"
       ],
       "summary": "Apple's workaround has already been found non-infringing by the ITC, but damages-plus-interest in district court are mounting.",
-      "id": "a50"
+      "id": "a54"
     }
   ]
 }
