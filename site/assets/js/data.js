@@ -2,8 +2,8 @@
 
 export const NEWS_DATA = {
   "competitors": {
-    "generatedAt": "2026-12-17T10:36:55.198Z",
-    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T16:57:42.326Z",
+    "date": "2026-12-18",
     "section": "competitors",
     "sectionTitle": "Competitors",
     "briefing": {
@@ -12,14 +12,14 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
           "articleIds": [
-            "a44"
+            "a42"
           ],
           "subCategory": "ip"
         },
         {
           "text": "Geopolitics & Export Controls: Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Sectio",
           "articleIds": [
-            "a52"
+            "a50"
           ],
           "subCategory": "geopolitics-export-controls"
         }
@@ -34,7 +34,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T10:20:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:50.235Z",
+        "fetchedAt": "2026-12-17T16:57:38.150Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -46,7 +46,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-        "id": "a44"
+        "id": "a42"
       },
       {
         "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
@@ -56,7 +56,7 @@ export const NEWS_DATA = {
         "sourceId": "ipwatchdog",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-14T22:15:49.000Z",
-        "fetchedAt": "2026-12-17T10:36:49.784Z",
+        "fetchedAt": "2026-12-17T16:57:37.333Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -69,42 +69,60 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "id": "a52"
+        "id": "a50"
       }
     ]
   },
   "core-businesses": {
-    "generatedAt": "2026-12-17T10:36:55.198Z",
-    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T16:57:42.326Z",
+    "date": "2026-12-18",
     "section": "core-businesses",
     "sectionTitle": "Core Businesses",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (3 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (4 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Mobile Chips: Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing t",
+          "text": "Mobile Chips: Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming q",
           "articleIds": [
-            "a20"
+            "a16"
           ],
           "subCategory": "mobile-chips"
         },
         {
           "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
           "articleIds": [
-            "a38"
+            "a39"
           ],
           "subCategory": "iot-xr"
         },
         {
           "text": "Semiconductors: Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promis",
           "articleIds": [
-            "a48"
+            "a46"
           ],
           "subCategory": "semiconductors"
         }
       ]
     },
     "articles": [
+      {
+        "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
+        "url": "https://247wallst.com/investing/2026/12/17/qualcomm-is-caught-between-patent-cash-and-a-smartphone-slump-buy-sell-or-hold-the-stock/?.tsrc=rss",
+        "description": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
+        "source": "Yahoo Finance",
+        "sourceId": "yahoo-finance",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T13:04:09.000Z",
+        "fetchedAt": "2026-12-17T16:57:35.328Z",
+        "fetchStrategy": "rss",
+        "section": "core-businesses",
+        "subCategory": "mobile-chips",
+        "subLabel": "Mobile Chips",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
+        "id": "a16"
+      },
       {
         "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
         "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html?.tsrc=rss",
@@ -113,7 +131,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T00:17:39.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "mobile-chips",
@@ -121,7 +139,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-        "id": "a20"
+        "id": "a27"
       },
       {
         "title": "Qualcomm wraps up acquisition of aiMotive from Stellantis",
@@ -131,7 +149,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T12:56:29.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "iot-xr",
@@ -139,7 +157,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-        "id": "a38"
+        "id": "a39"
       },
       {
         "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
@@ -149,7 +167,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-15T21:10:12.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "mobile-chips",
@@ -157,7 +175,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
-        "id": "a47"
+        "id": "a45"
       },
       {
         "title": "Qualcomm Stock Hits Its Lowest Since July",
@@ -167,7 +185,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-15T17:13:22.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -175,7 +193,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
-        "id": "a48"
+        "id": "a46"
       },
       {
         "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
@@ -185,7 +203,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-15T14:51:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -193,7 +211,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
-        "id": "a49"
+        "id": "a47"
       },
       {
         "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”?",
@@ -203,7 +221,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-15T13:52:53.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "mobile-chips",
@@ -211,31 +229,24 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysQualcomm stock is down 13% in 2026, all of it since its Nov. 4 report showed handset chip revenue fell 26% in its fiscal fourth quarter.",
-        "id": "a50"
+        "id": "a48"
       }
     ]
   },
   "growth-areas": {
-    "generatedAt": "2026-12-17T10:36:55.198Z",
-    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T16:57:42.326Z",
+    "date": "2026-12-18",
     "section": "growth-areas",
     "sectionTitle": "Growth Areas",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), Data Center (1 article). A total of 2 articles were aggregated from monitored sources.",
+      "summary": "One article today covering Infotainment & ADAS. Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities i",
       "keyTakeaways": [
         {
           "text": "Infotainment & ADAS: Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
           "articleIds": [
-            "a34"
+            "a36"
           ],
           "subCategory": "in-vehicle-infotainment-adas"
-        },
-        {
-          "text": "Data Center: AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readin",
-          "articleIds": [
-            "a53"
-          ],
-          "subCategory": "data-center"
         }
       ]
     },
@@ -248,7 +259,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T14:58:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "growth-areas",
         "subCategory": "in-vehicle-infotainment-adas",
@@ -256,31 +267,13 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
-        "id": "a34"
-      },
-      {
-        "title": "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/ai/articles/data-center-accelerator-market-forecast-140900162.html?.tsrc=rss",
-        "description": "AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readiness.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Data Center Accelerator Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Data Center Accelerator Market research report provides a strategic assessment of the technologies, workloads, infrastructure requiremen",
-        "source": "Yahoo Finance",
-        "sourceId": "yahoo-finance",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-14T14:09:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
-        "fetchStrategy": "rss",
-        "section": "growth-areas",
-        "subCategory": "data-center",
-        "subLabel": "Data Center",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "AI training and inference, high-performance computing and real-time analytics are driving demand for GPUs, custom ASICs, FPGAs and DPUs, alongside higher rack power densities and liquid-cooling readiness.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Data Center Accelerator Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Data Center Accelerator Market research report provides a strategic assessment of the technologies, workloads, infrastructure requiremen",
-        "id": "a53"
+        "id": "a36"
       }
     ]
   },
   "ip-legal": {
-    "generatedAt": "2026-12-17T10:36:55.198Z",
-    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T16:57:42.326Z",
+    "date": "2026-12-18",
     "section": "ip-legal",
     "sectionTitle": "IP & Legal",
     "briefing": {
@@ -289,7 +282,7 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
           "articleIds": [
-            "a44"
+            "a42"
           ],
           "subCategory": "ip"
         }
@@ -304,7 +297,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T10:20:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:50.235Z",
+        "fetchedAt": "2026-12-17T16:57:38.150Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -316,69 +309,69 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-        "id": "a44"
+        "id": "a42"
       }
     ]
   },
   "latest": {
-    "generatedAt": "2026-12-17T10:36:55.201Z",
-    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T16:57:42.329Z",
+    "date": "2026-12-18",
     "sections": {
       "core-businesses": {
         "title": "Core Businesses",
-        "articleCount": 6,
-        "topHeadline": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
-        "topHeadlineId": "a20",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Mobile Chips (3 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources."
+        "articleCount": 7,
+        "topHeadline": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
+        "topHeadlineId": "a16",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Mobile Chips (4 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources."
       },
       "ip-legal": {
         "title": "IP & Legal",
         "articleCount": 1,
         "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-        "topHeadlineId": "a44",
+        "topHeadlineId": "a42",
         "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
       },
       "growth-areas": {
         "title": "Growth Areas",
-        "articleCount": 2,
+        "articleCount": 1,
         "topHeadline": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
-        "topHeadlineId": "a34",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), Data Center (1 article). A total of 2 articles were aggregated from monitored sources."
+        "topHeadlineId": "a36",
+        "briefingSummary": "One article today covering Infotainment & ADAS. Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities i"
       },
       "macro-environment": {
         "title": "Macro",
-        "articleCount": 43,
-        "topHeadline": "China signals extension of US trade war truce",
+        "articleCount": 39,
+        "topHeadline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
         "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (38 articles), market-performance (5 articles). A total of 43 articles were aggregated from monitored sources."
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (5 articles). A total of 39 articles were aggregated from monitored sources."
       },
       "competitors": {
         "title": "Competitors",
         "articleCount": 2,
         "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-        "topHeadlineId": "a44",
+        "topHeadlineId": "a42",
         "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources."
       },
       "stakeholders": {
         "title": "Key Stakeholders",
-        "articleCount": 5,
-        "topHeadline": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
-        "topHeadlineId": "a4",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Platform & Ecosystem Partners (1 article), IP / Intellectual Property (1 article). A total of 5 articles were aggregated from monitored sources."
+        "articleCount": 6,
+        "topHeadline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "topHeadlineId": "a9",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 6 articles were aggregated from monitored sources."
       }
     },
-    "totalArticles": 59
+    "totalArticles": 56
   },
   "macro-environment": {
-    "generatedAt": "2026-12-17T10:36:55.198Z",
-    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T16:57:42.326Z",
+    "date": "2026-12-18",
     "section": "macro-environment",
     "sectionTitle": "Macro",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (38 articles), market-performance (5 articles). A total of 43 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (5 articles). A total of 39 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
+          "text": "Geopolitics & Export Controls: The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
           "articleIds": [
             "a1"
           ],
@@ -387,7 +380,7 @@ export const NEWS_DATA = {
         {
           "text": "market-performance: Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second a",
           "articleIds": [
-            "a29"
+            "a32"
           ],
           "subCategory": "market-performance"
         }
@@ -395,33 +388,14 @@ export const NEWS_DATA = {
     },
     "articles": [
       {
-        "title": "China signals extension of US trade war truce",
-        "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
-        "description": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
-        "source": "Financial Times",
-        "sourceId": "ft",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T10:04:44.000Z",
-        "fetchedAt": "2026-12-17T10:36:48.187Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
-        "id": "a1"
-      },
-      {
-        "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-        "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-        "description": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+        "description": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
         "source": "CNBC",
         "sourceId": "cnbc",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T10:00:01.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.417Z",
+        "publishedAt": "2026-12-17T16:27:31.000Z",
+        "fetchedAt": "2026-12-17T16:57:35.133Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -429,8 +403,306 @@ export const NEWS_DATA = {
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+        "id": "a1"
+      },
+      {
+        "title": "Nvidia China Chip Probe: Alice Huang, Associate To Be Indicted Very, Very Soon, Says Official - ABP Live English",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb1dkUUdrWmtjNDhLSnhaOFN6anZYWEM5NUVXakpBZHRvazhQUHJucGgwVWNFUXZQd3dxOEZRVU5Ga2d3WlpzTDd3Ri00SXVmQWZnTFlRYUdSdnZrU1BGUGFuOGRIdC1CWWpBTDdKZ2lnaGpHLU1venVYajRjcGZmZnJzcnJ4ZTZTbUg5dFdIZWdnU1ljbWVaZjVseEtXWXFPSjFSRldCcFpDWUlnWmhGX2lTeTg1NW8wWVNEU3hLRGoyRElLT09kWXZvMkN2eXNJSE1WZDBn0gHbAUFVX3lxTE91Mm5xamdSZU5Lb2FXcGQ0RmgxQ0VPODN4b0l3WGJ3dVpRZmhYdzB1TTRDdDZNVmJUWWd1QUNUUE0tNXZLd1lZdlpicFU5RUtxeUZTVjE3TG9rTG5qeFNYRmdGM0t3d1dtdzB3OE96ZGFxdV9oamxmTlNoYXRaVkhoUlhpX25oeldIcGxYNFNUcUxZOWxBV0NWcjBmUHU0Vjl3VWpydTV5Nmxld1g5NmZaeVdHSHNsMEhvY083Z1hFekVRLWxGZHMyNEd6cnFOYzkxT191UTV5SHlnOA?oc=5",
+        "description": "Nvidia China Chip Probe: Alice Huang, Associate To Be Indicted Very, Very Soon, Says Official ABP Live English",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T16:27:15.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "ABP Live English",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia China Chip Probe: Alice Huang, Associate To Be Indicted Very, Very Soon, Says Official ABP Live English",
         "id": "a2"
+      },
+      {
+        "title": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? - Outlook India",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkVYX1luVGlTY193RElIZEFYRktGN3FtWG54SFRiUDdMM19QM05wX1FEVlBOSGJRZWxSRmg2N2x4Z3lvZldrMTZ5S0ZhWWlTbkZzT2xqTUtVVkY2UE9HbllOZUQxX1o0c014OXB3Mm9YNnBDTkFwYm9UMnNNRVBaT1hRbmxfeUt5V3ZyVDRTRDhaUnN0UjJ4a01lSzRHYWtzRVh1WXZDQjExQ0ZZZl94ZFpRVWNnamdOZHpuWnE2Nk82eWxTV3NhRmY3VEpCTk3SAdwBQVVfeXFMTXRpREVTck1kOElCZ1BQdW80ZFNlcFRULUJYcEs1MTUwbFBXMGNJM2g5Y1FWcDVLSm96bEIzMEhTRjZXLTlyTnBuQzAwT0NzWnl6S253dUpWZkVnOWZkTmJpZG9Pb2ZUY3VlaEdPbnZjdkg1WnBSZlRidFRDd1hLWml3eGk3S0JfQ21oNGpJSzJId0Uwc2Y1blNIVjVlVVJWZExoVV9FRk5aNFNzdWNOaHN2N2Y2cDZtQ2hlZFFsbUJRSHlXbWJSTWcxVm1XWmVxTGlEcUpXZU5Lc1VXMg?oc=5",
+        "description": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? Outlook India",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T16:18:12.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Outlook India",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China?",
+        "id": "a3"
+      },
+      {
+        "title": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China - WCTI",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazZ6bFNTYXZKZUQ4aGF5dXE5WlRaVjF0MjQ0ejI1ZmxQN3JyT1ZNaEpLdXhGdWV5RDB3R3gzb0ZWSG1DcnRfd3F5UHpXOFZDd0RjVldBUG1nTHJIYkxSYmE5Yl9qLXYyeks5Q19KdXg3RE9DZHV4U2huRHZMLWtZTW1XQWc5UVRkYjN0M0hLaUpzVHFiZWlRUVk1SVBoclU5X1ZYOFRQNDFERzRMTUg4dVFPdEZBTXNXU2h3MEJHNHozYjFLQzkzNlVqTmdmMU1saXZsUlpVR19vTWhHclVEeXFrRFE0UEVncHdfY01PTVBveGVkNmFlRG93?oc=5",
+        "description": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T16:08:58.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.261Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "WCTI",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
+        "id": "a4"
+      },
+      {
+        "title": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls - Breitbart",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3B2RElUcHBudDRndFduUXY3UnRSQ2NFdk5xUWZ4VTFJOTNudjMwM0JuV3VqQURZUjlLU2RLeXVPMER3R1MzblhURDA0cHkwcUNHU3paUGRzOTJGNUtMS3JzQjZxTWJwTWpxMDZWcGNoMEh6R2Vvb0RuZlFFTWoteGV0VVgyOU0yTDJGMUE5TTBqVHVJRHBBWERtRG5yZU1TeFN1aWtwdUNpNnctcUwzSnlaRno0R2k5UVhIUVRsZTVyYzhBQjlfaF9DYUxrdWZLWXUxakNGUEg?oc=5",
+        "description": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T16:03:41.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Breitbart",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
+        "id": "a5"
+      },
+      {
+        "title": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2Z2o2R1BPMEU5dXJiNU9xSTF3NThrT0xiZ0szZzc2MFp1bFdFNDhvRk9veDRmMWd2YkxCVUZmb0paQngzNEpXYzlUS0MtM3lEWWxDa21nZUlqeG9tUlZtbXNR?oc=5",
+        "description": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns CNBC",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T15:50:10.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.261Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "CNBC",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Lutnick on UAE chip exports, national security concerns CNBC",
+        "id": "a6"
+      },
+      {
+        "title": "AI Chip Exports China: Lutnick's Senate Testimony on Controls - The Cryptonomist",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1abUlueWFUY0RKNEF4ZU1hZTRTLW5fWUx2Mmx3Vm5FX19wemZySGRzS0NKYjhkN0hRYnhNRXI4SGtsX3ZwcVBMVEU0eHdRZXlPZ1BVaTNUUjg5VUJqX0V5bjZRUE9vME1EODRCOQ?oc=5",
+        "description": "AI Chip Exports China: Lutnick's Senate Testimony on Controls The Cryptonomist",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T15:24:57.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Cryptonomist",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "AI Chip Exports China: Lutnick's Senate Testimony on Controls The Cryptonomist",
+        "id": "a7"
+      },
+      {
+        "title": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal - International Business Times UK",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVZXT2d1SzZ0bTFoRnhlMHJDb0QxLVJCNHFaU1FUQkQ5d0ZYM0xwUG12R0d1QnpSTWRIZkZaeGVFQWRMVGYzUklvYXAxV2g0YnEwT1gzUFVpUkpPOExMNWY1a1FLOGdMWk9FdXBOX21kOGZqM2I4Q3dDYmZ3aXNSTHl6SWx3T2U4dEh0eFFyMlVsdGc?oc=5",
+        "description": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T15:23:15.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.261Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "International Business Times UK",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
+        "id": "a8"
+      },
+      {
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. Signal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself. Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen. Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th, Decoder is going live at the Brooklyn Bowl in Las Vegas with Billboard’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other. Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. The Vergecast is up right after us, so you get two shows for the price of zero. Just RSVP at theverge.com/decoderlive. Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Signal president Meredith Whittaker. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Meredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to Decoder. Great to be here now. It’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime. Yeah, like 20,000 years ago in tech, it feels like. Since then, Claude has become alive. Literally one lifetime. I’m just baiting you. Do not come at me with that. It is a long year, and I’m crawling over the finish line. [Laughs] I have a million things to talk to you about, and it feels like Signal in particular is at the center of a million things. I was looking at our conversation from four years ago, when we talked all about encryption and governments wanting to break it. It felt at that moment, to me, that the biggest threat to encryption was politicians with bad ideas about how encryption worked. Like, fanciful ideas about building backdoors. Now, it seems like the biggest threat to encryption is AI systems being able to do complex math and governments having bad ideas about how encryption might work right next to it. Those are both threats, I think. Governments with bad ideas about encryption — wanting privacy for me, but not for thee — that is the classic threat. We’ve seen that since the ’90s, and it’s packaged in different ways. Generally it raises the specter of the worst people, the worst scenario you could imagine, and then posits that you address that — whether it’s terrorists, child predators, or whatever the menace is — by breaking encryption. It’s so the good dad, the powerful god, and the good men in power can finally see into the vaults of evil and solve the problem. It’s a very infantile framing. Not to mention that it ultimately flies in the face of the mathematical reality, which is that if you undermine encryption, even for the good dad, you’ve undermined it for everyone in the world. Nation-states and hackers, or anyone else, can exploit that vulnerability. So that’s been established since the ’90s. We continue to rehash this fucking zombie argument. Now we have capable AI systems that, if you throw a bunch of compute at them, are looking to break encryption, and seem to be finding weaknesses in some of our trusted encryption algorithms. I am deeply critical of the way that the communication around the AI-enabled cryptographic findings recently has happened, but there is no denying that AI is accelerating our need to shore up our encrypted systems and particularly to switch to post-quantum encryption protocols. The flip side of this, and I’m sort of echoing Ian Miers, who’s a very good cryptographer… Anyone who wants to talk about these issues, talk to Ian Miers, Matt Green, or Deirdre Connolly. Talk to people who actually understand the cryptography. This is just my plea for the media. But Ian was sort of making the case, which I think is very good, that AI is also almost an acid test to show us what is working as well. So those two things, the threats, we need to take seriously. There’s a third threat that I think is more pernicious, but it is less sexy. And this is the integration of AI agents directly into operating systems that Signal and all other applications run on, so like iOS, Android- Yeah, this is the thing I really wanted to talk to you about as well. That is where we’re looking at a future, in the very near term, where it is likely that if we don’t change trajectory, Signal will not be able to provide meaningful privacy, full stop, and no one else at the application layer will either. And yes, that is as alarming and perilous as it sounds. But it’s not being elevated to the same level of importance as these cryptanalytic findings, or as some of the pernicious bills coming from governments. It’s in part because these agents are wrapped in a smiley Muse face and marketing. “Don’t you want to offload the task of planning your birthday party so you can, I don’t know, spend your life cleaning the toilet?” or whatever that marketing is. So we’re not actually getting the full picture about just how dangerous this shift to agentic capabilities baked into the ecosystems that Signal and all the rest of us rely on is. Let’s start there. One of the things that’s really interesting to me about Signal is that every piece of it has been architected to protect your privacy in some way. Whether that’s the corporate structure, the technical structure, the work you do to figure out what the agents are capable of, or now — I just read your blog post — the work you’re doing to figure out what the operating systems are capable of and how they might protect you. Walk me through the danger of agents just to make it plain for people. I’ve done this elsewhere, but to effectively realize the promise of an agent. So whether this is Siri AI with full capabilities, Muse, Dot, Duet, or any of these agents — the promise is that it can do things on your behalf. It’s a helpful servant. It’s a guardian angel. It’s your little genie that follows you around, and instead of you having to do things, it can do things. Well, of course, in order to do things for you, it has to have information about you. Let’s go through that birthday party planning example. Super mundane. It’s exactly the kind of use case that’s on billboards in Times Square, like, “Let Muse plan your birthday party.” That is how Muse talks, just to be clear. Yeah, shut the fuck up. Anyway, happy birthday. So, to let it plan your birthday party, how does it do that? What does it need to be able to do that? Well, it needs to be able to drive your browser to search for a restaurant. It needs to be able to have access to your credit card to make that Resy reservation. Muse needs to be able to have access to your calendar to be like: what days would work for this party? It needs to know where you’re located, and it needs, in this scenario, access to your Signal contacts and your Signal messages to text back and forth with your group chats in order to figure out what day might work for your friends, and everything else around planning. That access to your Signal is what we’ve called breaking the blood-brain barrier of the operating system and application. Suddenly, the protection for Signal data is not our robust encryption, which is post-quantum protected and safe; it is whatever that agent decides to do with the data that they are pulling out of Signal. Maybe it’s storing it in a database on your phone, sending it offsite to a server for LLM processing and inference, or possibly falling prey to a prompt injection that transfers that data into malicious hands. Ultimately, what we’re talking about with these agents is a very dangerous technical architecture. It has extremely pervasive permissions, so root-level permissions for the Unix people, and it has the ability to reach into multiple data sources across the file system, use that data for whatever it wants, send it offsite, and do that without explicitly asking your permission. In fact, designed so that it shouldn’t be asking your permission, right? Yeah, because an agent that stops to ask permission is not really an agent. There’s a paradigmatic issue here, right? An agent that can’t access any of your data because it’s hyper-private is not a very useful agent. So the promise of an agent at its core is a promise that is ultimately turning over the keys to a technical system that, when you look at it from a software architecture perspective, looks a lot like malware, right? It burrows right into the heart of everything, has access to everything, and can sort of exfiltrate or do whatever it wants with what it has access to. Now, then you link that to a company like Meta, which has a stellar track record for responsible data practices… And for those of you who… That’s a joke, for those of you not humor-inclined. And we already know, from the reporting from Janice Rose and others, that Meta is using their agent as a sort of supercharged personal data collection engine. It has extremely intimate data, much more than Meta already has — which is already way too much — and they are mining your contact list. The second you install Muse, it’s logging all your contacts. So you and I email, you and I text on Signal; it is tracking… It has a dossier for you. It has a dossier for me. How often do we communicate? This is ultimately Cambridge Analytica-style data collection, but under the veneer of AI superintelligence, the AI future, the agentic-enabled life, with a little smiley face drawn on it. Yeah. One of the things that’s really interesting to me about that, and that description of malware, is resonant… I’ve talked to a bunch of other CEOs who run what you might describe as Web 2 companies, where we’re going to take the world, turn it into databases, and put really nice front ends on those databases. Then you can go book a car, a doctor, or something, and you have a two-sided market. A lot of people got rich doing this. We just had the CEO of Zocdoc on the show. We’re going to sign up all the doctors to our database, and then you can search that database, and you can book a doctor in our database. Centralized intermediation as a service. We’re going to sign up all the drivers for Uber. We’re going to have all the riders. This is a very lucrative model for them. All of them seem thrilled that they no longer have to pay for the cost of front-end web development or web designers. The agents are literally going to go search their databases for you, and you’re going to book your doctor that way. I would describe Oliver [Kharraz] as thrilled about the idea that Zocdoc should be open to agents. They have an economic imperative to do that, right? It would be great if agents could hit their database more frequently or- Assuming agents do, but- Assuming they can do it. …does Muse or Meta have a contract with a non-Zocdoc so it never has to use that database? Sure, but I think the business of that will work itself out. You have very different incentives. Maybe. Maybe. Your incentive is to protect people’s privacy, and the AI world tends to just look at everything as a series of databases. And in that framing, Signal is just another database. It’s just a database of your messages. If they can’t get it through the front door, through your encryption system — which I don’t think you will grant them — they’ll get it some other way, whether that’s taking screenshots of your phone or it’s the operating system itself reading what’s on the screen and feeding that into some other database. Can you stop that? All of the architecture of Signal, which I want to talk about, including the foundation, all the other stuff, is designed to stop it. And then here, I think the danger is the operating systems themselves will say, “You’re just another database on my phone. I will have access to it.” Yeah. So here’s an analogy. We are fish and the operating system is the ocean. The ocean is being polluted, which threatens our ability to survive. We as fish cannot stop the pollution of our environment. This is an ecosystem issue. Now the operating system providers can stop it. They could easily put in controls for application developers like Signal that say: “This is too sensitive; no AI data access.” They can enforce those controls for third-party agents like Muse. All of this is possible. But we don’t have- What do you make of something like Apple’s full disk access approach on macOS? They rolled this out very quickly in response to some agent platforms. I think it’s partial. And I think they are feeling the heat, but what we need is to retain control as Signal over the ability to… Ultimately, we need to be the guarantor of the promises we are making to people around the robustness of their privacy, because Signal is used by militaries, intelligence agencies, dissidents, human rights workers, journalists, you name it. It is the mass platform for private communication across the world. If that infrastructure goes away, it’s chilling to think about. This is a life-or-death issue for many people. So we can’t just casually outsource this to a third party that says, “No, no, no, don’t worry. We’re using confidential compute,” whose architecture is impressive, but it’s already been weakened once following Apple signing the Gemini agreement with Google. And so ultimately we would be giving the keys to this to Apple, metaphorically. Not the encryption keys, but we would be handing over the role of guaranteeing our promises at Signal to- The data would be stored on their servers in some way. Right. And they could decide to change their architectures at any point. Apple’s already removed us from the App Store in China under pressure from the Chinese government. We’re very serious about what we do. Everything has been structured there. So Signal is a frog boiling in an ocean that is warming or a fish being poisoned in an ocean that is being filled with pollutants. If we don’t stop this trajectory of the ecosystem, Signal does not survive, I would say, another year or two. Signal or privacy? Signal’s ability to provide robust privacy at the level that we exist to provide it. And that is for everyone at the application level. The issue here is not that anyone is disagreeing with me, right? This is very technically sound. Everyone who looks at this is like, “Yeah, you’re right.” Five years ago, if you introduced an architecture like this into a big company, saying “We’re going to launch a product that crawls everything, uses everything, is very, very unsafe from a security and privacy perspective,” you’d probably get fired. But right now you’re looking at a world — and I’m going to be really flat about this — where the tech companies, the big tech companies, have spent about $2.4 trillion on AI buildouts. So far, they’ve recouped about $1.5 trillion in revenue. They need 10X that to get to 30 percent profit. They would need to 4X that to break even. There are the jitters. The banks are getting a little nervous about these loans. The AI backlash is brewing. People are a bit tired of being shucked and jived. I mention that not to go into a tangent on the market, but because that’s basically the train we need to stop: this deep need to show a return on this investment and to make AI happen across the board — which is not me saying AI is useless. What I’m saying is it’s being recklessly shoved into systems that we rely on as core infrastructure, and it is fucking things up in a way we are not accounting for because there are quarterly earnings to report. And there is a need to keep the hype train moving given how much CapEx has been expended. Yeah. The reason I asked about whether Signal could last 24 months or whether privacy could last 24 months is that Signal feels like it’s built atop a cultural set of expectations about privacy. It has technical solutions- Signal is built to preserve the human right to private communication, which has been the norm for how we talk to each other for thousands of years. Well, this is what I’m asking about. That is a cultural expectation that feels under pressure. The Clinton administration in the ’90s opened the door for a tech business model that relied on surveillance and then telling everyone it was innovation; that’s 30 years of history, right? This is not natural. So that is the part that I’m kind of spiky about. I’m like, this is not like, “Culturally we were all made to have all of our data mined and collected by Mark Zuckerberg. Have you ever heard of progress, baby?” No, this is an absurd situation to be in based on a set of contingent choices that were in no way inevitable and are in no way inevitable now. So let me give you these examples, and then you can react to them. I will sit here and I will- Yeah, let’s get spicy. Let’s do it. Yeah. …stan for the tech industry in the form of these examples- I’m so sorry. …because even though I tend to agree with you, I think that human memory is not that long. We are in a moment where technical solutions to what would be cultural problems about privacy are attempting to redefine what we think of as privacy. I’m going to give you one example. I’m wearing this Apple Watch. This feature is off right now. The new Apple Watches have Siri Recap, where they just listen all the time, and they generate little recaps of your day. Yeah. And I believe at least one attorney general is investigating that because it’s bullshit. It’s a lot. And if you talk to Apple about it and you’re like, “Well, how should I feel about that? How should the people around me feel about the fact that my watch is listening?” They will give you a very complicated and very rich technical answer for why it’s okay: It’s going through the Secure Enclave. It’s not generating speaker names. It’s not full transcripts. It’s actually just summaries, and on and on and on. And then you’re like, “But that doesn’t solve the problem. How am I, the person sitting next to someone else with an Apple Watch, meant to object to the fact that you’re recording me? When am I supposed to know this is happening?” And this is just a cultural problem. I see this technical solution to cultural problems of privacy all the time. My favorite example is Meta glasses where people don’t like them; they call them pervert glasses. And Meta’s answer — I’ve seen Mark Zuckerberg deliver this to end a conversation — is: “Phones don’t have a light. When the Meta glasses are recording, there’s a light. Phones don’t have a light, and you’re okay with phones. You must also be okay with these glasses because they have a light.” I think you could probably drive a truck through this reasoning. And they don’t put themselves in a position to face questions about that, but that is an attempt to redefine privacy as we understand it. Phones don’t have a light. Well, I think one of… I don’t even know where to start because this is like- But this is the foundation. The cultural expectation of privacy is, to me, the first brick that lets Signal say, “We will have a structure that’s a foundation that insulates us from a profit motive. We will invest in encryption.” If you break that first expectation of privacy, then maybe you don’t have the political capital to force the tech companies to regulate controls into the iOS layer. So I’m just worried about that first thing, and I’m… Yeah. I’m worried that they will, because of the power they have over the ecosystem, and because we rely on three consumer operating systems: iOS and macOS from Apple, Android from Google and all the Android distros, and then Windows… And then there’s Linux, but Linux runs the backend, and let’s not get precious about it. When we’re talking about shit people use, these companies have extraordinary power to define and redefine the ecosystem in their interests. And no one needs an Apple Watch recording everything you say. That is not a human need. That’s not even a use case. That is Apple instrumenting technology people already use to acquire more data because AI is a data-hungry technology in this deep-learning paradigm we’re in, where more data and more compute equal “better models.” So every company that has that type of choke point control or that type of market already is trying to instrument their systems to collect as much data as possible in ways that don’t serve consumers at all. There was a toothbrush that came out recently that was like, “We have an AI-enabled flosser that’s filming your teeth.” And it’s- It’s Dyson. Yeah, Dyson. The pump broke, and it’s not on the market anymore. I’m sure, because it’s also… Even if the pump worked, that’s not for consumers. That is so the Dyson board can do a spinoff in two years and say, “We have the biggest collection of tooth data available, dentist-approved,” and sell this as a sort of commodity. This is an AI play. I understand those incentives. I understand why the companies are doing it. I think what I’m pushing on is: I agree with you that there’s a long cultural history of what privacy should mean. There’s an instinct about what privacy should be. This is why there’s a Flock backlash, right? Yeah. But every day I see the tech companies, the big tech companies, approach the cultural expectation of privacy with technical solutions. Phones don’t have a light is a technical solution to “you’re mad at us, we put a light here.” And you can’t put a piece of tape over that light if you’re a pervert. They’re trying to create a story that makes it okay that they’re undermining our shared social, cultural, economic, political expectation around our communications, and our ability to have a full, joyous private life. And they’re really fucking bad at it. I’ve never seen hatred of tech in my career that is as strong as this backlash. It is at the gut level of “fuck you.” Yeah, people are tearing down the Flock cameras. It’s partly because people are being treated like idiots. Those excuses are really, really insulting to anyone who is sort of aware and living. Like, “They don’t have a light, so it’s okay.” It’s like, “No, it’s not okay.” And what happened to popular democratic consensus? You say you’re sort of building technology to make the world better, but then you ship this stuff that is already being used to harass women. It’s already being used by… It’s a net negative to our social contract. It’s a net negative to our safety. And then you’re sort of papering over it with the thinnest veneer of marketing language. I want to elevate the human right to privacy beyond a cultural expectation that sort of changes. We’re talking about a business model that has accrued, in the hands of a handful of companies, staggering amounts of extraordinarily intimate data about billions of people around the world. And we know, through history, that’s exactly the kind of information that authoritarians, or anyone who has power over you and wants to coerce you, can leverage to execute social control. This is not funny. This is not a game. There’s a woman who spent a couple of years in jail because Meta turned over DMs between her and her daughter that showed her helping her daughter access and deal with the aftermath of reproductive care in Nebraska post-Dobbs. “Phones don’t have a light” — grow the fuck up. You’re going to take responsibility for this much of our shared world. You’re going to claim the ability to write our future, and that’s what you come up with? That’s the feeling that I’m sensing across the board. And I don’t know how such a democratically aligned — and I don’t mean the political party, I mean sort of democracy — kind of pushback against this… What is going to happen given almost the uniformity of people’s distaste for this? And then there’s the business model, the need to make this happen, and this sort of impoverished imagination among the kind of tech oligarchs around what our path dependency to the future is. So that’s the moment we stand in, Nilay. I appreciate that. I wanted to start there. I really do. If you don’t think that there’s a cultural or historical foundation for people to be angry about privacy, almost everything else falls apart in the context of this conversation. We might as well just let all the messages be transferred in plain text. But I actually agree with you. I think there is an instinctive desire to not be surveilled that extends beyond governments, regulations, or whatever. It’s just a pure desire to not have that happen, and you are seeing it play out now. So then I think the set of questions is: How is Signal built to take advantage of that political moment? How can you pressure the operating system vendors to not let agents run amok? How can you build encryption, which I know you already are, that can withstand the pressure from AI systems being able to crack the encryption we have? And then how do you withstand governments themselves, which are probably required to control everyone, to make the operating systems play nice? Well, there’s only one country whose government really matters here more or less in the context of tech and that coercive capacity, because these companies are domiciled in the US. And so we’re dealing also with a sort of geopolitical pull. I think on the question of Signal, we’re doing everything we can, and we’re doing it very, very well. We moved — and our blog post you referred to documents this — to block screenshots on iOS and Android. Apple just launched iOS 27. Siri AI, which uses screenshots to basically give Siri information about what’s on your screen when you say, “Siri, summarize this,” or whatever, would include your Signal messages if we didn’t block screenshots. Android similarly. Now there are even Android… There are sort of long-tail Android distributions that are happening on some Samsung devices that include agents that we can’t do that for. We’re also not able to do it on macOS because of some of the architecture, so macOS is less protected. This is the issue: We’re using the impoverished tools we have to do this job as well as we can, but we’re not being given good documentation. We’re not being given good tools by these companies. My engineering team had to do a lot of work doing forensic analysis to figure out how these systems were working because the documentation did not come to us. And this is so that we can protect military communication. It’s absurd that we are in this position as a team of 50. So Signal is doing what it can as a fish in this ocean, but we desperately need work to happen outside of it. Signal can do everything perfectly on the Titanic, but if we don’t actually figure out the ecosystem, the Titanic still goes down. And we are seeing financial institutions wake up to this threat. You have Chase blocking agents; you have a lot of concern about the recklessness here. You have the MPs in the UK who were just instructed not to install agents on their parliamentary phones because, “Oh shit, that actually kind of amounts to a breach of confidentiality.” I think there are a lot of other institutions… We may be the canary, but almost everyone who has a duty of care around confidentiality, who needs to ensure the robustness of their cybersecurity in their systems, or is a highly regulated industry that needs to sort of track things, et cetera, et cetera… Every government has an interest in pushing back on this. But again, what you’re pushing back on is that perilous CapEx versus revenue spread and the need to say you’re going to have to leave money on the table. You’re not going to recoup as fast as you want to. You may have to write some of this down because the way you’re trying to do this is too dangerous for our broader technical social contract. Let me ask you the Decoder questions quickly. You kind of got there with how many people you have now. The last time I talked to you, you were just into the job four years ago. Signal was about 40 people. It was like ‘22. Yeah, something like that. How is Signal structured now? You have the foundation. You were going to hire a CEO. Did you ever hire a CEO? How does Signal work? I mean, we have Brian there. Brian Acton is the founder of WhatsApp, and he came to work at Signal. Yeah. And has really helped bring Signal to where it is. It’s funny because Moxie’s at Meta now. Did they switch? I think Moxie… Is he at Meta? I think he’s helping Meta with some of the… I actually don’t know. I will not vamp on that. So it’s pretty much the same. Signal has around 50 people. We have a research team that is working really hard on cryptography, engaging with the cryptography community. Really glad to have them there around these new cryptanalytic results that have come out of the AI industry. We have client teams — iOS, Android, desktop — that develop the clients, and that’s a sort of forever job that requires care and maintenance. We have a core team that just works on our server, backend, and core libraries, a server team, and a core team. And then it’s about, I would say, 85 percent of people are core engineering, and then it’s a handful of people who do everything else. We don’t have marketing; we don’t have PR; we don’t have a comms shop. Everything else, we DIY or do it as scrappily as we can to keep our eye on the ball. The foundation is a nonprofit. You’re the president of the foundation. Signal LLC is where everybody works. That’s what Brian runs? It’s a liability structure. The foundation is tasked with a duty of care, stewarding the Signal LLC, which produces the Signal Messenger and all the good stuff you see there. But ultimately the Venn diagram is a circle. It’s the same people talking to each other all day, getting into the weeds. I appreciate that you’re direct about that because there are a lot of very complicated corporate structures to try to keep profit motives out of these companies. But here you’re like, “We trade a lot of messages; this is a liability structure.” I mean, I’m direct about everything. That’s my shtick. But yeah, that’s how we structured it. We are a nonprofit structure because then, as now, the way you make profit in tech is by collecting data. And then either you sell access to people, advertisers, data brokers, or are a data broker yourself, or you train your AI model, or use that data for inference on models you have, but that’s the business model. We’re seeing that supercharged by the AI moment we’re in, which is a surveillance business model that is antithetical to preserving the human right to privacy. The nonprofit is really interesting in that construct because you must obviously… The incentive exists. Whether or not you personally would ever engage the incentive, the incentive exists. You have a lot of data that’s moving around your network. Even if you just opened up the metadata the way that Meta does with encrypted messaging in WhatsApp, there’s some value there. I mean, they make a lot of money on Meta for Business, which is not as… Or sorry, WhatsApp for Business, which is not fully encrypted. Right, the messages are, but the metadata isn’t. I know you would probably not do that, but the structure is there to keep anybody from doing that, right? Yeah. I mean, we could decide to sell out, but we would not be able to keep the money. It would have to be donated to a commensurate charitable cause per the 501(c)(3) structure that we have. So yeah, it’s…And I think we should be expecting our leaders to engage more in what I would call humble structures that actually preserve the mission. I don’t want you to trust Signal because you like my vibes. I don’t really want you to trust me as a person without verification. Our code is open source, so you don’t have to trust me. We’ve gone to the greatest lengths possible for transparency, with reproducible builds where we can build them. We have pushed these companies to be more transparent. The Signal Protocol, our encryption protocol, is open source. Our implementation is open. It is formally verified, which means mathematically you can prove that it is robust. All of that so that we are modeling technology, core infrastructure, where you can validate it, not just basing it on vibes, marketing and trust. And given the amount of weight that Signal carries as a global infrastructure for human rights, we think that’s the bar. We think it should be the bar for much, much more. The fact that we’re just sort of trusting companies to do what they’re saying they’re doing without actually knowing, and our global financial systems, health systems, governments, and ability to socialize with friends are all dependent on that, is something we should step back and be more alarmed about. Yeah. How does Signal make revenue? You run a globally available service. It’s all- Donations. Donate to Signal. Please donate to… It is the end of the year, which is a tax- I don’t usually allow people to directly shill, but go ahead. I know, but I am so direct about everything else, so maybe I get… It’s a nonprofit. If you are in the giving mode in this giving season, you get a tax break for giving to Signal. I’m remote, so when people look directly into the webcam, it’s not so obvious. But if you’re just listening, Meredith and I are together in the studio, and she turned directly to the camera away from me to make that [pitch]. Yeah, I just QVC’d the [shit] out of this. It was very good. It was very… I appreciate it. Subscribe to The Verge, everybody. It’s also important. If you’re not in the US, QVC is a home shopping channel that the grandmothers love. The other question I ask everybody — and it feels like, boy, is this under more and more pressure for you personally over time. You have a lot of decisions to make. How do you make decisions? Instinct, and I pace back. I’ll be like, yes, no, need more information, quickly. And then I have really good people around me where I’m like, “Push me on this. What do you think about that? Give me more info. I said no, but that’s based on this kind of feeling, and I don’t feel like I actually have insight into this or that.” And so I sort of… It’s the reflex and then the interrogation process, and I delegate. There are a lot of people who know more about certain areas than I do. I’m blessed to have very smart people around me. So oftentimes I’ll be like, needs more information and that guy over there has it, and I would like him to work on that and come back to me with a proposal or an answer, and then we’ll talk about it. All right, let me put this into practice with the events of the past few weeks here. Signal is built on encryption. It is the foundational technical infrastructure of Signal that makes it all go. The past few weeks have been just a crazy set of very vague posts and statements from companies and governments about the threat to encryption and the need to move to post-quantum cryptography, what’s broken, and what might have been broken. What do you make of that, and how did you react to it as the person running Signal with a dependency on encryption existing the way it needs to? Well, what do I make of that? I was very frustrated because we have decades of practice among the security community, among those who are managing critical infrastructures, of what we call responsible disclosure. It’s a recognition of the gravity of something like a breach in encryption, the need to make sure that those whom it affects have the right information, the need for some space between the time that we recognize there’s a vulnerability or a flaw, and the time for people who can patch it to respond to it. We do that so we don’t create a huge panic, or have people rushing to patch systems in ways that could break them. You imagine, oh my god, the supporting beams of this house are going to fall down, and then people rush to replace the supporting beams, but they do that in a reckless way that actually collapses the house. That’s very similar to complex systems. If you just shove something in there, it can actually cause more harm. There’s an entire paradigm built around this, and what I saw was that these results are meaningful. It is meaningful to pay attention to what AI can do around cryptography, but these labs don’t seem to have knowledge or even curiosity around what best practice is here in the security world. So you saw the same kind of hype-based messaging, this vague posting, this irresponsible disclosure that caused a huge amount of speculation. And then you had the bots just lying. Why are you saying RSA is broken? You know how many hours that took from people who were called overnight to examine their systems? Nuclear plants, energy grids, our banking infrastructure. This is what we’re talking about when we’re talking about the hemorrhaging of trust in these companies. It’s not that what they’re producing doesn’t do shit. It does, and we need to take that seriously. But it’s the complete lack of curiosity and respect for established modes of building and maintaining complex technological systems that our world now relies on and just kind of vague posting. And then you had the NSA disclosure, which I kind of get. The NSA disclosure came out; it said everyone should immediately accelerate the move to post-quantum cryptography based on disclosure from frontier SI companies. Yeah, which we didn’t know. And then that was mangled up in “Is RSA actually broken? What is actually“- “Has the NSA had RSA broken for ages and now other people can do it?” This is a conspiracy theory that I’ve been hearing. I don’t know. I mean, it looks like the P-256 is the issue. It’s serious, but there have been warnings about P-256, which is one of our encryption algorithms, one of the ones that are used a lot. This is for the layperson, but when you put your email and your credit card into a website, it kind of secures that in a lot of cases, and it is a big deal that it appears to be vulnerable. Again, I wasn’t in these secret meetings. So I’m sort of- Right. I actually wanted to ask you about this. So there’s the NSA disclosure, and then Apple, Google, Meta, OpenAI, and a few other companies put out a statement saying, “We support what the NSA said. We’re accelerating our roadmaps.” And it just occurred to me: Signal should probably be in that list. This is a critical company in this stack of companies that relies on encryption. Yeah. One would think. Yeah. One would think. Have you reached out to any of those companies? Have they reached out to you? We’re in touch with some of them, but what we actually want is clear technical documentation. We are in touch with a number of cryptographers who have seen some of these results. Are they as scary as people are making them out to be? I think the Signal Protocol remains robust. We were post-quantum secure. We were the first messenger — encrypted messenger — to add post-quantum protection in 2024, and we’ve been updating that since. And based on the findings we’ve seen, we’re accelerating certain things just to increase our protection, but Signal remains secure. Yeah. But you think the disclosures you’ve heard from other researchers, other things might be vulnerable? I can’t vamp on this. I don’t have full information, and I myself am not a cryptographer. This is serious enough that I would want to increase my understanding more. I’ve heard a lot of things, but a lot of people who are very smart are still sort of fumbling in the dark alongside everyone else. On these issues in particular, I would again talk to Deirdre Connolly, Ian Miers, or Matt Green. Chris Soghoian is very good on this. He worked in Sen. Ron Wyden’s office for a long time and thinks a lot about how to do policy around security, privacy, and technology in a sane way. Great guests. They’d be great guests. There’s been some reporting that the NSA has actually done a good job here, that it’s been embedded with the AI companies. It’s understood the capabilities the models will have, that they have been holding back models with some of these additional dangerous capabilities, not just in cryptography, but in cybersecurity more broadly. That, to me, has seemed like wishful thinking. It doesn’t seem like the NSA is the best actor to be in control of everything here for a variety of reasons, but the notion that someone is in charge is very important, and trust is being obliterated. Everyone wants… Somewhere there’s a good father that will solve everything, and we can just go to bed safely. Again, it’s a wish maybe we all kind of share in a world where the wind is so cold, and the threats are so real, but it’s a wish. It’s not reality. And sorry, the NSA is not a friend to tech. They may be very capable in their cryptographic and cryptanalytic skills. They may be doing interesting research, but if you care about privacy and the robustness of these systems, I don’t know how you can square that circle. And look, this is a global issue. The NSA is the US’s intelligence agency, and that’s a really big question right now for me. I don’t want to dive too deeply into geopolitics. Insofar as there are a handful of AI companies, and they are based in China and the US, those with the resources, the cloud infrastructure, the platforms for distribution and data acquisition, the ability to finance and build these large-scale models, and the distribution again to move them- Market’s big enough to support it. Market’s big enough, and the global market is already sort of entrenched, already reliant on the infrastructure. There’s no such thing… AI is not a model. AI is a model running on infrastructure, so those things have to be coupled. You see reliance on these frontier models across the globe, but these frontier models exist in the US. So that becomes a very serious question, and I don’t think any responsible technology leader who recognizes their duty of care to a global market should be very comfortable with one country’s intelligence agency dictating terms. Again, looking at this CapEx versus revenue skew, I think there would be people who wouldn’t be too unhappy if the US government stepped in as a sort of force majeure and was like, “Oh, you know what? Soft nationalization. These things are too dangerous. We as the government are“- This is where the AI labs at least talk a big game about this. You brought this up several times, the idea that you’re going to have to make less money to protect some values that we share. It’s been a theme of this conversation so far. You can have a good life, baby. Learn to dance. Well, let me ask you about that. So far, the idea that we should regulate the AI companies has basically just hit the rocks over and over again, right? Yeah, except they’re like, “Stop me before we kill again.” But then any regulation gets stabbed in the neck in 13 seconds. Yeah. Yeah. This might be the one that does it, right? There is broad political pressure to protect our privacy. People are tearing down the Flock cameras or voting them out at city council meetings. People are pushing back against data centers. The American people, at least, seem to see it; they voted that way most recently. The regulation here would be: you, at the operating system level, have to let some apps opt out of data collection in some way, right? Absolutely. Like, “Do not touch this“- And that means you might have to make less money, that there’s another value in American society that trumps your profit motive. But that means, I don’t know, some venture capitalist is going to go on X and say, “Well, now we’re going to lose to China because Apple can’t look at Signal.” And it’s going to be 45 paragraphs, and no one will read it because you got ChatGPT to write it. My agent will read it, and then it will send me a summary in the morning. It’s going to be great. This is part of my job: to be aware of what they’re saying. Agentic centipede. There is an incoming Congress, right? There is, there is, yeah. One that might be interested in this kind of regulation. There’s political will. Are you in these conversations? Are you saying, “Here’s what a rule that would apply to iOS, macOS, Windows, and Android to protect Signal would look like. Please pass this.” I mean, we have a very simple request, and it’s that we need a robust opt-out that Signal developers can flip to say no AI access. Yeah. Full stop. And every other developer. No screenshots, no data storage. No screenshots. Do not scrape the screen pixel buffer. You cannot reach into the file system and then… Wasn’t there a breach where the NSA read Signal messages off notifications? Can you stop that? That was an Apple bug that they then patched. Okay. Yeah. All of that, right? Yeah. And it may require re-architecting the way operating systems work to actually sort of verifiably prevent that. So yes, we want that. We think that- Do you think the operating system vendors will do that in the absence of some regulation? I think if the financial sector, or other sectors, begin to push hard enough, perhaps. But it’s going to be a fight again because that is their data collection platform. The reason- By the way, there are a number of Apple executives who are screaming that that’s not their business, but we’ll just set that aside. I mean, there is no AI business without data. So riddle me that, brother, because you’re probably a man. I don’t know. Well, this is why their AI is so bad. This is the tension at the core of this. Everyone can sort of profess a love for privacy, but there is a tension here, which, again, I’m not saying AI shouldn’t exist or that it doesn’t have significant capabilities that we should be leveraging for good things. But I’m saying we need to be adults about this and actually understand the cost of what we’re building. The trade-offs and where it does and does not belong if we want to preserve, I don’t know, something casual like fundamental human rights, and the ability for independent developers to continue to exist at all. Because let’s turn the ratchet a little bit on what we’re seeing with these agents in the operating system. We’re looking at a world similar to media and publishing where, in the future, I foresee these apps almost no longer existing. You have an AI shim. You’re just talking to your AI; you’re not going to Signal, you’re not going to Spotify, and you’re not going to Gmail. The AI is treating these like data wells it reaches into, and you have made these operating systems into extremely centralized and powerful intermediaries of everything else, where there’s no real point in developing an app. You’re just hooking up an API to an agent. And this is the play that I see from these operating system vendors. They’re like, “Okay, we have this control. Let’s become the super app for everyone and everything with the type of data collection capabilities, the type of triangulation capabilities that we’ve only been able to dream of in the past.” It’s really dangerous and economically dangerous as well. What the fuck is a startup in that environment? It’s funny. The exact same story told from a different perspective is that a series of CEOs have come on the show and said, “Actually, our platform is just a database for agents to access.” Sundar Pichai looked at me and said, “Well, the web is just a series of databases.” To me, that is just an incredible flattening of the world. Also, I’m not sure what I would do with my computer in that world. Do I just take long walks? I mean, this is why they’re trying to make these little gadgets, like… The Muse charm. …an unsexy pair of glasses or some fugly necklace that we’re all supposed to think is cute. Because they’re trying to move into this kind of… But again, I’m not going to… Signal is spending $50 million per year, which is our annual budget, give or take, to pay developers to develop across these platforms, so we’re a database for agents and can’t uphold our mission? No. I don’t know what- You’ve mentioned the government several times. Signal’s bipartisan, right? The last time Signal was in the news was because members of the Trump administration- Look, everyone wants privacy. So they must know, right? This can’t be a partisan issue. They must know that this is a threat to how their own messaging platform uses… JD Vance is on Signal. I would- Is he pushing for this kind of regulation that you would do? Well, I don’t… If you didn’t know, now you know. And I will say I have been, I guess, a little bit surprised that even when I’m talking to engineers or tech people, it’s not that they don’t realize that it’s true; it’s that they hadn’t thought of it that way because we’re focused on the shiny thing, but we’re not… The AI narrative is really missing technical depth right now. And the AI euphoria — this kind of effervescent hype in these rooms full of investors and tech executives — it’s the least reality-based conversation I’ve had in tech over my 20 years. It’s almost as if AI were some sort of godhead down from the mountain, the way people talk about it. And then there are infrastructure costs. There are data centers, but those are almost… They’re kind of hand-waved as things in the far distance. And when you begin to get down to brass tacks — this is how it runs on the hardware, this is the amount of memory it takes, this is the inference cost, these are the number of models that are running and orchestrated this way to run the agents — it’s almost like you’ve sort of taken air out of that. Then people are like, “Oh, shit, I hadn’t…” And some of these, frankly, are people who taught me technical fundamentals 10 years ago. We’re in a strange moment right now for that. So when I do talk to regulators, a lot of them, I’ll be explaining what an operating system is and how it’s the ocean we all swim in. And they’re like, “Okay.” But I think the marketing, and the agent being an everything-and-nothing term, and just the way people have been pigeonholed to accept or go against the grain, in a kind of risky or uncomfortable way, and the idea that AI is inevitable.. That this is the path, and agents are going to be everywhere, and buckle up. And that the invariable is agents everywhere, and everything else needs to just shape itself around that. They’ve kind of lost sight of just even like, “Okay, what is an agent? Where does it run? What does it do? How does it get the fuel it needs?” This is great because I started with the culture of privacy and I wanted to end with you on the culture of tech. You were at Google for a long time. You were an AI researcher at Google. You left Google over the things Google was doing. There was a culture of employee activism at Google for a long time, of saying, “We will and won’t do these things. We’ll have robust debates inside the company.” You can feel how you want to about that, but I could see, at least from the outside, disagreement inside of Google ebbed and flowed, and there was a time when it was quite high. I don’t see that inside of these companies anymore. There’s a culture of, like, how much of humanity will we transfer into the machine god? And that is a debate that happens. But are we doing the right things? Are the downstream effects on regular people acceptable? Are there risks of reading every piece of data on a machine so that the agent can be more powerful? That all seems to be set aside. There isn’t that argument about it. And instead — and I know how you’re going to react to this, but it feels true to me — we have a handful of guys who are the embodiments of the biggest companies in the world with the most capital, and it’s like their personal debates on X will decide the fate of humanity. And that seems utterly disconnected from everything to me. That also just feels like a new culture in tech. I know you know a lot of people who work in tech. Is there a reason they’re not being more vocal that this isn’t how these companies should work? Because at least Google, for a time, was vocal about the things the company could and could not do or should and should not do. Yeah. Well, I mean, I think the companies don’t put up with the kind of robust debate and pushback that was… It was part of Google’s culture, and we also pushed it beyond that. We literally organized against using AI in military contexts 10 years ago and now- Yeah. And this was a condition of the acquisition of DeepMind, and they rolled right over it. They rolled. I think we were right. The Maven system was what we protested against because it was Google’s contract with the Pentagon to build machine vision systems for surveillance and targeting for drones for the US military. Palantir got the contract after Google dropped it because thousands of people across Google were like, “This is unsafe. This is yoking the interests of a massive US surveillance company to a very lethal military in ways that are extremely dangerous economically and in terms of the interest convergence there. We know these technologies are not accurate. We know that they will reflect the flaws in the intelligence and the data they’re fed. This is a real problem. And this is a line that Google crossed.” And Google ultimately backed down and dropped the contract. Palantir picked it up. Now, I’m sure many listeners are familiar with the bombing in Iran, the Minab bombing that the US perpetrated, which killed around 70 young girls at a school. The biggest casualty of children perpetrated by the US, considered a war crime, et cetera. You killed a bunch of children. That was a product of the Maven system, and Palantir now has that system. It is doing what it said it would do, but exactly as we predicted a decade ago, it responded to bad data that it was given, which had an outdated map that was pumped into the Maven system. The Maven system sort of, I don’t know, synthesized this data. The map had identified what was a school in 2026 as a military site, not a school. It identified that it was a target and then put together whatever the stages of the kill chain are; that school was bombed, and hundreds of people are heartbroken. That’s the issue there. And I think that, again… I’m going into depth here because of what we were doing then in that culture where they hire smart people. That type of interrogation, that type of criticality is what helps us sort of polish our systems so that they work, so that the technical systems are robust, so that we’re not missing anything because these things are complex and they’re hard to build. That was a very highly technical debate that was very well-informed by the experts. We have now moved away from that in service of sort of hand-waving and vamping, where you have Alex Karp at Palantir going on various platforms and saying America’s strength is that it’s compressing this kill chain. So there’s almost no time between the identification of a target, targeting it, and trying to kill or destroy it. That is what we saw there: that this is sort of bravado and vamping, and a very unserious position in terms of very, very serious technology. And I think what we’re seeing with the backlash is that the public is just sick of it. Last anecdote to end this: I was on Lafayette the other day in New York. This is a tony block of downtown New York City. I’m getting coffee, and there are one hundred people who walk by with a protest. I’m looking over, and I’m like, “What’s going on here?” And it’s an anti-AI protest. I don’t know; one hundred people organizing in New York and going to a protest is not that big a deal. People do stuff all the time. So I’m not like, “Oh, this is a sign of the times.” But what was a sign of the times, what really struck me, was that out of three separate shops on that one little block, people are streaming out to scream, “Fuck AI.” There is this libidinal sense in the air right now that people are just sort of really, really tired of, one, being talked down to and insulted. And two, not having the most basic questions answered. Not feeling like technical leaders are actually taking the gravity of their positions, the gravity of the systems they’re building, and our dependencies on them, seriously. But let me just make the comparison or connect two dots here. We started The Verge 15 years ago. This feels like a lifetime ago. Forty thousand years ago. I was a younger, more optimistic man back then. This is the time of great excitement about startups. Tech is going to save the world. It’s the end of the Obama administration. Working in tech at that time, getting a job at Google in New York City at that time, made you a hero. Yeah, I was there. I was there. And that created a culture inside of those companies of debate. How will we change the world? It was very millennial optimism. It was a whole thing. Now, working in these companies makes you a villain, but they all have the same internal dissent. They have the same connection to values. What brings that back out? What makes the companies more responsible citizens inside of their own cultures? Or is it just… The fact that YouTube is owned by a defense contractor just boggles my mind every day. Once a day I think to myself, YouTube is owned by a defense contractor. Twitch is owned by a defense contractor. This is crazy to me. And it doesn’t seem like the companies experience that same whiplash in what they are or what their values should be in a way that, maybe 10 or 15 years ago, they were actively thinking about or openly thinking about. Yeah. Well, 10 or 15 years ago… Look, these are publicly traded companies. They’ve got very little room to maneuver. They’ve got to meet or beat market consensus. They have to always report growth, optimistic revenue and returns, and tell a good story. And if the executive team today at Google said, “You know what? Our values matter. We’re going to take a loss on that. We’re not doing military contracts. We’re not going to ship any technology we haven’t rigorously tested, and that’s going to slow our release timelines down by two years, et cetera, et cetera,” the board would remove them in 15 seconds. In some sense, we have entrusted the building of our critical infrastructure to an incentive model that is very perilous here. This is sort of like shareholder-driven quarterly returns. Publicly traded companies should maybe not be the ones who are in charge of this type of serious stewardship. And 15 years ago, the decision between “Do we leave a military contract on the table or do we move forward with it?” was much farther on the horizon because they could still report big quarterly returns. They weren’t choosing between the bottom of the barrel, so to speak. But if the incentive structure is revenue and growth forever, ultimately, you’re going to hit a point where it is revenue and growth and the bad decision, or no revenue, no growth and the good decision. And if you don’t have regulatory safeguards or some sort of normative force to curtail that, which is where democracy comes in, we’re seeing the collateral consequences here, and those companies’ cultures will shift to accommodate revenue and growth forever. They will quiet dissent to accommodate revenue and growth forever because that is their primary objective function, to put it in machine learning terms. Everything else is subtended, and that is a core problem we are facing and why we absolutely do need intervention. And it’s why the next time I see a principles document that’s AI-written coming out of these companies, I may just jump out of the window of The Verge office here in downtown Manhattan. Again, we need to take this very seriously and recognize these incentives might not be the right ones to entrust with something as precious and important as the infrastructure of our lives, economies, and political functions. Do you think privacy has the cultural and political weight to force some regulatory change here? This is my last question for you. It feels like the one that everyone agrees on. Yes, because privacy is your banking data; it is intelligence information; it is government secrecy and confidentiality; and it is ultimately something that everyone cares about deeply. I know that people can hand-wave it with “I don’t have anything to hide.” That’s simply not true, because I’m going to do the little thing that I do that gets it in the gut. Every single message, including drafts of messages that you erased, is put on a database, and you’re walked into a room. Somebody brings up the database on the screen. You can name-search any email you have ever written. You can sort of summarize that because they’ve hooked up an LLM. Everything for the last 20 years, Nilay, is on that screen. And the person who walked you into that room says, “Now we’re going to send a link to this database to your in-laws, your husband, your church, your job, everyone who works at Vox, your boss.” Name all of them. They’re going to be able to see everything you have ever written, every shit you’ve ever talked about them, every weird side comment to your best friend that you wish you didn’t make, every complaint about your wife, whatever it is. What would you be unwilling to do to prevent that being sent? That is why this data is so sensitive, because very few relationships would survive if that were sent out to everyone. And that’s what those with power over us understand, and that’s why the Stasi was able to operate with such exacting social control. That’s why it’s able to turn a witness. And that’s why you’re able to coerce people if you have intimate information about them that you can weaponize against them, to poison their social life, poison their ability to work, poison their standing in the community. That’s what we’re talking about. Everyone cares about that. We’re not talking about something dry. We’re not talking about ones and zeros on a database — or we are, but that’s a very flat way to actually illuminate how important privacy is, and why, again, it’s a fundamental human right. Usually I end these conversations by saying, “What’s next for Signal?” But I have to go and throw my phone in the ocean now. So, Meredith, this was great. You should come back soon. Lovely to be here. Always a pleasure. Thanks for the rigor that you’ve been upholding in this kind of washed environment, Nilay. Thanks, we’re doing our best. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
+        "source": "The Verge",
+        "sourceId": "the-verge",
+        "sourceGroup": "tech",
+        "publishedAt": "2026-12-17T15:00:00.000Z",
+        "fetchedAt": "2026-12-17T16:57:36.019Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [
+          "oem",
+          "platform-partner"
+        ],
+        "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms.",
+        "id": "a9"
+      },
+      {
+        "title": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmtDdmRRYjh6U3I4NEJ4dlBIeXpnbVlHT2FOUExvcG9Pc2w1U0NPbzRxRDhmTWlBcV9fSHpjWHBKYjBQb3RURGxodnlEWmNzb0l3RU8wcEU2ekpDZXI2MF9KaUFDcnctM3Q2X1ZlZkc5R0Raa25xekY5Ymw5OVJHY2lHVEJmYWZ00gGcAUFVX3lxTFBzMlRQQTRFcThCT25zZEZIYlN5UW8wazlYQmE1WWJjR0ZYTDBnSl8wTF93S3ZWc3AxWk10Q3YzQS1DSmZfV2lxVEZ1aEQ5cnlIeHlNdS1zcTJuS0J6OGt3TnVpNi1XbTc1S2dfbDZkX3lJY0RITUhfN2lXUUNvWlAwcjh0X2tqelFFZTdGYjZfN0h3blRaMlg3dWdaWA?oc=5",
+        "description": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T15:00:00.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.261Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Chosunbiz",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
+        "id": "a10"
+      },
+      {
+        "title": "Report: NSC Pressed Lutnick on China Chip Smuggling - Newsmax",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmo2T09XT24weFdEUzBoN0R1eFJ4d0pxbVpPdENIQTl4WTQwMl8zSlhjUllLNGRnMDJtVGhSWVg0bjM1bU1PM3dVakljYnkzT2VrckRtSHJyR1JFdkxIZk5STm1FRU1ubE5DSEpGRm8wLUFZSndFLWZLYnMwQkNwYTF2VDBhOENFWlMyVA?oc=5",
+        "description": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T14:37:42.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Newsmax",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
+        "id": "a11"
+      },
+      {
+        "title": "Lutnick Defends Record on Chip Curbs in Fiery Start to Hearing",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
+        "description": "Commerce Secretary Howard Lutnick struck a combative tone in defending his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from President Donald Trump and toward the previous administration.",
+        "source": "Bloomberg",
+        "sourceId": "bloomberg",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T14:23:44.000Z",
+        "fetchedAt": "2026-12-17T16:57:35.427Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Commerce Secretary Howard Lutnick struck a combative tone in defending his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from President Donald Trump and toward the previous administration.",
+        "id": "a12"
+      },
+      {
+        "title": "Trump Is Cracking Down on Chip Smuggling to China - RealClearWorld",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFVBa2psaEVrVlB0aXR5NmZQNzd0UzVXbGVkMktzdzZjZ2l6NFVtYjFMYmhnVjRLenl2dFViMXRHYlMwUk53WE5WUDhUc3FQc1hTNXVyUERWa3VybHVfdDhYWDduY051eFNBUTRydjhsTHdIVWFSazBaWUliNzhBdXZWYnZtYWFGMFJFbTdsd3F3N25LMUVUWlJOdzIwRDhucEQ2RmR3Tjh6NzJvelUwV21iNA?oc=5",
+        "description": "Trump Is Cracking Down on Chip Smuggling to China RealClearWorld",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T13:51:53.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.261Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "RealClearWorld",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Trump Is Cracking Down on Chip Smuggling to China RealClearWorld",
+        "id": "a13"
+      },
+      {
+        "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+        "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+        "description": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T13:22:18.000Z",
+        "fetchedAt": "2026-12-17T16:57:35.134Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+        "id": "a14"
+      },
+      {
+        "title": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
+        "description": "Hon Hai Precision Industry Co. said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia Corp. chips to China, adding to concern about smuggling powerful AI semiconductors.",
+        "source": "Bloomberg",
+        "sourceId": "bloomberg",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T11:45:16.000Z",
+        "fetchedAt": "2026-12-17T16:57:35.427Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Hon Hai Precision Industry Co. said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia Corp. chips to China, adding to concern about smuggling powerful AI semiconductors.",
+        "id": "a17"
+      },
+      {
+        "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+        "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+        "description": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T11:40:02.000Z",
+        "fetchedAt": "2026-12-17T16:57:35.134Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+        "id": "a18"
       },
       {
         "title": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling - WSJ",
@@ -440,7 +712,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T10:00:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
+        "fetchedAt": "2026-12-17T16:57:42.261Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "WSJ",
         "geopoliticalBypass": true,
@@ -450,68 +722,87 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling WSJ",
-        "id": "a3"
+        "id": "a19"
       },
       {
-        "title": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
-        "description": "A senior House Democrat accused the heads of the Justice Department and FBI of turning a “blind eye” to the national security risks of Nvidia Corp. Chief Executive Officer Jensen Huang’s affair with a suspected Chinese asset and later trying to protect him from the public fallout.",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T09:45:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.696Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [
-          "regulators"
-        ],
-        "summary": "A senior House Democrat accused the heads of the Justice Department and FBI of turning a “blind eye” to the national security risks of Nvidia Corp. Chief Executive Officer Jensen Huang’s affair with a suspected Chinese asset and later trying to protect him from the public fallout.",
-        "id": "a4"
-      },
-      {
-        "title": "Nvidia Reportedly Suspends Sales of Several AI Chips to China - Tempo.co English",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmFxa3Q3X2RURXdxa3NPbjJqZkhWUGZiSVoxdXlWTmVaUGtxZ2tuN2ttY0I4enNqeFg1OVZMR1BUQ3RSNENVTmNiTlVIbnc3dExtZTJMRVQySUVVc0g1ZXo2clBWQTBDeVUzTWU3NWNXNUhxZmZTeFM1TlAzMEpmcUJvbWpXbVpjUURhSzFKUnhBdlNFTDlIUg?oc=5",
-        "description": "Nvidia Reportedly Suspends Sales of Several AI Chips to China Tempo.co English",
+        "title": "State Department Exposes Nvidia Chip Smuggling Into China - cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VSVI1TmdiZVdJdGlRNkhwTDlFc1JKRVAwUUxaSE5qYi0yUkMwWWtiWW1HZkgyeV9kWlFuREJHZTdzQjlwVjYxcGFnV21HZkp0NkRVUGJsZDdYQUtfQ2Jr?oc=5",
+        "description": "State Department Exposes Nvidia Chip Smuggling Into China cwibc.co.id",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T09:05:52.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
+        "publishedAt": "2026-12-17T09:52:28.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "Tempo.co English",
+        "googleNewsSource": "cwibc.co.id",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Nvidia Reportedly Suspends Sales of Several AI Chips to China Tempo.co English",
-        "id": "a5"
+        "summary": "State Department Exposes Nvidia Chip Smuggling Into China cwibc.co.id",
+        "id": "a20"
       },
       {
-        "title": "US officials warned 6 months ago of Taiwan-based Nvidia chip smuggling to China - Taiwan News",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aVTlIWWZ6MUtGUlNDTndWUlkxWXlFbVNNWHhxeWRtRkE2aGVaM29wc3QxWVdkMUFGX2RGQUlMT2c4UjRXT0NnLWRXX3FyNDVCcjFTSVAzaHQ?oc=5",
-        "description": "US officials warned 6 months ago of Taiwan-based Nvidia chip smuggling to China Taiwan News",
+        "title": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxsdTZ1bnV2RjMyaFdvbW9CMVVnM0x1MklCM2Q5MnduN1lqaGZBWXItR3ljbExxdWZlVWt6eF95cmtQQTQyZC1EWEtPbFRWQXE3UzgtT2MxbWxpUE00R1YyMXNJY1dseUtiekNPNTVSYlNjR2VfOGxoc19hbG56ak9DVk1XU0I3UzZVa1pyMm80M0lfcnRITA?oc=5",
+        "description": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T08:01:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
+        "publishedAt": "2026-12-17T09:20:00.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
-        "googleNewsSource": "Taiwan News",
+        "googleNewsSource": "Yahoo",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "US officials warned 6 months ago of Taiwan-based Nvidia chip smuggling to China Taiwan News",
-        "id": "a6"
+        "summary": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
+        "id": "a21"
+      },
+      {
+        "title": "State cable alleges $1.2B Nvidia chip diversion to China - AI Weekly",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmRvSDBVVzFxWUhJZW44R200RVZqUVBnTGFVZ1IwcFFyLVI1anVvNWtfUllSNGFsUHNpaGpwcjJvLW1sTWRKTHlheTViMzZwcXl3VVR6TDNrU21Xc2tnc2thU3BTSWl0ZVZ0UWh5bDY2dEFsZWpIYnk1YUlYRVNSRzc1a2VRTHNP?oc=5",
+        "description": "State cable alleges $1.2B Nvidia chip diversion to China AI Weekly",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T09:12:01.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "AI Weekly",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "State cable alleges $1.2B Nvidia chip diversion to China AI Weekly",
+        "id": "a22"
+      },
+      {
+        "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53ZVU1VkVWYWNDNnM5NGhwZDc0VE91VXRDMnc1Wkh4UE4xMUN2bzh3NU93LWk2blpKZHdIT1MxMmJiQTZzUjl2V0JROGJYOXhOMXFaSzJ0QkdRcldtODFvUy1Ud1RnTFhjd085REVUWG5PcHRzdm05UloxTWo4dw?oc=5",
+        "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T07:48:00.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "AOL.com",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
+        "id": "a23"
       },
       {
         "title": "Sen. Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing - AZ FREE NEWS",
@@ -521,7 +812,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T07:18:46.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "AZ FREE NEWS",
         "geopoliticalBypass": true,
@@ -531,67 +822,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing AZ FREE NEWS",
-        "id": "a7"
-      },
-      {
-        "title": "Nvidia’s Market Turmoil Raises National Security Concerns - varindia",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVRCaVQ5R0JKd3Z3cjk4WUpnek5YZTJwdTh4ZzB3V0wybFJYclNYNi1ZM2l0V19mUlVlb2VXNXl4WmtfeTJFRlVEcHBRU3BNTEhEUlduNnRzdGZaMmNQczNrSU9RQ05yTnh6WktqWEhYMF9kYXZWRUVaQllWdDUwbXNYNmlhaDFlS2pnalNncmJvemIyUDJ1UWNJVQ?oc=5",
-        "description": "Nvidia’s Market Turmoil Raises National Security Concerns varindia",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T07:10:06.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "varindia",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia’s Market Turmoil Raises National Security Concerns varindia",
-        "id": "a8"
-      },
-      {
-        "title": "Press Release: Krishnamoorthi Raises Chip Smuggling, Taiwan, and Anti-Asian Hate Issues at Final China Select Committee Hearing - Quiver Quantitative",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVXlYMVJwcGdkdThUMDJwaktrcnZoSF9obVJmel9LNDhEMmw1a0cwcXkzbHVEc251Z29OMXlScndDaVVPVkdNek5Uc3JzSGRCY0tHdWpXNlpwVHo1bUo1TDZ5dEV6Z3dUdEFyZm9xMUlpN0NZdFo3bVhWbDg4R2xyLVpjTDQ2WnZoTzlnRmhod1lwRjNUSDRaMUs4MzNWSmc0NjdvVjktdnp3bl8xR1NWVXphU0xXZFFTeDhiamphS1hFUXRaM1NXNFFiU2ItaWpjNnI4ZUtYZkJ4RC1wVGZxSkRJQjNPNEJwNHhfUHN0SWVHNGcxTUlVSVR3?oc=5",
-        "description": "Press Release: Krishnamoorthi Raises Chip Smuggling, Taiwan, and Anti-Asian Hate Issues at Final China Select Committee Hearing Quiver Quantitative",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T06:21:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Quiver Quantitative",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Press Release: Krishnamoorthi Raises Chip Smuggling, Taiwan, and Anti-Asian Hate Issues at Final China Select Committee Hearing Quiver Quantitative",
-        "id": "a9"
-      },
-      {
-        "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbjJBend0d3lGby0zXzdfcFMyN1g2ZEZsUm52SXBWd3BQZWdmeDBoR0JxeXhKVkpNdnVZdUdMclZmYkh2bkpaaG52dFUzRW8xZXdDc2t1aDh1LVhIWVVnaURDclhPT1hvdzN3UTRRbWs2ek1zaERIMDFXNWw4aHlwc280T0Z2UQ?oc=5",
-        "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks Benzinga",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T05:48:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Benzinga",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks Benzinga",
-        "id": "a10"
+        "id": "a24"
       },
       {
         "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - TradingView",
@@ -601,7 +832,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T05:48:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "TradingView",
         "geopoliticalBypass": true,
@@ -611,46 +842,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks TradingView",
-        "id": "a11"
-      },
-      {
-        "title": "ASML Holding (ENXTAM:ASML) Supplier Removed From China Export Control List - Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZlpLaXZrYWRqTnluNG1zcnJMdUxSX090UW1OM0w5QUVBWGFiMVpsZGREMkZhb0kzYjVPWEFPU3lMbVZZQUcyS2lzSTQ4enJ1LWNfY2g1VXhoYUFkWFNaeUNVVEl5bmVuMzN1NTZUbDdQTGZJcWlqZm5QbGU3dkpnaTFaNjhqREo2OEcya2cwSlVMQllrc2dyOU5qZWtBQjZ5RkJySFNXYkZEYWwzOTg4aW1BanNFREU4eGRraHZ3SkdWRFc2dGdJMnJ4Wjd4RDZBR3UxQTBYQWjSAd4BQVVfeXFMTjVyNG9JQ0pRclZqTXBFZGNMNF9NR296Q0xKS2tYc29nM0NZSVVvTlpyNnliYTNJbk5xdnpJdmNTYmw4cWs2Si1YTTlLVG80RWhfVmprWkg2a04wRnBpWm90bmpwcVJXSW9LQVNjY3YwbzZMSEZOc0xLcVpoM1pTa3JjaHlOMnBieHlUM2dMdGEtMFJOdnNocW4ydWxGT3ZuZ1pCeGhsbngycmY1MnhZVmItMUxuVG1oV2pfRTMwMWRoME1FMjNLT3RkQks3R2JyYUM5VlA5b0pYdGF1Q3RR?oc=5",
-        "description": "ASML Holding (ENXTAM:ASML) Supplier Removed From China Export Control List Simply Wall St",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T05:13:35.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Simply Wall St",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "ASML Holding (ENXTAM:ASML) Supplier Removed From China Export Control List Simply Wall St",
-        "id": "a12"
-      },
-      {
-        "title": "China Creates Space Surveillance Agency as Rivalry With US Grows",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/china-creates-space-surveillance-agency-as-rivalry-with-us-grows",
-        "description": "China has set up two new agencies overseeing the safety and surveillance of space, adding capabilities with potential military applications as it vies with the US for global supremacy.",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T04:50:49.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.696Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "China has set up two new agencies overseeing the safety and surveillance of space, adding capabilities with potential military applications as it vies with the US for global supremacy.",
-        "id": "a13"
+        "id": "a25"
       },
       {
         "title": "Jason Crow Criticizes Trump Administration’s Handling of Nvidia Chip Exports as He Raises Concerns Over Risks to U.S. Military Personnel — “Directly Jeopardizing Our National Security” - NewsBreak: Local News & Alerts",
@@ -659,8 +851,8 @@ export const NEWS_DATA = {
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T04:32:39.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
+        "publishedAt": "2026-12-17T04:32:46.000Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
         "geopoliticalBypass": true,
@@ -670,124 +862,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Jason Crow Criticizes Trump Administration’s Handling of Nvidia Chip Exports as He Raises Concerns Over Risks to U.S. Military Personnel — “Directly Jeopardizing Our National Security” NewsBreak: Local News & Alerts",
-        "id": "a14"
-      },
-      {
-        "title": "Trump: If the U.S. Won't Sell Chips, China Will Soon Make Good Ones Itself - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qUks4MDN4VWR6RTZkNlBISWJHR21BaHdiTTRBdUNub1g4TVhVMnNyN0JKSXQ5VUhMS3JoSmRhRlpNT0kyYVdjMGUydklYaWFidXlWQzM2djZNS2MwaUVEXzlPN2VVaE4taFhtcGYxVEdfWHBrNXc?oc=5",
-        "description": "Trump: If the U.S. Won't Sell Chips, China Will Soon Make Good Ones Itself BigGo Finance",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T04:25:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "BigGo Finance",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Won't Sell Chips, China Will Soon Make Good Ones Itself BigGo Finance",
-        "id": "a15"
-      },
-      {
-        "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdnZvQjVEQjA3cGtSM0NSVUJBZE43LVFBVGdKTUgzdlZBdFFZdW5FNU45OVF1cGJTLTZWZ1ZqbWx5ejl3Vzc4aGFzWmRiTTRFT1RSdlFVRkFMWlhKN1lLNjZWWmo5c1FvcmEtWVZZMFNyamY3RHRWX01uY09SNmVXTmx5SjR6ZDRFYlJCLWJOdVVfTVJzVkRZYTh4TFFpeGdsdlR3Z2xtbFpXSU0yVVpoZTQwWFg2RmhCaFh3LUVvSW1yRldkMDhZZXRqRFRURWt3MVZSUFh4Z0RVRzJzZmtKN2pFbEYxUlktUkRHMDVQTkRkUHVvOFlnZTZqZmpvUG52cTh0dWxR?oc=5",
-        "description": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge TradingView",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T04:08:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "TradingView",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge TradingView",
-        "id": "a16"
-      },
-      {
-        "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-        "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-        "description": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
-        "source": "CNBC",
-        "sourceId": "cnbc",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T03:40:41.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.417Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
-        "id": "a17"
-      },
-      {
-        "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-        "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-        "description": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-        "source": "CNBC",
-        "sourceId": "cnbc",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T00:52:38.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.417Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-        "id": "a18"
-      },
-      {
-        "title": "Lutnick Strikes Combative Tone Ahead of Hearing on Nvidia Chips",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video",
-        "description": "Commerce Secretary Howard Lutnick lashed out at critics and defended his actions ahead of a congressional hearing where he’s expected to face questioning about how Nvidia's advanced microchips reached China on his watch. Bloomberg's Jeff Mason says Lutnick is likely to face rough questioning from both sides of the aisle. (Source: Bloomberg)",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T00:38:24.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.696Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Commerce Secretary Howard Lutnick lashed out at critics and defended his actions ahead of a congressional hearing where he’s expected to face questioning about how Nvidia's advanced microchips reached China on his watch. Bloomberg's Jeff Mason says Lutnick is likely to face rough questioning from both sides of the aisle.",
-        "id": "a19"
-      },
-      {
-        "title": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip ‘loopholes’ that enriched China - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRThodDM0RDM4X245ZzU5NTctVGpvbU1leXdveFJJNy05bEw0Q1VDTmxBd09RZnNTRkQ3OXNEdjV4Z1hkYXg2U3FDNXlBdlNHOThHcDRBUTJwUG13SkVycVo0c1NNZHExTXVyOUJWQXRVMTNGXzJfRlpNSHdRWm1hN1otN1U2dEVxTVdOeGdJSTZXbkpTU04wT2VkS0ZieC1ELXF5NDRhLThha1dYSVVWczlfVlMwT05BQ0RhcVhlVWFybUlTZHBFbmozQXlqdEREWUl0aWwzQQ?oc=5",
-        "description": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip ‘loopholes’ that enriched China New York Post",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T23:36:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "New York Post",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip ‘loopholes’ that enriched China New York Post",
-        "id": "a21"
+        "id": "a26"
       },
       {
         "title": "State Dept. Warned of Massive Nvidia Chip Smuggling to China - Newsmax",
@@ -797,7 +872,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T23:06:21.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Newsmax",
         "geopoliticalBypass": true,
@@ -807,27 +882,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Warned of Massive Nvidia Chip Smuggling to China Newsmax",
-        "id": "a22"
-      },
-      {
-        "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5",
-        "description": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China CBS News",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T22:05:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "CBS News",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China CBS News",
-        "id": "a23"
+        "id": "a28"
       },
       {
         "title": "Howard Lutnick defends export control record ahead of Thursday Senate testimony - Cryptonews.net",
@@ -837,7 +892,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T22:03:39.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Cryptonews.net",
         "geopoliticalBypass": true,
@@ -847,7 +902,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Howard Lutnick defends export control record ahead of Thursday Senate testimony Cryptonews.net",
-        "id": "a24"
+        "id": "a29"
       },
       {
         "title": "New details emerge about illegal Indians’ $200M Nvidia chip heist in California that sparked national security fears - New York Post",
@@ -857,7 +912,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T21:35:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "New York Post",
         "geopoliticalBypass": true,
@@ -867,27 +922,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "New details emerge about illegal Indians’ $200M Nvidia chip heist in California that sparked national security fears New York Post",
-        "id": "a25"
-      },
-      {
-        "title": "Lutnick Faces Senate Probe Over Nvidia Chip Diversion to China - Demokratis.co.id",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BTWZ0RnRJUzh5QlhuVDFlWVZ6bWV1b2tOcjc5MjdhYzcyc0lzcS1RNTJocFZDQW9yUmk0Z2t3bGdRSWpHLWJjZ0ZuR3BzM09vMjBvOWRONXUxR2Z6SHRmOXl6dTJSY2M3dWdvUQ?oc=5",
-        "description": "Lutnick Faces Senate Probe Over Nvidia Chip Diversion to China Demokratis.co.id",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T21:15:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Demokratis.co.id",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick Faces Senate Probe Over Nvidia Chip Diversion to China Demokratis.co.id",
-        "id": "a26"
+        "id": "a30"
       },
       {
         "title": "$200M Nvidia chip theft in IE raises fears of wider trafficking operation, national security concerns - ABC7 Los Angeles",
@@ -897,7 +932,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T20:37:42.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "ABC7 Los Angeles",
         "geopoliticalBypass": true,
@@ -907,27 +942,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "$200M Nvidia chip theft in IE raises fears of wider trafficking operation, national security concerns ABC7 Los Angeles",
-        "id": "a27"
-      },
-      {
-        "title": "Trump offered to increase US chip exports to China, says Xi amid Congress' scrutiny - India Today",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd05heHBDaXpJQmVHbFVaZ0N6VjRuZnAzczVRODdmWWFuVFhNMjRIVUZxVXJtTy1CUlJFVU5rOVFiek9ua1pZSVNJdXRJcHJPNFdKcDFENmhxcDRFQXlsN2RMRkE0ZjdzMThUVkdaWEtqWk82cjRXQTNGRnNOd05sWWg0WXRmckZYUnRTdUJFdERWWDJPWFNDWGhHZHFOYXFjOHN2VFRHUVVpYjM3c3J30gG0AUFVX3lxTE4wcWZETXlZRDdwdlRxT2s1QndlZk1nLVFlOGVmR2tEX1VvWWJJVUhNWmxtMWoyV0pHcFl4U1dnNlJjbEVybVhDWDFlTHg3NmRaeHVNbE9YdUdMdlJKaW85azhLNTBQMjFDQVZPVHBRZG96c2hVV3ZXeFFoTS1ROGxqTVZxQV8tNFVIZ2tjYWJ1WURzdjFhd0diWUsxeXlRLVhoUkFFNS1jV3NlOXRfLUhXbGZpYQ?oc=5",
-        "description": "Trump offered to increase US chip exports to China, says Xi amid Congress' scrutiny India Today",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T18:13:29.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "India Today",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump offered to increase US chip exports to China, says Xi amid Congress' scrutiny India Today",
-        "id": "a28"
+        "id": "a31"
       },
       {
         "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
@@ -937,7 +952,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T18:06:48.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -945,7 +960,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second act that few investors are pricing in?",
-        "id": "a29"
+        "id": "a32"
       },
       {
         "title": "Export Control Agency Fast-Tracked Nvidia Chip Licenses - Political Wire",
@@ -955,7 +970,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T17:29:01.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Political Wire",
         "geopoliticalBypass": true,
@@ -965,7 +980,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Export Control Agency Fast-Tracked Nvidia Chip Licenses Political Wire",
-        "id": "a30"
+        "id": "a33"
       },
       {
         "title": "3 US Chip Equipment Stocks Retail Investors Are Watching After Export Control Scrutiny - Simply Wall St",
@@ -975,7 +990,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T17:11:59.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Simply Wall St",
         "geopoliticalBypass": true,
@@ -985,7 +1000,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "3 US Chip Equipment Stocks Retail Investors Are Watching After Export Control Scrutiny Simply Wall St",
-        "id": "a31"
+        "id": "a34"
       },
       {
         "title": "China Warns of Retaliatory Measures as US Tightens Global Export Controls on Quantum, Semiconductor Technologies - Tekedia",
@@ -995,7 +1010,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T16:57:56.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
+        "fetchedAt": "2026-12-17T16:57:42.262Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Tekedia",
         "geopoliticalBypass": true,
@@ -1005,27 +1020,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "China Warns of Retaliatory Measures as US Tightens Global Export Controls on Quantum, Semiconductor Technologies Tekedia",
-        "id": "a32"
-      },
-      {
-        "title": "Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025 - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYXVoN0pUOF9pNDZUZFJDYURPbkNtemxtUEpiX1JIREFySURzZ2tGQklvMVhLVEw1TTRUN2Y4SUhBcjFGMmFqdXBWVTMwVXpWRVNmZ3dLbzdzeDVQWmZlaENpeDRGOGxTVnoyYU9yUWZtYk5FeUR1U0lXTHB1d2R4SEhOMm9SamQyUXZXSzZTZ2xPZmhGUzBrTHh1NVJxazZQODBCNXAwbUxJdWh6bFlPNHZzbjVqNE1BQUJ3QlFQeDJJS0V5VDk3b204cVltX1FSbXhjdjRud2xtMTMz?oc=5",
-        "description": "Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025 TradingView",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T16:28:22.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "TradingView",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025 TradingView",
-        "id": "a33"
+        "id": "a35"
       },
       {
         "title": "Year in review: National security concerns reshape global trade secret enforcement&nbsp;",
@@ -1035,7 +1030,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T14:34:35.000Z",
-        "fetchedAt": "2026-12-17T10:36:50.235Z",
+        "fetchedAt": "2026-12-17T16:57:38.150Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1044,27 +1039,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "From landmark criminal convictions and tougher enforcement to new sanctions and anti-espionage reforms, 2026 saw major economies in the US and across Asia step up efforts to protect sensitive technologies and industrial know-how",
-        "id": "a35"
-      },
-      {
-        "title": "Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle - Fox Business",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWpYZ0Q3cUlrQmE3SlBiODF0Rk8zN1luaTJfMTdqWG4td0loN1VzUE9CZDJmWGkzNFluWGUwb25LUUZTLUx3eTM1djJiejZOQW1ELTZFZXJpRnVKT3F0Ri1PbnhnNUpCVFVDU0dHZDJCTGgzTmdMX3I5MkduVG01cm5OS0RfLUd4Yzg2S1plSktOUGZGRDNMbkhtMTh5UWdESnN6ckVfWkJud1nSAbABQVVfeXFMUHc1QkdLWFlla2JBUHoxYnJReXZoT0pKT1FJR1lrcG0xUktHMnJ1VGdfSUNfVWlnSHR6VHY0M2xSRWQ5TVlMUEdUaVAtUmZ0X3FqYUFOeW1zanN2dk5GdVg0c1hRa0xSRTdQTjR0bDVGYUFxWkMzeFY0V25sLS1vbWwwZXRDTmV2QnZDcWJ6VzU3d2JFZjdGY1pmVEk5dDk0aW5IRU03TnBhNU93TEwwcHc?oc=5",
-        "description": "Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle Fox Business",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T13:03:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Fox Business",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle Fox Business",
-        "id": "a36"
+        "id": "a37"
       },
       {
         "title": "QUALCOMM Incorporated (QCOM) Is a Trending Stock: Facts to Know Before Betting on It",
@@ -1074,7 +1049,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T13:00:06.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -1082,7 +1057,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-        "id": "a37"
+        "id": "a38"
       },
       {
         "title": "Is Qualcomm Stock As Undervalued As It Looks?",
@@ -1092,7 +1067,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T12:52:15.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -1100,67 +1075,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "If you own Qualcomm or have been watching it fall, the stock now looks like a bargain at about 11.5 times earnings. It isn't as cheap as that. A large one-time tax benefit is sitting inside those earnings, and without it you're paying close to 20 times.",
-        "id": "a39"
-      },
-      {
-        "title": "Why Is Nvidia Walking Away From Legal Chip Sales in China? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmR1TWE5UnNwVzlXeENhM2U5Sjh1WGhyZTgzYlp0LVVzaW1sMC1nQlJDblNYbjNCbzFwSXFfTktZUUR1RG1MVDhPdWtjdm9LQWpIc3NFVDRXQVp4alpzcVVjdWQ3YklMMnBzVFhVNmdxSDlKZGhONm5VUEI1U3pRYTZMbW9wNEJuNUZpVU1XTEpQamlWUXRkWWJCT3EwazBTMFFv?oc=5",
-        "description": "Why Is Nvidia Walking Away From Legal Chip Sales in China? 24/7 Wall St.",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T12:32:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.136Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "24/7 Wall St.",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Why Is Nvidia Walking Away From Legal Chip Sales in China?",
         "id": "a40"
-      },
-      {
-        "title": "How Jensen Huang’s affairs have become a national security threat for the US - Firstpost",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEFOaW9HOXRLeHh2WksyenNsVEVvT0VnbXRwRHhSS0lrdVIyNnNHYTl3V3hRc1BfS3pwQjQ5QUJDcC1yRUJZdm9NeGdiYk1RQ29QSVA4YVFTZ0NlUktIU2ZGdXlHRlVZd0dHaU9oYzdYNFcxM1JTaE1xUUJqSU56Vk5Xd3Frel93YURQbjAyRzd3VnV4Y3FlY2hOYWpNNXR1al93YURscFNEc0ZfNXNtT2xmQUw2c2JKYm5sRGRIYzLSAcABQVVfeXFMTzRBTmlvRzl0S3h4dlpLMnpzbFRFb09FZ210cER4UktJa3VSMjZzR2E5d1d4UXNQX0t6cEI0OUFCQ3AtckVCWXZvTXhnYmJNUUNvUElQOGFRU2dDZVJLSFNmRnV5R0ZVWXdHR2lPaGM3WDRXMTNSU2hNcVFCaklOelZOV3dxa3pfd2FEUG4wMkc3d1Z1eGNxZWNoTmFqTTV0dWpfd2FEbHBTRHNGXzVzbU9sZkFMNnNiSmJubERkSGMy?oc=5",
-        "description": "How Jensen Huang’s affairs have become a national security threat for the US Firstpost",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T12:07:36.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Firstpost",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "How Jensen Huang’s affairs have become a national security threat for the US Firstpost",
-        "id": "a42"
-      },
-      {
-        "title": "Trump discusses allegations against Nvidia CEO Jensen Huang with China’s Xi - Philippine Canadian Inquirer",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGFkeTRGV2drYVg4Y3VnNkpqQnZPNTVDZC1vQXVHX2FYNEp6T0pTT080MUoySU5fR0pBOGozeGx6WjVkTmFVamxSaDVMaEI3SHpIaHU5WmVhY0ZQVHpmaU9QTXY0TkNwNFhkQ295TzdWZUh3dWlpd2NrZjQyR21ZTW44LWFnXzNZbnlqOGpWejVWb1VFM3FWeDltZ0NROV9Zd0p0Y0ZSMU9BMkoydjZYdkJqRDBhUQ?oc=5",
-        "description": "Trump discusses allegations against Nvidia CEO Jensen Huang with China’s Xi Philippine Canadian Inquirer",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-16T11:46:45.000Z",
-        "fetchedAt": "2026-12-17T10:36:55.137Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Philippine Canadian Inquirer",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump discusses allegations against Nvidia CEO Jensen Huang with China’s Xi Philippine Canadian Inquirer",
-        "id": "a43"
       },
       {
         "title": "Huawei expects highest sales ever in 2026 despite best US efforts",
@@ -1170,7 +1085,7 @@ export const NEWS_DATA = {
         "sourceId": "light-reading",
         "sourceGroup": "telecom",
         "publishedAt": "2026-12-16T08:30:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:53.628Z",
+        "fetchedAt": "2026-12-17T16:57:40.718Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1179,7 +1094,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "China's Huawei anticipates double-digit percentage sales growth this year as it continues its diversification away from telecom and into AI.",
-        "id": "a45"
+        "id": "a43"
       },
       {
         "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
@@ -1189,7 +1104,7 @@ export const NEWS_DATA = {
         "sourceId": "ip-fray",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T05:31:11.000Z",
-        "fetchedAt": "2026-12-17T10:36:53.070Z",
+        "fetchedAt": "2026-12-17T16:57:40.481Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1200,7 +1115,7 @@ export const NEWS_DATA = {
           "regulators"
         ],
         "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-        "id": "a46"
+        "id": "a44"
       },
       {
         "title": "CVS or Qualcomm: The One Dividend Stock I’d Hold for the Next 20 Years",
@@ -1210,7 +1125,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-15T12:31:28.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -1218,7 +1133,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysCVS Health and Qualcomm both reported on Nov. 4, and both stocks fell afterward: CVS on its plan to split into two companies, Qualcomm on a weak quarterly forecast.",
-        "id": "a51"
+        "id": "a49"
       },
       {
         "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
@@ -1228,7 +1143,7 @@ export const NEWS_DATA = {
         "sourceId": "ipwatchdog",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-14T22:15:49.000Z",
-        "fetchedAt": "2026-12-17T10:36:49.784Z",
+        "fetchedAt": "2026-12-17T16:57:37.333Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1241,7 +1156,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "id": "a52"
+        "id": "a50"
       }
     ]
   },
@@ -1437,31 +1352,31 @@ export const NEWS_DATA = {
     }
   ],
   "stakeholders": {
-    "generatedAt": "2026-12-17T10:36:55.198Z",
-    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T16:57:42.326Z",
+    "date": "2026-12-18",
     "section": "stakeholders",
     "sectionTitle": "Key Stakeholders",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Platform & Ecosystem Partners (1 article), IP / Intellectual Property (1 article). A total of 5 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 6 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: A senior House Democrat accused the heads of the Justice Department and FBI of turning a “blind eye” to the national security risks of Nvidia Corp. Chief Executive Officer Jensen Huang’s affair with a",
+          "text": "Geopolitics & Export Controls: Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the ",
           "articleIds": [
-            "a4"
+            "a9"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
-          "text": "Platform & Ecosystem Partners: One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each comp",
+          "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
           "articleIds": [
-            "a41"
+            "a15"
           ],
           "subCategory": "platform-partner"
         },
         {
           "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
           "articleIds": [
-            "a44"
+            "a42"
           ],
           "subCategory": "ip"
         }
@@ -1469,14 +1384,14 @@ export const NEWS_DATA = {
     },
     "articles": [
       {
-        "title": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
-        "description": "A senior House Democrat accused the heads of the Justice Department and FBI of turning a “blind eye” to the national security risks of Nvidia Corp. Chief Executive Officer Jensen Huang’s affair with a suspected Chinese asset and later trying to protect him from the public fallout.",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T09:45:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.696Z",
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. Signal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself. Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen. Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th, Decoder is going live at the Brooklyn Bowl in Las Vegas with Billboard’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other. Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. The Vergecast is up right after us, so you get two shows for the price of zero. Just RSVP at theverge.com/decoderlive. Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Signal president Meredith Whittaker. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Meredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to Decoder. Great to be here now. It’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime. Yeah, like 20,000 years ago in tech, it feels like. Since then, Claude has become alive. Literally one lifetime. I’m just baiting you. Do not come at me with that. It is a long year, and I’m crawling over the finish line. [Laughs] I have a million things to talk to you about, and it feels like Signal in particular is at the center of a million things. I was looking at our conversation from four years ago, when we talked all about encryption and governments wanting to break it. It felt at that moment, to me, that the biggest threat to encryption was politicians with bad ideas about how encryption worked. Like, fanciful ideas about building backdoors. Now, it seems like the biggest threat to encryption is AI systems being able to do complex math and governments having bad ideas about how encryption might work right next to it. Those are both threats, I think. Governments with bad ideas about encryption — wanting privacy for me, but not for thee — that is the classic threat. We’ve seen that since the ’90s, and it’s packaged in different ways. Generally it raises the specter of the worst people, the worst scenario you could imagine, and then posits that you address that — whether it’s terrorists, child predators, or whatever the menace is — by breaking encryption. It’s so the good dad, the powerful god, and the good men in power can finally see into the vaults of evil and solve the problem. It’s a very infantile framing. Not to mention that it ultimately flies in the face of the mathematical reality, which is that if you undermine encryption, even for the good dad, you’ve undermined it for everyone in the world. Nation-states and hackers, or anyone else, can exploit that vulnerability. So that’s been established since the ’90s. We continue to rehash this fucking zombie argument. Now we have capable AI systems that, if you throw a bunch of compute at them, are looking to break encryption, and seem to be finding weaknesses in some of our trusted encryption algorithms. I am deeply critical of the way that the communication around the AI-enabled cryptographic findings recently has happened, but there is no denying that AI is accelerating our need to shore up our encrypted systems and particularly to switch to post-quantum encryption protocols. The flip side of this, and I’m sort of echoing Ian Miers, who’s a very good cryptographer… Anyone who wants to talk about these issues, talk to Ian Miers, Matt Green, or Deirdre Connolly. Talk to people who actually understand the cryptography. This is just my plea for the media. But Ian was sort of making the case, which I think is very good, that AI is also almost an acid test to show us what is working as well. So those two things, the threats, we need to take seriously. There’s a third threat that I think is more pernicious, but it is less sexy. And this is the integration of AI agents directly into operating systems that Signal and all other applications run on, so like iOS, Android- Yeah, this is the thing I really wanted to talk to you about as well. That is where we’re looking at a future, in the very near term, where it is likely that if we don’t change trajectory, Signal will not be able to provide meaningful privacy, full stop, and no one else at the application layer will either. And yes, that is as alarming and perilous as it sounds. But it’s not being elevated to the same level of importance as these cryptanalytic findings, or as some of the pernicious bills coming from governments. It’s in part because these agents are wrapped in a smiley Muse face and marketing. “Don’t you want to offload the task of planning your birthday party so you can, I don’t know, spend your life cleaning the toilet?” or whatever that marketing is. So we’re not actually getting the full picture about just how dangerous this shift to agentic capabilities baked into the ecosystems that Signal and all the rest of us rely on is. Let’s start there. One of the things that’s really interesting to me about Signal is that every piece of it has been architected to protect your privacy in some way. Whether that’s the corporate structure, the technical structure, the work you do to figure out what the agents are capable of, or now — I just read your blog post — the work you’re doing to figure out what the operating systems are capable of and how they might protect you. Walk me through the danger of agents just to make it plain for people. I’ve done this elsewhere, but to effectively realize the promise of an agent. So whether this is Siri AI with full capabilities, Muse, Dot, Duet, or any of these agents — the promise is that it can do things on your behalf. It’s a helpful servant. It’s a guardian angel. It’s your little genie that follows you around, and instead of you having to do things, it can do things. Well, of course, in order to do things for you, it has to have information about you. Let’s go through that birthday party planning example. Super mundane. It’s exactly the kind of use case that’s on billboards in Times Square, like, “Let Muse plan your birthday party.” That is how Muse talks, just to be clear. Yeah, shut the fuck up. Anyway, happy birthday. So, to let it plan your birthday party, how does it do that? What does it need to be able to do that? Well, it needs to be able to drive your browser to search for a restaurant. It needs to be able to have access to your credit card to make that Resy reservation. Muse needs to be able to have access to your calendar to be like: what days would work for this party? It needs to know where you’re located, and it needs, in this scenario, access to your Signal contacts and your Signal messages to text back and forth with your group chats in order to figure out what day might work for your friends, and everything else around planning. That access to your Signal is what we’ve called breaking the blood-brain barrier of the operating system and application. Suddenly, the protection for Signal data is not our robust encryption, which is post-quantum protected and safe; it is whatever that agent decides to do with the data that they are pulling out of Signal. Maybe it’s storing it in a database on your phone, sending it offsite to a server for LLM processing and inference, or possibly falling prey to a prompt injection that transfers that data into malicious hands. Ultimately, what we’re talking about with these agents is a very dangerous technical architecture. It has extremely pervasive permissions, so root-level permissions for the Unix people, and it has the ability to reach into multiple data sources across the file system, use that data for whatever it wants, send it offsite, and do that without explicitly asking your permission. In fact, designed so that it shouldn’t be asking your permission, right? Yeah, because an agent that stops to ask permission is not really an agent. There’s a paradigmatic issue here, right? An agent that can’t access any of your data because it’s hyper-private is not a very useful agent. So the promise of an agent at its core is a promise that is ultimately turning over the keys to a technical system that, when you look at it from a software architecture perspective, looks a lot like malware, right? It burrows right into the heart of everything, has access to everything, and can sort of exfiltrate or do whatever it wants with what it has access to. Now, then you link that to a company like Meta, which has a stellar track record for responsible data practices… And for those of you who… That’s a joke, for those of you not humor-inclined. And we already know, from the reporting from Janice Rose and others, that Meta is using their agent as a sort of supercharged personal data collection engine. It has extremely intimate data, much more than Meta already has — which is already way too much — and they are mining your contact list. The second you install Muse, it’s logging all your contacts. So you and I email, you and I text on Signal; it is tracking… It has a dossier for you. It has a dossier for me. How often do we communicate? This is ultimately Cambridge Analytica-style data collection, but under the veneer of AI superintelligence, the AI future, the agentic-enabled life, with a little smiley face drawn on it. Yeah. One of the things that’s really interesting to me about that, and that description of malware, is resonant… I’ve talked to a bunch of other CEOs who run what you might describe as Web 2 companies, where we’re going to take the world, turn it into databases, and put really nice front ends on those databases. Then you can go book a car, a doctor, or something, and you have a two-sided market. A lot of people got rich doing this. We just had the CEO of Zocdoc on the show. We’re going to sign up all the doctors to our database, and then you can search that database, and you can book a doctor in our database. Centralized intermediation as a service. We’re going to sign up all the drivers for Uber. We’re going to have all the riders. This is a very lucrative model for them. All of them seem thrilled that they no longer have to pay for the cost of front-end web development or web designers. The agents are literally going to go search their databases for you, and you’re going to book your doctor that way. I would describe Oliver [Kharraz] as thrilled about the idea that Zocdoc should be open to agents. They have an economic imperative to do that, right? It would be great if agents could hit their database more frequently or- Assuming agents do, but- Assuming they can do it. …does Muse or Meta have a contract with a non-Zocdoc so it never has to use that database? Sure, but I think the business of that will work itself out. You have very different incentives. Maybe. Maybe. Your incentive is to protect people’s privacy, and the AI world tends to just look at everything as a series of databases. And in that framing, Signal is just another database. It’s just a database of your messages. If they can’t get it through the front door, through your encryption system — which I don’t think you will grant them — they’ll get it some other way, whether that’s taking screenshots of your phone or it’s the operating system itself reading what’s on the screen and feeding that into some other database. Can you stop that? All of the architecture of Signal, which I want to talk about, including the foundation, all the other stuff, is designed to stop it. And then here, I think the danger is the operating systems themselves will say, “You’re just another database on my phone. I will have access to it.” Yeah. So here’s an analogy. We are fish and the operating system is the ocean. The ocean is being polluted, which threatens our ability to survive. We as fish cannot stop the pollution of our environment. This is an ecosystem issue. Now the operating system providers can stop it. They could easily put in controls for application developers like Signal that say: “This is too sensitive; no AI data access.” They can enforce those controls for third-party agents like Muse. All of this is possible. But we don’t have- What do you make of something like Apple’s full disk access approach on macOS? They rolled this out very quickly in response to some agent platforms. I think it’s partial. And I think they are feeling the heat, but what we need is to retain control as Signal over the ability to… Ultimately, we need to be the guarantor of the promises we are making to people around the robustness of their privacy, because Signal is used by militaries, intelligence agencies, dissidents, human rights workers, journalists, you name it. It is the mass platform for private communication across the world. If that infrastructure goes away, it’s chilling to think about. This is a life-or-death issue for many people. So we can’t just casually outsource this to a third party that says, “No, no, no, don’t worry. We’re using confidential compute,” whose architecture is impressive, but it’s already been weakened once following Apple signing the Gemini agreement with Google. And so ultimately we would be giving the keys to this to Apple, metaphorically. Not the encryption keys, but we would be handing over the role of guaranteeing our promises at Signal to- The data would be stored on their servers in some way. Right. And they could decide to change their architectures at any point. Apple’s already removed us from the App Store in China under pressure from the Chinese government. We’re very serious about what we do. Everything has been structured there. So Signal is a frog boiling in an ocean that is warming or a fish being poisoned in an ocean that is being filled with pollutants. If we don’t stop this trajectory of the ecosystem, Signal does not survive, I would say, another year or two. Signal or privacy? Signal’s ability to provide robust privacy at the level that we exist to provide it. And that is for everyone at the application level. The issue here is not that anyone is disagreeing with me, right? This is very technically sound. Everyone who looks at this is like, “Yeah, you’re right.” Five years ago, if you introduced an architecture like this into a big company, saying “We’re going to launch a product that crawls everything, uses everything, is very, very unsafe from a security and privacy perspective,” you’d probably get fired. But right now you’re looking at a world — and I’m going to be really flat about this — where the tech companies, the big tech companies, have spent about $2.4 trillion on AI buildouts. So far, they’ve recouped about $1.5 trillion in revenue. They need 10X that to get to 30 percent profit. They would need to 4X that to break even. There are the jitters. The banks are getting a little nervous about these loans. The AI backlash is brewing. People are a bit tired of being shucked and jived. I mention that not to go into a tangent on the market, but because that’s basically the train we need to stop: this deep need to show a return on this investment and to make AI happen across the board — which is not me saying AI is useless. What I’m saying is it’s being recklessly shoved into systems that we rely on as core infrastructure, and it is fucking things up in a way we are not accounting for because there are quarterly earnings to report. And there is a need to keep the hype train moving given how much CapEx has been expended. Yeah. The reason I asked about whether Signal could last 24 months or whether privacy could last 24 months is that Signal feels like it’s built atop a cultural set of expectations about privacy. It has technical solutions- Signal is built to preserve the human right to private communication, which has been the norm for how we talk to each other for thousands of years. Well, this is what I’m asking about. That is a cultural expectation that feels under pressure. The Clinton administration in the ’90s opened the door for a tech business model that relied on surveillance and then telling everyone it was innovation; that’s 30 years of history, right? This is not natural. So that is the part that I’m kind of spiky about. I’m like, this is not like, “Culturally we were all made to have all of our data mined and collected by Mark Zuckerberg. Have you ever heard of progress, baby?” No, this is an absurd situation to be in based on a set of contingent choices that were in no way inevitable and are in no way inevitable now. So let me give you these examples, and then you can react to them. I will sit here and I will- Yeah, let’s get spicy. Let’s do it. Yeah. …stan for the tech industry in the form of these examples- I’m so sorry. …because even though I tend to agree with you, I think that human memory is not that long. We are in a moment where technical solutions to what would be cultural problems about privacy are attempting to redefine what we think of as privacy. I’m going to give you one example. I’m wearing this Apple Watch. This feature is off right now. The new Apple Watches have Siri Recap, where they just listen all the time, and they generate little recaps of your day. Yeah. And I believe at least one attorney general is investigating that because it’s bullshit. It’s a lot. And if you talk to Apple about it and you’re like, “Well, how should I feel about that? How should the people around me feel about the fact that my watch is listening?” They will give you a very complicated and very rich technical answer for why it’s okay: It’s going through the Secure Enclave. It’s not generating speaker names. It’s not full transcripts. It’s actually just summaries, and on and on and on. And then you’re like, “But that doesn’t solve the problem. How am I, the person sitting next to someone else with an Apple Watch, meant to object to the fact that you’re recording me? When am I supposed to know this is happening?” And this is just a cultural problem. I see this technical solution to cultural problems of privacy all the time. My favorite example is Meta glasses where people don’t like them; they call them pervert glasses. And Meta’s answer — I’ve seen Mark Zuckerberg deliver this to end a conversation — is: “Phones don’t have a light. When the Meta glasses are recording, there’s a light. Phones don’t have a light, and you’re okay with phones. You must also be okay with these glasses because they have a light.” I think you could probably drive a truck through this reasoning. And they don’t put themselves in a position to face questions about that, but that is an attempt to redefine privacy as we understand it. Phones don’t have a light. Well, I think one of… I don’t even know where to start because this is like- But this is the foundation. The cultural expectation of privacy is, to me, the first brick that lets Signal say, “We will have a structure that’s a foundation that insulates us from a profit motive. We will invest in encryption.” If you break that first expectation of privacy, then maybe you don’t have the political capital to force the tech companies to regulate controls into the iOS layer. So I’m just worried about that first thing, and I’m… Yeah. I’m worried that they will, because of the power they have over the ecosystem, and because we rely on three consumer operating systems: iOS and macOS from Apple, Android from Google and all the Android distros, and then Windows… And then there’s Linux, but Linux runs the backend, and let’s not get precious about it. When we’re talking about shit people use, these companies have extraordinary power to define and redefine the ecosystem in their interests. And no one needs an Apple Watch recording everything you say. That is not a human need. That’s not even a use case. That is Apple instrumenting technology people already use to acquire more data because AI is a data-hungry technology in this deep-learning paradigm we’re in, where more data and more compute equal “better models.” So every company that has that type of choke point control or that type of market already is trying to instrument their systems to collect as much data as possible in ways that don’t serve consumers at all. There was a toothbrush that came out recently that was like, “We have an AI-enabled flosser that’s filming your teeth.” And it’s- It’s Dyson. Yeah, Dyson. The pump broke, and it’s not on the market anymore. I’m sure, because it’s also… Even if the pump worked, that’s not for consumers. That is so the Dyson board can do a spinoff in two years and say, “We have the biggest collection of tooth data available, dentist-approved,” and sell this as a sort of commodity. This is an AI play. I understand those incentives. I understand why the companies are doing it. I think what I’m pushing on is: I agree with you that there’s a long cultural history of what privacy should mean. There’s an instinct about what privacy should be. This is why there’s a Flock backlash, right? Yeah. But every day I see the tech companies, the big tech companies, approach the cultural expectation of privacy with technical solutions. Phones don’t have a light is a technical solution to “you’re mad at us, we put a light here.” And you can’t put a piece of tape over that light if you’re a pervert. They’re trying to create a story that makes it okay that they’re undermining our shared social, cultural, economic, political expectation around our communications, and our ability to have a full, joyous private life. And they’re really fucking bad at it. I’ve never seen hatred of tech in my career that is as strong as this backlash. It is at the gut level of “fuck you.” Yeah, people are tearing down the Flock cameras. It’s partly because people are being treated like idiots. Those excuses are really, really insulting to anyone who is sort of aware and living. Like, “They don’t have a light, so it’s okay.” It’s like, “No, it’s not okay.” And what happened to popular democratic consensus? You say you’re sort of building technology to make the world better, but then you ship this stuff that is already being used to harass women. It’s already being used by… It’s a net negative to our social contract. It’s a net negative to our safety. And then you’re sort of papering over it with the thinnest veneer of marketing language. I want to elevate the human right to privacy beyond a cultural expectation that sort of changes. We’re talking about a business model that has accrued, in the hands of a handful of companies, staggering amounts of extraordinarily intimate data about billions of people around the world. And we know, through history, that’s exactly the kind of information that authoritarians, or anyone who has power over you and wants to coerce you, can leverage to execute social control. This is not funny. This is not a game. There’s a woman who spent a couple of years in jail because Meta turned over DMs between her and her daughter that showed her helping her daughter access and deal with the aftermath of reproductive care in Nebraska post-Dobbs. “Phones don’t have a light” — grow the fuck up. You’re going to take responsibility for this much of our shared world. You’re going to claim the ability to write our future, and that’s what you come up with? That’s the feeling that I’m sensing across the board. And I don’t know how such a democratically aligned — and I don’t mean the political party, I mean sort of democracy — kind of pushback against this… What is going to happen given almost the uniformity of people’s distaste for this? And then there’s the business model, the need to make this happen, and this sort of impoverished imagination among the kind of tech oligarchs around what our path dependency to the future is. So that’s the moment we stand in, Nilay. I appreciate that. I wanted to start there. I really do. If you don’t think that there’s a cultural or historical foundation for people to be angry about privacy, almost everything else falls apart in the context of this conversation. We might as well just let all the messages be transferred in plain text. But I actually agree with you. I think there is an instinctive desire to not be surveilled that extends beyond governments, regulations, or whatever. It’s just a pure desire to not have that happen, and you are seeing it play out now. So then I think the set of questions is: How is Signal built to take advantage of that political moment? How can you pressure the operating system vendors to not let agents run amok? How can you build encryption, which I know you already are, that can withstand the pressure from AI systems being able to crack the encryption we have? And then how do you withstand governments themselves, which are probably required to control everyone, to make the operating systems play nice? Well, there’s only one country whose government really matters here more or less in the context of tech and that coercive capacity, because these companies are domiciled in the US. And so we’re dealing also with a sort of geopolitical pull. I think on the question of Signal, we’re doing everything we can, and we’re doing it very, very well. We moved — and our blog post you referred to documents this — to block screenshots on iOS and Android. Apple just launched iOS 27. Siri AI, which uses screenshots to basically give Siri information about what’s on your screen when you say, “Siri, summarize this,” or whatever, would include your Signal messages if we didn’t block screenshots. Android similarly. Now there are even Android… There are sort of long-tail Android distributions that are happening on some Samsung devices that include agents that we can’t do that for. We’re also not able to do it on macOS because of some of the architecture, so macOS is less protected. This is the issue: We’re using the impoverished tools we have to do this job as well as we can, but we’re not being given good documentation. We’re not being given good tools by these companies. My engineering team had to do a lot of work doing forensic analysis to figure out how these systems were working because the documentation did not come to us. And this is so that we can protect military communication. It’s absurd that we are in this position as a team of 50. So Signal is doing what it can as a fish in this ocean, but we desperately need work to happen outside of it. Signal can do everything perfectly on the Titanic, but if we don’t actually figure out the ecosystem, the Titanic still goes down. And we are seeing financial institutions wake up to this threat. You have Chase blocking agents; you have a lot of concern about the recklessness here. You have the MPs in the UK who were just instructed not to install agents on their parliamentary phones because, “Oh shit, that actually kind of amounts to a breach of confidentiality.” I think there are a lot of other institutions… We may be the canary, but almost everyone who has a duty of care around confidentiality, who needs to ensure the robustness of their cybersecurity in their systems, or is a highly regulated industry that needs to sort of track things, et cetera, et cetera… Every government has an interest in pushing back on this. But again, what you’re pushing back on is that perilous CapEx versus revenue spread and the need to say you’re going to have to leave money on the table. You’re not going to recoup as fast as you want to. You may have to write some of this down because the way you’re trying to do this is too dangerous for our broader technical social contract. Let me ask you the Decoder questions quickly. You kind of got there with how many people you have now. The last time I talked to you, you were just into the job four years ago. Signal was about 40 people. It was like ‘22. Yeah, something like that. How is Signal structured now? You have the foundation. You were going to hire a CEO. Did you ever hire a CEO? How does Signal work? I mean, we have Brian there. Brian Acton is the founder of WhatsApp, and he came to work at Signal. Yeah. And has really helped bring Signal to where it is. It’s funny because Moxie’s at Meta now. Did they switch? I think Moxie… Is he at Meta? I think he’s helping Meta with some of the… I actually don’t know. I will not vamp on that. So it’s pretty much the same. Signal has around 50 people. We have a research team that is working really hard on cryptography, engaging with the cryptography community. Really glad to have them there around these new cryptanalytic results that have come out of the AI industry. We have client teams — iOS, Android, desktop — that develop the clients, and that’s a sort of forever job that requires care and maintenance. We have a core team that just works on our server, backend, and core libraries, a server team, and a core team. And then it’s about, I would say, 85 percent of people are core engineering, and then it’s a handful of people who do everything else. We don’t have marketing; we don’t have PR; we don’t have a comms shop. Everything else, we DIY or do it as scrappily as we can to keep our eye on the ball. The foundation is a nonprofit. You’re the president of the foundation. Signal LLC is where everybody works. That’s what Brian runs? It’s a liability structure. The foundation is tasked with a duty of care, stewarding the Signal LLC, which produces the Signal Messenger and all the good stuff you see there. But ultimately the Venn diagram is a circle. It’s the same people talking to each other all day, getting into the weeds. I appreciate that you’re direct about that because there are a lot of very complicated corporate structures to try to keep profit motives out of these companies. But here you’re like, “We trade a lot of messages; this is a liability structure.” I mean, I’m direct about everything. That’s my shtick. But yeah, that’s how we structured it. We are a nonprofit structure because then, as now, the way you make profit in tech is by collecting data. And then either you sell access to people, advertisers, data brokers, or are a data broker yourself, or you train your AI model, or use that data for inference on models you have, but that’s the business model. We’re seeing that supercharged by the AI moment we’re in, which is a surveillance business model that is antithetical to preserving the human right to privacy. The nonprofit is really interesting in that construct because you must obviously… The incentive exists. Whether or not you personally would ever engage the incentive, the incentive exists. You have a lot of data that’s moving around your network. Even if you just opened up the metadata the way that Meta does with encrypted messaging in WhatsApp, there’s some value there. I mean, they make a lot of money on Meta for Business, which is not as… Or sorry, WhatsApp for Business, which is not fully encrypted. Right, the messages are, but the metadata isn’t. I know you would probably not do that, but the structure is there to keep anybody from doing that, right? Yeah. I mean, we could decide to sell out, but we would not be able to keep the money. It would have to be donated to a commensurate charitable cause per the 501(c)(3) structure that we have. So yeah, it’s…And I think we should be expecting our leaders to engage more in what I would call humble structures that actually preserve the mission. I don’t want you to trust Signal because you like my vibes. I don’t really want you to trust me as a person without verification. Our code is open source, so you don’t have to trust me. We’ve gone to the greatest lengths possible for transparency, with reproducible builds where we can build them. We have pushed these companies to be more transparent. The Signal Protocol, our encryption protocol, is open source. Our implementation is open. It is formally verified, which means mathematically you can prove that it is robust. All of that so that we are modeling technology, core infrastructure, where you can validate it, not just basing it on vibes, marketing and trust. And given the amount of weight that Signal carries as a global infrastructure for human rights, we think that’s the bar. We think it should be the bar for much, much more. The fact that we’re just sort of trusting companies to do what they’re saying they’re doing without actually knowing, and our global financial systems, health systems, governments, and ability to socialize with friends are all dependent on that, is something we should step back and be more alarmed about. Yeah. How does Signal make revenue? You run a globally available service. It’s all- Donations. Donate to Signal. Please donate to… It is the end of the year, which is a tax- I don’t usually allow people to directly shill, but go ahead. I know, but I am so direct about everything else, so maybe I get… It’s a nonprofit. If you are in the giving mode in this giving season, you get a tax break for giving to Signal. I’m remote, so when people look directly into the webcam, it’s not so obvious. But if you’re just listening, Meredith and I are together in the studio, and she turned directly to the camera away from me to make that [pitch]. Yeah, I just QVC’d the [shit] out of this. It was very good. It was very… I appreciate it. Subscribe to The Verge, everybody. It’s also important. If you’re not in the US, QVC is a home shopping channel that the grandmothers love. The other question I ask everybody — and it feels like, boy, is this under more and more pressure for you personally over time. You have a lot of decisions to make. How do you make decisions? Instinct, and I pace back. I’ll be like, yes, no, need more information, quickly. And then I have really good people around me where I’m like, “Push me on this. What do you think about that? Give me more info. I said no, but that’s based on this kind of feeling, and I don’t feel like I actually have insight into this or that.” And so I sort of… It’s the reflex and then the interrogation process, and I delegate. There are a lot of people who know more about certain areas than I do. I’m blessed to have very smart people around me. So oftentimes I’ll be like, needs more information and that guy over there has it, and I would like him to work on that and come back to me with a proposal or an answer, and then we’ll talk about it. All right, let me put this into practice with the events of the past few weeks here. Signal is built on encryption. It is the foundational technical infrastructure of Signal that makes it all go. The past few weeks have been just a crazy set of very vague posts and statements from companies and governments about the threat to encryption and the need to move to post-quantum cryptography, what’s broken, and what might have been broken. What do you make of that, and how did you react to it as the person running Signal with a dependency on encryption existing the way it needs to? Well, what do I make of that? I was very frustrated because we have decades of practice among the security community, among those who are managing critical infrastructures, of what we call responsible disclosure. It’s a recognition of the gravity of something like a breach in encryption, the need to make sure that those whom it affects have the right information, the need for some space between the time that we recognize there’s a vulnerability or a flaw, and the time for people who can patch it to respond to it. We do that so we don’t create a huge panic, or have people rushing to patch systems in ways that could break them. You imagine, oh my god, the supporting beams of this house are going to fall down, and then people rush to replace the supporting beams, but they do that in a reckless way that actually collapses the house. That’s very similar to complex systems. If you just shove something in there, it can actually cause more harm. There’s an entire paradigm built around this, and what I saw was that these results are meaningful. It is meaningful to pay attention to what AI can do around cryptography, but these labs don’t seem to have knowledge or even curiosity around what best practice is here in the security world. So you saw the same kind of hype-based messaging, this vague posting, this irresponsible disclosure that caused a huge amount of speculation. And then you had the bots just lying. Why are you saying RSA is broken? You know how many hours that took from people who were called overnight to examine their systems? Nuclear plants, energy grids, our banking infrastructure. This is what we’re talking about when we’re talking about the hemorrhaging of trust in these companies. It’s not that what they’re producing doesn’t do shit. It does, and we need to take that seriously. But it’s the complete lack of curiosity and respect for established modes of building and maintaining complex technological systems that our world now relies on and just kind of vague posting. And then you had the NSA disclosure, which I kind of get. The NSA disclosure came out; it said everyone should immediately accelerate the move to post-quantum cryptography based on disclosure from frontier SI companies. Yeah, which we didn’t know. And then that was mangled up in “Is RSA actually broken? What is actually“- “Has the NSA had RSA broken for ages and now other people can do it?” This is a conspiracy theory that I’ve been hearing. I don’t know. I mean, it looks like the P-256 is the issue. It’s serious, but there have been warnings about P-256, which is one of our encryption algorithms, one of the ones that are used a lot. This is for the layperson, but when you put your email and your credit card into a website, it kind of secures that in a lot of cases, and it is a big deal that it appears to be vulnerable. Again, I wasn’t in these secret meetings. So I’m sort of- Right. I actually wanted to ask you about this. So there’s the NSA disclosure, and then Apple, Google, Meta, OpenAI, and a few other companies put out a statement saying, “We support what the NSA said. We’re accelerating our roadmaps.” And it just occurred to me: Signal should probably be in that list. This is a critical company in this stack of companies that relies on encryption. Yeah. One would think. Yeah. One would think. Have you reached out to any of those companies? Have they reached out to you? We’re in touch with some of them, but what we actually want is clear technical documentation. We are in touch with a number of cryptographers who have seen some of these results. Are they as scary as people are making them out to be? I think the Signal Protocol remains robust. We were post-quantum secure. We were the first messenger — encrypted messenger — to add post-quantum protection in 2024, and we’ve been updating that since. And based on the findings we’ve seen, we’re accelerating certain things just to increase our protection, but Signal remains secure. Yeah. But you think the disclosures you’ve heard from other researchers, other things might be vulnerable? I can’t vamp on this. I don’t have full information, and I myself am not a cryptographer. This is serious enough that I would want to increase my understanding more. I’ve heard a lot of things, but a lot of people who are very smart are still sort of fumbling in the dark alongside everyone else. On these issues in particular, I would again talk to Deirdre Connolly, Ian Miers, or Matt Green. Chris Soghoian is very good on this. He worked in Sen. Ron Wyden’s office for a long time and thinks a lot about how to do policy around security, privacy, and technology in a sane way. Great guests. They’d be great guests. There’s been some reporting that the NSA has actually done a good job here, that it’s been embedded with the AI companies. It’s understood the capabilities the models will have, that they have been holding back models with some of these additional dangerous capabilities, not just in cryptography, but in cybersecurity more broadly. That, to me, has seemed like wishful thinking. It doesn’t seem like the NSA is the best actor to be in control of everything here for a variety of reasons, but the notion that someone is in charge is very important, and trust is being obliterated. Everyone wants… Somewhere there’s a good father that will solve everything, and we can just go to bed safely. Again, it’s a wish maybe we all kind of share in a world where the wind is so cold, and the threats are so real, but it’s a wish. It’s not reality. And sorry, the NSA is not a friend to tech. They may be very capable in their cryptographic and cryptanalytic skills. They may be doing interesting research, but if you care about privacy and the robustness of these systems, I don’t know how you can square that circle. And look, this is a global issue. The NSA is the US’s intelligence agency, and that’s a really big question right now for me. I don’t want to dive too deeply into geopolitics. Insofar as there are a handful of AI companies, and they are based in China and the US, those with the resources, the cloud infrastructure, the platforms for distribution and data acquisition, the ability to finance and build these large-scale models, and the distribution again to move them- Market’s big enough to support it. Market’s big enough, and the global market is already sort of entrenched, already reliant on the infrastructure. There’s no such thing… AI is not a model. AI is a model running on infrastructure, so those things have to be coupled. You see reliance on these frontier models across the globe, but these frontier models exist in the US. So that becomes a very serious question, and I don’t think any responsible technology leader who recognizes their duty of care to a global market should be very comfortable with one country’s intelligence agency dictating terms. Again, looking at this CapEx versus revenue skew, I think there would be people who wouldn’t be too unhappy if the US government stepped in as a sort of force majeure and was like, “Oh, you know what? Soft nationalization. These things are too dangerous. We as the government are“- This is where the AI labs at least talk a big game about this. You brought this up several times, the idea that you’re going to have to make less money to protect some values that we share. It’s been a theme of this conversation so far. You can have a good life, baby. Learn to dance. Well, let me ask you about that. So far, the idea that we should regulate the AI companies has basically just hit the rocks over and over again, right? Yeah, except they’re like, “Stop me before we kill again.” But then any regulation gets stabbed in the neck in 13 seconds. Yeah. Yeah. This might be the one that does it, right? There is broad political pressure to protect our privacy. People are tearing down the Flock cameras or voting them out at city council meetings. People are pushing back against data centers. The American people, at least, seem to see it; they voted that way most recently. The regulation here would be: you, at the operating system level, have to let some apps opt out of data collection in some way, right? Absolutely. Like, “Do not touch this“- And that means you might have to make less money, that there’s another value in American society that trumps your profit motive. But that means, I don’t know, some venture capitalist is going to go on X and say, “Well, now we’re going to lose to China because Apple can’t look at Signal.” And it’s going to be 45 paragraphs, and no one will read it because you got ChatGPT to write it. My agent will read it, and then it will send me a summary in the morning. It’s going to be great. This is part of my job: to be aware of what they’re saying. Agentic centipede. There is an incoming Congress, right? There is, there is, yeah. One that might be interested in this kind of regulation. There’s political will. Are you in these conversations? Are you saying, “Here’s what a rule that would apply to iOS, macOS, Windows, and Android to protect Signal would look like. Please pass this.” I mean, we have a very simple request, and it’s that we need a robust opt-out that Signal developers can flip to say no AI access. Yeah. Full stop. And every other developer. No screenshots, no data storage. No screenshots. Do not scrape the screen pixel buffer. You cannot reach into the file system and then… Wasn’t there a breach where the NSA read Signal messages off notifications? Can you stop that? That was an Apple bug that they then patched. Okay. Yeah. All of that, right? Yeah. And it may require re-architecting the way operating systems work to actually sort of verifiably prevent that. So yes, we want that. We think that- Do you think the operating system vendors will do that in the absence of some regulation? I think if the financial sector, or other sectors, begin to push hard enough, perhaps. But it’s going to be a fight again because that is their data collection platform. The reason- By the way, there are a number of Apple executives who are screaming that that’s not their business, but we’ll just set that aside. I mean, there is no AI business without data. So riddle me that, brother, because you’re probably a man. I don’t know. Well, this is why their AI is so bad. This is the tension at the core of this. Everyone can sort of profess a love for privacy, but there is a tension here, which, again, I’m not saying AI shouldn’t exist or that it doesn’t have significant capabilities that we should be leveraging for good things. But I’m saying we need to be adults about this and actually understand the cost of what we’re building. The trade-offs and where it does and does not belong if we want to preserve, I don’t know, something casual like fundamental human rights, and the ability for independent developers to continue to exist at all. Because let’s turn the ratchet a little bit on what we’re seeing with these agents in the operating system. We’re looking at a world similar to media and publishing where, in the future, I foresee these apps almost no longer existing. You have an AI shim. You’re just talking to your AI; you’re not going to Signal, you’re not going to Spotify, and you’re not going to Gmail. The AI is treating these like data wells it reaches into, and you have made these operating systems into extremely centralized and powerful intermediaries of everything else, where there’s no real point in developing an app. You’re just hooking up an API to an agent. And this is the play that I see from these operating system vendors. They’re like, “Okay, we have this control. Let’s become the super app for everyone and everything with the type of data collection capabilities, the type of triangulation capabilities that we’ve only been able to dream of in the past.” It’s really dangerous and economically dangerous as well. What the fuck is a startup in that environment? It’s funny. The exact same story told from a different perspective is that a series of CEOs have come on the show and said, “Actually, our platform is just a database for agents to access.” Sundar Pichai looked at me and said, “Well, the web is just a series of databases.” To me, that is just an incredible flattening of the world. Also, I’m not sure what I would do with my computer in that world. Do I just take long walks? I mean, this is why they’re trying to make these little gadgets, like… The Muse charm. …an unsexy pair of glasses or some fugly necklace that we’re all supposed to think is cute. Because they’re trying to move into this kind of… But again, I’m not going to… Signal is spending $50 million per year, which is our annual budget, give or take, to pay developers to develop across these platforms, so we’re a database for agents and can’t uphold our mission? No. I don’t know what- You’ve mentioned the government several times. Signal’s bipartisan, right? The last time Signal was in the news was because members of the Trump administration- Look, everyone wants privacy. So they must know, right? This can’t be a partisan issue. They must know that this is a threat to how their own messaging platform uses… JD Vance is on Signal. I would- Is he pushing for this kind of regulation that you would do? Well, I don’t… If you didn’t know, now you know. And I will say I have been, I guess, a little bit surprised that even when I’m talking to engineers or tech people, it’s not that they don’t realize that it’s true; it’s that they hadn’t thought of it that way because we’re focused on the shiny thing, but we’re not… The AI narrative is really missing technical depth right now. And the AI euphoria — this kind of effervescent hype in these rooms full of investors and tech executives — it’s the least reality-based conversation I’ve had in tech over my 20 years. It’s almost as if AI were some sort of godhead down from the mountain, the way people talk about it. And then there are infrastructure costs. There are data centers, but those are almost… They’re kind of hand-waved as things in the far distance. And when you begin to get down to brass tacks — this is how it runs on the hardware, this is the amount of memory it takes, this is the inference cost, these are the number of models that are running and orchestrated this way to run the agents — it’s almost like you’ve sort of taken air out of that. Then people are like, “Oh, shit, I hadn’t…” And some of these, frankly, are people who taught me technical fundamentals 10 years ago. We’re in a strange moment right now for that. So when I do talk to regulators, a lot of them, I’ll be explaining what an operating system is and how it’s the ocean we all swim in. And they’re like, “Okay.” But I think the marketing, and the agent being an everything-and-nothing term, and just the way people have been pigeonholed to accept or go against the grain, in a kind of risky or uncomfortable way, and the idea that AI is inevitable.. That this is the path, and agents are going to be everywhere, and buckle up. And that the invariable is agents everywhere, and everything else needs to just shape itself around that. They’ve kind of lost sight of just even like, “Okay, what is an agent? Where does it run? What does it do? How does it get the fuel it needs?” This is great because I started with the culture of privacy and I wanted to end with you on the culture of tech. You were at Google for a long time. You were an AI researcher at Google. You left Google over the things Google was doing. There was a culture of employee activism at Google for a long time, of saying, “We will and won’t do these things. We’ll have robust debates inside the company.” You can feel how you want to about that, but I could see, at least from the outside, disagreement inside of Google ebbed and flowed, and there was a time when it was quite high. I don’t see that inside of these companies anymore. There’s a culture of, like, how much of humanity will we transfer into the machine god? And that is a debate that happens. But are we doing the right things? Are the downstream effects on regular people acceptable? Are there risks of reading every piece of data on a machine so that the agent can be more powerful? That all seems to be set aside. There isn’t that argument about it. And instead — and I know how you’re going to react to this, but it feels true to me — we have a handful of guys who are the embodiments of the biggest companies in the world with the most capital, and it’s like their personal debates on X will decide the fate of humanity. And that seems utterly disconnected from everything to me. That also just feels like a new culture in tech. I know you know a lot of people who work in tech. Is there a reason they’re not being more vocal that this isn’t how these companies should work? Because at least Google, for a time, was vocal about the things the company could and could not do or should and should not do. Yeah. Well, I mean, I think the companies don’t put up with the kind of robust debate and pushback that was… It was part of Google’s culture, and we also pushed it beyond that. We literally organized against using AI in military contexts 10 years ago and now- Yeah. And this was a condition of the acquisition of DeepMind, and they rolled right over it. They rolled. I think we were right. The Maven system was what we protested against because it was Google’s contract with the Pentagon to build machine vision systems for surveillance and targeting for drones for the US military. Palantir got the contract after Google dropped it because thousands of people across Google were like, “This is unsafe. This is yoking the interests of a massive US surveillance company to a very lethal military in ways that are extremely dangerous economically and in terms of the interest convergence there. We know these technologies are not accurate. We know that they will reflect the flaws in the intelligence and the data they’re fed. This is a real problem. And this is a line that Google crossed.” And Google ultimately backed down and dropped the contract. Palantir picked it up. Now, I’m sure many listeners are familiar with the bombing in Iran, the Minab bombing that the US perpetrated, which killed around 70 young girls at a school. The biggest casualty of children perpetrated by the US, considered a war crime, et cetera. You killed a bunch of children. That was a product of the Maven system, and Palantir now has that system. It is doing what it said it would do, but exactly as we predicted a decade ago, it responded to bad data that it was given, which had an outdated map that was pumped into the Maven system. The Maven system sort of, I don’t know, synthesized this data. The map had identified what was a school in 2026 as a military site, not a school. It identified that it was a target and then put together whatever the stages of the kill chain are; that school was bombed, and hundreds of people are heartbroken. That’s the issue there. And I think that, again… I’m going into depth here because of what we were doing then in that culture where they hire smart people. That type of interrogation, that type of criticality is what helps us sort of polish our systems so that they work, so that the technical systems are robust, so that we’re not missing anything because these things are complex and they’re hard to build. That was a very highly technical debate that was very well-informed by the experts. We have now moved away from that in service of sort of hand-waving and vamping, where you have Alex Karp at Palantir going on various platforms and saying America’s strength is that it’s compressing this kill chain. So there’s almost no time between the identification of a target, targeting it, and trying to kill or destroy it. That is what we saw there: that this is sort of bravado and vamping, and a very unserious position in terms of very, very serious technology. And I think what we’re seeing with the backlash is that the public is just sick of it. Last anecdote to end this: I was on Lafayette the other day in New York. This is a tony block of downtown New York City. I’m getting coffee, and there are one hundred people who walk by with a protest. I’m looking over, and I’m like, “What’s going on here?” And it’s an anti-AI protest. I don’t know; one hundred people organizing in New York and going to a protest is not that big a deal. People do stuff all the time. So I’m not like, “Oh, this is a sign of the times.” But what was a sign of the times, what really struck me, was that out of three separate shops on that one little block, people are streaming out to scream, “Fuck AI.” There is this libidinal sense in the air right now that people are just sort of really, really tired of, one, being talked down to and insulted. And two, not having the most basic questions answered. Not feeling like technical leaders are actually taking the gravity of their positions, the gravity of the systems they’re building, and our dependencies on them, seriously. But let me just make the comparison or connect two dots here. We started The Verge 15 years ago. This feels like a lifetime ago. Forty thousand years ago. I was a younger, more optimistic man back then. This is the time of great excitement about startups. Tech is going to save the world. It’s the end of the Obama administration. Working in tech at that time, getting a job at Google in New York City at that time, made you a hero. Yeah, I was there. I was there. And that created a culture inside of those companies of debate. How will we change the world? It was very millennial optimism. It was a whole thing. Now, working in these companies makes you a villain, but they all have the same internal dissent. They have the same connection to values. What brings that back out? What makes the companies more responsible citizens inside of their own cultures? Or is it just… The fact that YouTube is owned by a defense contractor just boggles my mind every day. Once a day I think to myself, YouTube is owned by a defense contractor. Twitch is owned by a defense contractor. This is crazy to me. And it doesn’t seem like the companies experience that same whiplash in what they are or what their values should be in a way that, maybe 10 or 15 years ago, they were actively thinking about or openly thinking about. Yeah. Well, 10 or 15 years ago… Look, these are publicly traded companies. They’ve got very little room to maneuver. They’ve got to meet or beat market consensus. They have to always report growth, optimistic revenue and returns, and tell a good story. And if the executive team today at Google said, “You know what? Our values matter. We’re going to take a loss on that. We’re not doing military contracts. We’re not going to ship any technology we haven’t rigorously tested, and that’s going to slow our release timelines down by two years, et cetera, et cetera,” the board would remove them in 15 seconds. In some sense, we have entrusted the building of our critical infrastructure to an incentive model that is very perilous here. This is sort of like shareholder-driven quarterly returns. Publicly traded companies should maybe not be the ones who are in charge of this type of serious stewardship. And 15 years ago, the decision between “Do we leave a military contract on the table or do we move forward with it?” was much farther on the horizon because they could still report big quarterly returns. They weren’t choosing between the bottom of the barrel, so to speak. But if the incentive structure is revenue and growth forever, ultimately, you’re going to hit a point where it is revenue and growth and the bad decision, or no revenue, no growth and the good decision. And if you don’t have regulatory safeguards or some sort of normative force to curtail that, which is where democracy comes in, we’re seeing the collateral consequences here, and those companies’ cultures will shift to accommodate revenue and growth forever. They will quiet dissent to accommodate revenue and growth forever because that is their primary objective function, to put it in machine learning terms. Everything else is subtended, and that is a core problem we are facing and why we absolutely do need intervention. And it’s why the next time I see a principles document that’s AI-written coming out of these companies, I may just jump out of the window of The Verge office here in downtown Manhattan. Again, we need to take this very seriously and recognize these incentives might not be the right ones to entrust with something as precious and important as the infrastructure of our lives, economies, and political functions. Do you think privacy has the cultural and political weight to force some regulatory change here? This is my last question for you. It feels like the one that everyone agrees on. Yes, because privacy is your banking data; it is intelligence information; it is government secrecy and confidentiality; and it is ultimately something that everyone cares about deeply. I know that people can hand-wave it with “I don’t have anything to hide.” That’s simply not true, because I’m going to do the little thing that I do that gets it in the gut. Every single message, including drafts of messages that you erased, is put on a database, and you’re walked into a room. Somebody brings up the database on the screen. You can name-search any email you have ever written. You can sort of summarize that because they’ve hooked up an LLM. Everything for the last 20 years, Nilay, is on that screen. And the person who walked you into that room says, “Now we’re going to send a link to this database to your in-laws, your husband, your church, your job, everyone who works at Vox, your boss.” Name all of them. They’re going to be able to see everything you have ever written, every shit you’ve ever talked about them, every weird side comment to your best friend that you wish you didn’t make, every complaint about your wife, whatever it is. What would you be unwilling to do to prevent that being sent? That is why this data is so sensitive, because very few relationships would survive if that were sent out to everyone. And that’s what those with power over us understand, and that’s why the Stasi was able to operate with such exacting social control. That’s why it’s able to turn a witness. And that’s why you’re able to coerce people if you have intimate information about them that you can weaponize against them, to poison their social life, poison their ability to work, poison their standing in the community. That’s what we’re talking about. Everyone cares about that. We’re not talking about something dry. We’re not talking about ones and zeros on a database — or we are, but that’s a very flat way to actually illuminate how important privacy is, and why, again, it’s a fundamental human right. Usually I end these conversations by saying, “What’s next for Signal?” But I have to go and throw my phone in the ocean now. So, Meredith, this was great. You should come back soon. Lovely to be here. Always a pleasure. Thanks for the rigor that you’ve been upholding in this kind of washed environment, Nilay. Thanks, we’re doing our best. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
+        "source": "The Verge",
+        "sourceId": "the-verge",
+        "sourceGroup": "tech",
+        "publishedAt": "2026-12-17T15:00:00.000Z",
+        "fetchedAt": "2026-12-17T16:57:36.019Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1484,10 +1399,31 @@ export const NEWS_DATA = {
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [
-          "regulators"
+          "oem",
+          "platform-partner"
         ],
-        "summary": "A senior House Democrat accused the heads of the Justice Department and FBI of turning a “blind eye” to the national security risks of Nvidia Corp. Chief Executive Officer Jensen Huang’s affair with a suspected Chinese asset and later trying to protect him from the public fallout.",
-        "id": "a4"
+        "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms.",
+        "id": "a9"
+      },
+      {
+        "title": "What Is Driving Qualcomm Stock?",
+        "url": "https://www.trefis.com/stock/qcom/articles/635925/what-is-driving-qualcomm-stock/2026-12-17?.tsrc=rss",
+        "description": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+        "source": "Yahoo Finance",
+        "sourceId": "yahoo-finance",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-17T13:19:00.000Z",
+        "fetchedAt": "2026-12-17T16:57:35.328Z",
+        "fetchStrategy": "rss",
+        "section": "stakeholders",
+        "subCategory": "platform-partner",
+        "subLabel": "Platform & Ecosystem Partners",
+        "competitors": [],
+        "stakeholders": [
+          "platform-partner"
+        ],
+        "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+        "id": "a15"
       },
       {
         "title": "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
@@ -1497,7 +1433,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T12:15:44.000Z",
-        "fetchedAt": "2026-12-17T10:36:47.460Z",
+        "fetchedAt": "2026-12-17T16:57:35.329Z",
         "fetchStrategy": "rss",
         "section": "stakeholders",
         "subCategory": "platform-partner",
@@ -1517,7 +1453,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T10:20:00.000Z",
-        "fetchedAt": "2026-12-17T10:36:50.235Z",
+        "fetchedAt": "2026-12-17T16:57:38.150Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -1529,7 +1465,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-        "id": "a44"
+        "id": "a42"
       },
       {
         "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
@@ -1539,7 +1475,7 @@ export const NEWS_DATA = {
         "sourceId": "ip-fray",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T05:31:11.000Z",
-        "fetchedAt": "2026-12-17T10:36:53.070Z",
+        "fetchedAt": "2026-12-17T16:57:40.481Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1550,7 +1486,7 @@ export const NEWS_DATA = {
           "regulators"
         ],
         "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-        "id": "a46"
+        "id": "a44"
       },
       {
         "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
@@ -1560,7 +1496,7 @@ export const NEWS_DATA = {
         "sourceId": "ipwatchdog",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-14T22:15:49.000Z",
-        "fetchedAt": "2026-12-17T10:36:49.784Z",
+        "fetchedAt": "2026-12-17T16:57:37.333Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1573,7 +1509,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
-        "id": "a52"
+        "id": "a50"
       }
     ]
   },
@@ -36774,6 +36710,1285 @@ export const NEWS_DATA = {
       }
     },
     "totalArticles": 59
+  },
+  "archive-2026-12-18": {
+    "generatedAt": "2026-12-17T16:57:42.330Z",
+    "date": "2026-12-18",
+    "sections": {
+      "core-businesses": {
+        "generatedAt": "2026-12-17T16:57:42.326Z",
+        "date": "2026-12-18",
+        "section": "core-businesses",
+        "sectionTitle": "Core Businesses",
+        "briefing": {
+          "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (4 articles), Semiconductors (2 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources.",
+          "keyTakeaways": [
+            {
+              "text": "Mobile Chips: Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming q",
+              "articleIds": [
+                "a16"
+              ],
+              "subCategory": "mobile-chips"
+            },
+            {
+              "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
+              "articleIds": [
+                "a39"
+              ],
+              "subCategory": "iot-xr"
+            },
+            {
+              "text": "Semiconductors: Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promis",
+              "articleIds": [
+                "a46"
+              ],
+              "subCategory": "semiconductors"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
+            "url": "https://247wallst.com/investing/2026/12/17/qualcomm-is-caught-between-patent-cash-and-a-smartphone-slump-buy-sell-or-hold-the-stock/?.tsrc=rss",
+            "description": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T13:04:09.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.328Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "mobile-chips",
+            "subLabel": "Mobile Chips",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
+            "id": "a16"
+          },
+          {
+            "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+            "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html?.tsrc=rss",
+            "description": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T00:17:39.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "mobile-chips",
+            "subLabel": "Mobile Chips",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
+            "id": "a27"
+          },
+          {
+            "title": "Qualcomm wraps up acquisition of aiMotive from Stellantis",
+            "url": "https://www.just-auto.com/news/qualcomm-wraps-up-acquisition-aimotive-stellantis/?.tsrc=rss",
+            "description": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T12:56:29.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "iot-xr",
+            "subLabel": "IoT & XR",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
+            "id": "a39"
+          },
+          {
+            "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
+            "url": "https://www.tikr.com/blog/musk-wants-starlink-to-be-a-major-mobile-provider-thats-good-news-for-qualcomm?ref=yahoofinance&tlnk=yf-261215-75m8cxq2&.tsrc=rss",
+            "description": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-15T21:10:12.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "mobile-chips",
+            "subLabel": "Mobile Chips",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
+            "id": "a45"
+          },
+          {
+            "title": "Qualcomm Stock Hits Its Lowest Since July",
+            "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/?.tsrc=rss",
+            "description": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-15T17:13:22.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
+            "id": "a46"
+          },
+          {
+            "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
+            "url": "https://finance.yahoo.com/technology/articles/u-electronic-components-semiconductor-manufacturing-145100230.html?.tsrc=rss",
+            "description": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-15T14:51:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
+            "id": "a47"
+          },
+          {
+            "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”?",
+            "url": "https://www.tikr.com/blog/qualcomm-is-down-13-in-2026-as-its-phone-chips-slump-time-to-buy-the-non-handset-revenue-inflection?ref=yahoofinance&tlnk=yf-261215-fgx37wq3&.tsrc=rss",
+            "description": "Key TakeawaysQualcomm stock is down 13% in 2026, all of it since its Nov. 4 report showed handset chip revenue fell 26% in its fiscal fourth quarter.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-15T13:52:53.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "mobile-chips",
+            "subLabel": "Mobile Chips",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Key TakeawaysQualcomm stock is down 13% in 2026, all of it since its Nov. 4 report showed handset chip revenue fell 26% in its fiscal fourth quarter.",
+            "id": "a48"
+          }
+        ]
+      },
+      "ip-legal": {
+        "generatedAt": "2026-12-17T16:57:42.326Z",
+        "date": "2026-12-18",
+        "section": "ip-legal",
+        "sectionTitle": "IP & Legal",
+        "briefing": {
+          "summary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and",
+          "keyTakeaways": [
+            {
+              "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
+              "articleIds": [
+                "a42"
+              ],
+              "subCategory": "ip"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
+            "url": "https://www.iam-media.com/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
+            "description": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-16T10:20:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:38.150Z",
+            "fetchStrategy": "rss",
+            "section": "ip-legal",
+            "subCategory": "ip",
+            "subLabel": "IP / Intellectual Property",
+            "competitors": [
+              "huawei"
+            ],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+            "id": "a42"
+          }
+        ]
+      },
+      "growth-areas": {
+        "generatedAt": "2026-12-17T16:57:42.326Z",
+        "date": "2026-12-18",
+        "section": "growth-areas",
+        "sectionTitle": "Growth Areas",
+        "briefing": {
+          "summary": "One article today covering Infotainment & ADAS. Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities i",
+          "keyTakeaways": [
+            {
+              "text": "Infotainment & ADAS: Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
+              "articleIds": [
+                "a36"
+              ],
+              "subCategory": "in-vehicle-infotainment-adas"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
+            "url": "https://finance.yahoo.com/technology/ai/articles/qcoms-aimotive-deal-accelerate-autonomous-145800273.html?.tsrc=rss",
+            "description": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T14:58:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "growth-areas",
+            "subCategory": "in-vehicle-infotainment-adas",
+            "subLabel": "Infotainment & ADAS",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
+            "id": "a36"
+          }
+        ]
+      },
+      "macro-environment": {
+        "generatedAt": "2026-12-17T16:57:42.326Z",
+        "date": "2026-12-18",
+        "section": "macro-environment",
+        "sectionTitle": "Macro",
+        "briefing": {
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (5 articles). A total of 39 articles were aggregated from monitored sources.",
+          "keyTakeaways": [
+            {
+              "text": "Geopolitics & Export Controls: The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+              "articleIds": [
+                "a1"
+              ],
+              "subCategory": "geopolitics-export-controls"
+            },
+            {
+              "text": "market-performance: Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second a",
+              "articleIds": [
+                "a32"
+              ],
+              "subCategory": "market-performance"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+            "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+            "description": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T16:27:31.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.133Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+            "id": "a1"
+          },
+          {
+            "title": "Nvidia China Chip Probe: Alice Huang, Associate To Be Indicted Very, Very Soon, Says Official - ABP Live English",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb1dkUUdrWmtjNDhLSnhaOFN6anZYWEM5NUVXakpBZHRvazhQUHJucGgwVWNFUXZQd3dxOEZRVU5Ga2d3WlpzTDd3Ri00SXVmQWZnTFlRYUdSdnZrU1BGUGFuOGRIdC1CWWpBTDdKZ2lnaGpHLU1venVYajRjcGZmZnJzcnJ4ZTZTbUg5dFdIZWdnU1ljbWVaZjVseEtXWXFPSjFSRldCcFpDWUlnWmhGX2lTeTg1NW8wWVNEU3hLRGoyRElLT09kWXZvMkN2eXNJSE1WZDBn0gHbAUFVX3lxTE91Mm5xamdSZU5Lb2FXcGQ0RmgxQ0VPODN4b0l3WGJ3dVpRZmhYdzB1TTRDdDZNVmJUWWd1QUNUUE0tNXZLd1lZdlpicFU5RUtxeUZTVjE3TG9rTG5qeFNYRmdGM0t3d1dtdzB3OE96ZGFxdV9oamxmTlNoYXRaVkhoUlhpX25oeldIcGxYNFNUcUxZOWxBV0NWcjBmUHU0Vjl3VWpydTV5Nmxld1g5NmZaeVdHSHNsMEhvY083Z1hFekVRLWxGZHMyNEd6cnFOYzkxT191UTV5SHlnOA?oc=5",
+            "description": "Nvidia China Chip Probe: Alice Huang, Associate To Be Indicted Very, Very Soon, Says Official ABP Live English",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T16:27:15.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "ABP Live English",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia China Chip Probe: Alice Huang, Associate To Be Indicted Very, Very Soon, Says Official ABP Live English",
+            "id": "a2"
+          },
+          {
+            "title": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? - Outlook India",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkVYX1luVGlTY193RElIZEFYRktGN3FtWG54SFRiUDdMM19QM05wX1FEVlBOSGJRZWxSRmg2N2x4Z3lvZldrMTZ5S0ZhWWlTbkZzT2xqTUtVVkY2UE9HbllOZUQxX1o0c014OXB3Mm9YNnBDTkFwYm9UMnNNRVBaT1hRbmxfeUt5V3ZyVDRTRDhaUnN0UjJ4a01lSzRHYWtzRVh1WXZDQjExQ0ZZZl94ZFpRVWNnamdOZHpuWnE2Nk82eWxTV3NhRmY3VEpCTk3SAdwBQVVfeXFMTXRpREVTck1kOElCZ1BQdW80ZFNlcFRULUJYcEs1MTUwbFBXMGNJM2g5Y1FWcDVLSm96bEIzMEhTRjZXLTlyTnBuQzAwT0NzWnl6S253dUpWZkVnOWZkTmJpZG9Pb2ZUY3VlaEdPbnZjdkg1WnBSZlRidFRDd1hLWml3eGk3S0JfQ21oNGpJSzJId0Uwc2Y1blNIVjVlVVJWZExoVV9FRk5aNFNzdWNOaHN2N2Y2cDZtQ2hlZFFsbUJRSHlXbWJSTWcxVm1XWmVxTGlEcUpXZU5Lc1VXMg?oc=5",
+            "description": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? Outlook India",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T16:18:12.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Outlook India",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China?",
+            "id": "a3"
+          },
+          {
+            "title": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China - WCTI",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazZ6bFNTYXZKZUQ4aGF5dXE5WlRaVjF0MjQ0ejI1ZmxQN3JyT1ZNaEpLdXhGdWV5RDB3R3gzb0ZWSG1DcnRfd3F5UHpXOFZDd0RjVldBUG1nTHJIYkxSYmE5Yl9qLXYyeks5Q19KdXg3RE9DZHV4U2huRHZMLWtZTW1XQWc5UVRkYjN0M0hLaUpzVHFiZWlRUVk1SVBoclU5X1ZYOFRQNDFERzRMTUg4dVFPdEZBTXNXU2h3MEJHNHozYjFLQzkzNlVqTmdmMU1saXZsUlpVR19vTWhHclVEeXFrRFE0UEVncHdfY01PTVBveGVkNmFlRG93?oc=5",
+            "description": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T16:08:58.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.261Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "WCTI",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
+            "id": "a4"
+          },
+          {
+            "title": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls - Breitbart",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3B2RElUcHBudDRndFduUXY3UnRSQ2NFdk5xUWZ4VTFJOTNudjMwM0JuV3VqQURZUjlLU2RLeXVPMER3R1MzblhURDA0cHkwcUNHU3paUGRzOTJGNUtMS3JzQjZxTWJwTWpxMDZWcGNoMEh6R2Vvb0RuZlFFTWoteGV0VVgyOU0yTDJGMUE5TTBqVHVJRHBBWERtRG5yZU1TeFN1aWtwdUNpNnctcUwzSnlaRno0R2k5UVhIUVRsZTVyYzhBQjlfaF9DYUxrdWZLWXUxakNGUEg?oc=5",
+            "description": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T16:03:41.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Breitbart",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
+            "id": "a5"
+          },
+          {
+            "title": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2Z2o2R1BPMEU5dXJiNU9xSTF3NThrT0xiZ0szZzc2MFp1bFdFNDhvRk9veDRmMWd2YkxCVUZmb0paQngzNEpXYzlUS0MtM3lEWWxDa21nZUlqeG9tUlZtbXNR?oc=5",
+            "description": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns CNBC",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T15:50:10.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.261Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "CNBC",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Lutnick on UAE chip exports, national security concerns CNBC",
+            "id": "a6"
+          },
+          {
+            "title": "AI Chip Exports China: Lutnick's Senate Testimony on Controls - The Cryptonomist",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1abUlueWFUY0RKNEF4ZU1hZTRTLW5fWUx2Mmx3Vm5FX19wemZySGRzS0NKYjhkN0hRYnhNRXI4SGtsX3ZwcVBMVEU0eHdRZXlPZ1BVaTNUUjg5VUJqX0V5bjZRUE9vME1EODRCOQ?oc=5",
+            "description": "AI Chip Exports China: Lutnick's Senate Testimony on Controls The Cryptonomist",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T15:24:57.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Cryptonomist",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "AI Chip Exports China: Lutnick's Senate Testimony on Controls The Cryptonomist",
+            "id": "a7"
+          },
+          {
+            "title": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal - International Business Times UK",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVZXT2d1SzZ0bTFoRnhlMHJDb0QxLVJCNHFaU1FUQkQ5d0ZYM0xwUG12R0d1QnpSTWRIZkZaeGVFQWRMVGYzUklvYXAxV2g0YnEwT1gzUFVpUkpPOExMNWY1a1FLOGdMWk9FdXBOX21kOGZqM2I4Q3dDYmZ3aXNSTHl6SWx3T2U4dEh0eFFyMlVsdGc?oc=5",
+            "description": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T15:23:15.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.261Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "International Business Times UK",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
+            "id": "a8"
+          },
+          {
+            "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+            "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+            "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. Signal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself. Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen. Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th, Decoder is going live at the Brooklyn Bowl in Las Vegas with Billboard’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other. Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. The Vergecast is up right after us, so you get two shows for the price of zero. Just RSVP at theverge.com/decoderlive. Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Signal president Meredith Whittaker. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Meredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to Decoder. Great to be here now. It’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime. Yeah, like 20,000 years ago in tech, it feels like. Since then, Claude has become alive. Literally one lifetime. I’m just baiting you. Do not come at me with that. It is a long year, and I’m crawling over the finish line. [Laughs] I have a million things to talk to you about, and it feels like Signal in particular is at the center of a million things. I was looking at our conversation from four years ago, when we talked all about encryption and governments wanting to break it. It felt at that moment, to me, that the biggest threat to encryption was politicians with bad ideas about how encryption worked. Like, fanciful ideas about building backdoors. Now, it seems like the biggest threat to encryption is AI systems being able to do complex math and governments having bad ideas about how encryption might work right next to it. Those are both threats, I think. Governments with bad ideas about encryption — wanting privacy for me, but not for thee — that is the classic threat. We’ve seen that since the ’90s, and it’s packaged in different ways. Generally it raises the specter of the worst people, the worst scenario you could imagine, and then posits that you address that — whether it’s terrorists, child predators, or whatever the menace is — by breaking encryption. It’s so the good dad, the powerful god, and the good men in power can finally see into the vaults of evil and solve the problem. It’s a very infantile framing. Not to mention that it ultimately flies in the face of the mathematical reality, which is that if you undermine encryption, even for the good dad, you’ve undermined it for everyone in the world. Nation-states and hackers, or anyone else, can exploit that vulnerability. So that’s been established since the ’90s. We continue to rehash this fucking zombie argument. Now we have capable AI systems that, if you throw a bunch of compute at them, are looking to break encryption, and seem to be finding weaknesses in some of our trusted encryption algorithms. I am deeply critical of the way that the communication around the AI-enabled cryptographic findings recently has happened, but there is no denying that AI is accelerating our need to shore up our encrypted systems and particularly to switch to post-quantum encryption protocols. The flip side of this, and I’m sort of echoing Ian Miers, who’s a very good cryptographer… Anyone who wants to talk about these issues, talk to Ian Miers, Matt Green, or Deirdre Connolly. Talk to people who actually understand the cryptography. This is just my plea for the media. But Ian was sort of making the case, which I think is very good, that AI is also almost an acid test to show us what is working as well. So those two things, the threats, we need to take seriously. There’s a third threat that I think is more pernicious, but it is less sexy. And this is the integration of AI agents directly into operating systems that Signal and all other applications run on, so like iOS, Android- Yeah, this is the thing I really wanted to talk to you about as well. That is where we’re looking at a future, in the very near term, where it is likely that if we don’t change trajectory, Signal will not be able to provide meaningful privacy, full stop, and no one else at the application layer will either. And yes, that is as alarming and perilous as it sounds. But it’s not being elevated to the same level of importance as these cryptanalytic findings, or as some of the pernicious bills coming from governments. It’s in part because these agents are wrapped in a smiley Muse face and marketing. “Don’t you want to offload the task of planning your birthday party so you can, I don’t know, spend your life cleaning the toilet?” or whatever that marketing is. So we’re not actually getting the full picture about just how dangerous this shift to agentic capabilities baked into the ecosystems that Signal and all the rest of us rely on is. Let’s start there. One of the things that’s really interesting to me about Signal is that every piece of it has been architected to protect your privacy in some way. Whether that’s the corporate structure, the technical structure, the work you do to figure out what the agents are capable of, or now — I just read your blog post — the work you’re doing to figure out what the operating systems are capable of and how they might protect you. Walk me through the danger of agents just to make it plain for people. I’ve done this elsewhere, but to effectively realize the promise of an agent. So whether this is Siri AI with full capabilities, Muse, Dot, Duet, or any of these agents — the promise is that it can do things on your behalf. It’s a helpful servant. It’s a guardian angel. It’s your little genie that follows you around, and instead of you having to do things, it can do things. Well, of course, in order to do things for you, it has to have information about you. Let’s go through that birthday party planning example. Super mundane. It’s exactly the kind of use case that’s on billboards in Times Square, like, “Let Muse plan your birthday party.” That is how Muse talks, just to be clear. Yeah, shut the fuck up. Anyway, happy birthday. So, to let it plan your birthday party, how does it do that? What does it need to be able to do that? Well, it needs to be able to drive your browser to search for a restaurant. It needs to be able to have access to your credit card to make that Resy reservation. Muse needs to be able to have access to your calendar to be like: what days would work for this party? It needs to know where you’re located, and it needs, in this scenario, access to your Signal contacts and your Signal messages to text back and forth with your group chats in order to figure out what day might work for your friends, and everything else around planning. That access to your Signal is what we’ve called breaking the blood-brain barrier of the operating system and application. Suddenly, the protection for Signal data is not our robust encryption, which is post-quantum protected and safe; it is whatever that agent decides to do with the data that they are pulling out of Signal. Maybe it’s storing it in a database on your phone, sending it offsite to a server for LLM processing and inference, or possibly falling prey to a prompt injection that transfers that data into malicious hands. Ultimately, what we’re talking about with these agents is a very dangerous technical architecture. It has extremely pervasive permissions, so root-level permissions for the Unix people, and it has the ability to reach into multiple data sources across the file system, use that data for whatever it wants, send it offsite, and do that without explicitly asking your permission. In fact, designed so that it shouldn’t be asking your permission, right? Yeah, because an agent that stops to ask permission is not really an agent. There’s a paradigmatic issue here, right? An agent that can’t access any of your data because it’s hyper-private is not a very useful agent. So the promise of an agent at its core is a promise that is ultimately turning over the keys to a technical system that, when you look at it from a software architecture perspective, looks a lot like malware, right? It burrows right into the heart of everything, has access to everything, and can sort of exfiltrate or do whatever it wants with what it has access to. Now, then you link that to a company like Meta, which has a stellar track record for responsible data practices… And for those of you who… That’s a joke, for those of you not humor-inclined. And we already know, from the reporting from Janice Rose and others, that Meta is using their agent as a sort of supercharged personal data collection engine. It has extremely intimate data, much more than Meta already has — which is already way too much — and they are mining your contact list. The second you install Muse, it’s logging all your contacts. So you and I email, you and I text on Signal; it is tracking… It has a dossier for you. It has a dossier for me. How often do we communicate? This is ultimately Cambridge Analytica-style data collection, but under the veneer of AI superintelligence, the AI future, the agentic-enabled life, with a little smiley face drawn on it. Yeah. One of the things that’s really interesting to me about that, and that description of malware, is resonant… I’ve talked to a bunch of other CEOs who run what you might describe as Web 2 companies, where we’re going to take the world, turn it into databases, and put really nice front ends on those databases. Then you can go book a car, a doctor, or something, and you have a two-sided market. A lot of people got rich doing this. We just had the CEO of Zocdoc on the show. We’re going to sign up all the doctors to our database, and then you can search that database, and you can book a doctor in our database. Centralized intermediation as a service. We’re going to sign up all the drivers for Uber. We’re going to have all the riders. This is a very lucrative model for them. All of them seem thrilled that they no longer have to pay for the cost of front-end web development or web designers. The agents are literally going to go search their databases for you, and you’re going to book your doctor that way. I would describe Oliver [Kharraz] as thrilled about the idea that Zocdoc should be open to agents. They have an economic imperative to do that, right? It would be great if agents could hit their database more frequently or- Assuming agents do, but- Assuming they can do it. …does Muse or Meta have a contract with a non-Zocdoc so it never has to use that database? Sure, but I think the business of that will work itself out. You have very different incentives. Maybe. Maybe. Your incentive is to protect people’s privacy, and the AI world tends to just look at everything as a series of databases. And in that framing, Signal is just another database. It’s just a database of your messages. If they can’t get it through the front door, through your encryption system — which I don’t think you will grant them — they’ll get it some other way, whether that’s taking screenshots of your phone or it’s the operating system itself reading what’s on the screen and feeding that into some other database. Can you stop that? All of the architecture of Signal, which I want to talk about, including the foundation, all the other stuff, is designed to stop it. And then here, I think the danger is the operating systems themselves will say, “You’re just another database on my phone. I will have access to it.” Yeah. So here’s an analogy. We are fish and the operating system is the ocean. The ocean is being polluted, which threatens our ability to survive. We as fish cannot stop the pollution of our environment. This is an ecosystem issue. Now the operating system providers can stop it. They could easily put in controls for application developers like Signal that say: “This is too sensitive; no AI data access.” They can enforce those controls for third-party agents like Muse. All of this is possible. But we don’t have- What do you make of something like Apple’s full disk access approach on macOS? They rolled this out very quickly in response to some agent platforms. I think it’s partial. And I think they are feeling the heat, but what we need is to retain control as Signal over the ability to… Ultimately, we need to be the guarantor of the promises we are making to people around the robustness of their privacy, because Signal is used by militaries, intelligence agencies, dissidents, human rights workers, journalists, you name it. It is the mass platform for private communication across the world. If that infrastructure goes away, it’s chilling to think about. This is a life-or-death issue for many people. So we can’t just casually outsource this to a third party that says, “No, no, no, don’t worry. We’re using confidential compute,” whose architecture is impressive, but it’s already been weakened once following Apple signing the Gemini agreement with Google. And so ultimately we would be giving the keys to this to Apple, metaphorically. Not the encryption keys, but we would be handing over the role of guaranteeing our promises at Signal to- The data would be stored on their servers in some way. Right. And they could decide to change their architectures at any point. Apple’s already removed us from the App Store in China under pressure from the Chinese government. We’re very serious about what we do. Everything has been structured there. So Signal is a frog boiling in an ocean that is warming or a fish being poisoned in an ocean that is being filled with pollutants. If we don’t stop this trajectory of the ecosystem, Signal does not survive, I would say, another year or two. Signal or privacy? Signal’s ability to provide robust privacy at the level that we exist to provide it. And that is for everyone at the application level. The issue here is not that anyone is disagreeing with me, right? This is very technically sound. Everyone who looks at this is like, “Yeah, you’re right.” Five years ago, if you introduced an architecture like this into a big company, saying “We’re going to launch a product that crawls everything, uses everything, is very, very unsafe from a security and privacy perspective,” you’d probably get fired. But right now you’re looking at a world — and I’m going to be really flat about this — where the tech companies, the big tech companies, have spent about $2.4 trillion on AI buildouts. So far, they’ve recouped about $1.5 trillion in revenue. They need 10X that to get to 30 percent profit. They would need to 4X that to break even. There are the jitters. The banks are getting a little nervous about these loans. The AI backlash is brewing. People are a bit tired of being shucked and jived. I mention that not to go into a tangent on the market, but because that’s basically the train we need to stop: this deep need to show a return on this investment and to make AI happen across the board — which is not me saying AI is useless. What I’m saying is it’s being recklessly shoved into systems that we rely on as core infrastructure, and it is fucking things up in a way we are not accounting for because there are quarterly earnings to report. And there is a need to keep the hype train moving given how much CapEx has been expended. Yeah. The reason I asked about whether Signal could last 24 months or whether privacy could last 24 months is that Signal feels like it’s built atop a cultural set of expectations about privacy. It has technical solutions- Signal is built to preserve the human right to private communication, which has been the norm for how we talk to each other for thousands of years. Well, this is what I’m asking about. That is a cultural expectation that feels under pressure. The Clinton administration in the ’90s opened the door for a tech business model that relied on surveillance and then telling everyone it was innovation; that’s 30 years of history, right? This is not natural. So that is the part that I’m kind of spiky about. I’m like, this is not like, “Culturally we were all made to have all of our data mined and collected by Mark Zuckerberg. Have you ever heard of progress, baby?” No, this is an absurd situation to be in based on a set of contingent choices that were in no way inevitable and are in no way inevitable now. So let me give you these examples, and then you can react to them. I will sit here and I will- Yeah, let’s get spicy. Let’s do it. Yeah. …stan for the tech industry in the form of these examples- I’m so sorry. …because even though I tend to agree with you, I think that human memory is not that long. We are in a moment where technical solutions to what would be cultural problems about privacy are attempting to redefine what we think of as privacy. I’m going to give you one example. I’m wearing this Apple Watch. This feature is off right now. The new Apple Watches have Siri Recap, where they just listen all the time, and they generate little recaps of your day. Yeah. And I believe at least one attorney general is investigating that because it’s bullshit. It’s a lot. And if you talk to Apple about it and you’re like, “Well, how should I feel about that? How should the people around me feel about the fact that my watch is listening?” They will give you a very complicated and very rich technical answer for why it’s okay: It’s going through the Secure Enclave. It’s not generating speaker names. It’s not full transcripts. It’s actually just summaries, and on and on and on. And then you’re like, “But that doesn’t solve the problem. How am I, the person sitting next to someone else with an Apple Watch, meant to object to the fact that you’re recording me? When am I supposed to know this is happening?” And this is just a cultural problem. I see this technical solution to cultural problems of privacy all the time. My favorite example is Meta glasses where people don’t like them; they call them pervert glasses. And Meta’s answer — I’ve seen Mark Zuckerberg deliver this to end a conversation — is: “Phones don’t have a light. When the Meta glasses are recording, there’s a light. Phones don’t have a light, and you’re okay with phones. You must also be okay with these glasses because they have a light.” I think you could probably drive a truck through this reasoning. And they don’t put themselves in a position to face questions about that, but that is an attempt to redefine privacy as we understand it. Phones don’t have a light. Well, I think one of… I don’t even know where to start because this is like- But this is the foundation. The cultural expectation of privacy is, to me, the first brick that lets Signal say, “We will have a structure that’s a foundation that insulates us from a profit motive. We will invest in encryption.” If you break that first expectation of privacy, then maybe you don’t have the political capital to force the tech companies to regulate controls into the iOS layer. So I’m just worried about that first thing, and I’m… Yeah. I’m worried that they will, because of the power they have over the ecosystem, and because we rely on three consumer operating systems: iOS and macOS from Apple, Android from Google and all the Android distros, and then Windows… And then there’s Linux, but Linux runs the backend, and let’s not get precious about it. When we’re talking about shit people use, these companies have extraordinary power to define and redefine the ecosystem in their interests. And no one needs an Apple Watch recording everything you say. That is not a human need. That’s not even a use case. That is Apple instrumenting technology people already use to acquire more data because AI is a data-hungry technology in this deep-learning paradigm we’re in, where more data and more compute equal “better models.” So every company that has that type of choke point control or that type of market already is trying to instrument their systems to collect as much data as possible in ways that don’t serve consumers at all. There was a toothbrush that came out recently that was like, “We have an AI-enabled flosser that’s filming your teeth.” And it’s- It’s Dyson. Yeah, Dyson. The pump broke, and it’s not on the market anymore. I’m sure, because it’s also… Even if the pump worked, that’s not for consumers. That is so the Dyson board can do a spinoff in two years and say, “We have the biggest collection of tooth data available, dentist-approved,” and sell this as a sort of commodity. This is an AI play. I understand those incentives. I understand why the companies are doing it. I think what I’m pushing on is: I agree with you that there’s a long cultural history of what privacy should mean. There’s an instinct about what privacy should be. This is why there’s a Flock backlash, right? Yeah. But every day I see the tech companies, the big tech companies, approach the cultural expectation of privacy with technical solutions. Phones don’t have a light is a technical solution to “you’re mad at us, we put a light here.” And you can’t put a piece of tape over that light if you’re a pervert. They’re trying to create a story that makes it okay that they’re undermining our shared social, cultural, economic, political expectation around our communications, and our ability to have a full, joyous private life. And they’re really fucking bad at it. I’ve never seen hatred of tech in my career that is as strong as this backlash. It is at the gut level of “fuck you.” Yeah, people are tearing down the Flock cameras. It’s partly because people are being treated like idiots. Those excuses are really, really insulting to anyone who is sort of aware and living. Like, “They don’t have a light, so it’s okay.” It’s like, “No, it’s not okay.” And what happened to popular democratic consensus? You say you’re sort of building technology to make the world better, but then you ship this stuff that is already being used to harass women. It’s already being used by… It’s a net negative to our social contract. It’s a net negative to our safety. And then you’re sort of papering over it with the thinnest veneer of marketing language. I want to elevate the human right to privacy beyond a cultural expectation that sort of changes. We’re talking about a business model that has accrued, in the hands of a handful of companies, staggering amounts of extraordinarily intimate data about billions of people around the world. And we know, through history, that’s exactly the kind of information that authoritarians, or anyone who has power over you and wants to coerce you, can leverage to execute social control. This is not funny. This is not a game. There’s a woman who spent a couple of years in jail because Meta turned over DMs between her and her daughter that showed her helping her daughter access and deal with the aftermath of reproductive care in Nebraska post-Dobbs. “Phones don’t have a light” — grow the fuck up. You’re going to take responsibility for this much of our shared world. You’re going to claim the ability to write our future, and that’s what you come up with? That’s the feeling that I’m sensing across the board. And I don’t know how such a democratically aligned — and I don’t mean the political party, I mean sort of democracy — kind of pushback against this… What is going to happen given almost the uniformity of people’s distaste for this? And then there’s the business model, the need to make this happen, and this sort of impoverished imagination among the kind of tech oligarchs around what our path dependency to the future is. So that’s the moment we stand in, Nilay. I appreciate that. I wanted to start there. I really do. If you don’t think that there’s a cultural or historical foundation for people to be angry about privacy, almost everything else falls apart in the context of this conversation. We might as well just let all the messages be transferred in plain text. But I actually agree with you. I think there is an instinctive desire to not be surveilled that extends beyond governments, regulations, or whatever. It’s just a pure desire to not have that happen, and you are seeing it play out now. So then I think the set of questions is: How is Signal built to take advantage of that political moment? How can you pressure the operating system vendors to not let agents run amok? How can you build encryption, which I know you already are, that can withstand the pressure from AI systems being able to crack the encryption we have? And then how do you withstand governments themselves, which are probably required to control everyone, to make the operating systems play nice? Well, there’s only one country whose government really matters here more or less in the context of tech and that coercive capacity, because these companies are domiciled in the US. And so we’re dealing also with a sort of geopolitical pull. I think on the question of Signal, we’re doing everything we can, and we’re doing it very, very well. We moved — and our blog post you referred to documents this — to block screenshots on iOS and Android. Apple just launched iOS 27. Siri AI, which uses screenshots to basically give Siri information about what’s on your screen when you say, “Siri, summarize this,” or whatever, would include your Signal messages if we didn’t block screenshots. Android similarly. Now there are even Android… There are sort of long-tail Android distributions that are happening on some Samsung devices that include agents that we can’t do that for. We’re also not able to do it on macOS because of some of the architecture, so macOS is less protected. This is the issue: We’re using the impoverished tools we have to do this job as well as we can, but we’re not being given good documentation. We’re not being given good tools by these companies. My engineering team had to do a lot of work doing forensic analysis to figure out how these systems were working because the documentation did not come to us. And this is so that we can protect military communication. It’s absurd that we are in this position as a team of 50. So Signal is doing what it can as a fish in this ocean, but we desperately need work to happen outside of it. Signal can do everything perfectly on the Titanic, but if we don’t actually figure out the ecosystem, the Titanic still goes down. And we are seeing financial institutions wake up to this threat. You have Chase blocking agents; you have a lot of concern about the recklessness here. You have the MPs in the UK who were just instructed not to install agents on their parliamentary phones because, “Oh shit, that actually kind of amounts to a breach of confidentiality.” I think there are a lot of other institutions… We may be the canary, but almost everyone who has a duty of care around confidentiality, who needs to ensure the robustness of their cybersecurity in their systems, or is a highly regulated industry that needs to sort of track things, et cetera, et cetera… Every government has an interest in pushing back on this. But again, what you’re pushing back on is that perilous CapEx versus revenue spread and the need to say you’re going to have to leave money on the table. You’re not going to recoup as fast as you want to. You may have to write some of this down because the way you’re trying to do this is too dangerous for our broader technical social contract. Let me ask you the Decoder questions quickly. You kind of got there with how many people you have now. The last time I talked to you, you were just into the job four years ago. Signal was about 40 people. It was like ‘22. Yeah, something like that. How is Signal structured now? You have the foundation. You were going to hire a CEO. Did you ever hire a CEO? How does Signal work? I mean, we have Brian there. Brian Acton is the founder of WhatsApp, and he came to work at Signal. Yeah. And has really helped bring Signal to where it is. It’s funny because Moxie’s at Meta now. Did they switch? I think Moxie… Is he at Meta? I think he’s helping Meta with some of the… I actually don’t know. I will not vamp on that. So it’s pretty much the same. Signal has around 50 people. We have a research team that is working really hard on cryptography, engaging with the cryptography community. Really glad to have them there around these new cryptanalytic results that have come out of the AI industry. We have client teams — iOS, Android, desktop — that develop the clients, and that’s a sort of forever job that requires care and maintenance. We have a core team that just works on our server, backend, and core libraries, a server team, and a core team. And then it’s about, I would say, 85 percent of people are core engineering, and then it’s a handful of people who do everything else. We don’t have marketing; we don’t have PR; we don’t have a comms shop. Everything else, we DIY or do it as scrappily as we can to keep our eye on the ball. The foundation is a nonprofit. You’re the president of the foundation. Signal LLC is where everybody works. That’s what Brian runs? It’s a liability structure. The foundation is tasked with a duty of care, stewarding the Signal LLC, which produces the Signal Messenger and all the good stuff you see there. But ultimately the Venn diagram is a circle. It’s the same people talking to each other all day, getting into the weeds. I appreciate that you’re direct about that because there are a lot of very complicated corporate structures to try to keep profit motives out of these companies. But here you’re like, “We trade a lot of messages; this is a liability structure.” I mean, I’m direct about everything. That’s my shtick. But yeah, that’s how we structured it. We are a nonprofit structure because then, as now, the way you make profit in tech is by collecting data. And then either you sell access to people, advertisers, data brokers, or are a data broker yourself, or you train your AI model, or use that data for inference on models you have, but that’s the business model. We’re seeing that supercharged by the AI moment we’re in, which is a surveillance business model that is antithetical to preserving the human right to privacy. The nonprofit is really interesting in that construct because you must obviously… The incentive exists. Whether or not you personally would ever engage the incentive, the incentive exists. You have a lot of data that’s moving around your network. Even if you just opened up the metadata the way that Meta does with encrypted messaging in WhatsApp, there’s some value there. I mean, they make a lot of money on Meta for Business, which is not as… Or sorry, WhatsApp for Business, which is not fully encrypted. Right, the messages are, but the metadata isn’t. I know you would probably not do that, but the structure is there to keep anybody from doing that, right? Yeah. I mean, we could decide to sell out, but we would not be able to keep the money. It would have to be donated to a commensurate charitable cause per the 501(c)(3) structure that we have. So yeah, it’s…And I think we should be expecting our leaders to engage more in what I would call humble structures that actually preserve the mission. I don’t want you to trust Signal because you like my vibes. I don’t really want you to trust me as a person without verification. Our code is open source, so you don’t have to trust me. We’ve gone to the greatest lengths possible for transparency, with reproducible builds where we can build them. We have pushed these companies to be more transparent. The Signal Protocol, our encryption protocol, is open source. Our implementation is open. It is formally verified, which means mathematically you can prove that it is robust. All of that so that we are modeling technology, core infrastructure, where you can validate it, not just basing it on vibes, marketing and trust. And given the amount of weight that Signal carries as a global infrastructure for human rights, we think that’s the bar. We think it should be the bar for much, much more. The fact that we’re just sort of trusting companies to do what they’re saying they’re doing without actually knowing, and our global financial systems, health systems, governments, and ability to socialize with friends are all dependent on that, is something we should step back and be more alarmed about. Yeah. How does Signal make revenue? You run a globally available service. It’s all- Donations. Donate to Signal. Please donate to… It is the end of the year, which is a tax- I don’t usually allow people to directly shill, but go ahead. I know, but I am so direct about everything else, so maybe I get… It’s a nonprofit. If you are in the giving mode in this giving season, you get a tax break for giving to Signal. I’m remote, so when people look directly into the webcam, it’s not so obvious. But if you’re just listening, Meredith and I are together in the studio, and she turned directly to the camera away from me to make that [pitch]. Yeah, I just QVC’d the [shit] out of this. It was very good. It was very… I appreciate it. Subscribe to The Verge, everybody. It’s also important. If you’re not in the US, QVC is a home shopping channel that the grandmothers love. The other question I ask everybody — and it feels like, boy, is this under more and more pressure for you personally over time. You have a lot of decisions to make. How do you make decisions? Instinct, and I pace back. I’ll be like, yes, no, need more information, quickly. And then I have really good people around me where I’m like, “Push me on this. What do you think about that? Give me more info. I said no, but that’s based on this kind of feeling, and I don’t feel like I actually have insight into this or that.” And so I sort of… It’s the reflex and then the interrogation process, and I delegate. There are a lot of people who know more about certain areas than I do. I’m blessed to have very smart people around me. So oftentimes I’ll be like, needs more information and that guy over there has it, and I would like him to work on that and come back to me with a proposal or an answer, and then we’ll talk about it. All right, let me put this into practice with the events of the past few weeks here. Signal is built on encryption. It is the foundational technical infrastructure of Signal that makes it all go. The past few weeks have been just a crazy set of very vague posts and statements from companies and governments about the threat to encryption and the need to move to post-quantum cryptography, what’s broken, and what might have been broken. What do you make of that, and how did you react to it as the person running Signal with a dependency on encryption existing the way it needs to? Well, what do I make of that? I was very frustrated because we have decades of practice among the security community, among those who are managing critical infrastructures, of what we call responsible disclosure. It’s a recognition of the gravity of something like a breach in encryption, the need to make sure that those whom it affects have the right information, the need for some space between the time that we recognize there’s a vulnerability or a flaw, and the time for people who can patch it to respond to it. We do that so we don’t create a huge panic, or have people rushing to patch systems in ways that could break them. You imagine, oh my god, the supporting beams of this house are going to fall down, and then people rush to replace the supporting beams, but they do that in a reckless way that actually collapses the house. That’s very similar to complex systems. If you just shove something in there, it can actually cause more harm. There’s an entire paradigm built around this, and what I saw was that these results are meaningful. It is meaningful to pay attention to what AI can do around cryptography, but these labs don’t seem to have knowledge or even curiosity around what best practice is here in the security world. So you saw the same kind of hype-based messaging, this vague posting, this irresponsible disclosure that caused a huge amount of speculation. And then you had the bots just lying. Why are you saying RSA is broken? You know how many hours that took from people who were called overnight to examine their systems? Nuclear plants, energy grids, our banking infrastructure. This is what we’re talking about when we’re talking about the hemorrhaging of trust in these companies. It’s not that what they’re producing doesn’t do shit. It does, and we need to take that seriously. But it’s the complete lack of curiosity and respect for established modes of building and maintaining complex technological systems that our world now relies on and just kind of vague posting. And then you had the NSA disclosure, which I kind of get. The NSA disclosure came out; it said everyone should immediately accelerate the move to post-quantum cryptography based on disclosure from frontier SI companies. Yeah, which we didn’t know. And then that was mangled up in “Is RSA actually broken? What is actually“- “Has the NSA had RSA broken for ages and now other people can do it?” This is a conspiracy theory that I’ve been hearing. I don’t know. I mean, it looks like the P-256 is the issue. It’s serious, but there have been warnings about P-256, which is one of our encryption algorithms, one of the ones that are used a lot. This is for the layperson, but when you put your email and your credit card into a website, it kind of secures that in a lot of cases, and it is a big deal that it appears to be vulnerable. Again, I wasn’t in these secret meetings. So I’m sort of- Right. I actually wanted to ask you about this. So there’s the NSA disclosure, and then Apple, Google, Meta, OpenAI, and a few other companies put out a statement saying, “We support what the NSA said. We’re accelerating our roadmaps.” And it just occurred to me: Signal should probably be in that list. This is a critical company in this stack of companies that relies on encryption. Yeah. One would think. Yeah. One would think. Have you reached out to any of those companies? Have they reached out to you? We’re in touch with some of them, but what we actually want is clear technical documentation. We are in touch with a number of cryptographers who have seen some of these results. Are they as scary as people are making them out to be? I think the Signal Protocol remains robust. We were post-quantum secure. We were the first messenger — encrypted messenger — to add post-quantum protection in 2024, and we’ve been updating that since. And based on the findings we’ve seen, we’re accelerating certain things just to increase our protection, but Signal remains secure. Yeah. But you think the disclosures you’ve heard from other researchers, other things might be vulnerable? I can’t vamp on this. I don’t have full information, and I myself am not a cryptographer. This is serious enough that I would want to increase my understanding more. I’ve heard a lot of things, but a lot of people who are very smart are still sort of fumbling in the dark alongside everyone else. On these issues in particular, I would again talk to Deirdre Connolly, Ian Miers, or Matt Green. Chris Soghoian is very good on this. He worked in Sen. Ron Wyden’s office for a long time and thinks a lot about how to do policy around security, privacy, and technology in a sane way. Great guests. They’d be great guests. There’s been some reporting that the NSA has actually done a good job here, that it’s been embedded with the AI companies. It’s understood the capabilities the models will have, that they have been holding back models with some of these additional dangerous capabilities, not just in cryptography, but in cybersecurity more broadly. That, to me, has seemed like wishful thinking. It doesn’t seem like the NSA is the best actor to be in control of everything here for a variety of reasons, but the notion that someone is in charge is very important, and trust is being obliterated. Everyone wants… Somewhere there’s a good father that will solve everything, and we can just go to bed safely. Again, it’s a wish maybe we all kind of share in a world where the wind is so cold, and the threats are so real, but it’s a wish. It’s not reality. And sorry, the NSA is not a friend to tech. They may be very capable in their cryptographic and cryptanalytic skills. They may be doing interesting research, but if you care about privacy and the robustness of these systems, I don’t know how you can square that circle. And look, this is a global issue. The NSA is the US’s intelligence agency, and that’s a really big question right now for me. I don’t want to dive too deeply into geopolitics. Insofar as there are a handful of AI companies, and they are based in China and the US, those with the resources, the cloud infrastructure, the platforms for distribution and data acquisition, the ability to finance and build these large-scale models, and the distribution again to move them- Market’s big enough to support it. Market’s big enough, and the global market is already sort of entrenched, already reliant on the infrastructure. There’s no such thing… AI is not a model. AI is a model running on infrastructure, so those things have to be coupled. You see reliance on these frontier models across the globe, but these frontier models exist in the US. So that becomes a very serious question, and I don’t think any responsible technology leader who recognizes their duty of care to a global market should be very comfortable with one country’s intelligence agency dictating terms. Again, looking at this CapEx versus revenue skew, I think there would be people who wouldn’t be too unhappy if the US government stepped in as a sort of force majeure and was like, “Oh, you know what? Soft nationalization. These things are too dangerous. We as the government are“- This is where the AI labs at least talk a big game about this. You brought this up several times, the idea that you’re going to have to make less money to protect some values that we share. It’s been a theme of this conversation so far. You can have a good life, baby. Learn to dance. Well, let me ask you about that. So far, the idea that we should regulate the AI companies has basically just hit the rocks over and over again, right? Yeah, except they’re like, “Stop me before we kill again.” But then any regulation gets stabbed in the neck in 13 seconds. Yeah. Yeah. This might be the one that does it, right? There is broad political pressure to protect our privacy. People are tearing down the Flock cameras or voting them out at city council meetings. People are pushing back against data centers. The American people, at least, seem to see it; they voted that way most recently. The regulation here would be: you, at the operating system level, have to let some apps opt out of data collection in some way, right? Absolutely. Like, “Do not touch this“- And that means you might have to make less money, that there’s another value in American society that trumps your profit motive. But that means, I don’t know, some venture capitalist is going to go on X and say, “Well, now we’re going to lose to China because Apple can’t look at Signal.” And it’s going to be 45 paragraphs, and no one will read it because you got ChatGPT to write it. My agent will read it, and then it will send me a summary in the morning. It’s going to be great. This is part of my job: to be aware of what they’re saying. Agentic centipede. There is an incoming Congress, right? There is, there is, yeah. One that might be interested in this kind of regulation. There’s political will. Are you in these conversations? Are you saying, “Here’s what a rule that would apply to iOS, macOS, Windows, and Android to protect Signal would look like. Please pass this.” I mean, we have a very simple request, and it’s that we need a robust opt-out that Signal developers can flip to say no AI access. Yeah. Full stop. And every other developer. No screenshots, no data storage. No screenshots. Do not scrape the screen pixel buffer. You cannot reach into the file system and then… Wasn’t there a breach where the NSA read Signal messages off notifications? Can you stop that? That was an Apple bug that they then patched. Okay. Yeah. All of that, right? Yeah. And it may require re-architecting the way operating systems work to actually sort of verifiably prevent that. So yes, we want that. We think that- Do you think the operating system vendors will do that in the absence of some regulation? I think if the financial sector, or other sectors, begin to push hard enough, perhaps. But it’s going to be a fight again because that is their data collection platform. The reason- By the way, there are a number of Apple executives who are screaming that that’s not their business, but we’ll just set that aside. I mean, there is no AI business without data. So riddle me that, brother, because you’re probably a man. I don’t know. Well, this is why their AI is so bad. This is the tension at the core of this. Everyone can sort of profess a love for privacy, but there is a tension here, which, again, I’m not saying AI shouldn’t exist or that it doesn’t have significant capabilities that we should be leveraging for good things. But I’m saying we need to be adults about this and actually understand the cost of what we’re building. The trade-offs and where it does and does not belong if we want to preserve, I don’t know, something casual like fundamental human rights, and the ability for independent developers to continue to exist at all. Because let’s turn the ratchet a little bit on what we’re seeing with these agents in the operating system. We’re looking at a world similar to media and publishing where, in the future, I foresee these apps almost no longer existing. You have an AI shim. You’re just talking to your AI; you’re not going to Signal, you’re not going to Spotify, and you’re not going to Gmail. The AI is treating these like data wells it reaches into, and you have made these operating systems into extremely centralized and powerful intermediaries of everything else, where there’s no real point in developing an app. You’re just hooking up an API to an agent. And this is the play that I see from these operating system vendors. They’re like, “Okay, we have this control. Let’s become the super app for everyone and everything with the type of data collection capabilities, the type of triangulation capabilities that we’ve only been able to dream of in the past.” It’s really dangerous and economically dangerous as well. What the fuck is a startup in that environment? It’s funny. The exact same story told from a different perspective is that a series of CEOs have come on the show and said, “Actually, our platform is just a database for agents to access.” Sundar Pichai looked at me and said, “Well, the web is just a series of databases.” To me, that is just an incredible flattening of the world. Also, I’m not sure what I would do with my computer in that world. Do I just take long walks? I mean, this is why they’re trying to make these little gadgets, like… The Muse charm. …an unsexy pair of glasses or some fugly necklace that we’re all supposed to think is cute. Because they’re trying to move into this kind of… But again, I’m not going to… Signal is spending $50 million per year, which is our annual budget, give or take, to pay developers to develop across these platforms, so we’re a database for agents and can’t uphold our mission? No. I don’t know what- You’ve mentioned the government several times. Signal’s bipartisan, right? The last time Signal was in the news was because members of the Trump administration- Look, everyone wants privacy. So they must know, right? This can’t be a partisan issue. They must know that this is a threat to how their own messaging platform uses… JD Vance is on Signal. I would- Is he pushing for this kind of regulation that you would do? Well, I don’t… If you didn’t know, now you know. And I will say I have been, I guess, a little bit surprised that even when I’m talking to engineers or tech people, it’s not that they don’t realize that it’s true; it’s that they hadn’t thought of it that way because we’re focused on the shiny thing, but we’re not… The AI narrative is really missing technical depth right now. And the AI euphoria — this kind of effervescent hype in these rooms full of investors and tech executives — it’s the least reality-based conversation I’ve had in tech over my 20 years. It’s almost as if AI were some sort of godhead down from the mountain, the way people talk about it. And then there are infrastructure costs. There are data centers, but those are almost… They’re kind of hand-waved as things in the far distance. And when you begin to get down to brass tacks — this is how it runs on the hardware, this is the amount of memory it takes, this is the inference cost, these are the number of models that are running and orchestrated this way to run the agents — it’s almost like you’ve sort of taken air out of that. Then people are like, “Oh, shit, I hadn’t…” And some of these, frankly, are people who taught me technical fundamentals 10 years ago. We’re in a strange moment right now for that. So when I do talk to regulators, a lot of them, I’ll be explaining what an operating system is and how it’s the ocean we all swim in. And they’re like, “Okay.” But I think the marketing, and the agent being an everything-and-nothing term, and just the way people have been pigeonholed to accept or go against the grain, in a kind of risky or uncomfortable way, and the idea that AI is inevitable.. That this is the path, and agents are going to be everywhere, and buckle up. And that the invariable is agents everywhere, and everything else needs to just shape itself around that. They’ve kind of lost sight of just even like, “Okay, what is an agent? Where does it run? What does it do? How does it get the fuel it needs?” This is great because I started with the culture of privacy and I wanted to end with you on the culture of tech. You were at Google for a long time. You were an AI researcher at Google. You left Google over the things Google was doing. There was a culture of employee activism at Google for a long time, of saying, “We will and won’t do these things. We’ll have robust debates inside the company.” You can feel how you want to about that, but I could see, at least from the outside, disagreement inside of Google ebbed and flowed, and there was a time when it was quite high. I don’t see that inside of these companies anymore. There’s a culture of, like, how much of humanity will we transfer into the machine god? And that is a debate that happens. But are we doing the right things? Are the downstream effects on regular people acceptable? Are there risks of reading every piece of data on a machine so that the agent can be more powerful? That all seems to be set aside. There isn’t that argument about it. And instead — and I know how you’re going to react to this, but it feels true to me — we have a handful of guys who are the embodiments of the biggest companies in the world with the most capital, and it’s like their personal debates on X will decide the fate of humanity. And that seems utterly disconnected from everything to me. That also just feels like a new culture in tech. I know you know a lot of people who work in tech. Is there a reason they’re not being more vocal that this isn’t how these companies should work? Because at least Google, for a time, was vocal about the things the company could and could not do or should and should not do. Yeah. Well, I mean, I think the companies don’t put up with the kind of robust debate and pushback that was… It was part of Google’s culture, and we also pushed it beyond that. We literally organized against using AI in military contexts 10 years ago and now- Yeah. And this was a condition of the acquisition of DeepMind, and they rolled right over it. They rolled. I think we were right. The Maven system was what we protested against because it was Google’s contract with the Pentagon to build machine vision systems for surveillance and targeting for drones for the US military. Palantir got the contract after Google dropped it because thousands of people across Google were like, “This is unsafe. This is yoking the interests of a massive US surveillance company to a very lethal military in ways that are extremely dangerous economically and in terms of the interest convergence there. We know these technologies are not accurate. We know that they will reflect the flaws in the intelligence and the data they’re fed. This is a real problem. And this is a line that Google crossed.” And Google ultimately backed down and dropped the contract. Palantir picked it up. Now, I’m sure many listeners are familiar with the bombing in Iran, the Minab bombing that the US perpetrated, which killed around 70 young girls at a school. The biggest casualty of children perpetrated by the US, considered a war crime, et cetera. You killed a bunch of children. That was a product of the Maven system, and Palantir now has that system. It is doing what it said it would do, but exactly as we predicted a decade ago, it responded to bad data that it was given, which had an outdated map that was pumped into the Maven system. The Maven system sort of, I don’t know, synthesized this data. The map had identified what was a school in 2026 as a military site, not a school. It identified that it was a target and then put together whatever the stages of the kill chain are; that school was bombed, and hundreds of people are heartbroken. That’s the issue there. And I think that, again… I’m going into depth here because of what we were doing then in that culture where they hire smart people. That type of interrogation, that type of criticality is what helps us sort of polish our systems so that they work, so that the technical systems are robust, so that we’re not missing anything because these things are complex and they’re hard to build. That was a very highly technical debate that was very well-informed by the experts. We have now moved away from that in service of sort of hand-waving and vamping, where you have Alex Karp at Palantir going on various platforms and saying America’s strength is that it’s compressing this kill chain. So there’s almost no time between the identification of a target, targeting it, and trying to kill or destroy it. That is what we saw there: that this is sort of bravado and vamping, and a very unserious position in terms of very, very serious technology. And I think what we’re seeing with the backlash is that the public is just sick of it. Last anecdote to end this: I was on Lafayette the other day in New York. This is a tony block of downtown New York City. I’m getting coffee, and there are one hundred people who walk by with a protest. I’m looking over, and I’m like, “What’s going on here?” And it’s an anti-AI protest. I don’t know; one hundred people organizing in New York and going to a protest is not that big a deal. People do stuff all the time. So I’m not like, “Oh, this is a sign of the times.” But what was a sign of the times, what really struck me, was that out of three separate shops on that one little block, people are streaming out to scream, “Fuck AI.” There is this libidinal sense in the air right now that people are just sort of really, really tired of, one, being talked down to and insulted. And two, not having the most basic questions answered. Not feeling like technical leaders are actually taking the gravity of their positions, the gravity of the systems they’re building, and our dependencies on them, seriously. But let me just make the comparison or connect two dots here. We started The Verge 15 years ago. This feels like a lifetime ago. Forty thousand years ago. I was a younger, more optimistic man back then. This is the time of great excitement about startups. Tech is going to save the world. It’s the end of the Obama administration. Working in tech at that time, getting a job at Google in New York City at that time, made you a hero. Yeah, I was there. I was there. And that created a culture inside of those companies of debate. How will we change the world? It was very millennial optimism. It was a whole thing. Now, working in these companies makes you a villain, but they all have the same internal dissent. They have the same connection to values. What brings that back out? What makes the companies more responsible citizens inside of their own cultures? Or is it just… The fact that YouTube is owned by a defense contractor just boggles my mind every day. Once a day I think to myself, YouTube is owned by a defense contractor. Twitch is owned by a defense contractor. This is crazy to me. And it doesn’t seem like the companies experience that same whiplash in what they are or what their values should be in a way that, maybe 10 or 15 years ago, they were actively thinking about or openly thinking about. Yeah. Well, 10 or 15 years ago… Look, these are publicly traded companies. They’ve got very little room to maneuver. They’ve got to meet or beat market consensus. They have to always report growth, optimistic revenue and returns, and tell a good story. And if the executive team today at Google said, “You know what? Our values matter. We’re going to take a loss on that. We’re not doing military contracts. We’re not going to ship any technology we haven’t rigorously tested, and that’s going to slow our release timelines down by two years, et cetera, et cetera,” the board would remove them in 15 seconds. In some sense, we have entrusted the building of our critical infrastructure to an incentive model that is very perilous here. This is sort of like shareholder-driven quarterly returns. Publicly traded companies should maybe not be the ones who are in charge of this type of serious stewardship. And 15 years ago, the decision between “Do we leave a military contract on the table or do we move forward with it?” was much farther on the horizon because they could still report big quarterly returns. They weren’t choosing between the bottom of the barrel, so to speak. But if the incentive structure is revenue and growth forever, ultimately, you’re going to hit a point where it is revenue and growth and the bad decision, or no revenue, no growth and the good decision. And if you don’t have regulatory safeguards or some sort of normative force to curtail that, which is where democracy comes in, we’re seeing the collateral consequences here, and those companies’ cultures will shift to accommodate revenue and growth forever. They will quiet dissent to accommodate revenue and growth forever because that is their primary objective function, to put it in machine learning terms. Everything else is subtended, and that is a core problem we are facing and why we absolutely do need intervention. And it’s why the next time I see a principles document that’s AI-written coming out of these companies, I may just jump out of the window of The Verge office here in downtown Manhattan. Again, we need to take this very seriously and recognize these incentives might not be the right ones to entrust with something as precious and important as the infrastructure of our lives, economies, and political functions. Do you think privacy has the cultural and political weight to force some regulatory change here? This is my last question for you. It feels like the one that everyone agrees on. Yes, because privacy is your banking data; it is intelligence information; it is government secrecy and confidentiality; and it is ultimately something that everyone cares about deeply. I know that people can hand-wave it with “I don’t have anything to hide.” That’s simply not true, because I’m going to do the little thing that I do that gets it in the gut. Every single message, including drafts of messages that you erased, is put on a database, and you’re walked into a room. Somebody brings up the database on the screen. You can name-search any email you have ever written. You can sort of summarize that because they’ve hooked up an LLM. Everything for the last 20 years, Nilay, is on that screen. And the person who walked you into that room says, “Now we’re going to send a link to this database to your in-laws, your husband, your church, your job, everyone who works at Vox, your boss.” Name all of them. They’re going to be able to see everything you have ever written, every shit you’ve ever talked about them, every weird side comment to your best friend that you wish you didn’t make, every complaint about your wife, whatever it is. What would you be unwilling to do to prevent that being sent? That is why this data is so sensitive, because very few relationships would survive if that were sent out to everyone. And that’s what those with power over us understand, and that’s why the Stasi was able to operate with such exacting social control. That’s why it’s able to turn a witness. And that’s why you’re able to coerce people if you have intimate information about them that you can weaponize against them, to poison their social life, poison their ability to work, poison their standing in the community. That’s what we’re talking about. Everyone cares about that. We’re not talking about something dry. We’re not talking about ones and zeros on a database — or we are, but that’s a very flat way to actually illuminate how important privacy is, and why, again, it’s a fundamental human right. Usually I end these conversations by saying, “What’s next for Signal?” But I have to go and throw my phone in the ocean now. So, Meredith, this was great. You should come back soon. Lovely to be here. Always a pleasure. Thanks for the rigor that you’ve been upholding in this kind of washed environment, Nilay. Thanks, we’re doing our best. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
+            "source": "The Verge",
+            "sourceId": "the-verge",
+            "sourceGroup": "tech",
+            "publishedAt": "2026-12-17T15:00:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:36.019Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "oem",
+              "platform-partner"
+            ],
+            "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms.",
+            "id": "a9"
+          },
+          {
+            "title": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China - Chosunbiz",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmtDdmRRYjh6U3I4NEJ4dlBIeXpnbVlHT2FOUExvcG9Pc2w1U0NPbzRxRDhmTWlBcV9fSHpjWHBKYjBQb3RURGxodnlEWmNzb0l3RU8wcEU2ekpDZXI2MF9KaUFDcnctM3Q2X1ZlZkc5R0Raa25xekY5Ymw5OVJHY2lHVEJmYWZ00gGcAUFVX3lxTFBzMlRQQTRFcThCT25zZEZIYlN5UW8wazlYQmE1WWJjR0ZYTDBnSl8wTF93S3ZWc3AxWk10Q3YzQS1DSmZfV2lxVEZ1aEQ5cnlIeHlNdS1zcTJuS0J6OGt3TnVpNi1XbTc1S2dfbDZkX3lJY0RITUhfN2lXUUNvWlAwcjh0X2tqelFFZTdGYjZfN0h3blRaMlg3dWdaWA?oc=5",
+            "description": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T15:00:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.261Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Chosunbiz",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
+            "id": "a10"
+          },
+          {
+            "title": "Report: NSC Pressed Lutnick on China Chip Smuggling - Newsmax",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmo2T09XT24weFdEUzBoN0R1eFJ4d0pxbVpPdENIQTl4WTQwMl8zSlhjUllLNGRnMDJtVGhSWVg0bjM1bU1PM3dVakljYnkzT2VrckRtSHJyR1JFdkxIZk5STm1FRU1ubE5DSEpGRm8wLUFZSndFLWZLYnMwQkNwYTF2VDBhOENFWlMyVA?oc=5",
+            "description": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T14:37:42.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Newsmax",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
+            "id": "a11"
+          },
+          {
+            "title": "Lutnick Defends Record on Chip Curbs in Fiery Start to Hearing",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
+            "description": "Commerce Secretary Howard Lutnick struck a combative tone in defending his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from President Donald Trump and toward the previous administration.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T14:23:44.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.427Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Commerce Secretary Howard Lutnick struck a combative tone in defending his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from President Donald Trump and toward the previous administration.",
+            "id": "a12"
+          },
+          {
+            "title": "Trump Is Cracking Down on Chip Smuggling to China - RealClearWorld",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFVBa2psaEVrVlB0aXR5NmZQNzd0UzVXbGVkMktzdzZjZ2l6NFVtYjFMYmhnVjRLenl2dFViMXRHYlMwUk53WE5WUDhUc3FQc1hTNXVyUERWa3VybHVfdDhYWDduY051eFNBUTRydjhsTHdIVWFSazBaWUliNzhBdXZWYnZtYWFGMFJFbTdsd3F3N25LMUVUWlJOdzIwRDhucEQ2RmR3Tjh6NzJvelUwV21iNA?oc=5",
+            "description": "Trump Is Cracking Down on Chip Smuggling to China RealClearWorld",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T13:51:53.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.261Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "RealClearWorld",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Trump Is Cracking Down on Chip Smuggling to China RealClearWorld",
+            "id": "a13"
+          },
+          {
+            "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+            "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+            "description": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T13:22:18.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.134Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+            "id": "a14"
+          },
+          {
+            "title": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
+            "description": "Hon Hai Precision Industry Co. said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia Corp. chips to China, adding to concern about smuggling powerful AI semiconductors.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T11:45:16.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.427Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Hon Hai Precision Industry Co. said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia Corp. chips to China, adding to concern about smuggling powerful AI semiconductors.",
+            "id": "a17"
+          },
+          {
+            "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+            "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+            "description": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T11:40:02.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.134Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+            "id": "a18"
+          },
+          {
+            "title": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb280aEhLWUIxejVJMDVlb0p5cHVPcDZvM0VjdVVDSW0yQlRfMXVTcXEzTWpSdGRLS1U0MU9xMlhkaXQ3RV9EWkF3SjRIaWRMdVJDdFRhakdGYnFpUTFXRUprS3J1c1NJSWJyS0tWVFhOYjJQRUN1OGxEZWdQRXA1aG82enBJeE14MW1kc0twazYtX21Ya2haa2JYOEd5Tk9rNHIyS3Y3RFFnWlNpRHlkcWEzVnFGcWYzU1VSNGFoeVJDVndTbEdyMmY1UQ?oc=5",
+            "description": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling WSJ",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T10:00:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.261Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "WSJ",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling WSJ",
+            "id": "a19"
+          },
+          {
+            "title": "State Department Exposes Nvidia Chip Smuggling Into China - cwibc.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VSVI1TmdiZVdJdGlRNkhwTDlFc1JKRVAwUUxaSE5qYi0yUkMwWWtiWW1HZkgyeV9kWlFuREJHZTdzQjlwVjYxcGFnV21HZkp0NkRVUGJsZDdYQUtfQ2Jr?oc=5",
+            "description": "State Department Exposes Nvidia Chip Smuggling Into China cwibc.co.id",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T09:52:28.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "cwibc.co.id",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "State Department Exposes Nvidia Chip Smuggling Into China cwibc.co.id",
+            "id": "a20"
+          },
+          {
+            "title": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China - Yahoo",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxsdTZ1bnV2RjMyaFdvbW9CMVVnM0x1MklCM2Q5MnduN1lqaGZBWXItR3ljbExxdWZlVWt6eF95cmtQQTQyZC1EWEtPbFRWQXE3UzgtT2MxbWxpUE00R1YyMXNJY1dseUtiekNPNTVSYlNjR2VfOGxoc19hbG56ak9DVk1XU0I3UzZVa1pyMm80M0lfcnRITA?oc=5",
+            "description": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T09:20:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Yahoo",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
+            "id": "a21"
+          },
+          {
+            "title": "State cable alleges $1.2B Nvidia chip diversion to China - AI Weekly",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmRvSDBVVzFxWUhJZW44R200RVZqUVBnTGFVZ1IwcFFyLVI1anVvNWtfUllSNGFsUHNpaGpwcjJvLW1sTWRKTHlheTViMzZwcXl3VVR6TDNrU21Xc2tnc2thU3BTSWl0ZVZ0UWh5bDY2dEFsZWpIYnk1YUlYRVNSRzc1a2VRTHNP?oc=5",
+            "description": "State cable alleges $1.2B Nvidia chip diversion to China AI Weekly",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T09:12:01.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "AI Weekly",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "State cable alleges $1.2B Nvidia chip diversion to China AI Weekly",
+            "id": "a22"
+          },
+          {
+            "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - AOL.com",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53ZVU1VkVWYWNDNnM5NGhwZDc0VE91VXRDMnc1Wkh4UE4xMUN2bzh3NU93LWk2blpKZHdIT1MxMmJiQTZzUjl2V0JROGJYOXhOMXFaSzJ0QkdRcldtODFvUy1Ud1RnTFhjd085REVUWG5PcHRzdm05UloxTWo4dw?oc=5",
+            "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T07:48:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "AOL.com",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
+            "id": "a23"
+          },
+          {
+            "title": "Sen. Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing - AZ FREE NEWS",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ09WYl9TdHBYZy0wV0VyUkpFU3VYc2o2QXNjZ21pVmdBQmR6MVhWSGhGbFhDZGpGeExBVy0zN3FwWTJfdGFCYnROU1lqSURnal9IVm54dDlOdGt1OE43U1hldTM0WEowczdlX1VGVE9MTThfTUlaXy1MbTZTTjR6M2VYYU84Mmw5Z3RUT0pWSEIzLXluT3Iza2hyQXdnQ2xIWHZKZFhiS3VDUjljdVNUMDkwU0E?oc=5",
+            "description": "Sen. Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing AZ FREE NEWS",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T07:18:46.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "AZ FREE NEWS",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing AZ FREE NEWS",
+            "id": "a24"
+          },
+          {
+            "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRVpvbldGUjVreHp0dUl3OVpQMFFjUWFwelg5bnJfRDJpakUya2NFSFdKYlRnY1dEcTRoVnU1cU9QMlQ0QkNQVFozZ1BydlBmWlh0WmJXZ0ZfX2ZXbkFrTk4taC0yajV1UkF5Vkc2VjFRWEFlVW5wMXhKQUF0alUwc3UzVl90SXRJNGpjMUpxcGdMSHdhVmM0d0R4Z3N2d2J0NG11a2hqRWVRYk9CLTZEbVUzeGQzandTTEZiODJJTFdnRlF0XzJ5bTBYZ3cxNFRELVVjUnU1WnZ6OFNOVlA0UmZxa0ZGa2tLSm5lb0NDTjhKc2RLVGZGT01YSzQ1QQ?oc=5",
+            "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks TradingView",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T05:48:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "TradingView",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks TradingView",
+            "id": "a25"
+          },
+          {
+            "title": "Jason Crow Criticizes Trump Administration’s Handling of Nvidia Chip Exports as He Raises Concerns Over Risks to U.S. Military Personnel — “Directly Jeopardizing Our National Security” - NewsBreak: Local News & Alerts",
+            "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOSXZsWVZ6ZTBKVnV0ZjdRbVNUa0tsa1ZSajJhVlEyT3h4aVNkREhDMGVwTjNzTzdCTy1LcnVFU2Q5V2JSYTVkNy1sREZfejNHUXU1MnRBN1RrcjBJcWliOUdUWWV2cEVEcVphVVZtMUlHMVFWUExVUUg3SDNIZUdYMjFaRG5VQ05ZdDc2ZzBIbE04X1k3R2NHOEl2WmJVRnczZnlhZ1hEeEVNQjlGc3lyQ0tsd3BnMmlFVjlmZi1EcVQwZE1fckxmS1dIYllQRVdSaXJDbFZyN1BXM18ta25hYjhRd0NFUXNHZno1ekw5bEt2RGFQWWxhbi0wQ1dvNExUVzM5MkVmRUF3Ti03dDk4UUx4Z0Zob2VXQmZmZlVPUHdMb3pHMElHTEpvM3RUdHZkZHJBc0Y1YVltS181bHQ4UUdMV1dNZVhQRlFxcV9Jc0h6Y1BoYUtqR2JzR3hOczg?oc=5",
+            "description": "Jason Crow Criticizes Trump Administration’s Handling of Nvidia Chip Exports as He Raises Concerns Over Risks to U.S. Military Personnel — “Directly Jeopardizing Our National Security” NewsBreak: Local News & Alerts",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T04:32:46.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Jason Crow Criticizes Trump Administration’s Handling of Nvidia Chip Exports as He Raises Concerns Over Risks to U.S. Military Personnel — “Directly Jeopardizing Our National Security” NewsBreak: Local News & Alerts",
+            "id": "a26"
+          },
+          {
+            "title": "State Dept. Warned of Massive Nvidia Chip Smuggling to China - Newsmax",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWo1SkdqUkc5MnY5ZEMtQXBWRGdEVm1QME9kTjBzOXJUOTNsQ2w2OGI1Q0c4ekhhVFJSOXRqQlY5WHNKY1JaekVSQmdYdXZ6blFoSFhablF5bHBlckNUdXYtalRnb2IzTndqWkc1endXbnVCVUFHMFhvRWNlc1A2Z2pPLTVwcEp2ejN3X3lHTXdJMHhSbW1aRkdvYTZUVzdpRl91dXBRM3N5WjNUd1E?oc=5",
+            "description": "State Dept. Warned of Massive Nvidia Chip Smuggling to China Newsmax",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T23:06:21.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Newsmax",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Warned of Massive Nvidia Chip Smuggling to China Newsmax",
+            "id": "a28"
+          },
+          {
+            "title": "Howard Lutnick defends export control record ahead of Thursday Senate testimony - Cryptonews.net",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XVk1wTVRlNUtEMW9zSTNwUmNCRVJzYjZSSW92MG15ZFhKczdENUVXel9NdWJyYUx2YVdZN3BsQ2ZEYlZNOWFpbHFmLTRTalljRzhaT2Z3?oc=5",
+            "description": "Howard Lutnick defends export control record ahead of Thursday Senate testimony Cryptonews.net",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T22:03:39.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Cryptonews.net",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Howard Lutnick defends export control record ahead of Thursday Senate testimony Cryptonews.net",
+            "id": "a29"
+          },
+          {
+            "title": "New details emerge about illegal Indians’ $200M Nvidia chip heist in California that sparked national security fears - New York Post",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeWFCSEdZcFJELWRINGZLNG5kV0pvcy1kaHktMTVQSWw4Q0NhSXpOYUpuWUk1aXNqQjhtcksxMVdYa3JWWmxaLXJwdVZqdkN2bUhxb2NGaHJOSFBtbTZDRklQTFBGVnJhS01nRUpKTWxkTjhRdXZJRERaRDFic3FhZVd3V0gzT3VaRXhpN2I5UmczMk5YdG9qV01jSURZMnFodVVQdg?oc=5",
+            "description": "New details emerge about illegal Indians’ $200M Nvidia chip heist in California that sparked national security fears New York Post",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T21:35:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "New York Post",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "New details emerge about illegal Indians’ $200M Nvidia chip heist in California that sparked national security fears New York Post",
+            "id": "a30"
+          },
+          {
+            "title": "$200M Nvidia chip theft in IE raises fears of wider trafficking operation, national security concerns - ABC7 Los Angeles",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTEJBUTVLVW55aWlrMy14aTBhcHZ5UHQ4cmV3YVRCNm9BMEpyZ2gwVEhocFNIVndKSUJpVGFXdzlKZ1BsOVc3OVBuMGpJakYzUVZ5TUdSeHhhLWlPLTZZMmo4UmExMWRYWGxCYndPNTZzSDFqakNWVFNQRmJuX19uTW5SUGFhOHE0b1EwOUFFOXdDVjZEZmJKLWhXbXFzWmpzOG53?oc=5",
+            "description": "$200M Nvidia chip theft in IE raises fears of wider trafficking operation, national security concerns ABC7 Los Angeles",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T20:37:42.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "ABC7 Los Angeles",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "$200M Nvidia chip theft in IE raises fears of wider trafficking operation, national security concerns ABC7 Los Angeles",
+            "id": "a31"
+          },
+          {
+            "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
+            "url": "https://247wallst.com/investing/2026/12/16/qualcomm-could-be-the-sleeper-ai-winner-nobody-saw-coming/?.tsrc=rss",
+            "description": "Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second act that few investors are pricing in?",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T18:06:48.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second act that few investors are pricing in?",
+            "id": "a32"
+          },
+          {
+            "title": "Export Control Agency Fast-Tracked Nvidia Chip Licenses - Political Wire",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmVRdG5HZVVETUhONGhNWno5MG9vaVV1V01vM1JfZWdibE9sdjlHY2twbzRNZnV1enh5dGJPMVd0NDRNTDMtS0JvOGpSMXV0SkdjN2lmSkhDZ3dFNFAxcTZqVWU4bjBSVVMzTmsyVW9PUFlLYXRhbEVhTjRYMkQwRkx6SGYxR1lnN1B6RzNQQWRTS29vZnNZQw?oc=5",
+            "description": "Export Control Agency Fast-Tracked Nvidia Chip Licenses Political Wire",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T17:29:01.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Political Wire",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Export Control Agency Fast-Tracked Nvidia Chip Licenses Political Wire",
+            "id": "a33"
+          },
+          {
+            "title": "3 US Chip Equipment Stocks Retail Investors Are Watching After Export Control Scrutiny - Simply Wall St",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWXJSaklzSmZ3eUlhaWV5T0EtT2FmcnpNaGxRcDdieXlRM0RrTVB3MllxOFVnVE80TmkwdG5lWlVqY2xEcEtDYWJPZjRtd0x6c3BGS05jZWtlaExia0xBNXhXbWNvdFdGR3JFWk03TVRhSTl3Z3VaRTNwY2ZIRjMyQk93MGFNaWkweUdDVnZvYkdtUmNTWlEyYUVTcEw0TnVJenczaHZyend1V2EzazNvTlRmcm9GSHhoazg3OUR3TGd1eDhGS2YtVENMbXVzeWlUUlA2U1NIbnZ0QdIB3wFBVV95cUxNT2p4RXVEYjZTTFllQk9CU2xUT0dxV05YaDhoQjJ6RGdFZi1WbGZWU09mWmtPeTgwajZOdjZ0clFMUHA1S216YUtMcHJ2c0FFZWl6Q2hVVFd5QjRFMmlTLWZzLW9QOFptZTFMVjllc0hicUNEY1FsN2hla1MyMUpGajNWRUlvemFVLXlRb3ZVWnpVQTBzZ2M5MHBmdG9mejhTYjJSQzBtSkJNMVl5ckZiUDhzWnZOV3Jpcksya3ltenYwalBVZUdHNVJGVC05am5Nai1vQUllS2pLV3JvNkVz?oc=5",
+            "description": "3 US Chip Equipment Stocks Retail Investors Are Watching After Export Control Scrutiny Simply Wall St",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T17:11:59.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Simply Wall St",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "3 US Chip Equipment Stocks Retail Investors Are Watching After Export Control Scrutiny Simply Wall St",
+            "id": "a34"
+          },
+          {
+            "title": "China Warns of Retaliatory Measures as US Tightens Global Export Controls on Quantum, Semiconductor Technologies - Tekedia",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaVprdnlQSlNuNFZZUDVZRWVtSFZfUWZIaDQ2X0huMHladVBBaGN6enc5d3FpeUVPWG5DbDExSGs1VTlSa0VGRUU3LWhQT0p2NXRBNjJNRHdjbHZoV2hTVEN6THgzQTZmSXBzYzNfM3E3cnRXNXBzYVNQbFZlYzNmZko4SGJLcWp0RXpoUmhyQ2ZQR1h2anFfbVVnSHhQRVhxbnd6NVFUQ20td1pLcm5GYXpYTTRycVpkcEhnUVhDYlpxNFcwYk1nQjJPblJDekxjVFE?oc=5",
+            "description": "China Warns of Retaliatory Measures as US Tightens Global Export Controls on Quantum, Semiconductor Technologies Tekedia",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T16:57:56.000Z",
+            "fetchedAt": "2026-12-17T16:57:42.262Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Tekedia",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "China Warns of Retaliatory Measures as US Tightens Global Export Controls on Quantum, Semiconductor Technologies Tekedia",
+            "id": "a35"
+          },
+          {
+            "title": "Year in review: National security concerns reshape global trade secret enforcement&nbsp;",
+            "url": "https://www.iam-media.com/trade-secrets/article/year-in-review-national-security-concerns-reshape-global-trade-secret-enforcement",
+            "description": "From landmark criminal convictions and tougher enforcement to new sanctions and anti-espionage reforms, 2026 saw major economies in the US and across Asia step up efforts to protect sensitive technologies and industrial know-how",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-16T14:34:35.000Z",
+            "fetchedAt": "2026-12-17T16:57:38.150Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "From landmark criminal convictions and tougher enforcement to new sanctions and anti-espionage reforms, 2026 saw major economies in the US and across Asia step up efforts to protect sensitive technologies and industrial know-how",
+            "id": "a37"
+          },
+          {
+            "title": "QUALCOMM Incorporated (QCOM) Is a Trending Stock: Facts to Know Before Betting on It",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-incorporated-qcom-trending-stock-130006253.html?.tsrc=rss",
+            "description": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T13:00:06.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+            "id": "a38"
+          },
+          {
+            "title": "Is Qualcomm Stock As Undervalued As It Looks?",
+            "url": "https://www.trefis.com/stock/qcom/articles/635344/is-qualcomm-stock-as-undervalued-as-it-looks/2026-12-16?.tsrc=rss",
+            "description": "If you own Qualcomm or have been watching it fall, the stock now looks like a bargain at about 11.5 times earnings. It isn't as cheap as that. A large one-time tax benefit is sitting inside those earnings, and without it you're paying close to 20 times.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T12:52:15.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "If you own Qualcomm or have been watching it fall, the stock now looks like a bargain at about 11.5 times earnings. It isn't as cheap as that. A large one-time tax benefit is sitting inside those earnings, and without it you're paying close to 20 times.",
+            "id": "a40"
+          },
+          {
+            "title": "Huawei expects highest sales ever in 2026 despite best US efforts",
+            "url": "https://www.lightreading.com/ai-machine-learning/huawei-expects-highest-sales-ever-in-2026-despite-best-us-efforts",
+            "description": "China's Huawei anticipates double-digit percentage sales growth this year as it continues its diversification away from telecom and into AI.",
+            "source": "Light Reading",
+            "sourceId": "light-reading",
+            "sourceGroup": "telecom",
+            "publishedAt": "2026-12-16T08:30:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:40.718Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "China's Huawei anticipates double-digit percentage sales growth this year as it continues its diversification away from telecom and into AI.",
+            "id": "a43"
+          },
+          {
+            "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
+            "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
+            "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
+            "source": "IP Fray",
+            "sourceId": "ip-fray",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-16T05:31:11.000Z",
+            "fetchedAt": "2026-12-17T16:57:40.481Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "regulators"
+            ],
+            "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
+            "id": "a44"
+          },
+          {
+            "title": "CVS or Qualcomm: The One Dividend Stock I’d Hold for the Next 20 Years",
+            "url": "https://www.tikr.com/blog/cvs-or-qualcomm-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261215-g47jmq63&.tsrc=rss",
+            "description": "Key TakeawaysCVS Health and Qualcomm both reported on Nov. 4, and both stocks fell afterward: CVS on its plan to split into two companies, Qualcomm on a weak quarterly forecast.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-15T12:31:28.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Key TakeawaysCVS Health and Qualcomm both reported on Nov. 4, and both stocks fell afterward: CVS on its plan to split into two companies, Qualcomm on a weak quarterly forecast.",
+            "id": "a49"
+          },
+          {
+            "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
+            "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
+            "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+            "source": "IPWatchdog",
+            "sourceId": "ipwatchdog",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-14T22:15:49.000Z",
+            "fetchedAt": "2026-12-17T16:57:37.333Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [
+              "apple"
+            ],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+            "id": "a50"
+          }
+        ]
+      },
+      "competitors": {
+        "generatedAt": "2026-12-17T16:57:42.326Z",
+        "date": "2026-12-18",
+        "section": "competitors",
+        "sectionTitle": "Competitors",
+        "briefing": {
+          "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources.",
+          "keyTakeaways": [
+            {
+              "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
+              "articleIds": [
+                "a42"
+              ],
+              "subCategory": "ip"
+            },
+            {
+              "text": "Geopolitics & Export Controls: Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Sectio",
+              "articleIds": [
+                "a50"
+              ],
+              "subCategory": "geopolitics-export-controls"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
+            "url": "https://www.iam-media.com/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
+            "description": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-16T10:20:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:38.150Z",
+            "fetchStrategy": "rss",
+            "section": "ip-legal",
+            "subCategory": "ip",
+            "subLabel": "IP / Intellectual Property",
+            "competitors": [
+              "huawei"
+            ],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+            "id": "a42"
+          },
+          {
+            "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
+            "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
+            "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+            "source": "IPWatchdog",
+            "sourceId": "ipwatchdog",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-14T22:15:49.000Z",
+            "fetchedAt": "2026-12-17T16:57:37.333Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [
+              "apple"
+            ],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+            "id": "a50"
+          }
+        ]
+      },
+      "stakeholders": {
+        "generatedAt": "2026-12-17T16:57:42.326Z",
+        "date": "2026-12-18",
+        "section": "stakeholders",
+        "sectionTitle": "Key Stakeholders",
+        "briefing": {
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 6 articles were aggregated from monitored sources.",
+          "keyTakeaways": [
+            {
+              "text": "Geopolitics & Export Controls: Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the ",
+              "articleIds": [
+                "a9"
+              ],
+              "subCategory": "geopolitics-export-controls"
+            },
+            {
+              "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+              "articleIds": [
+                "a15"
+              ],
+              "subCategory": "platform-partner"
+            },
+            {
+              "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
+              "articleIds": [
+                "a42"
+              ],
+              "subCategory": "ip"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+            "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+            "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. Signal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself. Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen. Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th, Decoder is going live at the Brooklyn Bowl in Las Vegas with Billboard’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other. Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. The Vergecast is up right after us, so you get two shows for the price of zero. Just RSVP at theverge.com/decoderlive. Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come. Before we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Signal president Meredith Whittaker. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Meredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to Decoder. Great to be here now. It’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime. Yeah, like 20,000 years ago in tech, it feels like. Since then, Claude has become alive. Literally one lifetime. I’m just baiting you. Do not come at me with that. It is a long year, and I’m crawling over the finish line. [Laughs] I have a million things to talk to you about, and it feels like Signal in particular is at the center of a million things. I was looking at our conversation from four years ago, when we talked all about encryption and governments wanting to break it. It felt at that moment, to me, that the biggest threat to encryption was politicians with bad ideas about how encryption worked. Like, fanciful ideas about building backdoors. Now, it seems like the biggest threat to encryption is AI systems being able to do complex math and governments having bad ideas about how encryption might work right next to it. Those are both threats, I think. Governments with bad ideas about encryption — wanting privacy for me, but not for thee — that is the classic threat. We’ve seen that since the ’90s, and it’s packaged in different ways. Generally it raises the specter of the worst people, the worst scenario you could imagine, and then posits that you address that — whether it’s terrorists, child predators, or whatever the menace is — by breaking encryption. It’s so the good dad, the powerful god, and the good men in power can finally see into the vaults of evil and solve the problem. It’s a very infantile framing. Not to mention that it ultimately flies in the face of the mathematical reality, which is that if you undermine encryption, even for the good dad, you’ve undermined it for everyone in the world. Nation-states and hackers, or anyone else, can exploit that vulnerability. So that’s been established since the ’90s. We continue to rehash this fucking zombie argument. Now we have capable AI systems that, if you throw a bunch of compute at them, are looking to break encryption, and seem to be finding weaknesses in some of our trusted encryption algorithms. I am deeply critical of the way that the communication around the AI-enabled cryptographic findings recently has happened, but there is no denying that AI is accelerating our need to shore up our encrypted systems and particularly to switch to post-quantum encryption protocols. The flip side of this, and I’m sort of echoing Ian Miers, who’s a very good cryptographer… Anyone who wants to talk about these issues, talk to Ian Miers, Matt Green, or Deirdre Connolly. Talk to people who actually understand the cryptography. This is just my plea for the media. But Ian was sort of making the case, which I think is very good, that AI is also almost an acid test to show us what is working as well. So those two things, the threats, we need to take seriously. There’s a third threat that I think is more pernicious, but it is less sexy. And this is the integration of AI agents directly into operating systems that Signal and all other applications run on, so like iOS, Android- Yeah, this is the thing I really wanted to talk to you about as well. That is where we’re looking at a future, in the very near term, where it is likely that if we don’t change trajectory, Signal will not be able to provide meaningful privacy, full stop, and no one else at the application layer will either. And yes, that is as alarming and perilous as it sounds. But it’s not being elevated to the same level of importance as these cryptanalytic findings, or as some of the pernicious bills coming from governments. It’s in part because these agents are wrapped in a smiley Muse face and marketing. “Don’t you want to offload the task of planning your birthday party so you can, I don’t know, spend your life cleaning the toilet?” or whatever that marketing is. So we’re not actually getting the full picture about just how dangerous this shift to agentic capabilities baked into the ecosystems that Signal and all the rest of us rely on is. Let’s start there. One of the things that’s really interesting to me about Signal is that every piece of it has been architected to protect your privacy in some way. Whether that’s the corporate structure, the technical structure, the work you do to figure out what the agents are capable of, or now — I just read your blog post — the work you’re doing to figure out what the operating systems are capable of and how they might protect you. Walk me through the danger of agents just to make it plain for people. I’ve done this elsewhere, but to effectively realize the promise of an agent. So whether this is Siri AI with full capabilities, Muse, Dot, Duet, or any of these agents — the promise is that it can do things on your behalf. It’s a helpful servant. It’s a guardian angel. It’s your little genie that follows you around, and instead of you having to do things, it can do things. Well, of course, in order to do things for you, it has to have information about you. Let’s go through that birthday party planning example. Super mundane. It’s exactly the kind of use case that’s on billboards in Times Square, like, “Let Muse plan your birthday party.” That is how Muse talks, just to be clear. Yeah, shut the fuck up. Anyway, happy birthday. So, to let it plan your birthday party, how does it do that? What does it need to be able to do that? Well, it needs to be able to drive your browser to search for a restaurant. It needs to be able to have access to your credit card to make that Resy reservation. Muse needs to be able to have access to your calendar to be like: what days would work for this party? It needs to know where you’re located, and it needs, in this scenario, access to your Signal contacts and your Signal messages to text back and forth with your group chats in order to figure out what day might work for your friends, and everything else around planning. That access to your Signal is what we’ve called breaking the blood-brain barrier of the operating system and application. Suddenly, the protection for Signal data is not our robust encryption, which is post-quantum protected and safe; it is whatever that agent decides to do with the data that they are pulling out of Signal. Maybe it’s storing it in a database on your phone, sending it offsite to a server for LLM processing and inference, or possibly falling prey to a prompt injection that transfers that data into malicious hands. Ultimately, what we’re talking about with these agents is a very dangerous technical architecture. It has extremely pervasive permissions, so root-level permissions for the Unix people, and it has the ability to reach into multiple data sources across the file system, use that data for whatever it wants, send it offsite, and do that without explicitly asking your permission. In fact, designed so that it shouldn’t be asking your permission, right? Yeah, because an agent that stops to ask permission is not really an agent. There’s a paradigmatic issue here, right? An agent that can’t access any of your data because it’s hyper-private is not a very useful agent. So the promise of an agent at its core is a promise that is ultimately turning over the keys to a technical system that, when you look at it from a software architecture perspective, looks a lot like malware, right? It burrows right into the heart of everything, has access to everything, and can sort of exfiltrate or do whatever it wants with what it has access to. Now, then you link that to a company like Meta, which has a stellar track record for responsible data practices… And for those of you who… That’s a joke, for those of you not humor-inclined. And we already know, from the reporting from Janice Rose and others, that Meta is using their agent as a sort of supercharged personal data collection engine. It has extremely intimate data, much more than Meta already has — which is already way too much — and they are mining your contact list. The second you install Muse, it’s logging all your contacts. So you and I email, you and I text on Signal; it is tracking… It has a dossier for you. It has a dossier for me. How often do we communicate? This is ultimately Cambridge Analytica-style data collection, but under the veneer of AI superintelligence, the AI future, the agentic-enabled life, with a little smiley face drawn on it. Yeah. One of the things that’s really interesting to me about that, and that description of malware, is resonant… I’ve talked to a bunch of other CEOs who run what you might describe as Web 2 companies, where we’re going to take the world, turn it into databases, and put really nice front ends on those databases. Then you can go book a car, a doctor, or something, and you have a two-sided market. A lot of people got rich doing this. We just had the CEO of Zocdoc on the show. We’re going to sign up all the doctors to our database, and then you can search that database, and you can book a doctor in our database. Centralized intermediation as a service. We’re going to sign up all the drivers for Uber. We’re going to have all the riders. This is a very lucrative model for them. All of them seem thrilled that they no longer have to pay for the cost of front-end web development or web designers. The agents are literally going to go search their databases for you, and you’re going to book your doctor that way. I would describe Oliver [Kharraz] as thrilled about the idea that Zocdoc should be open to agents. They have an economic imperative to do that, right? It would be great if agents could hit their database more frequently or- Assuming agents do, but- Assuming they can do it. …does Muse or Meta have a contract with a non-Zocdoc so it never has to use that database? Sure, but I think the business of that will work itself out. You have very different incentives. Maybe. Maybe. Your incentive is to protect people’s privacy, and the AI world tends to just look at everything as a series of databases. And in that framing, Signal is just another database. It’s just a database of your messages. If they can’t get it through the front door, through your encryption system — which I don’t think you will grant them — they’ll get it some other way, whether that’s taking screenshots of your phone or it’s the operating system itself reading what’s on the screen and feeding that into some other database. Can you stop that? All of the architecture of Signal, which I want to talk about, including the foundation, all the other stuff, is designed to stop it. And then here, I think the danger is the operating systems themselves will say, “You’re just another database on my phone. I will have access to it.” Yeah. So here’s an analogy. We are fish and the operating system is the ocean. The ocean is being polluted, which threatens our ability to survive. We as fish cannot stop the pollution of our environment. This is an ecosystem issue. Now the operating system providers can stop it. They could easily put in controls for application developers like Signal that say: “This is too sensitive; no AI data access.” They can enforce those controls for third-party agents like Muse. All of this is possible. But we don’t have- What do you make of something like Apple’s full disk access approach on macOS? They rolled this out very quickly in response to some agent platforms. I think it’s partial. And I think they are feeling the heat, but what we need is to retain control as Signal over the ability to… Ultimately, we need to be the guarantor of the promises we are making to people around the robustness of their privacy, because Signal is used by militaries, intelligence agencies, dissidents, human rights workers, journalists, you name it. It is the mass platform for private communication across the world. If that infrastructure goes away, it’s chilling to think about. This is a life-or-death issue for many people. So we can’t just casually outsource this to a third party that says, “No, no, no, don’t worry. We’re using confidential compute,” whose architecture is impressive, but it’s already been weakened once following Apple signing the Gemini agreement with Google. And so ultimately we would be giving the keys to this to Apple, metaphorically. Not the encryption keys, but we would be handing over the role of guaranteeing our promises at Signal to- The data would be stored on their servers in some way. Right. And they could decide to change their architectures at any point. Apple’s already removed us from the App Store in China under pressure from the Chinese government. We’re very serious about what we do. Everything has been structured there. So Signal is a frog boiling in an ocean that is warming or a fish being poisoned in an ocean that is being filled with pollutants. If we don’t stop this trajectory of the ecosystem, Signal does not survive, I would say, another year or two. Signal or privacy? Signal’s ability to provide robust privacy at the level that we exist to provide it. And that is for everyone at the application level. The issue here is not that anyone is disagreeing with me, right? This is very technically sound. Everyone who looks at this is like, “Yeah, you’re right.” Five years ago, if you introduced an architecture like this into a big company, saying “We’re going to launch a product that crawls everything, uses everything, is very, very unsafe from a security and privacy perspective,” you’d probably get fired. But right now you’re looking at a world — and I’m going to be really flat about this — where the tech companies, the big tech companies, have spent about $2.4 trillion on AI buildouts. So far, they’ve recouped about $1.5 trillion in revenue. They need 10X that to get to 30 percent profit. They would need to 4X that to break even. There are the jitters. The banks are getting a little nervous about these loans. The AI backlash is brewing. People are a bit tired of being shucked and jived. I mention that not to go into a tangent on the market, but because that’s basically the train we need to stop: this deep need to show a return on this investment and to make AI happen across the board — which is not me saying AI is useless. What I’m saying is it’s being recklessly shoved into systems that we rely on as core infrastructure, and it is fucking things up in a way we are not accounting for because there are quarterly earnings to report. And there is a need to keep the hype train moving given how much CapEx has been expended. Yeah. The reason I asked about whether Signal could last 24 months or whether privacy could last 24 months is that Signal feels like it’s built atop a cultural set of expectations about privacy. It has technical solutions- Signal is built to preserve the human right to private communication, which has been the norm for how we talk to each other for thousands of years. Well, this is what I’m asking about. That is a cultural expectation that feels under pressure. The Clinton administration in the ’90s opened the door for a tech business model that relied on surveillance and then telling everyone it was innovation; that’s 30 years of history, right? This is not natural. So that is the part that I’m kind of spiky about. I’m like, this is not like, “Culturally we were all made to have all of our data mined and collected by Mark Zuckerberg. Have you ever heard of progress, baby?” No, this is an absurd situation to be in based on a set of contingent choices that were in no way inevitable and are in no way inevitable now. So let me give you these examples, and then you can react to them. I will sit here and I will- Yeah, let’s get spicy. Let’s do it. Yeah. …stan for the tech industry in the form of these examples- I’m so sorry. …because even though I tend to agree with you, I think that human memory is not that long. We are in a moment where technical solutions to what would be cultural problems about privacy are attempting to redefine what we think of as privacy. I’m going to give you one example. I’m wearing this Apple Watch. This feature is off right now. The new Apple Watches have Siri Recap, where they just listen all the time, and they generate little recaps of your day. Yeah. And I believe at least one attorney general is investigating that because it’s bullshit. It’s a lot. And if you talk to Apple about it and you’re like, “Well, how should I feel about that? How should the people around me feel about the fact that my watch is listening?” They will give you a very complicated and very rich technical answer for why it’s okay: It’s going through the Secure Enclave. It’s not generating speaker names. It’s not full transcripts. It’s actually just summaries, and on and on and on. And then you’re like, “But that doesn’t solve the problem. How am I, the person sitting next to someone else with an Apple Watch, meant to object to the fact that you’re recording me? When am I supposed to know this is happening?” And this is just a cultural problem. I see this technical solution to cultural problems of privacy all the time. My favorite example is Meta glasses where people don’t like them; they call them pervert glasses. And Meta’s answer — I’ve seen Mark Zuckerberg deliver this to end a conversation — is: “Phones don’t have a light. When the Meta glasses are recording, there’s a light. Phones don’t have a light, and you’re okay with phones. You must also be okay with these glasses because they have a light.” I think you could probably drive a truck through this reasoning. And they don’t put themselves in a position to face questions about that, but that is an attempt to redefine privacy as we understand it. Phones don’t have a light. Well, I think one of… I don’t even know where to start because this is like- But this is the foundation. The cultural expectation of privacy is, to me, the first brick that lets Signal say, “We will have a structure that’s a foundation that insulates us from a profit motive. We will invest in encryption.” If you break that first expectation of privacy, then maybe you don’t have the political capital to force the tech companies to regulate controls into the iOS layer. So I’m just worried about that first thing, and I’m… Yeah. I’m worried that they will, because of the power they have over the ecosystem, and because we rely on three consumer operating systems: iOS and macOS from Apple, Android from Google and all the Android distros, and then Windows… And then there’s Linux, but Linux runs the backend, and let’s not get precious about it. When we’re talking about shit people use, these companies have extraordinary power to define and redefine the ecosystem in their interests. And no one needs an Apple Watch recording everything you say. That is not a human need. That’s not even a use case. That is Apple instrumenting technology people already use to acquire more data because AI is a data-hungry technology in this deep-learning paradigm we’re in, where more data and more compute equal “better models.” So every company that has that type of choke point control or that type of market already is trying to instrument their systems to collect as much data as possible in ways that don’t serve consumers at all. There was a toothbrush that came out recently that was like, “We have an AI-enabled flosser that’s filming your teeth.” And it’s- It’s Dyson. Yeah, Dyson. The pump broke, and it’s not on the market anymore. I’m sure, because it’s also… Even if the pump worked, that’s not for consumers. That is so the Dyson board can do a spinoff in two years and say, “We have the biggest collection of tooth data available, dentist-approved,” and sell this as a sort of commodity. This is an AI play. I understand those incentives. I understand why the companies are doing it. I think what I’m pushing on is: I agree with you that there’s a long cultural history of what privacy should mean. There’s an instinct about what privacy should be. This is why there’s a Flock backlash, right? Yeah. But every day I see the tech companies, the big tech companies, approach the cultural expectation of privacy with technical solutions. Phones don’t have a light is a technical solution to “you’re mad at us, we put a light here.” And you can’t put a piece of tape over that light if you’re a pervert. They’re trying to create a story that makes it okay that they’re undermining our shared social, cultural, economic, political expectation around our communications, and our ability to have a full, joyous private life. And they’re really fucking bad at it. I’ve never seen hatred of tech in my career that is as strong as this backlash. It is at the gut level of “fuck you.” Yeah, people are tearing down the Flock cameras. It’s partly because people are being treated like idiots. Those excuses are really, really insulting to anyone who is sort of aware and living. Like, “They don’t have a light, so it’s okay.” It’s like, “No, it’s not okay.” And what happened to popular democratic consensus? You say you’re sort of building technology to make the world better, but then you ship this stuff that is already being used to harass women. It’s already being used by… It’s a net negative to our social contract. It’s a net negative to our safety. And then you’re sort of papering over it with the thinnest veneer of marketing language. I want to elevate the human right to privacy beyond a cultural expectation that sort of changes. We’re talking about a business model that has accrued, in the hands of a handful of companies, staggering amounts of extraordinarily intimate data about billions of people around the world. And we know, through history, that’s exactly the kind of information that authoritarians, or anyone who has power over you and wants to coerce you, can leverage to execute social control. This is not funny. This is not a game. There’s a woman who spent a couple of years in jail because Meta turned over DMs between her and her daughter that showed her helping her daughter access and deal with the aftermath of reproductive care in Nebraska post-Dobbs. “Phones don’t have a light” — grow the fuck up. You’re going to take responsibility for this much of our shared world. You’re going to claim the ability to write our future, and that’s what you come up with? That’s the feeling that I’m sensing across the board. And I don’t know how such a democratically aligned — and I don’t mean the political party, I mean sort of democracy — kind of pushback against this… What is going to happen given almost the uniformity of people’s distaste for this? And then there’s the business model, the need to make this happen, and this sort of impoverished imagination among the kind of tech oligarchs around what our path dependency to the future is. So that’s the moment we stand in, Nilay. I appreciate that. I wanted to start there. I really do. If you don’t think that there’s a cultural or historical foundation for people to be angry about privacy, almost everything else falls apart in the context of this conversation. We might as well just let all the messages be transferred in plain text. But I actually agree with you. I think there is an instinctive desire to not be surveilled that extends beyond governments, regulations, or whatever. It’s just a pure desire to not have that happen, and you are seeing it play out now. So then I think the set of questions is: How is Signal built to take advantage of that political moment? How can you pressure the operating system vendors to not let agents run amok? How can you build encryption, which I know you already are, that can withstand the pressure from AI systems being able to crack the encryption we have? And then how do you withstand governments themselves, which are probably required to control everyone, to make the operating systems play nice? Well, there’s only one country whose government really matters here more or less in the context of tech and that coercive capacity, because these companies are domiciled in the US. And so we’re dealing also with a sort of geopolitical pull. I think on the question of Signal, we’re doing everything we can, and we’re doing it very, very well. We moved — and our blog post you referred to documents this — to block screenshots on iOS and Android. Apple just launched iOS 27. Siri AI, which uses screenshots to basically give Siri information about what’s on your screen when you say, “Siri, summarize this,” or whatever, would include your Signal messages if we didn’t block screenshots. Android similarly. Now there are even Android… There are sort of long-tail Android distributions that are happening on some Samsung devices that include agents that we can’t do that for. We’re also not able to do it on macOS because of some of the architecture, so macOS is less protected. This is the issue: We’re using the impoverished tools we have to do this job as well as we can, but we’re not being given good documentation. We’re not being given good tools by these companies. My engineering team had to do a lot of work doing forensic analysis to figure out how these systems were working because the documentation did not come to us. And this is so that we can protect military communication. It’s absurd that we are in this position as a team of 50. So Signal is doing what it can as a fish in this ocean, but we desperately need work to happen outside of it. Signal can do everything perfectly on the Titanic, but if we don’t actually figure out the ecosystem, the Titanic still goes down. And we are seeing financial institutions wake up to this threat. You have Chase blocking agents; you have a lot of concern about the recklessness here. You have the MPs in the UK who were just instructed not to install agents on their parliamentary phones because, “Oh shit, that actually kind of amounts to a breach of confidentiality.” I think there are a lot of other institutions… We may be the canary, but almost everyone who has a duty of care around confidentiality, who needs to ensure the robustness of their cybersecurity in their systems, or is a highly regulated industry that needs to sort of track things, et cetera, et cetera… Every government has an interest in pushing back on this. But again, what you’re pushing back on is that perilous CapEx versus revenue spread and the need to say you’re going to have to leave money on the table. You’re not going to recoup as fast as you want to. You may have to write some of this down because the way you’re trying to do this is too dangerous for our broader technical social contract. Let me ask you the Decoder questions quickly. You kind of got there with how many people you have now. The last time I talked to you, you were just into the job four years ago. Signal was about 40 people. It was like ‘22. Yeah, something like that. How is Signal structured now? You have the foundation. You were going to hire a CEO. Did you ever hire a CEO? How does Signal work? I mean, we have Brian there. Brian Acton is the founder of WhatsApp, and he came to work at Signal. Yeah. And has really helped bring Signal to where it is. It’s funny because Moxie’s at Meta now. Did they switch? I think Moxie… Is he at Meta? I think he’s helping Meta with some of the… I actually don’t know. I will not vamp on that. So it’s pretty much the same. Signal has around 50 people. We have a research team that is working really hard on cryptography, engaging with the cryptography community. Really glad to have them there around these new cryptanalytic results that have come out of the AI industry. We have client teams — iOS, Android, desktop — that develop the clients, and that’s a sort of forever job that requires care and maintenance. We have a core team that just works on our server, backend, and core libraries, a server team, and a core team. And then it’s about, I would say, 85 percent of people are core engineering, and then it’s a handful of people who do everything else. We don’t have marketing; we don’t have PR; we don’t have a comms shop. Everything else, we DIY or do it as scrappily as we can to keep our eye on the ball. The foundation is a nonprofit. You’re the president of the foundation. Signal LLC is where everybody works. That’s what Brian runs? It’s a liability structure. The foundation is tasked with a duty of care, stewarding the Signal LLC, which produces the Signal Messenger and all the good stuff you see there. But ultimately the Venn diagram is a circle. It’s the same people talking to each other all day, getting into the weeds. I appreciate that you’re direct about that because there are a lot of very complicated corporate structures to try to keep profit motives out of these companies. But here you’re like, “We trade a lot of messages; this is a liability structure.” I mean, I’m direct about everything. That’s my shtick. But yeah, that’s how we structured it. We are a nonprofit structure because then, as now, the way you make profit in tech is by collecting data. And then either you sell access to people, advertisers, data brokers, or are a data broker yourself, or you train your AI model, or use that data for inference on models you have, but that’s the business model. We’re seeing that supercharged by the AI moment we’re in, which is a surveillance business model that is antithetical to preserving the human right to privacy. The nonprofit is really interesting in that construct because you must obviously… The incentive exists. Whether or not you personally would ever engage the incentive, the incentive exists. You have a lot of data that’s moving around your network. Even if you just opened up the metadata the way that Meta does with encrypted messaging in WhatsApp, there’s some value there. I mean, they make a lot of money on Meta for Business, which is not as… Or sorry, WhatsApp for Business, which is not fully encrypted. Right, the messages are, but the metadata isn’t. I know you would probably not do that, but the structure is there to keep anybody from doing that, right? Yeah. I mean, we could decide to sell out, but we would not be able to keep the money. It would have to be donated to a commensurate charitable cause per the 501(c)(3) structure that we have. So yeah, it’s…And I think we should be expecting our leaders to engage more in what I would call humble structures that actually preserve the mission. I don’t want you to trust Signal because you like my vibes. I don’t really want you to trust me as a person without verification. Our code is open source, so you don’t have to trust me. We’ve gone to the greatest lengths possible for transparency, with reproducible builds where we can build them. We have pushed these companies to be more transparent. The Signal Protocol, our encryption protocol, is open source. Our implementation is open. It is formally verified, which means mathematically you can prove that it is robust. All of that so that we are modeling technology, core infrastructure, where you can validate it, not just basing it on vibes, marketing and trust. And given the amount of weight that Signal carries as a global infrastructure for human rights, we think that’s the bar. We think it should be the bar for much, much more. The fact that we’re just sort of trusting companies to do what they’re saying they’re doing without actually knowing, and our global financial systems, health systems, governments, and ability to socialize with friends are all dependent on that, is something we should step back and be more alarmed about. Yeah. How does Signal make revenue? You run a globally available service. It’s all- Donations. Donate to Signal. Please donate to… It is the end of the year, which is a tax- I don’t usually allow people to directly shill, but go ahead. I know, but I am so direct about everything else, so maybe I get… It’s a nonprofit. If you are in the giving mode in this giving season, you get a tax break for giving to Signal. I’m remote, so when people look directly into the webcam, it’s not so obvious. But if you’re just listening, Meredith and I are together in the studio, and she turned directly to the camera away from me to make that [pitch]. Yeah, I just QVC’d the [shit] out of this. It was very good. It was very… I appreciate it. Subscribe to The Verge, everybody. It’s also important. If you’re not in the US, QVC is a home shopping channel that the grandmothers love. The other question I ask everybody — and it feels like, boy, is this under more and more pressure for you personally over time. You have a lot of decisions to make. How do you make decisions? Instinct, and I pace back. I’ll be like, yes, no, need more information, quickly. And then I have really good people around me where I’m like, “Push me on this. What do you think about that? Give me more info. I said no, but that’s based on this kind of feeling, and I don’t feel like I actually have insight into this or that.” And so I sort of… It’s the reflex and then the interrogation process, and I delegate. There are a lot of people who know more about certain areas than I do. I’m blessed to have very smart people around me. So oftentimes I’ll be like, needs more information and that guy over there has it, and I would like him to work on that and come back to me with a proposal or an answer, and then we’ll talk about it. All right, let me put this into practice with the events of the past few weeks here. Signal is built on encryption. It is the foundational technical infrastructure of Signal that makes it all go. The past few weeks have been just a crazy set of very vague posts and statements from companies and governments about the threat to encryption and the need to move to post-quantum cryptography, what’s broken, and what might have been broken. What do you make of that, and how did you react to it as the person running Signal with a dependency on encryption existing the way it needs to? Well, what do I make of that? I was very frustrated because we have decades of practice among the security community, among those who are managing critical infrastructures, of what we call responsible disclosure. It’s a recognition of the gravity of something like a breach in encryption, the need to make sure that those whom it affects have the right information, the need for some space between the time that we recognize there’s a vulnerability or a flaw, and the time for people who can patch it to respond to it. We do that so we don’t create a huge panic, or have people rushing to patch systems in ways that could break them. You imagine, oh my god, the supporting beams of this house are going to fall down, and then people rush to replace the supporting beams, but they do that in a reckless way that actually collapses the house. That’s very similar to complex systems. If you just shove something in there, it can actually cause more harm. There’s an entire paradigm built around this, and what I saw was that these results are meaningful. It is meaningful to pay attention to what AI can do around cryptography, but these labs don’t seem to have knowledge or even curiosity around what best practice is here in the security world. So you saw the same kind of hype-based messaging, this vague posting, this irresponsible disclosure that caused a huge amount of speculation. And then you had the bots just lying. Why are you saying RSA is broken? You know how many hours that took from people who were called overnight to examine their systems? Nuclear plants, energy grids, our banking infrastructure. This is what we’re talking about when we’re talking about the hemorrhaging of trust in these companies. It’s not that what they’re producing doesn’t do shit. It does, and we need to take that seriously. But it’s the complete lack of curiosity and respect for established modes of building and maintaining complex technological systems that our world now relies on and just kind of vague posting. And then you had the NSA disclosure, which I kind of get. The NSA disclosure came out; it said everyone should immediately accelerate the move to post-quantum cryptography based on disclosure from frontier SI companies. Yeah, which we didn’t know. And then that was mangled up in “Is RSA actually broken? What is actually“- “Has the NSA had RSA broken for ages and now other people can do it?” This is a conspiracy theory that I’ve been hearing. I don’t know. I mean, it looks like the P-256 is the issue. It’s serious, but there have been warnings about P-256, which is one of our encryption algorithms, one of the ones that are used a lot. This is for the layperson, but when you put your email and your credit card into a website, it kind of secures that in a lot of cases, and it is a big deal that it appears to be vulnerable. Again, I wasn’t in these secret meetings. So I’m sort of- Right. I actually wanted to ask you about this. So there’s the NSA disclosure, and then Apple, Google, Meta, OpenAI, and a few other companies put out a statement saying, “We support what the NSA said. We’re accelerating our roadmaps.” And it just occurred to me: Signal should probably be in that list. This is a critical company in this stack of companies that relies on encryption. Yeah. One would think. Yeah. One would think. Have you reached out to any of those companies? Have they reached out to you? We’re in touch with some of them, but what we actually want is clear technical documentation. We are in touch with a number of cryptographers who have seen some of these results. Are they as scary as people are making them out to be? I think the Signal Protocol remains robust. We were post-quantum secure. We were the first messenger — encrypted messenger — to add post-quantum protection in 2024, and we’ve been updating that since. And based on the findings we’ve seen, we’re accelerating certain things just to increase our protection, but Signal remains secure. Yeah. But you think the disclosures you’ve heard from other researchers, other things might be vulnerable? I can’t vamp on this. I don’t have full information, and I myself am not a cryptographer. This is serious enough that I would want to increase my understanding more. I’ve heard a lot of things, but a lot of people who are very smart are still sort of fumbling in the dark alongside everyone else. On these issues in particular, I would again talk to Deirdre Connolly, Ian Miers, or Matt Green. Chris Soghoian is very good on this. He worked in Sen. Ron Wyden’s office for a long time and thinks a lot about how to do policy around security, privacy, and technology in a sane way. Great guests. They’d be great guests. There’s been some reporting that the NSA has actually done a good job here, that it’s been embedded with the AI companies. It’s understood the capabilities the models will have, that they have been holding back models with some of these additional dangerous capabilities, not just in cryptography, but in cybersecurity more broadly. That, to me, has seemed like wishful thinking. It doesn’t seem like the NSA is the best actor to be in control of everything here for a variety of reasons, but the notion that someone is in charge is very important, and trust is being obliterated. Everyone wants… Somewhere there’s a good father that will solve everything, and we can just go to bed safely. Again, it’s a wish maybe we all kind of share in a world where the wind is so cold, and the threats are so real, but it’s a wish. It’s not reality. And sorry, the NSA is not a friend to tech. They may be very capable in their cryptographic and cryptanalytic skills. They may be doing interesting research, but if you care about privacy and the robustness of these systems, I don’t know how you can square that circle. And look, this is a global issue. The NSA is the US’s intelligence agency, and that’s a really big question right now for me. I don’t want to dive too deeply into geopolitics. Insofar as there are a handful of AI companies, and they are based in China and the US, those with the resources, the cloud infrastructure, the platforms for distribution and data acquisition, the ability to finance and build these large-scale models, and the distribution again to move them- Market’s big enough to support it. Market’s big enough, and the global market is already sort of entrenched, already reliant on the infrastructure. There’s no such thing… AI is not a model. AI is a model running on infrastructure, so those things have to be coupled. You see reliance on these frontier models across the globe, but these frontier models exist in the US. So that becomes a very serious question, and I don’t think any responsible technology leader who recognizes their duty of care to a global market should be very comfortable with one country’s intelligence agency dictating terms. Again, looking at this CapEx versus revenue skew, I think there would be people who wouldn’t be too unhappy if the US government stepped in as a sort of force majeure and was like, “Oh, you know what? Soft nationalization. These things are too dangerous. We as the government are“- This is where the AI labs at least talk a big game about this. You brought this up several times, the idea that you’re going to have to make less money to protect some values that we share. It’s been a theme of this conversation so far. You can have a good life, baby. Learn to dance. Well, let me ask you about that. So far, the idea that we should regulate the AI companies has basically just hit the rocks over and over again, right? Yeah, except they’re like, “Stop me before we kill again.” But then any regulation gets stabbed in the neck in 13 seconds. Yeah. Yeah. This might be the one that does it, right? There is broad political pressure to protect our privacy. People are tearing down the Flock cameras or voting them out at city council meetings. People are pushing back against data centers. The American people, at least, seem to see it; they voted that way most recently. The regulation here would be: you, at the operating system level, have to let some apps opt out of data collection in some way, right? Absolutely. Like, “Do not touch this“- And that means you might have to make less money, that there’s another value in American society that trumps your profit motive. But that means, I don’t know, some venture capitalist is going to go on X and say, “Well, now we’re going to lose to China because Apple can’t look at Signal.” And it’s going to be 45 paragraphs, and no one will read it because you got ChatGPT to write it. My agent will read it, and then it will send me a summary in the morning. It’s going to be great. This is part of my job: to be aware of what they’re saying. Agentic centipede. There is an incoming Congress, right? There is, there is, yeah. One that might be interested in this kind of regulation. There’s political will. Are you in these conversations? Are you saying, “Here’s what a rule that would apply to iOS, macOS, Windows, and Android to protect Signal would look like. Please pass this.” I mean, we have a very simple request, and it’s that we need a robust opt-out that Signal developers can flip to say no AI access. Yeah. Full stop. And every other developer. No screenshots, no data storage. No screenshots. Do not scrape the screen pixel buffer. You cannot reach into the file system and then… Wasn’t there a breach where the NSA read Signal messages off notifications? Can you stop that? That was an Apple bug that they then patched. Okay. Yeah. All of that, right? Yeah. And it may require re-architecting the way operating systems work to actually sort of verifiably prevent that. So yes, we want that. We think that- Do you think the operating system vendors will do that in the absence of some regulation? I think if the financial sector, or other sectors, begin to push hard enough, perhaps. But it’s going to be a fight again because that is their data collection platform. The reason- By the way, there are a number of Apple executives who are screaming that that’s not their business, but we’ll just set that aside. I mean, there is no AI business without data. So riddle me that, brother, because you’re probably a man. I don’t know. Well, this is why their AI is so bad. This is the tension at the core of this. Everyone can sort of profess a love for privacy, but there is a tension here, which, again, I’m not saying AI shouldn’t exist or that it doesn’t have significant capabilities that we should be leveraging for good things. But I’m saying we need to be adults about this and actually understand the cost of what we’re building. The trade-offs and where it does and does not belong if we want to preserve, I don’t know, something casual like fundamental human rights, and the ability for independent developers to continue to exist at all. Because let’s turn the ratchet a little bit on what we’re seeing with these agents in the operating system. We’re looking at a world similar to media and publishing where, in the future, I foresee these apps almost no longer existing. You have an AI shim. You’re just talking to your AI; you’re not going to Signal, you’re not going to Spotify, and you’re not going to Gmail. The AI is treating these like data wells it reaches into, and you have made these operating systems into extremely centralized and powerful intermediaries of everything else, where there’s no real point in developing an app. You’re just hooking up an API to an agent. And this is the play that I see from these operating system vendors. They’re like, “Okay, we have this control. Let’s become the super app for everyone and everything with the type of data collection capabilities, the type of triangulation capabilities that we’ve only been able to dream of in the past.” It’s really dangerous and economically dangerous as well. What the fuck is a startup in that environment? It’s funny. The exact same story told from a different perspective is that a series of CEOs have come on the show and said, “Actually, our platform is just a database for agents to access.” Sundar Pichai looked at me and said, “Well, the web is just a series of databases.” To me, that is just an incredible flattening of the world. Also, I’m not sure what I would do with my computer in that world. Do I just take long walks? I mean, this is why they’re trying to make these little gadgets, like… The Muse charm. …an unsexy pair of glasses or some fugly necklace that we’re all supposed to think is cute. Because they’re trying to move into this kind of… But again, I’m not going to… Signal is spending $50 million per year, which is our annual budget, give or take, to pay developers to develop across these platforms, so we’re a database for agents and can’t uphold our mission? No. I don’t know what- You’ve mentioned the government several times. Signal’s bipartisan, right? The last time Signal was in the news was because members of the Trump administration- Look, everyone wants privacy. So they must know, right? This can’t be a partisan issue. They must know that this is a threat to how their own messaging platform uses… JD Vance is on Signal. I would- Is he pushing for this kind of regulation that you would do? Well, I don’t… If you didn’t know, now you know. And I will say I have been, I guess, a little bit surprised that even when I’m talking to engineers or tech people, it’s not that they don’t realize that it’s true; it’s that they hadn’t thought of it that way because we’re focused on the shiny thing, but we’re not… The AI narrative is really missing technical depth right now. And the AI euphoria — this kind of effervescent hype in these rooms full of investors and tech executives — it’s the least reality-based conversation I’ve had in tech over my 20 years. It’s almost as if AI were some sort of godhead down from the mountain, the way people talk about it. And then there are infrastructure costs. There are data centers, but those are almost… They’re kind of hand-waved as things in the far distance. And when you begin to get down to brass tacks — this is how it runs on the hardware, this is the amount of memory it takes, this is the inference cost, these are the number of models that are running and orchestrated this way to run the agents — it’s almost like you’ve sort of taken air out of that. Then people are like, “Oh, shit, I hadn’t…” And some of these, frankly, are people who taught me technical fundamentals 10 years ago. We’re in a strange moment right now for that. So when I do talk to regulators, a lot of them, I’ll be explaining what an operating system is and how it’s the ocean we all swim in. And they’re like, “Okay.” But I think the marketing, and the agent being an everything-and-nothing term, and just the way people have been pigeonholed to accept or go against the grain, in a kind of risky or uncomfortable way, and the idea that AI is inevitable.. That this is the path, and agents are going to be everywhere, and buckle up. And that the invariable is agents everywhere, and everything else needs to just shape itself around that. They’ve kind of lost sight of just even like, “Okay, what is an agent? Where does it run? What does it do? How does it get the fuel it needs?” This is great because I started with the culture of privacy and I wanted to end with you on the culture of tech. You were at Google for a long time. You were an AI researcher at Google. You left Google over the things Google was doing. There was a culture of employee activism at Google for a long time, of saying, “We will and won’t do these things. We’ll have robust debates inside the company.” You can feel how you want to about that, but I could see, at least from the outside, disagreement inside of Google ebbed and flowed, and there was a time when it was quite high. I don’t see that inside of these companies anymore. There’s a culture of, like, how much of humanity will we transfer into the machine god? And that is a debate that happens. But are we doing the right things? Are the downstream effects on regular people acceptable? Are there risks of reading every piece of data on a machine so that the agent can be more powerful? That all seems to be set aside. There isn’t that argument about it. And instead — and I know how you’re going to react to this, but it feels true to me — we have a handful of guys who are the embodiments of the biggest companies in the world with the most capital, and it’s like their personal debates on X will decide the fate of humanity. And that seems utterly disconnected from everything to me. That also just feels like a new culture in tech. I know you know a lot of people who work in tech. Is there a reason they’re not being more vocal that this isn’t how these companies should work? Because at least Google, for a time, was vocal about the things the company could and could not do or should and should not do. Yeah. Well, I mean, I think the companies don’t put up with the kind of robust debate and pushback that was… It was part of Google’s culture, and we also pushed it beyond that. We literally organized against using AI in military contexts 10 years ago and now- Yeah. And this was a condition of the acquisition of DeepMind, and they rolled right over it. They rolled. I think we were right. The Maven system was what we protested against because it was Google’s contract with the Pentagon to build machine vision systems for surveillance and targeting for drones for the US military. Palantir got the contract after Google dropped it because thousands of people across Google were like, “This is unsafe. This is yoking the interests of a massive US surveillance company to a very lethal military in ways that are extremely dangerous economically and in terms of the interest convergence there. We know these technologies are not accurate. We know that they will reflect the flaws in the intelligence and the data they’re fed. This is a real problem. And this is a line that Google crossed.” And Google ultimately backed down and dropped the contract. Palantir picked it up. Now, I’m sure many listeners are familiar with the bombing in Iran, the Minab bombing that the US perpetrated, which killed around 70 young girls at a school. The biggest casualty of children perpetrated by the US, considered a war crime, et cetera. You killed a bunch of children. That was a product of the Maven system, and Palantir now has that system. It is doing what it said it would do, but exactly as we predicted a decade ago, it responded to bad data that it was given, which had an outdated map that was pumped into the Maven system. The Maven system sort of, I don’t know, synthesized this data. The map had identified what was a school in 2026 as a military site, not a school. It identified that it was a target and then put together whatever the stages of the kill chain are; that school was bombed, and hundreds of people are heartbroken. That’s the issue there. And I think that, again… I’m going into depth here because of what we were doing then in that culture where they hire smart people. That type of interrogation, that type of criticality is what helps us sort of polish our systems so that they work, so that the technical systems are robust, so that we’re not missing anything because these things are complex and they’re hard to build. That was a very highly technical debate that was very well-informed by the experts. We have now moved away from that in service of sort of hand-waving and vamping, where you have Alex Karp at Palantir going on various platforms and saying America’s strength is that it’s compressing this kill chain. So there’s almost no time between the identification of a target, targeting it, and trying to kill or destroy it. That is what we saw there: that this is sort of bravado and vamping, and a very unserious position in terms of very, very serious technology. And I think what we’re seeing with the backlash is that the public is just sick of it. Last anecdote to end this: I was on Lafayette the other day in New York. This is a tony block of downtown New York City. I’m getting coffee, and there are one hundred people who walk by with a protest. I’m looking over, and I’m like, “What’s going on here?” And it’s an anti-AI protest. I don’t know; one hundred people organizing in New York and going to a protest is not that big a deal. People do stuff all the time. So I’m not like, “Oh, this is a sign of the times.” But what was a sign of the times, what really struck me, was that out of three separate shops on that one little block, people are streaming out to scream, “Fuck AI.” There is this libidinal sense in the air right now that people are just sort of really, really tired of, one, being talked down to and insulted. And two, not having the most basic questions answered. Not feeling like technical leaders are actually taking the gravity of their positions, the gravity of the systems they’re building, and our dependencies on them, seriously. But let me just make the comparison or connect two dots here. We started The Verge 15 years ago. This feels like a lifetime ago. Forty thousand years ago. I was a younger, more optimistic man back then. This is the time of great excitement about startups. Tech is going to save the world. It’s the end of the Obama administration. Working in tech at that time, getting a job at Google in New York City at that time, made you a hero. Yeah, I was there. I was there. And that created a culture inside of those companies of debate. How will we change the world? It was very millennial optimism. It was a whole thing. Now, working in these companies makes you a villain, but they all have the same internal dissent. They have the same connection to values. What brings that back out? What makes the companies more responsible citizens inside of their own cultures? Or is it just… The fact that YouTube is owned by a defense contractor just boggles my mind every day. Once a day I think to myself, YouTube is owned by a defense contractor. Twitch is owned by a defense contractor. This is crazy to me. And it doesn’t seem like the companies experience that same whiplash in what they are or what their values should be in a way that, maybe 10 or 15 years ago, they were actively thinking about or openly thinking about. Yeah. Well, 10 or 15 years ago… Look, these are publicly traded companies. They’ve got very little room to maneuver. They’ve got to meet or beat market consensus. They have to always report growth, optimistic revenue and returns, and tell a good story. And if the executive team today at Google said, “You know what? Our values matter. We’re going to take a loss on that. We’re not doing military contracts. We’re not going to ship any technology we haven’t rigorously tested, and that’s going to slow our release timelines down by two years, et cetera, et cetera,” the board would remove them in 15 seconds. In some sense, we have entrusted the building of our critical infrastructure to an incentive model that is very perilous here. This is sort of like shareholder-driven quarterly returns. Publicly traded companies should maybe not be the ones who are in charge of this type of serious stewardship. And 15 years ago, the decision between “Do we leave a military contract on the table or do we move forward with it?” was much farther on the horizon because they could still report big quarterly returns. They weren’t choosing between the bottom of the barrel, so to speak. But if the incentive structure is revenue and growth forever, ultimately, you’re going to hit a point where it is revenue and growth and the bad decision, or no revenue, no growth and the good decision. And if you don’t have regulatory safeguards or some sort of normative force to curtail that, which is where democracy comes in, we’re seeing the collateral consequences here, and those companies’ cultures will shift to accommodate revenue and growth forever. They will quiet dissent to accommodate revenue and growth forever because that is their primary objective function, to put it in machine learning terms. Everything else is subtended, and that is a core problem we are facing and why we absolutely do need intervention. And it’s why the next time I see a principles document that’s AI-written coming out of these companies, I may just jump out of the window of The Verge office here in downtown Manhattan. Again, we need to take this very seriously and recognize these incentives might not be the right ones to entrust with something as precious and important as the infrastructure of our lives, economies, and political functions. Do you think privacy has the cultural and political weight to force some regulatory change here? This is my last question for you. It feels like the one that everyone agrees on. Yes, because privacy is your banking data; it is intelligence information; it is government secrecy and confidentiality; and it is ultimately something that everyone cares about deeply. I know that people can hand-wave it with “I don’t have anything to hide.” That’s simply not true, because I’m going to do the little thing that I do that gets it in the gut. Every single message, including drafts of messages that you erased, is put on a database, and you’re walked into a room. Somebody brings up the database on the screen. You can name-search any email you have ever written. You can sort of summarize that because they’ve hooked up an LLM. Everything for the last 20 years, Nilay, is on that screen. And the person who walked you into that room says, “Now we’re going to send a link to this database to your in-laws, your husband, your church, your job, everyone who works at Vox, your boss.” Name all of them. They’re going to be able to see everything you have ever written, every shit you’ve ever talked about them, every weird side comment to your best friend that you wish you didn’t make, every complaint about your wife, whatever it is. What would you be unwilling to do to prevent that being sent? That is why this data is so sensitive, because very few relationships would survive if that were sent out to everyone. And that’s what those with power over us understand, and that’s why the Stasi was able to operate with such exacting social control. That’s why it’s able to turn a witness. And that’s why you’re able to coerce people if you have intimate information about them that you can weaponize against them, to poison their social life, poison their ability to work, poison their standing in the community. That’s what we’re talking about. Everyone cares about that. We’re not talking about something dry. We’re not talking about ones and zeros on a database — or we are, but that’s a very flat way to actually illuminate how important privacy is, and why, again, it’s a fundamental human right. Usually I end these conversations by saying, “What’s next for Signal?” But I have to go and throw my phone in the ocean now. So, Meredith, this was great. You should come back soon. Lovely to be here. Always a pleasure. Thanks for the rigor that you’ve been upholding in this kind of washed environment, Nilay. Thanks, we’re doing our best. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
+            "source": "The Verge",
+            "sourceId": "the-verge",
+            "sourceGroup": "tech",
+            "publishedAt": "2026-12-17T15:00:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:36.019Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "oem",
+              "platform-partner"
+            ],
+            "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms.",
+            "id": "a9"
+          },
+          {
+            "title": "What Is Driving Qualcomm Stock?",
+            "url": "https://www.trefis.com/stock/qcom/articles/635925/what-is-driving-qualcomm-stock/2026-12-17?.tsrc=rss",
+            "description": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T13:19:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.328Z",
+            "fetchStrategy": "rss",
+            "section": "stakeholders",
+            "subCategory": "platform-partner",
+            "subLabel": "Platform & Ecosystem Partners",
+            "competitors": [],
+            "stakeholders": [
+              "platform-partner"
+            ],
+            "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+            "id": "a15"
+          },
+          {
+            "title": "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
+            "url": "https://247wallst.com/investing/2026/12/16/meta-vs-qualcomm-brad-gerstners-full-exit-reveals-where-ai-margins-live/?.tsrc=rss",
+            "description": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-16T12:15:44.000Z",
+            "fetchedAt": "2026-12-17T16:57:35.329Z",
+            "fetchStrategy": "rss",
+            "section": "stakeholders",
+            "subCategory": "platform-partner",
+            "subLabel": "Platform & Ecosystem Partners",
+            "competitors": [],
+            "stakeholders": [
+              "platform-partner"
+            ],
+            "summary": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
+            "id": "a41"
+          },
+          {
+            "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
+            "url": "https://www.iam-media.com/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
+            "description": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-16T10:20:00.000Z",
+            "fetchedAt": "2026-12-17T16:57:38.150Z",
+            "fetchStrategy": "rss",
+            "section": "ip-legal",
+            "subCategory": "ip",
+            "subLabel": "IP / Intellectual Property",
+            "competitors": [
+              "huawei"
+            ],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
+            "id": "a42"
+          },
+          {
+            "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
+            "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
+            "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
+            "source": "IP Fray",
+            "sourceId": "ip-fray",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-16T05:31:11.000Z",
+            "fetchedAt": "2026-12-17T16:57:40.481Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "regulators"
+            ],
+            "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
+            "id": "a44"
+          },
+          {
+            "title": "SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals",
+            "url": "https://ipwatchdog.com/2026/12/14/scotus-denies-cert-to-apples-domestic-industry-requirement-fedexs-rpi-identification-appeals/",
+            "description": "Today, the U.S. Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+            "source": "IPWatchdog",
+            "sourceId": "ipwatchdog",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-14T22:15:49.000Z",
+            "fetchedAt": "2026-12-17T16:57:37.333Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [
+              "apple"
+            ],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Supreme Court issued an order list denying Apple’s challenge to what it believed was the U.S. International Trade Commission’s (ITC) defective analysis of the domestic industry requirement in a Section 337 patent infringement investigation over Masimo’s pulse oximetry patents. The Court also denied cert petitions challenging rulings by the U.S. Court of Appeals for the Federal Circuit that applied the statutory bar against reviewing inter partes review (IPR) institution decisions for petitions failing other provisions of the IPR statute, and finding no appellate jurisdiction over an attorney’s appeal of sanctions because the attorney was not a named appellant in the notice of appeal. The post SCOTUS Denies Cert to Apple’s Domestic Industry Requirement, FedEx’s RPI Identification Appeals appeared first on IPWatchdog.com | Patents & Intellectual Property Law.",
+            "id": "a50"
+          }
+        ]
+      }
+    },
+    "totalArticles": 56
   }
 };
 
