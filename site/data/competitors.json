@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:18:30.162Z",
+  "generatedAt": "2026-12-18T23:08:00.852Z",
   "date": "2026-12-19",
   "section": "competitors",
   "sectionTitle": "Competitors",
@@ -9,7 +9,7 @@
       {
         "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
         "articleIds": [
-          "a60"
+          "a59"
         ],
         "subCategory": "ip"
       }
@@ -18,13 +18,13 @@
   "articles": [
     {
       "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "url": "https://www.iam-media.com/index.php/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
+      "url": "https://www.iam-media.com/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
       "description": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
       "source": "IAM",
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-16T10:20:00.000Z",
-      "fetchedAt": "2026-12-18T19:18:24.700Z",
+      "fetchedAt": "2026-12-18T23:07:56.731Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -36,7 +36,7 @@
         "oem"
       ],
       "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-      "id": "a60"
+      "id": "a59"
     }
   ]
 }

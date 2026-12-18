@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-18T19:18:30.162Z",
+  "generatedAt": "2026-12-18T23:08:00.852Z",
   "date": "2026-12-19",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Mobile Chips (2 articles), Wireless Communication (1 article). A total of 15 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 14 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Qualcomm Gets €1.1M Cost Security In Semiconductor IP Fight Law360",
+        "text": "Semiconductors: The chip maker has lagged the broader semiconductor sector this year.",
         "articleIds": [
-          "a5"
+          "a14"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
         "articleIds": [
-          "a24"
+          "a34"
         ],
         "subCategory": "wireless"
       },
@@ -31,6 +31,24 @@
   },
   "articles": [
     {
+      "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
+      "url": "https://finance.yahoo.com/m/c765b099-be1d-3389-9cee-8e87b263e9bc/qualcomm-layoffs-are-the.html?.tsrc=rss",
+      "description": "The chip maker has lagged the broader semiconductor sector this year.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T18:08:00.000Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "The chip maker has lagged the broader semiconductor sector this year.",
+      "id": "a14"
+    },
+    {
       "title": "Qualcomm Gets €1.1M Cost Security In Semiconductor IP Fight - Law360",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHdpZjlCaXNjLU1KR0xYZlpqWEtwaTM0YmItNEpWUjFxMVpYS2FYR3hVQkdwOFdZQWVBOWNxTlBQa2NXcV9vMDVhNDRQLU9UR2RUcThRM1JIaThtdWdOYTNWdU5ncVItSnpmYklRYW1KWE1nc2dNREpKSnd2YVItWmVVbmp5TDdSYk5ic1NNcFFnZ2xOdlJvMHZDT2xodFHSAVZBVV95cUxPcjFudnhvZWs2cGRaNU93ZDlweUFmaGVGSElMeWNOX0JFRjhUa01nRjRMTDdzcVpDVV9GVDJuejdPNERxVDJ1MDJ4RXdYZEtGTjRwSkc4dw?oc=5",
       "description": "Qualcomm Gets €1.1M Cost Security In Semiconductor IP Fight Law360",
@@ -38,7 +56,7 @@
       "sourceId": "law360-ip",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-18T18:03:52.000Z",
-      "fetchedAt": "2026-12-18T19:18:29.927Z",
+      "fetchedAt": "2026-12-18T23:08:00.629Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "Law360",
       "section": "core-businesses",
@@ -47,7 +65,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm Gets €1.1M Cost Security In Semiconductor IP Fight Law360",
-      "id": "a5"
+      "id": "a16"
     },
     {
       "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
@@ -57,7 +75,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T16:21:30.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -65,25 +83,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysHome Depot yields 2.",
-      "id": "a7"
-    },
-    {
-      "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
-      "url": "https://finance.yahoo.com/m/c765b099-be1d-3389-9cee-8e87b263e9bc/qualcomm-layoffs-are-the.html?.tsrc=rss",
-      "description": "The chip maker has lagged the broader semiconductor sector this year.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-18T15:34:00.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "The chip maker has lagged the broader semiconductor sector this year.",
-      "id": "a10"
+      "id": "a18"
     },
     {
       "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
@@ -93,7 +93,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T15:30:44.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -101,7 +101,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
-      "id": "a11"
+      "id": "a19"
     },
     {
       "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -111,7 +111,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T14:40:00.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -121,7 +121,7 @@
         "oem"
       ],
       "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-      "id": "a12"
+      "id": "a20"
     },
     {
       "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
@@ -131,7 +131,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T13:27:23.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -139,7 +139,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "An ambitious growth strategy comes with an overlooked cost.",
-      "id": "a16"
+      "id": "a26"
     },
     {
       "title": "Qualcomm confirms job cuts amid smartphone chip slump - Reuters",
@@ -149,7 +149,7 @@
       "sourceId": "reuters",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T13:16:48.000Z",
-      "fetchedAt": "2026-12-18T19:18:28.905Z",
+      "fetchedAt": "2026-12-18T23:07:59.569Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "Reuters",
       "section": "core-businesses",
@@ -158,7 +158,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm confirms job cuts amid smartphone chip slump Reuters",
-      "id": "a17"
+      "id": "a27"
     },
     {
       "title": "Qualcomm to cut about 5% of Alphawave staff in global headcount reduction",
@@ -168,7 +168,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T12:27:16.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -176,7 +176,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
-      "id": "a19"
+      "id": "a29"
     },
     {
       "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
@@ -186,7 +186,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T11:07:43.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -194,7 +194,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
-      "id": "a23"
+      "id": "a33"
     },
     {
       "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -204,7 +204,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T10:40:56.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -214,7 +214,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-      "id": "a24"
+      "id": "a34"
     },
     {
       "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
@@ -224,7 +224,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T03:11:40.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -232,7 +232,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
-      "id": "a33"
+      "id": "a43"
     },
     {
       "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
@@ -242,7 +242,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T21:50:21.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -250,7 +250,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm yields 2.",
-      "id": "a43"
+      "id": "a50"
     },
     {
       "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
@@ -260,7 +260,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T17:44:36.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -268,7 +268,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-      "id": "a54"
+      "id": "a55"
     },
     {
       "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
@@ -278,7 +278,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T13:04:09.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchedAt": "2026-12-18T23:07:54.104Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -287,24 +287,6 @@
       "stakeholders": [],
       "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
       "id": "a57"
-    },
-    {
-      "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
-      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html?.tsrc=rss",
-      "description": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-17T00:17:39.000Z",
-      "fetchedAt": "2026-12-18T19:18:22.025Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-      "id": "a58"
     }
   ]
 }
