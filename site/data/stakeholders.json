@@ -1,42 +1,69 @@
 {
-  "generatedAt": "2026-12-18T14:26:47.321Z",
-  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T19:18:30.162Z",
+  "date": "2026-12-19",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Wireless Communication (1 article), Platform & Ecosystem Partners (1 article). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Geopolitics & Export Controls (1 article), Wireless Communication (1 article). A total of 5 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
+        "articleIds": [
+          "a12"
+        ],
+        "subCategory": "semiconductors"
+      },
       {
         "text": "Geopolitics & Export Controls: Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
         "articleIds": [
-          "a6"
+          "a18"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
         "articleIds": [
-          "a12"
+          "a24"
         ],
         "subCategory": "wireless"
       },
       {
         "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
         "articleIds": [
-          "a51"
+          "a56"
         ],
         "subCategory": "platform-partner"
       },
       {
         "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
         "articleIds": [
-          "a57"
+          "a60"
         ],
         "subCategory": "ip"
       }
     ]
   },
   "articles": [
+    {
+      "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
+      "url": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
+      "description": "Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T14:40:00.000Z",
+      "fetchedAt": "2026-12-18T19:18:22.025Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
+      "id": "a12"
+    },
     {
       "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
       "url": "https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18?.tsrc=rss",
@@ -45,7 +72,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T12:30:17.000Z",
-      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchedAt": "2026-12-18T19:18:22.025Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -56,7 +83,7 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "id": "a6"
+      "id": "a18"
     },
     {
       "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -66,7 +93,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T10:40:56.000Z",
-      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchedAt": "2026-12-18T19:18:22.025Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -76,27 +103,6 @@
         "oem"
       ],
       "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-      "id": "a12"
-    },
-    {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "description": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "sourceGroup": "tech",
-      "publishedAt": "2026-12-17T23:52:44.000Z",
-      "fetchedAt": "2026-12-18T14:26:41.374Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
       "id": "a24"
     },
     {
@@ -107,7 +113,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T13:19:00.000Z",
-      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchedAt": "2026-12-18T19:18:22.025Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -117,17 +123,17 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-      "id": "a51"
+      "id": "a56"
     },
     {
       "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "url": "https://www.iam-media.com/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
+      "url": "https://www.iam-media.com/index.php/article/qualcomm-samsung-and-huawei-lead-patent-positions-indias-global-role-expands",
       "description": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
       "source": "IAM",
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-16T10:20:00.000Z",
-      "fetchedAt": "2026-12-18T14:26:43.284Z",
+      "fetchedAt": "2026-12-18T19:18:24.700Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -139,7 +145,7 @@
         "oem"
       ],
       "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-      "id": "a57"
+      "id": "a60"
     }
   ]
 }
