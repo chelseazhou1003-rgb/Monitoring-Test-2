@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T21:31:21.517Z",
+  "generatedAt": "2026-12-18T01:00:57.864Z",
   "date": "2026-12-18",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (4 articles), Semiconductors (3 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
+        "text": "Semiconductors: Key TakeawaysQualcomm yields 2.",
         "articleIds": [
           "a8"
         ],
@@ -16,20 +16,38 @@
       {
         "text": "Mobile Chips: Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming q",
         "articleIds": [
-          "a14"
+          "a36"
         ],
         "subCategory": "mobile-chips"
       },
       {
         "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
         "articleIds": [
-          "a21"
+          "a48"
         ],
         "subCategory": "iot-xr"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv&.tsrc=rss",
+      "description": "Key TakeawaysQualcomm yields 2. 2% and Cummins 2.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-17T21:50:21.000Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Key TakeawaysQualcomm yields 2.",
+      "id": "a8"
+    },
     {
       "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
       "url": "https://www.tikr.com/blog/qualcomm-climbs-6-as-chip-rally-extends-on-trumps-reported-offer-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261217-29283g4v&.tsrc=rss",
@@ -38,7 +56,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T17:44:36.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -46,7 +64,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-      "id": "a8"
+      "id": "a23"
     },
     {
       "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
@@ -56,7 +74,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T13:04:09.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -64,7 +82,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
-      "id": "a14"
+      "id": "a36"
     },
     {
       "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
@@ -74,7 +92,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T00:17:39.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -82,7 +100,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-      "id": "a16"
+      "id": "a43"
     },
     {
       "title": "Qualcomm wraps up acquisition of aiMotive from Stellantis",
@@ -92,7 +110,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-16T12:56:29.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -100,7 +118,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-      "id": "a21"
+      "id": "a48"
     },
     {
       "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
@@ -110,7 +128,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T21:10:12.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -118,7 +136,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
-      "id": "a27"
+      "id": "a55"
     },
     {
       "title": "Qualcomm Stock Hits Its Lowest Since July",
@@ -128,7 +146,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T17:13:22.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -136,7 +154,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
-      "id": "a28"
+      "id": "a56"
     },
     {
       "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
@@ -146,7 +164,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-15T14:51:00.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
+      "fetchedAt": "2026-12-18T01:00:51.287Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -154,25 +172,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
-      "id": "a29"
-    },
-    {
-      "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”?",
-      "url": "https://www.tikr.com/blog/qualcomm-is-down-13-in-2026-as-its-phone-chips-slump-time-to-buy-the-non-handset-revenue-inflection?ref=yahoofinance&tlnk=yf-261215-fgx37wq3&.tsrc=rss",
-      "description": "Key TakeawaysQualcomm stock is down 13% in 2026, all of it since its Nov. 4 report showed handset chip revenue fell 26% in its fiscal fourth quarter.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-15T13:52:53.000Z",
-      "fetchedAt": "2026-12-17T21:31:14.291Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Key TakeawaysQualcomm stock is down 13% in 2026, all of it since its Nov. 4 report showed handset chip revenue fell 26% in its fiscal fourth quarter.",
-      "id": "a30"
+      "id": "a57"
     }
   ]
 }
