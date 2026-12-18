@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-18T01:00:57.864Z",
+  "generatedAt": "2026-12-18T07:17:10.037Z",
   "date": "2026-12-18",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (2 articles), Geopolitics & Export Controls (1 article), IP / Intellectual Property (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Geopolitics & Export Controls: The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other compa",
         "articleIds": [
-          "a2"
+          "a4"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
         "articleIds": [
-          "a35"
+          "a15"
         ],
         "subCategory": "platform-partner"
       },
       {
         "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
         "articleIds": [
-          "a51"
+          "a26"
         ],
         "subCategory": "ip"
       }
@@ -38,7 +38,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-17T23:52:44.000Z",
-      "fetchedAt": "2026-12-18T01:00:51.641Z",
+      "fetchedAt": "2026-12-18T07:16:47.958Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -49,7 +49,7 @@
         "platform-partner"
       ],
       "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-      "id": "a2"
+      "id": "a4"
     },
     {
       "title": "What Is Driving Qualcomm Stock?",
@@ -59,7 +59,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T13:19:00.000Z",
-      "fetchedAt": "2026-12-18T01:00:51.287Z",
+      "fetchedAt": "2026-12-18T07:16:47.384Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -69,7 +69,7 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-      "id": "a35"
+      "id": "a15"
     },
     {
       "title": "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
@@ -79,7 +79,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-16T12:15:44.000Z",
-      "fetchedAt": "2026-12-18T01:00:51.287Z",
+      "fetchedAt": "2026-12-18T07:16:47.384Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -89,7 +89,7 @@
         "platform-partner"
       ],
       "summary": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
-      "id": "a50"
+      "id": "a25"
     },
     {
       "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
@@ -99,7 +99,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-16T10:20:00.000Z",
-      "fetchedAt": "2026-12-18T01:00:53.458Z",
+      "fetchedAt": "2026-12-18T07:16:49.659Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -111,28 +111,7 @@
         "oem"
       ],
       "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-      "id": "a51"
-    },
-    {
-      "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
-      "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
-      "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-      "source": "IP Fray",
-      "sourceId": "ip-fray",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-16T05:31:11.000Z",
-      "fetchedAt": "2026-12-18T01:00:56.315Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "regulators"
-      ],
-      "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-      "id": "a53"
+      "id": "a26"
     }
   ]
 }

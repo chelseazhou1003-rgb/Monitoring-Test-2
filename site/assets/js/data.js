@@ -2,7 +2,7 @@
 
 export const NEWS_DATA = {
   "competitors": {
-    "generatedAt": "2026-12-18T01:00:57.864Z",
+    "generatedAt": "2026-12-18T07:17:10.037Z",
     "date": "2026-12-18",
     "section": "competitors",
     "sectionTitle": "Competitors",
@@ -12,7 +12,7 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
           "articleIds": [
-            "a51"
+            "a26"
           ],
           "subCategory": "ip"
         }
@@ -27,7 +27,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T10:20:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:53.458Z",
+        "fetchedAt": "2026-12-18T07:16:49.659Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -39,42 +39,60 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-        "id": "a51"
+        "id": "a26"
       }
     ]
   },
   "core-businesses": {
-    "generatedAt": "2026-12-18T01:00:57.864Z",
+    "generatedAt": "2026-12-18T07:17:10.037Z",
     "date": "2026-12-18",
     "section": "core-businesses",
     "sectionTitle": "Core Businesses",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Semiconductors: Key TakeawaysQualcomm yields 2.",
+          "text": "Semiconductors: BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
           "articleIds": [
-            "a8"
+            "a3"
           ],
           "subCategory": "semiconductors"
         },
         {
           "text": "Mobile Chips: Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming q",
           "articleIds": [
-            "a36"
+            "a16"
           ],
           "subCategory": "mobile-chips"
         },
         {
           "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
           "articleIds": [
-            "a48"
+            "a23"
           ],
           "subCategory": "iot-xr"
         }
       ]
     },
     "articles": [
+      {
+        "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+        "url": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5?.tsrc=rss",
+        "description": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
+        "source": "Yahoo Finance",
+        "sourceId": "yahoo-finance",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-18T03:11:40.000Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
+        "fetchStrategy": "rss",
+        "section": "core-businesses",
+        "subCategory": "semiconductors",
+        "subLabel": "Semiconductors",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
+        "id": "a3"
+      },
       {
         "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
         "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv&.tsrc=rss",
@@ -83,7 +101,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T21:50:21.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -91,7 +109,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysQualcomm yields 2.",
-        "id": "a8"
+        "id": "a7"
       },
       {
         "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
@@ -101,7 +119,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T17:44:36.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -109,7 +127,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-        "id": "a23"
+        "id": "a13"
       },
       {
         "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
@@ -119,7 +137,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T13:04:09.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "mobile-chips",
@@ -127,7 +145,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
-        "id": "a36"
+        "id": "a16"
       },
       {
         "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
@@ -137,7 +155,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T00:17:39.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "mobile-chips",
@@ -145,7 +163,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-        "id": "a43"
+        "id": "a18"
       },
       {
         "title": "Qualcomm wraps up acquisition of aiMotive from Stellantis",
@@ -155,7 +173,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T12:56:29.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "iot-xr",
@@ -163,7 +181,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-        "id": "a48"
+        "id": "a23"
       },
       {
         "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
@@ -173,7 +191,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-15T21:10:12.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "mobile-chips",
@@ -181,48 +199,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
-        "id": "a55"
-      },
-      {
-        "title": "Qualcomm Stock Hits Its Lowest Since July",
-        "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/?.tsrc=rss",
-        "description": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
-        "source": "Yahoo Finance",
-        "sourceId": "yahoo-finance",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-15T17:13:22.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
-        "fetchStrategy": "rss",
-        "section": "core-businesses",
-        "subCategory": "semiconductors",
-        "subLabel": "Semiconductors",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
-        "id": "a56"
-      },
-      {
-        "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
-        "url": "https://finance.yahoo.com/technology/articles/u-electronic-components-semiconductor-manufacturing-145100230.html?.tsrc=rss",
-        "description": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
-        "source": "Yahoo Finance",
-        "sourceId": "yahoo-finance",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-15T14:51:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
-        "fetchStrategy": "rss",
-        "section": "core-businesses",
-        "subCategory": "semiconductors",
-        "subLabel": "Semiconductors",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
-        "id": "a57"
+        "id": "a29"
       }
     ]
   },
   "growth-areas": {
-    "generatedAt": "2026-12-18T01:00:57.864Z",
+    "generatedAt": "2026-12-18T07:17:10.037Z",
     "date": "2026-12-18",
     "section": "growth-areas",
     "sectionTitle": "Growth Areas",
@@ -232,7 +214,7 @@ export const NEWS_DATA = {
         {
           "text": "Infotainment & ADAS: Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
           "articleIds": [
-            "a45"
+            "a20"
           ],
           "subCategory": "in-vehicle-infotainment-adas"
         }
@@ -247,7 +229,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T14:58:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "growth-areas",
         "subCategory": "in-vehicle-infotainment-adas",
@@ -255,12 +237,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
-        "id": "a45"
+        "id": "a20"
       }
     ]
   },
   "ip-legal": {
-    "generatedAt": "2026-12-18T01:00:57.864Z",
+    "generatedAt": "2026-12-18T07:17:10.037Z",
     "date": "2026-12-18",
     "section": "ip-legal",
     "sectionTitle": "IP & Legal",
@@ -270,7 +252,7 @@ export const NEWS_DATA = {
         {
           "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
           "articleIds": [
-            "a51"
+            "a26"
           ],
           "subCategory": "ip"
         }
@@ -285,7 +267,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T10:20:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:53.458Z",
+        "fetchedAt": "2026-12-18T07:16:49.659Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -297,69 +279,69 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-        "id": "a51"
+        "id": "a26"
       }
     ]
   },
   "latest": {
-    "generatedAt": "2026-12-18T01:00:57.865Z",
+    "generatedAt": "2026-12-18T07:17:10.039Z",
     "date": "2026-12-18",
     "sections": {
       "core-businesses": {
         "title": "Core Businesses",
-        "articleCount": 8,
-        "topHeadline": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
-        "topHeadlineId": "a8",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources."
+        "articleCount": 7,
+        "topHeadline": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+        "topHeadlineId": "a3",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources."
       },
       "ip-legal": {
         "title": "IP & Legal",
         "articleCount": 1,
         "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-        "topHeadlineId": "a51",
+        "topHeadlineId": "a26",
         "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
       },
       "growth-areas": {
         "title": "Growth Areas",
         "articleCount": 1,
         "topHeadline": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
-        "topHeadlineId": "a45",
+        "topHeadlineId": "a20",
         "briefingSummary": "One article today covering Infotainment & ADAS. Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities i"
       },
       "macro-environment": {
         "title": "Macro",
-        "articleCount": 45,
-        "topHeadline": "AI chip ban puts Thai economy at risk - Bangkok Post",
+        "articleCount": 18,
+        "topHeadline": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
         "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (42 articles), market-performance (3 articles). A total of 45 articles were aggregated from monitored sources."
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (3 articles). A total of 18 articles were aggregated from monitored sources."
       },
       "competitors": {
         "title": "Competitors",
         "articleCount": 1,
         "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-        "topHeadlineId": "a51",
+        "topHeadlineId": "a26",
         "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
       },
       "stakeholders": {
         "title": "Key Stakeholders",
-        "articleCount": 5,
+        "articleCount": 4,
         "topHeadline": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-        "topHeadlineId": "a2",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 5 articles were aggregated from monitored sources."
+        "topHeadlineId": "a4",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (2 articles), Geopolitics & Export Controls (1 article), IP / Intellectual Property (1 article). A total of 4 articles were aggregated from monitored sources."
       }
     },
-    "totalArticles": 61
+    "totalArticles": 32
   },
   "macro-environment": {
-    "generatedAt": "2026-12-18T01:00:57.864Z",
+    "generatedAt": "2026-12-18T07:17:10.037Z",
     "date": "2026-12-18",
     "section": "macro-environment",
     "sectionTitle": "Macro",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (42 articles), market-performance (3 articles). A total of 45 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (3 articles). A total of 18 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: AI chip ban puts Thai economy at risk Bangkok Post",
+          "text": "Geopolitics & Export Controls: India plans to develop a manufacturing hub for military drone components in the northern city of Kanpur over the next five years, seeking to reduce its dependence on China, a key supplier of critical ",
           "articleIds": [
             "a1"
           ],
@@ -368,7 +350,7 @@ export const NEWS_DATA = {
         {
           "text": "market-performance: Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second a",
           "articleIds": [
-            "a44"
+            "a19"
           ],
           "subCategory": "market-performance"
         }
@@ -376,24 +358,42 @@ export const NEWS_DATA = {
     },
     "articles": [
       {
-        "title": "AI chip ban puts Thai economy at risk - Bangkok Post",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1hGWnV6QnpYOVNmZXBlSU1RbVBOZFRORzVlX05NSlh0c0tPbDNMOEFxVlFMZDBGQ1hRX2dFVzdFTm9zTTRGekxFSlpvVlVCSHc0di1CRjlUMEZWNXhKT0lqbUVpT1dDSTRmSC1mRDdXV1FtUGNHXzFsdHVaMm1lZ3BXWjg4blhMOVRWWXUxWEtadVI2?oc=5",
-        "description": "AI chip ban puts Thai economy at risk Bangkok Post",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
+        "title": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-plans-drone-manufacturing-hub-to-reduce-china-reliance",
+        "description": "India plans to develop a manufacturing hub for military drone components in the northern city of Kanpur over the next five years, seeking to reduce its dependence on China, a key supplier of critical parts and a longstanding military rival.",
+        "source": "Bloomberg",
+        "sourceId": "bloomberg",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T23:53:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Bangkok Post",
+        "publishedAt": "2026-12-18T05:55:31.000Z",
+        "fetchedAt": "2026-12-18T07:16:47.713Z",
+        "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "AI chip ban puts Thai economy at risk Bangkok Post",
+        "summary": "India plans to develop a manufacturing hub for military drone components in the northern city of Kanpur over the next five years, seeking to reduce its dependence on China, a key supplier of critical parts and a longstanding military rival.",
         "id": "a1"
+      },
+      {
+        "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+        "description": "Singapore’s top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November, fueling concerns over their loan exposure to Southeast Asian data center developers.",
+        "source": "Bloomberg",
+        "sourceId": "bloomberg",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-18T05:22:20.000Z",
+        "fetchedAt": "2026-12-18T07:16:47.713Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Singapore’s top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November, fueling concerns over their loan exposure to Southeast Asian data center developers.",
+        "id": "a2"
       },
       {
         "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -403,7 +403,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T23:52:44.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.641Z",
+        "fetchedAt": "2026-12-18T07:16:47.958Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -414,7 +414,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-        "id": "a2"
+        "id": "a4"
       },
       {
         "title": "Lutnick Defends His Record Amid Cabinet Rifts Over China",
@@ -424,7 +424,7 @@ export const NEWS_DATA = {
         "sourceId": "bloomberg",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T23:49:56.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.263Z",
+        "fetchedAt": "2026-12-18T07:16:47.713Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -433,67 +433,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects Alice Huang to be indicted soon, while defending his department’s handling of export controls. Peterson Institute for International Economics Senior Fellow Mary Lovely shares her analysis of the testimony, describing the Trump administration’s policy on selling advanced chips to China as “in disarray”.",
-        "id": "a3"
-      },
-      {
-        "title": "Nvidia shares jump as Lutnick defends China chip controls - The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0hIaElWUjJLV3pUa0ZuTExuR3dSX3BjTU5LdGhraTVWc2hvUHU5OFMxWW5lVGpmYmctWHlVaVB3STN1VWlyVXdCLTlZbE9oRlZQNk1qbGp2eEhoYkZ6V3g2ZFZ5S1pUTkdURlZheWJSR3ZubHhqSDE0YmNDaHNETWNmTVoybHozYXFIUVplTXdiNEZuZTBUSUF0OA?oc=5",
-        "description": "Nvidia shares jump as Lutnick defends China chip controls The Straits Times",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T23:32:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Straits Times",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia shares jump as Lutnick defends China chip controls The Straits Times",
-        "id": "a4"
-      },
-      {
-        "title": "Discover Intel will get $8.5 billion in CHIPS Act funding to boost plants in 4 states - qz.com",
-        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQWkpQMTM3NE0yNlMtZGJEUWdRa09KRS10Q1hjaGNNZDdVam9UMjQ4MV9GMjNrVjdmY1lwMHN1a1FiRHg5cWtBdHMzOGhPUm9aREFpWUtVRDZYbXNZb1FNOGlTMjNTcHhLa0dYMGo3ajhnTjQzSm1YZFhBLXcwNm1malJsT3pYUXprY0FpalNhcEJsNG1McDZNTE9pOHF4S1JjdVFUblZHaUZ5clVPY0tTRG44Umd2T0xvVXZYSTVRbGs3VXltWGlnU3d5VDZLeHJqaWNSSjhQWG5iUGd3clhFd1lQSm4zZ3NvZFFUbEYzQXRzWXVqMTBjd0laZkVOVnZvOE1mSHQxUHNENFV2M0VzMjBZcHduZll6MlBIemgxcHFzUQ?oc=5",
-        "description": "Discover Intel will get $8.5 billion in CHIPS Act funding to boost plants in 4 states qz.com",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T23:24:21.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "qz.com",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Discover Intel will get $8.5 billion in CHIPS Act funding to boost plants in 4 states qz.com",
         "id": "a5"
-      },
-      {
-        "title": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability - Senator Kevin Cramer of North Dakota (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbEJOeGRRcGFDWG1ROTRvT1N5NVhDRHFPV2UwVW9jN01zQTNxVFVmTmV0WmZ5dURuVFpCaHQ3cE5xWFBFQkQ3MksxUE9RTjJfQXlOMEhCU2YtOWRzVmx3eTBRMmQtUm9tZWlKcXVfX3JMM21SR0pXbXBTU0lYYXBjRFFZSFI5VlcxbjNvekZVVy1VczFhR2pJcVNQMnJLallWdXAzekVGb1pmd1U0eTZzRnRSRFd0LTEtb3BXQzV6ZHdGM0lSZlc4elQ0UlIwemZiLTVsaTBDNXZqNDN1SEFKSEVBa1NTLUhsX2lzbm1waUx5ZTA?oc=5",
-        "description": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability Senator Kevin Cramer of North Dakota (.gov)",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T22:24:45.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Senator Kevin Cramer of North Dakota (.gov)",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability Senator Kevin Cramer of North Dakota (.gov)",
-        "id": "a6"
       },
       {
         "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -503,7 +443,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T21:56:23.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.641Z",
+        "fetchedAt": "2026-12-18T07:16:47.958Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -512,26 +452,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge.",
-        "id": "a7"
-      },
-      {
-        "title": "Nvidia Scandal a Major Wildcard for Trump, Huang in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-scandal-a-major-wildcard-for-trump-huang-in-2027-video",
-        "description": "The Jensen Huang scandal at Nvidia is drawing increased scrutiny in Washington as senior Trump administration officials offer differing accounts of US export controls and an ongoing investigation involving former Megaspeed executive Alice Huang. Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent for gaps in export controls and said he expected Alice Huang to be indicted soon, a claim Attorney General Todd Blanche said he had no knowledge of. The developments come amid congressional investigations into AI chip smuggling to China, and broader uncertainty surrounding the AI industry heading into 2027. For more, we speak with Josh Brustein, Bloomberg Businessweek Senior Editor. (Source: Bloomberg)",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T21:38:02.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.264Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "The Jensen Huang scandal at Nvidia is drawing increased scrutiny in Washington as senior Trump administration officials offer differing accounts of US export controls and an ongoing investigation involving former Megaspeed executive Alice Huang. Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent for gaps in export controls and said he expected Alice Huang to be indicted soon, a claim Attorney General Todd Blanche said he had no knowledge of. The developments come amid congressional investigations into AI chip smuggling to China, and broader uncertainty surrounding the AI industry heading into 2027. For more, we speak with Josh Brustein, Bloomberg Businessweek Senior Editor.",
-        "id": "a9"
+        "id": "a6"
       },
       {
         "title": "Mercor acknowledges customers paused projects after security incident",
@@ -541,7 +462,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T20:58:38.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.198Z",
+        "fetchedAt": "2026-12-18T07:16:47.337Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -550,7 +471,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "id": "a10"
+        "id": "a8"
       },
       {
         "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -560,7 +481,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T20:52:29.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.198Z",
+        "fetchedAt": "2026-12-18T07:16:47.337Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -569,107 +490,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-        "id": "a11"
-      },
-      {
-        "title": "Lutnick deflects responsibility for Nvidia chip smuggling to China: Key takeaways from the Commerce Secretary's hearing on export controls, Huang affair and national security - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQRkpNblNXQzNMLWJlSk1ZYUdRYVlJdGQ1QXRTVFZfbkJwRk12N0JlNDFrQjQ0M3Rhcy00N0tSbklwaVowZEZUQ2MzWXlIRGdfN09rd25kSHhObWFsdk1WaWNEQlFsX3FxYXhjM1ZfaklnN09xSWFjeGpxblBoTDgxU1phb2Z5bXk1Q0lfWXlfUjQ4MEdteVpUa3kzeFY1Z0FvRldvVnlmaE42TGE0NnVLVVlMWE9hcXRLa0ZHWC1zWjVBSjJvZW9MeFppVFVrMC1PUHFnRmRTUDByS3ZWY3NHMGFxT1dkSS05UHd4UW9iU21kM1gxdXNRVkhCZGZhLS1HQnZvYUl5c3htOUxLVGNtRXh5UGdNdDJ2SkdMX0NaMF9zT2xtbkd3MktZQ1VCUGhYUzRxdGJ0ZWVHSW5EN3BScUxFSGhYcTJOLVg0am9Ocw?oc=5",
-        "description": "Lutnick deflects responsibility for Nvidia chip smuggling to China: Key takeaways from the Commerce Secretary's hearing on export controls, Huang affair and national security Yahoo",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T20:47:27.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Yahoo",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick deflects responsibility for Nvidia chip smuggling to China: Key takeaways from the Commerce Secretary's hearing on export controls, Huang affair and national security Yahoo",
-        "id": "a12"
-      },
-      {
-        "title": "Nvidia shares jump 12% as Howard Lutnick defends China chip controls, Jensen Huang - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMERJalBmR1VFenZtUWhWUFZSclZLQW5ZT3N5cGJENzgyVTRqS0RxbjJ6NU9jczc1UXVyb2ZERzRwMjZqak41MWw2OGF1OWpaUFhhaFlVVkRwckVfeHJVUlF0SHhIckc0OUdKM0NXWkh3UGRkSWVLenRTVWQwaUhpRmdJalJpQVlkb3FXX0pSSHRnbEpneDJheGU0LU1nNzdBN0N2a1ViVHJ0YzVPTnRUV0VaVmp0THpUZ3k2eQ?oc=5",
-        "description": "Nvidia shares jump 12% as Howard Lutnick defends China chip controls, Jensen Huang New York Post",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T20:32:46.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "New York Post",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia shares jump 12% as Howard Lutnick defends China chip controls, Jensen Huang New York Post",
-        "id": "a13"
-      },
-      {
-        "title": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZW5NSHdja3JUX0xSbXV6R3RKakpSaENUY1lKRE4ydTNuVnF0QTBJWUowdl9BeUw2S08tWDVMcjZab1RHMmRZVDBEb0hGby1FMzRLQVBvNGxmelNZZzdBNjZrQW16dmRFY3NZV28tTjRZZ0VlNkd3eklyOVd2SmtIc0ZsUmpCc2NHWDNsZWJMYkJvZzhaMVBWUUh5cFQ2akZtMEdobHg3NnZUdWFjRFpZVE1tTXc?oc=5",
-        "description": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony New York Post",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T20:30:27.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "New York Post",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony New York Post",
-        "id": "a14"
-      },
-      {
-        "title": "Lutnick blames Bessent for Nvidia chip export control gaps - Quartz",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdzJXdmVHY0MzczFEYzd6Ukhkdm5HS3k2UkljUVJ1TERad1o1cUhuLUltbTlKVG5uX2FlR1p5Um5oN29wbWg5LWJsejBKVTFDSF9IUzBMOS1NclhsbGpHbS1xSlE3MUpUbTI3b1Q3TmhlSmVMYlhzekZuSFl6alEyeQ?oc=5",
-        "description": "Lutnick blames Bessent for Nvidia chip export control gaps Quartz",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T20:18:08.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Quartz",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick blames Bessent for Nvidia chip export control gaps Quartz",
-        "id": "a15"
-      },
-      {
-        "title": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls - Breitbart",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3B2RElUcHBudDRndFduUXY3UnRSQ2NFdk5xUWZ4VTFJOTNudjMwM0JuV3VqQURZUjlLU2RLeXVPMER3R1MzblhURDA0cHkwcUNHU3paUGRzOTJGNUtMS3JzQjZxTWJwTWpxMDZWcGNoMEh6R2Vvb0RuZlFFTWoteGV0VVgyOU0yTDJGMUE5TTBqVHVJRHBBWERtRG5yZU1TeFN1aWtwdUNpNnctcUwzSnlaRno0R2k5UVhIUVRsZTVyYzhBQjlfaF9DYUxrdWZLWXUxakNGUEg?oc=5",
-        "description": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T20:09:59.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.826Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Breitbart",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
-        "id": "a16"
+        "id": "a9"
       },
       {
         "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -679,7 +500,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T19:55:41.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.198Z",
+        "fetchedAt": "2026-12-18T07:16:47.337Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -688,7 +509,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-        "id": "a17"
+        "id": "a10"
       },
       {
         "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -698,7 +519,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T19:40:59.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.163Z",
+        "fetchedAt": "2026-12-18T07:16:47.528Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -707,47 +528,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-        "id": "a18"
-      },
-      {
-        "title": "Trade team blocked Entity List bans on DeepSeek and CXMT, Lutnick says - MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM3VURnh2WjRqZU9aa3Y5bUQxb3c5ajRCenVSOEpteU9IV2xsZHlsRndneWo5Ni1NR0Fnd3AzZ2ZXejNfYk0xNW1iNnk0d0ZhSURnQ0ZuMThkY2prU1NPaVpQbUwyNUY4VGxoZ1pIeFJteVhwOXAxNkxvQTh0N29leERLTlVrdjRxeGhpSG51VW5SbTZzN0w5X3pUYzk2aTFnZ1hDYTFfZmlwZ2R4cnA1bA?oc=5",
-        "description": "Trade team blocked Entity List bans on DeepSeek and CXMT, Lutnick says MLQ.ai",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T18:39:58.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "MLQ.ai",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trade team blocked Entity List bans on DeepSeek and CXMT, Lutnick says MLQ.ai",
-        "id": "a19"
-      },
-      {
-        "title": "Nvidia shares jump as US Commerce Secretary Howard Lutnick defends China chip controls - Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeS14bnNXUVg1Z2IzY0NrYjhZbk5pYWxGVTNiZjRHUkotUXRyRV9wa0hmZS05bWMxbFRDY1dUdVVIN0p0MjRwbXZFZjM3cW80RkRhMHRFb0dxMUNTYk1PVktFN1pQZ0xkVmRWN0FpNjdpLTdLMkZJTXd5bWlrU3kzbGRSMTFPTVd1MTVibWwzNmVqc0p0bklpOWNCUUUxLTJya3RCNGVJM091X1FrSUx0cXN3Tkd0OEREeGxCX3BTNFJJSFhCZm9TOGV0RXN1eDktX29mOFF4dHoyLTDSAeABQVVfeXFMTVZ2NnNmYV9KTDdDdDIyWDY1VEtnWS1XVHdMV0pybTQ4NnVIazdXMEo2ZjNlczBjT0hWbmxXb2V2SE9OQUVVMVNOZmY2VGYtQVVWQ181NjY0SEhfNGxBN2pneWZ5N1pFNXBPZWpfU2U5V2FBUGZVZHBWSW9MRGdjcjJ4ZmM5Y2Z2MElTUVB2Y185WmsxQUtFazhkMFRvRUV1X2J0d1I5LUY4MEJCU25yNVdSdEhYcXgxNGlUcXNfN2FxNEZ5THUxRktPWlN6SGxtT1pSTWxTWG1obDRSUEZ2RUY?oc=5",
-        "description": "Nvidia shares jump as US Commerce Secretary Howard Lutnick defends China chip controls Moneycontrol.com",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T18:30:44.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Moneycontrol.com",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia shares jump as US Commerce Secretary Howard Lutnick defends China chip controls Moneycontrol.com",
-        "id": "a20"
+        "id": "a11"
       },
       {
         "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -757,7 +538,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T18:29:37.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.198Z",
+        "fetchedAt": "2026-12-18T07:16:47.337Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -766,27 +547,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-        "id": "a21"
-      },
-      {
-        "title": "Senators seek Nvidia board testimony on alleged chip smuggling into China - Superpower Daily",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9xemhQek5YTkxjUmYyVUNHbjN1MmJnS1lRY2RlajdXMDU4RTJiZWFvd3dkYVB6NVFWSnlqWUdzbG5oUmVmVnJIa3l3bTNrNDZBZVYyUmdKT0M2WWFaN0otNEpCWThHMVpBVjhEVXNiRWYwT0JVOFJKTkZOYXhBRnVnajdkdTJINlNoWHN4b3NXemRSVEp5NXdaY01uXzB4ZGZHLUZBeFQ0dEE?oc=5",
-        "description": "Senators seek Nvidia board testimony on alleged chip smuggling into China Superpower Daily",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T17:59:32.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Superpower Daily",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Senators seek Nvidia board testimony on alleged chip smuggling into China Superpower Daily",
-        "id": "a22"
+        "id": "a12"
       },
       {
         "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -796,7 +557,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T17:42:57.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.198Z",
+        "fetchedAt": "2026-12-18T07:16:47.337Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -805,307 +566,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-        "id": "a24"
-      },
-      {
-        "title": "Lutnick backs probe into Nvidia CEO Jensen Huang, rules out indictment; says no known national security risk - ANI News",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTmNqVHR5bHZZeF9Ba1Q1Y2Y0aDZ1dGc5ejVqZWFyQnI1NG10Q0dlTzJsNHZIQ2pmYzlLUHZHNHJqRDhwYnhPazhnck05Z2ZNOXFkRUpURndtdF9KTG9oLWZJR25wMlJrTmljQnVtT2dUcjF2eTRLdlhTOFhQOW51VE5NZ284UHA4dWVVbGI5MzhfWm9tOXhLTmdyUk9CWWVlWEdDdTJUMG9mRnFwcnhlXzFoSkhUaTBZR0dlSHBhVndNZkxzSlZLa1Z3V2laLXRnWGJuVk9yQzZpcTJ6VGRhWVRPaHJ5ck1NSUlocmc0bw?oc=5",
-        "description": "Lutnick backs probe into Nvidia CEO Jensen Huang, rules out indictment; says no known national security risk ANI News",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T17:17:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "ANI News",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick backs probe into Nvidia CEO Jensen Huang, rules out indictment; says no known national security risk ANI News",
-        "id": "a25"
-      },
-      {
-        "title": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China - WCTI",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazZ6bFNTYXZKZUQ4aGF5dXE5WlRaVjF0MjQ0ejI1ZmxQN3JyT1ZNaEpLdXhGdWV5RDB3R3gzb0ZWSG1DcnRfd3F5UHpXOFZDd0RjVldBUG1nTHJIYkxSYmE5Yl9qLXYyeks5Q19KdXg3RE9DZHV4U2huRHZMLWtZTW1XQWc5UVRkYjN0M0hLaUpzVHFiZWlRUVk1SVBoclU5X1ZYOFRQNDFERzRMTUg4dVFPdEZBTXNXU2h3MEJHNHozYjFLQzkzNlVqTmdmMU1saXZsUlpVR19vTWhHclVEeXFrRFE0UEVncHdfY01PTVBveGVkNmFlRG93?oc=5",
-        "description": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T17:08:26.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "WCTI",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
-        "id": "a26"
-      },
-      {
-        "title": "Lutnick Faces Senate Scrutiny Over NVIDIA Chip Exports to China - Legis1",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14ZlNIVTJySnNZNk5JZS1ZNWlmR05uWnVaNVREcGU0dTVQd2lRdGFuS1JmRUhCeklIRFp6M3d2em1ZOU5tT0RZclR0MWlON3FYdWR0QUFsMUtfQ250d0JhMHUwazNFMUNPRTFDY215ZTBwUQ?oc=5",
-        "description": "Lutnick Faces Senate Scrutiny Over NVIDIA Chip Exports to China Legis1",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T16:40:02.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Legis1",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick Faces Senate Scrutiny Over NVIDIA Chip Exports to China Legis1",
-        "id": "a27"
-      },
-      {
-        "title": "Alice Huang Likely To Be Indicted Soon Over Alleged Nvidia Chip Diversion To China: US Official - ABP Live English",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb1dkUUdrWmtjNDhLSnhaOFN6anZYWEM5NUVXakpBZHRvazhQUHJucGgwVWNFUXZQd3dxOEZRVU5Ga2d3WlpzTDd3Ri00SXVmQWZnTFlRYUdSdnZrU1BGUGFuOGRIdC1CWWpBTDdKZ2lnaGpHLU1venVYajRjcGZmZnJzcnJ4ZTZTbUg5dFdIZWdnU1ljbWVaZjVseEtXWXFPSjFSRldCcFpDWUlnWmhGX2lTeTg1NW8wWVNEU3hLRGoyRElLT09kWXZvMkN2eXNJSE1WZDBn0gHbAUFVX3lxTE91Mm5xamdSZU5Lb2FXcGQ0RmgxQ0VPODN4b0l3WGJ3dVpRZmhYdzB1TTRDdDZNVmJUWWd1QUNUUE0tNXZLd1lZdlpicFU5RUtxeUZTVjE3TG9rTG5qeFNYRmdGM0t3d1dtdzB3OE96ZGFxdV9oamxmTlNoYXRaVkhoUlhpX25oeldIcGxYNFNUcUxZOWxBV0NWcjBmUHU0Vjl3VWpydTV5Nmxld1g5NmZaeVdHSHNsMEhvY083Z1hFekVRLWxGZHMyNEd6cnFOYzkxT191UTV5SHlnOA?oc=5",
-        "description": "Alice Huang Likely To Be Indicted Soon Over Alleged Nvidia Chip Diversion To China: US Official ABP Live English",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T16:27:15.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "ABP Live English",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Alice Huang Likely To Be Indicted Soon Over Alleged Nvidia Chip Diversion To China: US Official ABP Live English",
-        "id": "a28"
-      },
-      {
-        "title": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? - Outlook India",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkVYX1luVGlTY193RElIZEFYRktGN3FtWG54SFRiUDdMM19QM05wX1FEVlBOSGJRZWxSRmg2N2x4Z3lvZldrMTZ5S0ZhWWlTbkZzT2xqTUtVVkY2UE9HbllOZUQxX1o0c014OXB3Mm9YNnBDTkFwYm9UMnNNRVBaT1hRbmxfeUt5V3ZyVDRTRDhaUnN0UjJ4a01lSzRHYWtzRVh1WXZDQjExQ0ZZZl94ZFpRVWNnamdOZHpuWnE2Nk82eWxTV3NhRmY3VEpCTk3SAdwBQVVfeXFMTXRpREVTck1kOElCZ1BQdW80ZFNlcFRULUJYcEs1MTUwbFBXMGNJM2g5Y1FWcDVLSm96bEIzMEhTRjZXLTlyTnBuQzAwT0NzWnl6S253dUpWZkVnOWZkTmJpZG9Pb2ZUY3VlaEdPbnZjdkg1WnBSZlRidFRDd1hLWml3eGk3S0JfQ21oNGpJSzJId0Uwc2Y1blNIVjVlVVJWZExoVV9FRk5aNFNzdWNOaHN2N2Y2cDZtQ2hlZFFsbUJRSHlXbWJSTWcxVm1XWmVxTGlEcUpXZU5Lc1VXMg?oc=5",
-        "description": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? Outlook India",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T16:18:12.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Outlook India",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China?",
-        "id": "a29"
-      },
-      {
-        "title": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2Z2o2R1BPMEU5dXJiNU9xSTF3NThrT0xiZ0szZzc2MFp1bFdFNDhvRk9veDRmMWd2YkxCVUZmb0paQngzNEpXYzlUS0MtM3lEWWxDa21nZUlqeG9tUlZtbXNR?oc=5",
-        "description": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns CNBC",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T15:50:10.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "CNBC",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick on UAE chip exports, national security concerns CNBC",
-        "id": "a30"
-      },
-      {
-        "title": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal - International Business Times UK",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVZXT2d1SzZ0bTFoRnhlMHJDb0QxLVJCNHFaU1FUQkQ5d0ZYM0xwUG12R0d1QnpSTWRIZkZaeGVFQWRMVGYzUklvYXAxV2g0YnEwT1gzUFVpUkpPOExMNWY1a1FLOGdMWk9FdXBOX21kOGZqM2I4Q3dDYmZ3aXNSTHl6SWx3T2U4dEh0eFFyMlVsdGc?oc=5",
-        "description": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T15:23:15.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "International Business Times UK",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
-        "id": "a31"
-      },
-      {
-        "title": "Report: NSC Pressed Lutnick on China Chip Smuggling - Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmo2T09XT24weFdEUzBoN0R1eFJ4d0pxbVpPdENIQTl4WTQwMl8zSlhjUllLNGRnMDJtVGhSWVg0bjM1bU1PM3dVakljYnkzT2VrckRtSHJyR1JFdkxIZk5STm1FRU1ubE5DSEpGRm8wLUFZSndFLWZLYnMwQkNwYTF2VDBhOENFWlMyVA?oc=5",
-        "description": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T15:06:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Newsmax",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
-        "id": "a32"
-      },
-      {
-        "title": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China - Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmtDdmRRYjh6U3I4NEJ4dlBIeXpnbVlHT2FOUExvcG9Pc2w1U0NPbzRxRDhmTWlBcV9fSHpjWHBKYjBQb3RURGxodnlEWmNzb0l3RU8wcEU2ekpDZXI2MF9KaUFDcnctM3Q2X1ZlZkc5R0Raa25xekY5Ymw5OVJHY2lHVEJmYWZ00gGcAUFVX3lxTFBzMlRQQTRFcThCT25zZEZIYlN5UW8wazlYQmE1WWJjR0ZYTDBnSl8wTF93S3ZWc3AxWk10Q3YzQS1DSmZfV2lxVEZ1aEQ5cnlIeHlNdS1zcTJuS0J6OGt3TnVpNi1XbTc1S2dfbDZkX3lJY0RITUhfN2lXUUNvWlAwcjh0X2tqelFFZTdGYjZfN0h3blRaMlg3dWdaWA?oc=5",
-        "description": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T15:00:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Chosunbiz",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
-        "id": "a33"
-      },
-      {
-        "title": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China - The Weekly Times",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYjVvQWtBSlFNUk1RWnlUY1JOOGJMUDA1cVc1Y3hDdXFJb3hpcmE5RlpueVo1YXpyRW1YWEFDbXpBSDdYc2EwWGVMWE54c0tBcGdhcTJkSkp6Q3djV2xYOTJMNnc4ajVVSmxoYTc4MGNQdzlib09qb2hVVlR3OC0zeFc4djdSYXlVYU1CSFVOQkVodVRfTDBPaFBCUVhIcy1wVDNwUUlBY0ttM3JlMTk4R2NoS19EVzFONTNTTEROWVN3VTZVTVFQT2F6clc2Vi1aVlRJRldqRXhRV2txTm9MdnVzVGF3Z2x1R3VYcUsxNnRWVFIzUlhEZjI1QWE2NmthaHVFZm9YdTRZMWc?oc=5",
-        "description": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China The Weekly Times",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T14:39:17.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Weekly Times",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China The Weekly Times",
-        "id": "a34"
-      },
-      {
-        "title": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb280aEhLWUIxejVJMDVlb0p5cHVPcDZvM0VjdVVDSW0yQlRfMXVTcXEzTWpSdGRLS1U0MU9xMlhkaXQ3RV9EWkF3SjRIaWRMdVJDdFRhakdGYnFpUTFXRUprS3J1c1NJSWJyS0tWVFhOYjJQRUN1OGxEZWdQRXA1aG82enBJeE14MW1kc0twazYtX21Ya2haa2JYOEd5Tk9rNHIyS3Y3RFFnWlNpRHlkcWEzVnFGcWYzU1VSNGFoeVJDVndTbEdyMmY1UQ?oc=5",
-        "description": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling WSJ",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T10:00:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "WSJ",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling WSJ",
-        "id": "a37"
-      },
-      {
-        "title": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxsdTZ1bnV2RjMyaFdvbW9CMVVnM0x1MklCM2Q5MnduN1lqaGZBWXItR3ljbExxdWZlVWt6eF95cmtQQTQyZC1EWEtPbFRWQXE3UzgtT2MxbWxpUE00R1YyMXNJY1dseUtiekNPNTVSYlNjR2VfOGxoc19hbG56ak9DVk1XU0I3UzZVa1pyMm80M0lfcnRITA?oc=5",
-        "description": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T09:43:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Yahoo",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
-        "id": "a38"
-      },
-      {
-        "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53ZVU1VkVWYWNDNnM5NGhwZDc0VE91VXRDMnc1Wkh4UE4xMUN2bzh3NU93LWk2blpKZHdIT1MxMmJiQTZzUjl2V0JROGJYOXhOMXFaSzJ0QkdRcldtODFvUy1Ud1RnTFhjd085REVUWG5PcHRzdm05UloxTWo4dw?oc=5",
-        "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T07:48:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "AOL.com",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
-        "id": "a39"
-      },
-      {
-        "title": "Sen. Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing - AZ FREE NEWS",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ09WYl9TdHBYZy0wV0VyUkpFU3VYc2o2QXNjZ21pVmdBQmR6MVhWSGhGbFhDZGpGeExBVy0zN3FwWTJfdGFCYnROU1lqSURnal9IVm54dDlOdGt1OE43U1hldTM0WEowczdlX1VGVE9MTThfTUlaXy1MbTZTTjR6M2VYYU84Mmw5Z3RUT0pWSEIzLXluT3Iza2hyQXdnQ2xIWHZKZFhiS3VDUjljdVNUMDkwU0E?oc=5",
-        "description": "Sen. Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing AZ FREE NEWS",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T07:18:46.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "AZ FREE NEWS",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing AZ FREE NEWS",
-        "id": "a40"
-      },
-      {
-        "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRVpvbldGUjVreHp0dUl3OVpQMFFjUWFwelg5bnJfRDJpakUya2NFSFdKYlRnY1dEcTRoVnU1cU9QMlQ0QkNQVFozZ1BydlBmWlh0WmJXZ0ZfX2ZXbkFrTk4taC0yajV1UkF5Vkc2VjFRWEFlVW5wMXhKQUF0alUwc3UzVl90SXRJNGpjMUpxcGdMSHdhVmM0d0R4Z3N2d2J0NG11a2hqRWVRYk9CLTZEbVUzeGQzandTTEZiODJJTFdnRlF0XzJ5bTBYZ3cxNFRELVVjUnU1WnZ6OFNOVlA0UmZxa0ZGa2tLSm5lb0NDTjhKc2RLVGZGT01YSzQ1QQ?oc=5",
-        "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks TradingView",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T05:48:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:57.825Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "TradingView",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks TradingView",
-        "id": "a41"
+        "id": "a14"
       },
       {
         "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -1115,7 +576,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T03:40:41.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.163Z",
+        "fetchedAt": "2026-12-18T07:16:47.528Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1124,7 +585,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
-        "id": "a42"
+        "id": "a17"
       },
       {
         "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
@@ -1134,7 +595,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T18:06:48.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -1142,7 +603,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second act that few investors are pricing in?",
-        "id": "a44"
+        "id": "a19"
       },
       {
         "title": "Year in review: National security concerns reshape global trade secret enforcement&nbsp;",
@@ -1152,7 +613,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T14:34:35.000Z",
-        "fetchedAt": "2026-12-18T01:00:53.458Z",
+        "fetchedAt": "2026-12-18T07:16:49.659Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1161,7 +622,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "From landmark criminal convictions and tougher enforcement to new sanctions and anti-espionage reforms, 2026 saw major economies in the US and across Asia step up efforts to protect sensitive technologies and industrial know-how",
-        "id": "a46"
+        "id": "a21"
       },
       {
         "title": "QUALCOMM Incorporated (QCOM) Is a Trending Stock: Facts to Know Before Betting on It",
@@ -1171,7 +632,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T13:00:06.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -1179,7 +640,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-        "id": "a47"
+        "id": "a22"
       },
       {
         "title": "Is Qualcomm Stock As Undervalued As It Looks?",
@@ -1189,7 +650,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T12:52:15.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -1197,7 +658,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "If you own Qualcomm or have been watching it fall, the stock now looks like a bargain at about 11.5 times earnings. It isn't as cheap as that. A large one-time tax benefit is sitting inside those earnings, and without it you're paying close to 20 times.",
-        "id": "a49"
+        "id": "a24"
       },
       {
         "title": "Huawei expects highest sales ever in 2026 despite best US efforts",
@@ -1207,7 +668,7 @@ export const NEWS_DATA = {
         "sourceId": "light-reading",
         "sourceGroup": "telecom",
         "publishedAt": "2026-12-16T08:30:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:56.168Z",
+        "fetchedAt": "2026-12-18T07:16:53.136Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1216,28 +677,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "China's Huawei anticipates double-digit percentage sales growth this year as it continues its diversification away from telecom and into AI.",
-        "id": "a52"
-      },
-      {
-        "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
-        "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
-        "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-        "source": "IP Fray",
-        "sourceId": "ip-fray",
-        "sourceGroup": "ip",
-        "publishedAt": "2026-12-16T05:31:11.000Z",
-        "fetchedAt": "2026-12-18T01:00:56.315Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [
-          "regulators"
-        ],
-        "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-        "id": "a53"
+        "id": "a27"
       },
       {
         "title": "Nvidia Chip Smuggling Into China: How It Works",
@@ -1247,7 +687,7 @@ export const NEWS_DATA = {
         "sourceId": "bloomberg",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T05:01:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.264Z",
+        "fetchedAt": "2026-12-18T07:16:47.714Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1256,7 +696,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Finally, the evidence that Chinese companies had gotten their hands on Nvidia Corp.’s cutting-edge semiconductors despite US export controls was too much for Chief Executive Officer Jensen Huang to deny. After claiming for years that chip smuggling didn’t exist and then downplaying its importance, Huang conceded that it’s a “complex problem,” according to an official account of his appearance on Dec. 1 before legislators in Washington.",
-        "id": "a54"
+        "id": "a28"
       }
     ]
   },
@@ -1452,31 +892,31 @@ export const NEWS_DATA = {
     }
   ],
   "stakeholders": {
-    "generatedAt": "2026-12-18T01:00:57.864Z",
+    "generatedAt": "2026-12-18T07:17:10.037Z",
     "date": "2026-12-18",
     "section": "stakeholders",
     "sectionTitle": "Key Stakeholders",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 5 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (2 articles), Geopolitics & Export Controls (1 article), IP / Intellectual Property (1 article). A total of 4 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
           "text": "Geopolitics & Export Controls: The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other compa",
           "articleIds": [
-            "a2"
+            "a4"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
           "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
           "articleIds": [
-            "a35"
+            "a15"
           ],
           "subCategory": "platform-partner"
         },
         {
           "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
           "articleIds": [
-            "a51"
+            "a26"
           ],
           "subCategory": "ip"
         }
@@ -1491,7 +931,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T23:52:44.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.641Z",
+        "fetchedAt": "2026-12-18T07:16:47.958Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1502,7 +942,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-        "id": "a2"
+        "id": "a4"
       },
       {
         "title": "What Is Driving Qualcomm Stock?",
@@ -1512,7 +952,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T13:19:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "stakeholders",
         "subCategory": "platform-partner",
@@ -1522,7 +962,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-        "id": "a35"
+        "id": "a15"
       },
       {
         "title": "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
@@ -1532,7 +972,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-16T12:15:44.000Z",
-        "fetchedAt": "2026-12-18T01:00:51.287Z",
+        "fetchedAt": "2026-12-18T07:16:47.384Z",
         "fetchStrategy": "rss",
         "section": "stakeholders",
         "subCategory": "platform-partner",
@@ -1542,7 +982,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
-        "id": "a50"
+        "id": "a25"
       },
       {
         "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
@@ -1552,7 +992,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-16T10:20:00.000Z",
-        "fetchedAt": "2026-12-18T01:00:53.458Z",
+        "fetchedAt": "2026-12-18T07:16:49.659Z",
         "fetchStrategy": "rss",
         "section": "ip-legal",
         "subCategory": "ip",
@@ -1564,28 +1004,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-        "id": "a51"
-      },
-      {
-        "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
-        "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
-        "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-        "source": "IP Fray",
-        "sourceId": "ip-fray",
-        "sourceGroup": "ip",
-        "publishedAt": "2026-12-16T05:31:11.000Z",
-        "fetchedAt": "2026-12-18T01:00:56.315Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [
-          "regulators"
-        ],
-        "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-        "id": "a53"
+        "id": "a26"
       }
     ]
   },
@@ -35675,41 +35094,59 @@ export const NEWS_DATA = {
     "totalArticles": 59
   },
   "archive-2026-12-18": {
-    "generatedAt": "2026-12-18T01:00:57.865Z",
+    "generatedAt": "2026-12-18T07:17:10.039Z",
     "date": "2026-12-18",
     "sections": {
       "core-businesses": {
-        "generatedAt": "2026-12-18T01:00:57.864Z",
+        "generatedAt": "2026-12-18T07:17:10.037Z",
         "date": "2026-12-18",
         "section": "core-businesses",
         "sectionTitle": "Core Businesses",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "Semiconductors: Key TakeawaysQualcomm yields 2.",
+              "text": "Semiconductors: BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
               "articleIds": [
-                "a8"
+                "a3"
               ],
               "subCategory": "semiconductors"
             },
             {
               "text": "Mobile Chips: Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming q",
               "articleIds": [
-                "a36"
+                "a16"
               ],
               "subCategory": "mobile-chips"
             },
             {
               "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
               "articleIds": [
-                "a48"
+                "a23"
               ],
               "subCategory": "iot-xr"
             }
           ]
         },
         "articles": [
+          {
+            "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+            "url": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5?.tsrc=rss",
+            "description": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T03:11:40.000Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
+            "id": "a3"
+          },
           {
             "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
             "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv&.tsrc=rss",
@@ -35718,7 +35155,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T21:50:21.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35726,7 +35163,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysQualcomm yields 2.",
-            "id": "a8"
+            "id": "a7"
           },
           {
             "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
@@ -35736,7 +35173,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T17:44:36.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35744,7 +35181,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-            "id": "a23"
+            "id": "a13"
           },
           {
             "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
@@ -35754,7 +35191,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T13:04:09.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "mobile-chips",
@@ -35762,7 +35199,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
-            "id": "a36"
+            "id": "a16"
           },
           {
             "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
@@ -35772,7 +35209,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T00:17:39.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "mobile-chips",
@@ -35780,7 +35217,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-            "id": "a43"
+            "id": "a18"
           },
           {
             "title": "Qualcomm wraps up acquisition of aiMotive from Stellantis",
@@ -35790,7 +35227,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-16T12:56:29.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "iot-xr",
@@ -35798,7 +35235,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-            "id": "a48"
+            "id": "a23"
           },
           {
             "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
@@ -35808,7 +35245,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-15T21:10:12.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "mobile-chips",
@@ -35816,48 +35253,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
-            "id": "a55"
-          },
-          {
-            "title": "Qualcomm Stock Hits Its Lowest Since July",
-            "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/?.tsrc=rss",
-            "description": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-15T17:13:22.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Analysts see a quarter more upside in Qualcomm, yet the chip giant fell with no news to blame while estimates keep shrinking. A February report could decide whether management's big data center promise is real or wishful.",
-            "id": "a56"
-          },
-          {
-            "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
-            "url": "https://finance.yahoo.com/technology/articles/u-electronic-components-semiconductor-manufacturing-145100230.html?.tsrc=rss",
-            "description": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-15T14:51:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
-            "id": "a57"
+            "id": "a29"
           }
         ]
       },
       "ip-legal": {
-        "generatedAt": "2026-12-18T01:00:57.864Z",
+        "generatedAt": "2026-12-18T07:17:10.037Z",
         "date": "2026-12-18",
         "section": "ip-legal",
         "sectionTitle": "IP & Legal",
@@ -35867,7 +35268,7 @@ export const NEWS_DATA = {
             {
               "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
               "articleIds": [
-                "a51"
+                "a26"
               ],
               "subCategory": "ip"
             }
@@ -35882,7 +35283,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-16T10:20:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:53.458Z",
+            "fetchedAt": "2026-12-18T07:16:49.659Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -35894,12 +35295,12 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-            "id": "a51"
+            "id": "a26"
           }
         ]
       },
       "growth-areas": {
-        "generatedAt": "2026-12-18T01:00:57.864Z",
+        "generatedAt": "2026-12-18T07:17:10.037Z",
         "date": "2026-12-18",
         "section": "growth-areas",
         "sectionTitle": "Growth Areas",
@@ -35909,7 +35310,7 @@ export const NEWS_DATA = {
             {
               "text": "Infotainment & ADAS: Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
               "articleIds": [
-                "a45"
+                "a20"
               ],
               "subCategory": "in-vehicle-infotainment-adas"
             }
@@ -35924,7 +35325,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-16T14:58:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "growth-areas",
             "subCategory": "in-vehicle-infotainment-adas",
@@ -35932,20 +35333,20 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities in robotics.",
-            "id": "a45"
+            "id": "a20"
           }
         ]
       },
       "macro-environment": {
-        "generatedAt": "2026-12-18T01:00:57.864Z",
+        "generatedAt": "2026-12-18T07:17:10.037Z",
         "date": "2026-12-18",
         "section": "macro-environment",
         "sectionTitle": "Macro",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (42 articles), market-performance (3 articles). A total of 45 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (3 articles). A total of 18 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "Geopolitics & Export Controls: AI chip ban puts Thai economy at risk Bangkok Post",
+              "text": "Geopolitics & Export Controls: India plans to develop a manufacturing hub for military drone components in the northern city of Kanpur over the next five years, seeking to reduce its dependence on China, a key supplier of critical ",
               "articleIds": [
                 "a1"
               ],
@@ -35954,7 +35355,7 @@ export const NEWS_DATA = {
             {
               "text": "market-performance: Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second a",
               "articleIds": [
-                "a44"
+                "a19"
               ],
               "subCategory": "market-performance"
             }
@@ -35962,24 +35363,42 @@ export const NEWS_DATA = {
         },
         "articles": [
           {
-            "title": "AI chip ban puts Thai economy at risk - Bangkok Post",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1hGWnV6QnpYOVNmZXBlSU1RbVBOZFRORzVlX05NSlh0c0tPbDNMOEFxVlFMZDBGQ1hRX2dFVzdFTm9zTTRGekxFSlpvVlVCSHc0di1CRjlUMEZWNXhKT0lqbUVpT1dDSTRmSC1mRDdXV1FtUGNHXzFsdHVaMm1lZ3BXWjg4blhMOVRWWXUxWEtadVI2?oc=5",
-            "description": "AI chip ban puts Thai economy at risk Bangkok Post",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
+            "title": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-plans-drone-manufacturing-hub-to-reduce-china-reliance",
+            "description": "India plans to develop a manufacturing hub for military drone components in the northern city of Kanpur over the next five years, seeking to reduce its dependence on China, a key supplier of critical parts and a longstanding military rival.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T23:53:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Bangkok Post",
+            "publishedAt": "2026-12-18T05:55:31.000Z",
+            "fetchedAt": "2026-12-18T07:16:47.713Z",
+            "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
             "subCategory": "geopolitics-export-controls",
             "subLabel": "Geopolitics & Export Controls",
             "competitors": [],
             "stakeholders": [],
-            "summary": "AI chip ban puts Thai economy at risk Bangkok Post",
+            "summary": "India plans to develop a manufacturing hub for military drone components in the northern city of Kanpur over the next five years, seeking to reduce its dependence on China, a key supplier of critical parts and a longstanding military rival.",
             "id": "a1"
+          },
+          {
+            "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+            "description": "Singapore’s top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November, fueling concerns over their loan exposure to Southeast Asian data center developers.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T05:22:20.000Z",
+            "fetchedAt": "2026-12-18T07:16:47.713Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Singapore’s top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November, fueling concerns over their loan exposure to Southeast Asian data center developers.",
+            "id": "a2"
           },
           {
             "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -35989,7 +35408,7 @@ export const NEWS_DATA = {
             "sourceId": "the-verge",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T23:52:44.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.641Z",
+            "fetchedAt": "2026-12-18T07:16:47.958Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36000,7 +35419,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-            "id": "a2"
+            "id": "a4"
           },
           {
             "title": "Lutnick Defends His Record Amid Cabinet Rifts Over China",
@@ -36010,7 +35429,7 @@ export const NEWS_DATA = {
             "sourceId": "bloomberg",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T23:49:56.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.263Z",
+            "fetchedAt": "2026-12-18T07:16:47.713Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36019,67 +35438,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects Alice Huang to be indicted soon, while defending his department’s handling of export controls. Peterson Institute for International Economics Senior Fellow Mary Lovely shares her analysis of the testimony, describing the Trump administration’s policy on selling advanced chips to China as “in disarray”.",
-            "id": "a3"
-          },
-          {
-            "title": "Nvidia shares jump as Lutnick defends China chip controls - The Straits Times",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0hIaElWUjJLV3pUa0ZuTExuR3dSX3BjTU5LdGhraTVWc2hvUHU5OFMxWW5lVGpmYmctWHlVaVB3STN1VWlyVXdCLTlZbE9oRlZQNk1qbGp2eEhoYkZ6V3g2ZFZ5S1pUTkdURlZheWJSR3ZubHhqSDE0YmNDaHNETWNmTVoybHozYXFIUVplTXdiNEZuZTBUSUF0OA?oc=5",
-            "description": "Nvidia shares jump as Lutnick defends China chip controls The Straits Times",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T23:32:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Straits Times",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia shares jump as Lutnick defends China chip controls The Straits Times",
-            "id": "a4"
-          },
-          {
-            "title": "Discover Intel will get $8.5 billion in CHIPS Act funding to boost plants in 4 states - qz.com",
-            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQWkpQMTM3NE0yNlMtZGJEUWdRa09KRS10Q1hjaGNNZDdVam9UMjQ4MV9GMjNrVjdmY1lwMHN1a1FiRHg5cWtBdHMzOGhPUm9aREFpWUtVRDZYbXNZb1FNOGlTMjNTcHhLa0dYMGo3ajhnTjQzSm1YZFhBLXcwNm1malJsT3pYUXprY0FpalNhcEJsNG1McDZNTE9pOHF4S1JjdVFUblZHaUZ5clVPY0tTRG44Umd2T0xvVXZYSTVRbGs3VXltWGlnU3d5VDZLeHJqaWNSSjhQWG5iUGd3clhFd1lQSm4zZ3NvZFFUbEYzQXRzWXVqMTBjd0laZkVOVnZvOE1mSHQxUHNENFV2M0VzMjBZcHduZll6MlBIemgxcHFzUQ?oc=5",
-            "description": "Discover Intel will get $8.5 billion in CHIPS Act funding to boost plants in 4 states qz.com",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T23:24:21.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "qz.com",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Discover Intel will get $8.5 billion in CHIPS Act funding to boost plants in 4 states qz.com",
             "id": "a5"
-          },
-          {
-            "title": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability - Senator Kevin Cramer of North Dakota (.gov)",
-            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbEJOeGRRcGFDWG1ROTRvT1N5NVhDRHFPV2UwVW9jN01zQTNxVFVmTmV0WmZ5dURuVFpCaHQ3cE5xWFBFQkQ3MksxUE9RTjJfQXlOMEhCU2YtOWRzVmx3eTBRMmQtUm9tZWlKcXVfX3JMM21SR0pXbXBTU0lYYXBjRFFZSFI5VlcxbjNvekZVVy1VczFhR2pJcVNQMnJLallWdXAzekVGb1pmd1U0eTZzRnRSRFd0LTEtb3BXQzV6ZHdGM0lSZlc4elQ0UlIwemZiLTVsaTBDNXZqNDN1SEFKSEVBa1NTLUhsX2lzbm1waUx5ZTA?oc=5",
-            "description": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability Senator Kevin Cramer of North Dakota (.gov)",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T22:24:45.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Senator Kevin Cramer of North Dakota (.gov)",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability Senator Kevin Cramer of North Dakota (.gov)",
-            "id": "a6"
           },
           {
             "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -36089,7 +35448,7 @@ export const NEWS_DATA = {
             "sourceId": "the-verge",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T21:56:23.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.641Z",
+            "fetchedAt": "2026-12-18T07:16:47.958Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36098,26 +35457,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge.",
-            "id": "a7"
-          },
-          {
-            "title": "Nvidia Scandal a Major Wildcard for Trump, Huang in 2027",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-scandal-a-major-wildcard-for-trump-huang-in-2027-video",
-            "description": "The Jensen Huang scandal at Nvidia is drawing increased scrutiny in Washington as senior Trump administration officials offer differing accounts of US export controls and an ongoing investigation involving former Megaspeed executive Alice Huang. Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent for gaps in export controls and said he expected Alice Huang to be indicted soon, a claim Attorney General Todd Blanche said he had no knowledge of. The developments come amid congressional investigations into AI chip smuggling to China, and broader uncertainty surrounding the AI industry heading into 2027. For more, we speak with Josh Brustein, Bloomberg Businessweek Senior Editor. (Source: Bloomberg)",
-            "source": "Bloomberg",
-            "sourceId": "bloomberg",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T21:38:02.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.264Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "The Jensen Huang scandal at Nvidia is drawing increased scrutiny in Washington as senior Trump administration officials offer differing accounts of US export controls and an ongoing investigation involving former Megaspeed executive Alice Huang. Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent for gaps in export controls and said he expected Alice Huang to be indicted soon, a claim Attorney General Todd Blanche said he had no knowledge of. The developments come amid congressional investigations into AI chip smuggling to China, and broader uncertainty surrounding the AI industry heading into 2027. For more, we speak with Josh Brustein, Bloomberg Businessweek Senior Editor.",
-            "id": "a9"
+            "id": "a6"
           },
           {
             "title": "Mercor acknowledges customers paused projects after security incident",
@@ -36127,7 +35467,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T20:58:38.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.198Z",
+            "fetchedAt": "2026-12-18T07:16:47.337Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36136,7 +35476,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-            "id": "a10"
+            "id": "a8"
           },
           {
             "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -36146,7 +35486,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T20:52:29.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.198Z",
+            "fetchedAt": "2026-12-18T07:16:47.337Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36155,107 +35495,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-            "id": "a11"
-          },
-          {
-            "title": "Lutnick deflects responsibility for Nvidia chip smuggling to China: Key takeaways from the Commerce Secretary's hearing on export controls, Huang affair and national security - Yahoo",
-            "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQRkpNblNXQzNMLWJlSk1ZYUdRYVlJdGQ1QXRTVFZfbkJwRk12N0JlNDFrQjQ0M3Rhcy00N0tSbklwaVowZEZUQ2MzWXlIRGdfN09rd25kSHhObWFsdk1WaWNEQlFsX3FxYXhjM1ZfaklnN09xSWFjeGpxblBoTDgxU1phb2Z5bXk1Q0lfWXlfUjQ4MEdteVpUa3kzeFY1Z0FvRldvVnlmaE42TGE0NnVLVVlMWE9hcXRLa0ZHWC1zWjVBSjJvZW9MeFppVFVrMC1PUHFnRmRTUDByS3ZWY3NHMGFxT1dkSS05UHd4UW9iU21kM1gxdXNRVkhCZGZhLS1HQnZvYUl5c3htOUxLVGNtRXh5UGdNdDJ2SkdMX0NaMF9zT2xtbkd3MktZQ1VCUGhYUzRxdGJ0ZWVHSW5EN3BScUxFSGhYcTJOLVg0am9Ocw?oc=5",
-            "description": "Lutnick deflects responsibility for Nvidia chip smuggling to China: Key takeaways from the Commerce Secretary's hearing on export controls, Huang affair and national security Yahoo",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T20:47:27.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Yahoo",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Lutnick deflects responsibility for Nvidia chip smuggling to China: Key takeaways from the Commerce Secretary's hearing on export controls, Huang affair and national security Yahoo",
-            "id": "a12"
-          },
-          {
-            "title": "Nvidia shares jump 12% as Howard Lutnick defends China chip controls, Jensen Huang - New York Post",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMERJalBmR1VFenZtUWhWUFZSclZLQW5ZT3N5cGJENzgyVTRqS0RxbjJ6NU9jczc1UXVyb2ZERzRwMjZqak41MWw2OGF1OWpaUFhhaFlVVkRwckVfeHJVUlF0SHhIckc0OUdKM0NXWkh3UGRkSWVLenRTVWQwaUhpRmdJalJpQVlkb3FXX0pSSHRnbEpneDJheGU0LU1nNzdBN0N2a1ViVHJ0YzVPTnRUV0VaVmp0THpUZ3k2eQ?oc=5",
-            "description": "Nvidia shares jump 12% as Howard Lutnick defends China chip controls, Jensen Huang New York Post",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T20:32:46.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "New York Post",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia shares jump 12% as Howard Lutnick defends China chip controls, Jensen Huang New York Post",
-            "id": "a13"
-          },
-          {
-            "title": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony - New York Post",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZW5NSHdja3JUX0xSbXV6R3RKakpSaENUY1lKRE4ydTNuVnF0QTBJWUowdl9BeUw2S08tWDVMcjZab1RHMmRZVDBEb0hGby1FMzRLQVBvNGxmelNZZzdBNjZrQW16dmRFY3NZV28tTjRZZ0VlNkd3eklyOVd2SmtIc0ZsUmpCc2NHWDNsZWJMYkJvZzhaMVBWUUh5cFQ2akZtMEdobHg3NnZUdWFjRFpZVE1tTXc?oc=5",
-            "description": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony New York Post",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T20:30:27.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "New York Post",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony New York Post",
-            "id": "a14"
-          },
-          {
-            "title": "Lutnick blames Bessent for Nvidia chip export control gaps - Quartz",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdzJXdmVHY0MzczFEYzd6Ukhkdm5HS3k2UkljUVJ1TERad1o1cUhuLUltbTlKVG5uX2FlR1p5Um5oN29wbWg5LWJsejBKVTFDSF9IUzBMOS1NclhsbGpHbS1xSlE3MUpUbTI3b1Q3TmhlSmVMYlhzekZuSFl6alEyeQ?oc=5",
-            "description": "Lutnick blames Bessent for Nvidia chip export control gaps Quartz",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T20:18:08.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Quartz",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Lutnick blames Bessent for Nvidia chip export control gaps Quartz",
-            "id": "a15"
-          },
-          {
-            "title": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls - Breitbart",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3B2RElUcHBudDRndFduUXY3UnRSQ2NFdk5xUWZ4VTFJOTNudjMwM0JuV3VqQURZUjlLU2RLeXVPMER3R1MzblhURDA0cHkwcUNHU3paUGRzOTJGNUtMS3JzQjZxTWJwTWpxMDZWcGNoMEh6R2Vvb0RuZlFFTWoteGV0VVgyOU0yTDJGMUE5TTBqVHVJRHBBWERtRG5yZU1TeFN1aWtwdUNpNnctcUwzSnlaRno0R2k5UVhIUVRsZTVyYzhBQjlfaF9DYUxrdWZLWXUxakNGUEg?oc=5",
-            "description": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T20:09:59.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.826Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Breitbart",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Howard Lutnick Planned Remarks to Senate: 'Incredibly Proud' of Watchdogs Overseeing AI Chip Export Controls Breitbart",
-            "id": "a16"
+            "id": "a9"
           },
           {
             "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -36265,7 +35505,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T19:55:41.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.198Z",
+            "fetchedAt": "2026-12-18T07:16:47.337Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36274,7 +35514,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-            "id": "a17"
+            "id": "a10"
           },
           {
             "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -36284,7 +35524,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T19:40:59.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.163Z",
+            "fetchedAt": "2026-12-18T07:16:47.528Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36293,47 +35533,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-            "id": "a18"
-          },
-          {
-            "title": "Trade team blocked Entity List bans on DeepSeek and CXMT, Lutnick says - MLQ.ai",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM3VURnh2WjRqZU9aa3Y5bUQxb3c5ajRCenVSOEpteU9IV2xsZHlsRndneWo5Ni1NR0Fnd3AzZ2ZXejNfYk0xNW1iNnk0d0ZhSURnQ0ZuMThkY2prU1NPaVpQbUwyNUY4VGxoZ1pIeFJteVhwOXAxNkxvQTh0N29leERLTlVrdjRxeGhpSG51VW5SbTZzN0w5X3pUYzk2aTFnZ1hDYTFfZmlwZ2R4cnA1bA?oc=5",
-            "description": "Trade team blocked Entity List bans on DeepSeek and CXMT, Lutnick says MLQ.ai",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T18:39:58.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "MLQ.ai",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trade team blocked Entity List bans on DeepSeek and CXMT, Lutnick says MLQ.ai",
-            "id": "a19"
-          },
-          {
-            "title": "Nvidia shares jump as US Commerce Secretary Howard Lutnick defends China chip controls - Moneycontrol.com",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeS14bnNXUVg1Z2IzY0NrYjhZbk5pYWxGVTNiZjRHUkotUXRyRV9wa0hmZS05bWMxbFRDY1dUdVVIN0p0MjRwbXZFZjM3cW80RkRhMHRFb0dxMUNTYk1PVktFN1pQZ0xkVmRWN0FpNjdpLTdLMkZJTXd5bWlrU3kzbGRSMTFPTVd1MTVibWwzNmVqc0p0bklpOWNCUUUxLTJya3RCNGVJM091X1FrSUx0cXN3Tkd0OEREeGxCX3BTNFJJSFhCZm9TOGV0RXN1eDktX29mOFF4dHoyLTDSAeABQVVfeXFMTVZ2NnNmYV9KTDdDdDIyWDY1VEtnWS1XVHdMV0pybTQ4NnVIazdXMEo2ZjNlczBjT0hWbmxXb2V2SE9OQUVVMVNOZmY2VGYtQVVWQ181NjY0SEhfNGxBN2pneWZ5N1pFNXBPZWpfU2U5V2FBUGZVZHBWSW9MRGdjcjJ4ZmM5Y2Z2MElTUVB2Y185WmsxQUtFazhkMFRvRUV1X2J0d1I5LUY4MEJCU25yNVdSdEhYcXgxNGlUcXNfN2FxNEZ5THUxRktPWlN6SGxtT1pSTWxTWG1obDRSUEZ2RUY?oc=5",
-            "description": "Nvidia shares jump as US Commerce Secretary Howard Lutnick defends China chip controls Moneycontrol.com",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T18:30:44.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Moneycontrol.com",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia shares jump as US Commerce Secretary Howard Lutnick defends China chip controls Moneycontrol.com",
-            "id": "a20"
+            "id": "a11"
           },
           {
             "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -36343,7 +35543,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T18:29:37.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.198Z",
+            "fetchedAt": "2026-12-18T07:16:47.337Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36352,27 +35552,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-            "id": "a21"
-          },
-          {
-            "title": "Senators seek Nvidia board testimony on alleged chip smuggling into China - Superpower Daily",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9xemhQek5YTkxjUmYyVUNHbjN1MmJnS1lRY2RlajdXMDU4RTJiZWFvd3dkYVB6NVFWSnlqWUdzbG5oUmVmVnJIa3l3bTNrNDZBZVYyUmdKT0M2WWFaN0otNEpCWThHMVpBVjhEVXNiRWYwT0JVOFJKTkZOYXhBRnVnajdkdTJINlNoWHN4b3NXemRSVEp5NXdaY01uXzB4ZGZHLUZBeFQ0dEE?oc=5",
-            "description": "Senators seek Nvidia board testimony on alleged chip smuggling into China Superpower Daily",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T17:59:32.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Superpower Daily",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Senators seek Nvidia board testimony on alleged chip smuggling into China Superpower Daily",
-            "id": "a22"
+            "id": "a12"
           },
           {
             "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -36382,7 +35562,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T17:42:57.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.198Z",
+            "fetchedAt": "2026-12-18T07:16:47.337Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36391,307 +35571,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-            "id": "a24"
-          },
-          {
-            "title": "Lutnick backs probe into Nvidia CEO Jensen Huang, rules out indictment; says no known national security risk - ANI News",
-            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTmNqVHR5bHZZeF9Ba1Q1Y2Y0aDZ1dGc5ejVqZWFyQnI1NG10Q0dlTzJsNHZIQ2pmYzlLUHZHNHJqRDhwYnhPazhnck05Z2ZNOXFkRUpURndtdF9KTG9oLWZJR25wMlJrTmljQnVtT2dUcjF2eTRLdlhTOFhQOW51VE5NZ284UHA4dWVVbGI5MzhfWm9tOXhLTmdyUk9CWWVlWEdDdTJUMG9mRnFwcnhlXzFoSkhUaTBZR0dlSHBhVndNZkxzSlZLa1Z3V2laLXRnWGJuVk9yQzZpcTJ6VGRhWVRPaHJ5ck1NSUlocmc0bw?oc=5",
-            "description": "Lutnick backs probe into Nvidia CEO Jensen Huang, rules out indictment; says no known national security risk ANI News",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T17:17:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "ANI News",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Lutnick backs probe into Nvidia CEO Jensen Huang, rules out indictment; says no known national security risk ANI News",
-            "id": "a25"
-          },
-          {
-            "title": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China - WCTI",
-            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazZ6bFNTYXZKZUQ4aGF5dXE5WlRaVjF0MjQ0ejI1ZmxQN3JyT1ZNaEpLdXhGdWV5RDB3R3gzb0ZWSG1DcnRfd3F5UHpXOFZDd0RjVldBUG1nTHJIYkxSYmE5Yl9qLXYyeks5Q19KdXg3RE9DZHV4U2huRHZMLWtZTW1XQWc5UVRkYjN0M0hLaUpzVHFiZWlRUVk1SVBoclU5X1ZYOFRQNDFERzRMTUg4dVFPdEZBTXNXU2h3MEJHNHozYjFLQzkzNlVqTmdmMU1saXZsUlpVR19vTWhHclVEeXFrRFE0UEVncHdfY01PTVBveGVkNmFlRG93?oc=5",
-            "description": "State Dep. states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T17:08:26.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "WCTI",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "states there was an 'industrial-scale diversion' of Nvidia chips sent to China WCTI",
-            "id": "a26"
-          },
-          {
-            "title": "Lutnick Faces Senate Scrutiny Over NVIDIA Chip Exports to China - Legis1",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14ZlNIVTJySnNZNk5JZS1ZNWlmR05uWnVaNVREcGU0dTVQd2lRdGFuS1JmRUhCeklIRFp6M3d2em1ZOU5tT0RZclR0MWlON3FYdWR0QUFsMUtfQ250d0JhMHUwazNFMUNPRTFDY215ZTBwUQ?oc=5",
-            "description": "Lutnick Faces Senate Scrutiny Over NVIDIA Chip Exports to China Legis1",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T16:40:02.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Legis1",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Lutnick Faces Senate Scrutiny Over NVIDIA Chip Exports to China Legis1",
-            "id": "a27"
-          },
-          {
-            "title": "Alice Huang Likely To Be Indicted Soon Over Alleged Nvidia Chip Diversion To China: US Official - ABP Live English",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb1dkUUdrWmtjNDhLSnhaOFN6anZYWEM5NUVXakpBZHRvazhQUHJucGgwVWNFUXZQd3dxOEZRVU5Ga2d3WlpzTDd3Ri00SXVmQWZnTFlRYUdSdnZrU1BGUGFuOGRIdC1CWWpBTDdKZ2lnaGpHLU1venVYajRjcGZmZnJzcnJ4ZTZTbUg5dFdIZWdnU1ljbWVaZjVseEtXWXFPSjFSRldCcFpDWUlnWmhGX2lTeTg1NW8wWVNEU3hLRGoyRElLT09kWXZvMkN2eXNJSE1WZDBn0gHbAUFVX3lxTE91Mm5xamdSZU5Lb2FXcGQ0RmgxQ0VPODN4b0l3WGJ3dVpRZmhYdzB1TTRDdDZNVmJUWWd1QUNUUE0tNXZLd1lZdlpicFU5RUtxeUZTVjE3TG9rTG5qeFNYRmdGM0t3d1dtdzB3OE96ZGFxdV9oamxmTlNoYXRaVkhoUlhpX25oeldIcGxYNFNUcUxZOWxBV0NWcjBmUHU0Vjl3VWpydTV5Nmxld1g5NmZaeVdHSHNsMEhvY083Z1hFekVRLWxGZHMyNEd6cnFOYzkxT191UTV5SHlnOA?oc=5",
-            "description": "Alice Huang Likely To Be Indicted Soon Over Alleged Nvidia Chip Diversion To China: US Official ABP Live English",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T16:27:15.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "ABP Live English",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Alice Huang Likely To Be Indicted Soon Over Alleged Nvidia Chip Diversion To China: US Official ABP Live English",
-            "id": "a28"
-          },
-          {
-            "title": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? - Outlook India",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkVYX1luVGlTY193RElIZEFYRktGN3FtWG54SFRiUDdMM19QM05wX1FEVlBOSGJRZWxSRmg2N2x4Z3lvZldrMTZ5S0ZhWWlTbkZzT2xqTUtVVkY2UE9HbllOZUQxX1o0c014OXB3Mm9YNnBDTkFwYm9UMnNNRVBaT1hRbmxfeUt5V3ZyVDRTRDhaUnN0UjJ4a01lSzRHYWtzRVh1WXZDQjExQ0ZZZl94ZFpRVWNnamdOZHpuWnE2Nk82eWxTV3NhRmY3VEpCTk3SAdwBQVVfeXFMTXRpREVTck1kOElCZ1BQdW80ZFNlcFRULUJYcEs1MTUwbFBXMGNJM2g5Y1FWcDVLSm96bEIzMEhTRjZXLTlyTnBuQzAwT0NzWnl6S253dUpWZkVnOWZkTmJpZG9Pb2ZUY3VlaEdPbnZjdkg1WnBSZlRidFRDd1hLWml3eGk3S0JfQ21oNGpJSzJId0Uwc2Y1blNIVjVlVVJWZExoVV9FRk5aNFNzdWNOaHN2N2Y2cDZtQ2hlZFFsbUJRSHlXbWJSTWcxVm1XWmVxTGlEcUpXZU5Lc1VXMg?oc=5",
-            "description": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China? Outlook India",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T16:18:12.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Outlook India",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Why Is US Commerce Secretary Howard Lutnick Facing Questions Over Nvidia AI Chip Exports To China?",
-            "id": "a29"
-          },
-          {
-            "title": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns - CNBC",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2Z2o2R1BPMEU5dXJiNU9xSTF3NThrT0xiZ0szZzc2MFp1bFdFNDhvRk9veDRmMWd2YkxCVUZmb0paQngzNEpXYzlUS0MtM3lEWWxDa21nZUlqeG9tUlZtbXNR?oc=5",
-            "description": "Sen. Smith questions Sec. Lutnick on UAE chip exports, national security concerns CNBC",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T15:50:10.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "CNBC",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Lutnick on UAE chip exports, national security concerns CNBC",
-            "id": "a30"
-          },
-          {
-            "title": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal - International Business Times UK",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVZXT2d1SzZ0bTFoRnhlMHJDb0QxLVJCNHFaU1FUQkQ5d0ZYM0xwUG12R0d1QnpSTWRIZkZaeGVFQWRMVGYzUklvYXAxV2g0YnEwT1gzUFVpUkpPOExMNWY1a1FLOGdMWk9FdXBOX21kOGZqM2I4Q3dDYmZ3aXNSTHl6SWx3T2U4dEh0eFFyMlVsdGc?oc=5",
-            "description": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T15:23:15.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "International Business Times UK",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Howard Lutnick Invokes 9/11 to Defend His National Security Record Amid Billion-Dollar Chip Smuggling Scandal International Business Times UK",
-            "id": "a31"
-          },
-          {
-            "title": "Report: NSC Pressed Lutnick on China Chip Smuggling - Newsmax",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmo2T09XT24weFdEUzBoN0R1eFJ4d0pxbVpPdENIQTl4WTQwMl8zSlhjUllLNGRnMDJtVGhSWVg0bjM1bU1PM3dVakljYnkzT2VrckRtSHJyR1JFdkxIZk5STm1FRU1ubE5DSEpGRm8wLUFZSndFLWZLYnMwQkNwYTF2VDBhOENFWlMyVA?oc=5",
-            "description": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T15:06:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Newsmax",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Report: NSC Pressed Lutnick on China Chip Smuggling Newsmax",
-            "id": "a32"
-          },
-          {
-            "title": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China - Chosunbiz",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmtDdmRRYjh6U3I4NEJ4dlBIeXpnbVlHT2FOUExvcG9Pc2w1U0NPbzRxRDhmTWlBcV9fSHpjWHBKYjBQb3RURGxodnlEWmNzb0l3RU8wcEU2ekpDZXI2MF9KaUFDcnctM3Q2X1ZlZkc5R0Raa25xekY5Ymw5OVJHY2lHVEJmYWZ00gGcAUFVX3lxTFBzMlRQQTRFcThCT25zZEZIYlN5UW8wazlYQmE1WWJjR0ZYTDBnSl8wTF93S3ZWc3AxWk10Q3YzQS1DSmZfV2lxVEZ1aEQ5cnlIeHlNdS1zcTJuS0J6OGt3TnVpNi1XbTc1S2dfbDZkX3lJY0RITUhfN2lXUUNvWlAwcjh0X2tqelFFZTdGYjZfN0h3blRaMlg3dWdaWA?oc=5",
-            "description": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T15:00:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Chosunbiz",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Lutnick defends export controls amid scrutiny of alleged chip diversion to China Chosunbiz",
-            "id": "a33"
-          },
-          {
-            "title": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China - The Weekly Times",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYjVvQWtBSlFNUk1RWnlUY1JOOGJMUDA1cVc1Y3hDdXFJb3hpcmE5RlpueVo1YXpyRW1YWEFDbXpBSDdYc2EwWGVMWE54c0tBcGdhcTJkSkp6Q3djV2xYOTJMNnc4ajVVSmxoYTc4MGNQdzlib09qb2hVVlR3OC0zeFc4djdSYXlVYU1CSFVOQkVodVRfTDBPaFBCUVhIcy1wVDNwUUlBY0ttM3JlMTk4R2NoS19EVzFONTNTTEROWVN3VTZVTVFQT2F6clc2Vi1aVlRJRldqRXhRV2txTm9MdnVzVGF3Z2x1R3VYcUsxNnRWVFIzUlhEZjI1QWE2NmthaHVFZm9YdTRZMWc?oc=5",
-            "description": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China The Weekly Times",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T14:39:17.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Weekly Times",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China The Weekly Times",
-            "id": "a34"
-          },
-          {
-            "title": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling - WSJ",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb280aEhLWUIxejVJMDVlb0p5cHVPcDZvM0VjdVVDSW0yQlRfMXVTcXEzTWpSdGRLS1U0MU9xMlhkaXQ3RV9EWkF3SjRIaWRMdVJDdFRhakdGYnFpUTFXRUprS3J1c1NJSWJyS0tWVFhOYjJQRUN1OGxEZWdQRXA1aG82enBJeE14MW1kc0twazYtX21Ya2haa2JYOEd5Tk9rNHIyS3Y3RFFnWlNpRHlkcWEzVnFGcWYzU1VSNGFoeVJDVndTbEdyMmY1UQ?oc=5",
-            "description": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling WSJ",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T10:00:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "WSJ",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Rubio’s National Security Council Wrote Memo to Crack Down on Chip Smuggling WSJ",
-            "id": "a37"
-          },
-          {
-            "title": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China - Yahoo",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxsdTZ1bnV2RjMyaFdvbW9CMVVnM0x1MklCM2Q5MnduN1lqaGZBWXItR3ljbExxdWZlVWt6eF95cmtQQTQyZC1EWEtPbFRWQXE3UzgtT2MxbWxpUE00R1YyMXNJY1dseUtiekNPNTVSYlNjR2VfOGxoc19hbG56ak9DVk1XU0I3UzZVa1pyMm80M0lfcnRITA?oc=5",
-            "description": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T09:43:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Yahoo",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Elizabeth Warren accuses Lutnick of threatening US national security over chip exports to China Yahoo",
-            "id": "a38"
-          },
-          {
-            "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - AOL.com",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53ZVU1VkVWYWNDNnM5NGhwZDc0VE91VXRDMnc1Wkh4UE4xMUN2bzh3NU93LWk2blpKZHdIT1MxMmJiQTZzUjl2V0JROGJYOXhOMXFaSzJ0QkdRcldtODFvUy1Ud1RnTFhjd085REVUWG5PcHRzdm05UloxTWo4dw?oc=5",
-            "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T07:48:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "AOL.com",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks AOL.com",
-            "id": "a39"
-          },
-          {
-            "title": "Sen. Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing - AZ FREE NEWS",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ09WYl9TdHBYZy0wV0VyUkpFU3VYc2o2QXNjZ21pVmdBQmR6MVhWSGhGbFhDZGpGeExBVy0zN3FwWTJfdGFCYnROU1lqSURnal9IVm54dDlOdGt1OE43U1hldTM0WEowczdlX1VGVE9MTThfTUlaXy1MbTZTTjR6M2VYYU84Mmw5Z3RUT0pWSEIzLXluT3Iza2hyQXdnQ2xIWHZKZFhiS3VDUjljdVNUMDkwU0E?oc=5",
-            "description": "Sen. Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing AZ FREE NEWS",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T07:18:46.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "AZ FREE NEWS",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Gallego Faces Scrutiny Over China Chip Export Controls Ahead Of Senate Hearing AZ FREE NEWS",
-            "id": "a40"
-          },
-          {
-            "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRVpvbldGUjVreHp0dUl3OVpQMFFjUWFwelg5bnJfRDJpakUya2NFSFdKYlRnY1dEcTRoVnU1cU9QMlQ0QkNQVFozZ1BydlBmWlh0WmJXZ0ZfX2ZXbkFrTk4taC0yajV1UkF5Vkc2VjFRWEFlVW5wMXhKQUF0alUwc3UzVl90SXRJNGpjMUpxcGdMSHdhVmM0d0R4Z3N2d2J0NG11a2hqRWVRYk9CLTZEbVUzeGQzandTTEZiODJJTFdnRlF0XzJ5bTBYZ3cxNFRELVVjUnU1WnZ6OFNOVlA0UmZxa0ZGa2tLSm5lb0NDTjhKc2RLVGZGT01YSzQ1QQ?oc=5",
-            "description": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks TradingView",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-17T05:48:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:57.825Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "TradingView",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks TradingView",
-            "id": "a41"
+            "id": "a14"
           },
           {
             "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -36701,7 +35581,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T03:40:41.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.163Z",
+            "fetchedAt": "2026-12-18T07:16:47.528Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36710,7 +35590,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
-            "id": "a42"
+            "id": "a17"
           },
           {
             "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
@@ -36720,7 +35600,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-16T18:06:48.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -36728,7 +35608,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second act that few investors are pricing in?",
-            "id": "a44"
+            "id": "a19"
           },
           {
             "title": "Year in review: National security concerns reshape global trade secret enforcement&nbsp;",
@@ -36738,7 +35618,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-16T14:34:35.000Z",
-            "fetchedAt": "2026-12-18T01:00:53.458Z",
+            "fetchedAt": "2026-12-18T07:16:49.659Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36747,7 +35627,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "From landmark criminal convictions and tougher enforcement to new sanctions and anti-espionage reforms, 2026 saw major economies in the US and across Asia step up efforts to protect sensitive technologies and industrial know-how",
-            "id": "a46"
+            "id": "a21"
           },
           {
             "title": "QUALCOMM Incorporated (QCOM) Is a Trending Stock: Facts to Know Before Betting on It",
@@ -36757,7 +35637,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-16T13:00:06.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -36765,7 +35645,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-            "id": "a47"
+            "id": "a22"
           },
           {
             "title": "Is Qualcomm Stock As Undervalued As It Looks?",
@@ -36775,7 +35655,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-16T12:52:15.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -36783,7 +35663,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "If you own Qualcomm or have been watching it fall, the stock now looks like a bargain at about 11.5 times earnings. It isn't as cheap as that. A large one-time tax benefit is sitting inside those earnings, and without it you're paying close to 20 times.",
-            "id": "a49"
+            "id": "a24"
           },
           {
             "title": "Huawei expects highest sales ever in 2026 despite best US efforts",
@@ -36793,7 +35673,7 @@ export const NEWS_DATA = {
             "sourceId": "light-reading",
             "sourceGroup": "telecom",
             "publishedAt": "2026-12-16T08:30:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:56.168Z",
+            "fetchedAt": "2026-12-18T07:16:53.136Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36802,28 +35682,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "China's Huawei anticipates double-digit percentage sales growth this year as it continues its diversification away from telecom and into AI.",
-            "id": "a52"
-          },
-          {
-            "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
-            "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
-            "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-12-16T05:31:11.000Z",
-            "fetchedAt": "2026-12-18T01:00:56.315Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "regulators"
-            ],
-            "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-            "id": "a53"
+            "id": "a27"
           },
           {
             "title": "Nvidia Chip Smuggling Into China: How It Works",
@@ -36833,7 +35692,7 @@ export const NEWS_DATA = {
             "sourceId": "bloomberg",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-16T05:01:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.264Z",
+            "fetchedAt": "2026-12-18T07:16:47.714Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36842,12 +35701,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Finally, the evidence that Chinese companies had gotten their hands on Nvidia Corp.’s cutting-edge semiconductors despite US export controls was too much for Chief Executive Officer Jensen Huang to deny. After claiming for years that chip smuggling didn’t exist and then downplaying its importance, Huang conceded that it’s a “complex problem,” according to an official account of his appearance on Dec. 1 before legislators in Washington.",
-            "id": "a54"
+            "id": "a28"
           }
         ]
       },
       "competitors": {
-        "generatedAt": "2026-12-18T01:00:57.864Z",
+        "generatedAt": "2026-12-18T07:17:10.037Z",
         "date": "2026-12-18",
         "section": "competitors",
         "sectionTitle": "Competitors",
@@ -36857,7 +35716,7 @@ export const NEWS_DATA = {
             {
               "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
               "articleIds": [
-                "a51"
+                "a26"
               ],
               "subCategory": "ip"
             }
@@ -36872,7 +35731,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-16T10:20:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:53.458Z",
+            "fetchedAt": "2026-12-18T07:16:49.659Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -36884,36 +35743,36 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-            "id": "a51"
+            "id": "a26"
           }
         ]
       },
       "stakeholders": {
-        "generatedAt": "2026-12-18T01:00:57.864Z",
+        "generatedAt": "2026-12-18T07:17:10.037Z",
         "date": "2026-12-18",
         "section": "stakeholders",
         "sectionTitle": "Key Stakeholders",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 5 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (2 articles), Geopolitics & Export Controls (1 article), IP / Intellectual Property (1 article). A total of 4 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
               "text": "Geopolitics & Export Controls: The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other compa",
               "articleIds": [
-                "a2"
+                "a4"
               ],
               "subCategory": "geopolitics-export-controls"
             },
             {
               "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
               "articleIds": [
-                "a35"
+                "a15"
               ],
               "subCategory": "platform-partner"
             },
             {
               "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
               "articleIds": [
-                "a51"
+                "a26"
               ],
               "subCategory": "ip"
             }
@@ -36928,7 +35787,7 @@ export const NEWS_DATA = {
             "sourceId": "the-verge",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T23:52:44.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.641Z",
+            "fetchedAt": "2026-12-18T07:16:47.958Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36939,7 +35798,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-            "id": "a2"
+            "id": "a4"
           },
           {
             "title": "What Is Driving Qualcomm Stock?",
@@ -36949,7 +35808,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T13:19:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "stakeholders",
             "subCategory": "platform-partner",
@@ -36959,7 +35818,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-            "id": "a35"
+            "id": "a15"
           },
           {
             "title": "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
@@ -36969,7 +35828,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-16T12:15:44.000Z",
-            "fetchedAt": "2026-12-18T01:00:51.287Z",
+            "fetchedAt": "2026-12-18T07:16:47.384Z",
             "fetchStrategy": "rss",
             "section": "stakeholders",
             "subCategory": "platform-partner",
@@ -36979,7 +35838,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
-            "id": "a50"
+            "id": "a25"
           },
           {
             "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
@@ -36989,7 +35848,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-16T10:20:00.000Z",
-            "fetchedAt": "2026-12-18T01:00:53.458Z",
+            "fetchedAt": "2026-12-18T07:16:49.659Z",
             "fetchStrategy": "rss",
             "section": "ip-legal",
             "subCategory": "ip",
@@ -37001,33 +35860,12 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-            "id": "a51"
-          },
-          {
-            "title": "China’s new SEP licensing guidelines seek middle ground, stopping short of “license to all” and taking aim at both holdup and holdout",
-            "url": "https://ipfray.com/chinas-new-sep-licensing-guidelines-seek-middle-ground-stopping-short-of-license-to-all-and-taking-aim-at-both-holdup-and-holdout/",
-            "description": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-12-16T05:31:11.000Z",
-            "fetchedAt": "2026-12-18T01:00:56.315Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "regulators"
-            ],
-            "summary": "New SEP licensing guidelines from the CNIPA and two other agencies broadly reflect judicial practice and SAMR’s antitrust guidance but place greater emphasis on protecting both sides’ interests in addressing licensing levels and premature litigation.",
-            "id": "a53"
+            "id": "a26"
           }
         ]
       }
     },
-    "totalArticles": 61
+    "totalArticles": 32
   }
 };
 

@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-18T01:00:57.865Z",
+  "generatedAt": "2026-12-18T07:17:10.039Z",
   "date": "2026-12-18",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 8,
-      "topHeadline": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
-      "topHeadlineId": "a8",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources."
+      "articleCount": 7,
+      "topHeadline": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+      "topHeadlineId": "a3",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
       "articleCount": 1,
       "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "topHeadlineId": "a51",
+      "topHeadlineId": "a26",
       "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
     },
     "growth-areas": {
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
-      "topHeadlineId": "a45",
+      "topHeadlineId": "a20",
       "briefingSummary": "One article today covering Infotainment & ADAS. Qualcomm expands its autonomous driving capabilities with the aiMotive acquisition, strengthening Snapdragon Ride and unlocking growth opportunities i"
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 45,
-      "topHeadline": "AI chip ban puts Thai economy at risk - Bangkok Post",
+      "articleCount": 18,
+      "topHeadline": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (42 articles), market-performance (3 articles). A total of 45 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (3 articles). A total of 18 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
       "articleCount": 1,
       "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "topHeadlineId": "a51",
+      "topHeadlineId": "a26",
       "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 5,
+      "articleCount": 4,
       "topHeadline": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "topHeadlineId": "a2",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Platform & Ecosystem Partners (2 articles), IP / Intellectual Property (1 article). A total of 5 articles were aggregated from monitored sources."
+      "topHeadlineId": "a4",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (2 articles), Geopolitics & Export Controls (1 article), IP / Intellectual Property (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 61
+  "totalArticles": 32
 }
