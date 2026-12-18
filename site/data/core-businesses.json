@@ -1,35 +1,146 @@
 {
-  "generatedAt": "2026-12-18T07:17:10.037Z",
+  "generatedAt": "2026-12-18T14:26:47.321Z",
   "date": "2026-12-18",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (3 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (8 articles), Mobile Chips (2 articles), Wireless Communication (1 article). A total of 11 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
+        "text": "Semiconductors: An ambitious growth strategy comes with an overlooked cost.",
         "articleIds": [
           "a3"
         ],
         "subCategory": "semiconductors"
       },
       {
-        "text": "Mobile Chips: Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming q",
+        "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
         "articleIds": [
-          "a16"
+          "a12"
         ],
-        "subCategory": "mobile-chips"
+        "subCategory": "wireless"
       },
       {
-        "text": "IoT & XR: The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
+        "text": "Mobile Chips: Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming q",
         "articleIds": [
-          "a23"
+          "a52"
         ],
-        "subCategory": "iot-xr"
+        "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html?.tsrc=rss",
+      "description": "An ambitious growth strategy comes with an overlooked cost.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T13:27:23.000Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "An ambitious growth strategy comes with an overlooked cost.",
+      "id": "a3"
+    },
+    {
+      "title": "Qualcomm confirms job cuts amid smartphone chip slump - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkVTMVY5V2lpdmU5QnpnMmNOQ2ptQS1Lb0ZhN2d6eGNKMWpMTDlINUYtdU81eUhlYjdOVENtcjlZT0VjUUFITkFpNnc1ZlNYeWFBaGhGakhuU3FzMWtDeWREYy1neGRTdnR2VHlsSTM2a0xDQ2haYkl5amJWYVB3VS1iVzJacEhJR3FaZjREMjl0ZFUzZ0p5WGVBZw?oc=5",
+      "description": "Qualcomm confirms job cuts amid smartphone chip slump Reuters",
+      "source": "Reuters",
+      "sourceId": "reuters",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T13:16:48.000Z",
+      "fetchedAt": "2026-12-18T14:26:46.139Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "Reuters",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm confirms job cuts amid smartphone chip slump Reuters",
+      "id": "a4"
+    },
+    {
+      "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
+      "url": "https://finance.yahoo.com/m/c765b099-be1d-3389-9cee-8e87b263e9bc/qualcomm-layoffs-are-the.html?.tsrc=rss",
+      "description": "The chip maker has lagged the broader semiconductor sector this year.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T13:07:00.000Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "The chip maker has lagged the broader semiconductor sector this year.",
+      "id": "a5"
+    },
+    {
+      "title": "Qualcomm to cut about 5% of Alphawave staff in global headcount reduction",
+      "url": "https://finance.yahoo.com/technology/articles/qualcomm-cut-5-alphawave-staff-122716197.html?.tsrc=rss",
+      "description": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T12:27:16.000Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
+      "id": "a7"
+    },
+    {
+      "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
+      "url": "https://investorshub.advfn.com/market-news/article/42156/qualcomm-confirms-global-workforce-reductions-as-smartphone-chip-demand-remains-subdued?.tsrc=rss",
+      "description": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T11:07:43.000Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
+      "id": "a11"
+    },
+    {
+      "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
+      "url": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585&.tsrc=rss",
+      "description": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T10:40:56.000Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "wireless",
+      "subLabel": "Wireless Communication",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+      "id": "a12"
+    },
     {
       "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
       "url": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5?.tsrc=rss",
@@ -38,7 +149,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T03:11:40.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -46,7 +157,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
-      "id": "a3"
+      "id": "a19"
     },
     {
       "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
@@ -56,7 +167,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T21:50:21.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -64,7 +175,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm yields 2.",
-      "id": "a7"
+      "id": "a28"
     },
     {
       "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
@@ -74,7 +185,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T17:44:36.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -82,7 +193,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-      "id": "a13"
+      "id": "a40"
     },
     {
       "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
@@ -92,7 +203,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T13:04:09.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -100,7 +211,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Car chips are booming and royalty checks keep arriving, yet phone sales are sliding and analysts keep slashing forecasts. Two forces are tugging at Qualcomm, and the margin numbers due in the coming quarters will show which one wins.",
-      "id": "a16"
+      "id": "a52"
     },
     {
       "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
@@ -110,7 +221,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T00:17:39.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -118,43 +229,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
-      "id": "a18"
-    },
-    {
-      "title": "Qualcomm wraps up acquisition of aiMotive from Stellantis",
-      "url": "https://www.just-auto.com/news/qualcomm-wraps-up-acquisition-aimotive-stellantis/?.tsrc=rss",
-      "description": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-16T12:56:29.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "iot-xr",
-      "subLabel": "IoT & XR",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "The acquired business specialises in automated driving and parking software, simulation, and embedded technologies.",
-      "id": "a23"
-    },
-    {
-      "title": "Musk Wants Starlink to Be a “Major Mobile Provider.” That’s Good News for Qualcomm",
-      "url": "https://www.tikr.com/blog/musk-wants-starlink-to-be-a-major-mobile-provider-thats-good-news-for-qualcomm?ref=yahoofinance&tlnk=yf-261215-75m8cxq2&.tsrc=rss",
-      "description": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-15T21:10:12.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Key TakeawaysElon Musk’s push to make Starlink a “major mobile provider” is reportedly unsettling Verizon, AT&T and T-Mobile. SpaceX’s multiyear deal for Qualcomm to supply chips and software for Starlink Mobile’s cell sites gives Qualcomm a new customer outside phones.",
-      "id": "a29"
+      "id": "a53"
     }
   ]
 }

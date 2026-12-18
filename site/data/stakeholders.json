@@ -1,35 +1,83 @@
 {
-  "generatedAt": "2026-12-18T07:17:10.037Z",
+  "generatedAt": "2026-12-18T14:26:47.321Z",
   "date": "2026-12-18",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Platform & Ecosystem Partners (2 articles), Geopolitics & Export Controls (1 article), IP / Intellectual Property (1 article). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Wireless Communication (1 article), Platform & Ecosystem Partners (1 article). A total of 5 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other compa",
+        "text": "Geopolitics & Export Controls: Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
         "articleIds": [
-          "a4"
+          "a6"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
+        "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+        "articleIds": [
+          "a12"
+        ],
+        "subCategory": "wireless"
+      },
+      {
         "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
         "articleIds": [
-          "a15"
+          "a51"
         ],
         "subCategory": "platform-partner"
       },
       {
         "text": "IP / Intellectual Property: Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market ",
         "articleIds": [
-          "a26"
+          "a57"
         ],
         "subCategory": "ip"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
+      "url": "https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18?.tsrc=rss",
+      "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T12:30:17.000Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+      "id": "a6"
+    },
+    {
+      "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
+      "url": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585&.tsrc=rss",
+      "description": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-18T10:40:56.000Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "wireless",
+      "subLabel": "Wireless Communication",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+      "id": "a12"
+    },
     {
       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
       "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
@@ -38,7 +86,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-17T23:52:44.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.958Z",
+      "fetchedAt": "2026-12-18T14:26:41.374Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -49,7 +97,7 @@
         "platform-partner"
       ],
       "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-      "id": "a4"
+      "id": "a24"
     },
     {
       "title": "What Is Driving Qualcomm Stock?",
@@ -59,7 +107,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-17T13:19:00.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
+      "fetchedAt": "2026-12-18T14:26:40.887Z",
       "fetchStrategy": "rss",
       "section": "stakeholders",
       "subCategory": "platform-partner",
@@ -69,27 +117,7 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-      "id": "a15"
-    },
-    {
-      "title": "Meta vs. Qualcomm: Brad Gerstner’s Full Exit Reveals Where AI Margins Live",
-      "url": "https://247wallst.com/investing/2026/12/16/meta-vs-qualcomm-brad-gerstners-full-exit-reveals-where-ai-margins-live/?.tsrc=rss",
-      "description": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-16T12:15:44.000Z",
-      "fetchedAt": "2026-12-18T07:16:47.384Z",
-      "fetchStrategy": "rss",
-      "section": "stakeholders",
-      "subCategory": "platform-partner",
-      "subLabel": "Platform & Ecosystem Partners",
-      "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "One of Altimeter's biggest tech bets just bought more of a stock while dumping every share of another, and the reason has little to do with who sells more AI. The real split shows up in what each company keeps from every dollar.",
-      "id": "a25"
+      "id": "a51"
     },
     {
       "title": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
@@ -99,7 +127,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-16T10:20:00.000Z",
-      "fetchedAt": "2026-12-18T07:16:49.659Z",
+      "fetchedAt": "2026-12-18T14:26:43.284Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -111,7 +139,7 @@
         "oem"
       ],
       "summary": "Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and other IP5 jurisdictions show an expanding market for patent protection, while analysis of multinational portfolios reveals how India-based inventors contribute to inventions protected worldwide.",
-      "id": "a26"
+      "id": "a57"
     }
   ]
 }
