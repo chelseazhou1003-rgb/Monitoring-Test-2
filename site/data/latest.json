@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-19T08:41:00.142Z",
+  "generatedAt": "2026-12-19T14:43:33.991Z",
   "date": "2026-12-19",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 15,
+      "articleCount": 14,
       "topHeadline": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "topHeadlineId": "a6",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (13 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 15 articles were aggregated from monitored sources."
+      "topHeadlineId": "a13",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 14 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
-      "articleCount": 1,
-      "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "topHeadlineId": "a57",
-      "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
+      "articleCount": 0,
+      "topHeadline": null,
+      "topHeadlineId": null,
+      "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
     },
     "growth-areas": {
       "title": "Growth Areas",
@@ -25,24 +25,24 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 40,
-      "topHeadline": "Trump says Lutnick and Bessent 'straightened out' their China chip feud - MLQ.ai",
+      "articleCount": 44,
+      "topHeadline": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List - 24/7 Wall St.",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (37 articles), market-performance (3 articles). A total of 40 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (4 articles). A total of 44 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
-      "articleCount": 1,
-      "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "topHeadlineId": "a57",
-      "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
+      "articleCount": 0,
+      "topHeadline": null,
+      "topHeadlineId": null,
+      "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 7,
+      "articleCount": 6,
       "topHeadline": "SIA Statement on Updates to the Entity List - Semiconductor Industry Association | SIA",
-      "topHeadlineId": "a10",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), Wireless Communication (1 article). A total of 7 articles were aggregated from monitored sources."
+      "topHeadlineId": "a18",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), Wireless Communication (1 article). A total of 6 articles were aggregated from monitored sources."
     }
   },
   "totalArticles": 64
