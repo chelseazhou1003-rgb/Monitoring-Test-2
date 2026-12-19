@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T14:43:33.991Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T18:54:56.228Z",
+  "date": "2026-12-20",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 14,
+      "articleCount": 13,
       "topHeadline": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "topHeadlineId": "a13",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 14 articles were aggregated from monitored sources."
+      "topHeadlineId": "a19",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article). A total of 13 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 44,
-      "topHeadline": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List - 24/7 Wall St.",
+      "articleCount": 46,
+      "topHeadline": "US Senate Presses Lutnick Over China AI Chip Smuggling Delays - streamlinefeed.co.ke",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (4 articles). A total of 44 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (41 articles), market-performance (5 articles). A total of 46 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 6,
-      "topHeadline": "SIA Statement on Updates to the Entity List - Semiconductor Industry Association | SIA",
-      "topHeadlineId": "a18",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), Wireless Communication (1 article). A total of 6 articles were aggregated from monitored sources."
+      "articleCount": 8,
+      "topHeadline": "The year AI got better, and the backlash got worse",
+      "topHeadlineId": "a3",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (4 articles), market-performance (1 article), Semiconductors (1 article). A total of 8 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 64
+  "totalArticles": 67
 }
