@@ -1,45 +1,38 @@
 {
-  "generatedAt": "2026-12-19T18:54:56.225Z",
+  "generatedAt": "2026-12-19T22:35:14.932Z",
   "date": "2026-12-20",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (4 articles), market-performance (1 article), Semiconductors (1 article). A total of 8 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
         "articleIds": [
-          "a3"
+          "a6"
         ],
         "subCategory": "market-performance"
       },
       {
         "text": "Geopolitics & Export Controls: Tillis Blocks China AI Chip Bills: Lenovo Claim Checked explainx.ai",
         "articleIds": [
-          "a20"
+          "a26"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
         "articleIds": [
-          "a42"
+          "a38"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
         "articleIds": [
-          "a50"
+          "a46"
         ],
         "subCategory": "wireless"
-      },
-      {
-        "text": "Platform & Ecosystem Partners: Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-        "articleIds": [
-          "a60"
-        ],
-        "subCategory": "platform-partner"
       }
     ]
   },
@@ -52,7 +45,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-19T15:00:00.000Z",
-      "fetchedAt": "2026-12-19T18:54:50.326Z",
+      "fetchedAt": "2026-12-19T22:35:07.777Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -63,7 +56,7 @@
         "platform-partner"
       ],
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-      "id": "a3"
+      "id": "a6"
     },
     {
       "title": "Tillis Blocks China AI Chip Bills: Lenovo Claim Checked - explainx.ai",
@@ -73,7 +66,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-19T00:00:00.000Z",
-      "fetchedAt": "2026-12-19T18:54:56.167Z",
+      "fetchedAt": "2026-12-19T22:35:14.880Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "explainx.ai",
       "geopoliticalBypass": true,
@@ -85,29 +78,7 @@
         "oem"
       ],
       "summary": "Tillis Blocks China AI Chip Bills: Lenovo Claim Checked explainx.ai",
-      "id": "a20"
-    },
-    {
-      "title": "SIA Statement on Updates to the Entity List - Semiconductor Industry Association | SIA",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGNxMFZxcUdQWjhDQUx1eXZPZmwzVC1PRmhNdWIwUEJvZjZ4VlpPYTVfdHpWbS1rN0stQS1QSklpRFR3bDRhOXF2SWhUQnltRVpJQlJGYmh4UWlIMDVEaHdwWFNwWFpmYWkzVXUtUVdIbGdCcUFDWHpqSlh5RlU2Zw?oc=5",
-      "description": "SIA Statement on Updates to the Entity List Semiconductor Industry Association | SIA",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-18T22:18:05.000Z",
-      "fetchedAt": "2026-12-19T18:54:56.167Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "Semiconductor Industry Association | SIA",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "industry-assoc"
-      ],
-      "summary": "SIA Statement on Updates to the Entity List Semiconductor Industry Association | SIA",
-      "id": "a24"
+      "id": "a26"
     },
     {
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -117,7 +88,7 @@
       "sourceId": "cnbc",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T19:58:58.000Z",
-      "fetchedAt": "2026-12-19T18:54:49.576Z",
+      "fetchedAt": "2026-12-19T22:35:06.926Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -128,7 +99,7 @@
         "platform-partner"
       ],
       "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-      "id": "a34"
+      "id": "a33"
     },
     {
       "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -138,7 +109,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T14:40:00.000Z",
-      "fetchedAt": "2026-12-19T18:54:49.604Z",
+      "fetchedAt": "2026-12-19T22:35:07.179Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -148,7 +119,7 @@
         "oem"
       ],
       "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-      "id": "a42"
+      "id": "a38"
     },
     {
       "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -158,7 +129,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T12:30:17.000Z",
-      "fetchedAt": "2026-12-19T18:54:49.604Z",
+      "fetchedAt": "2026-12-19T22:35:07.179Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -169,7 +140,7 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "id": "a47"
+      "id": "a43"
     },
     {
       "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -179,7 +150,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T10:40:56.000Z",
-      "fetchedAt": "2026-12-19T18:54:49.604Z",
+      "fetchedAt": "2026-12-19T22:35:07.179Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -189,27 +160,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-      "id": "a50"
-    },
-    {
-      "title": "What Is Driving Qualcomm Stock?",
-      "url": "https://www.trefis.com/stock/qcom/articles/635925/what-is-driving-qualcomm-stock/2026-12-17?.tsrc=rss",
-      "description": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-17T13:19:00.000Z",
-      "fetchedAt": "2026-12-19T18:54:49.604Z",
-      "fetchStrategy": "rss",
-      "section": "stakeholders",
-      "subCategory": "platform-partner",
-      "subLabel": "Platform & Ecosystem Partners",
-      "competitors": [],
-      "stakeholders": [
-        "platform-partner"
-      ],
-      "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-      "id": "a60"
+      "id": "a46"
     }
   ]
 }
