@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T23:08:00.854Z",
+  "generatedAt": "2026-12-19T02:43:01.881Z",
   "date": "2026-12-19",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 14,
       "topHeadline": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
-      "topHeadlineId": "a14",
+      "topHeadlineId": "a19",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article), Mobile Chips (1 article). A total of 14 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
       "articleCount": 1,
       "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "topHeadlineId": "a59",
+      "topHeadlineId": "a58",
       "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
     },
     "growth-areas": {
@@ -25,25 +25,25 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 44,
-      "topHeadline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "articleCount": 43,
+      "topHeadline": "Nvidia board consulted US national security officials before Huang's return - The Economic Times",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (42 articles), market-performance (2 articles). A total of 44 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (3 articles). A total of 43 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
       "articleCount": 1,
       "topHeadline": "Qualcomm, Samsung and Huawei lead patent positions as India’s global role expands",
-      "topHeadlineId": "a59",
+      "topHeadlineId": "a58",
       "briefingSummary": "One article today covering IP / Intellectual Property. Global patent portfolios reveal how India’s role in international filing and R&D strategies is evolving. Comparisons with China, the United States and"
     },
     "stakeholders": {
       "title": "Key Stakeholders",
       "articleCount": 7,
       "topHeadline": "SIA Statement on Updates to the Entity List - Semiconductor Industry Association | SIA",
-      "topHeadlineId": "a2",
+      "topHeadlineId": "a5",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (1 article), Wireless Communication (1 article). A total of 7 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 67
+  "totalArticles": 66
 }
