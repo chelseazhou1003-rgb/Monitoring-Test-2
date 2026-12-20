@@ -2,7 +2,7 @@
 
 export const NEWS_DATA = {
   "competitors": {
-    "generatedAt": "2026-12-20T07:07:17.600Z",
+    "generatedAt": "2026-12-20T13:49:20.798Z",
     "date": "2026-12-20",
     "section": "competitors",
     "sectionTitle": "Competitors",
@@ -13,7 +13,7 @@ export const NEWS_DATA = {
     "articles": []
   },
   "core-businesses": {
-    "generatedAt": "2026-12-20T07:07:17.600Z",
+    "generatedAt": "2026-12-20T13:49:20.798Z",
     "date": "2026-12-20",
     "section": "core-businesses",
     "sectionTitle": "Core Businesses",
@@ -23,14 +23,14 @@ export const NEWS_DATA = {
         {
           "text": "Semiconductors: Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop fo",
           "articleIds": [
-            "a2"
+            "a3"
           ],
           "subCategory": "semiconductors"
         },
         {
           "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
           "articleIds": [
-            "a25"
+            "a22"
           ],
           "subCategory": "wireless"
         }
@@ -45,7 +45,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-19T21:08:12.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -53,7 +53,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate.",
-        "id": "a2"
+        "id": "a3"
       },
       {
         "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
@@ -63,7 +63,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T18:08:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -71,7 +71,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The chip maker has lagged the broader semiconductor sector this year.",
-        "id": "a14"
+        "id": "a12"
       },
       {
         "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
@@ -81,7 +81,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T16:21:30.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -89,7 +89,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysHome Depot yields 2.",
-        "id": "a15"
+        "id": "a13"
       },
       {
         "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
@@ -99,7 +99,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T15:30:44.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -107,7 +107,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
-        "id": "a16"
+        "id": "a14"
       },
       {
         "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -117,7 +117,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T14:40:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -127,7 +127,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-        "id": "a17"
+        "id": "a15"
       },
       {
         "title": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn’t reduce headcount there",
@@ -137,7 +137,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T13:37:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -145,7 +145,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "News of the layoffs, buried in a filing with the London Stock Exchange (LSE), comes one year after the two companies merged.",
-        "id": "a20"
+        "id": "a17"
       },
       {
         "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
@@ -155,7 +155,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T13:27:23.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -163,7 +163,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "An ambitious growth strategy comes with an overlooked cost.",
-        "id": "a21"
+        "id": "a18"
       },
       {
         "title": "Qualcomm to cut about 5% of Alphawave staff in global headcount reduction",
@@ -173,7 +173,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T12:27:16.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -181,7 +181,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
-        "id": "a23"
+        "id": "a20"
       },
       {
         "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
@@ -191,7 +191,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T11:07:43.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -199,7 +199,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
-        "id": "a24"
+        "id": "a21"
       },
       {
         "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -209,7 +209,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T10:40:56.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "wireless",
@@ -219,7 +219,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-        "id": "a25"
+        "id": "a22"
       },
       {
         "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
@@ -229,7 +229,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T03:11:40.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -237,7 +237,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
-        "id": "a29"
+        "id": "a26"
       },
       {
         "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
@@ -247,7 +247,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T21:50:21.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -255,7 +255,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysQualcomm yields 2.",
-        "id": "a30"
+        "id": "a27"
       },
       {
         "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
@@ -265,7 +265,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T17:44:36.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -273,12 +273,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-        "id": "a32"
+        "id": "a29"
       }
     ]
   },
   "growth-areas": {
-    "generatedAt": "2026-12-20T07:07:17.600Z",
+    "generatedAt": "2026-12-20T13:49:20.798Z",
     "date": "2026-12-20",
     "section": "growth-areas",
     "sectionTitle": "Growth Areas",
@@ -289,7 +289,7 @@ export const NEWS_DATA = {
     "articles": []
   },
   "ip-legal": {
-    "generatedAt": "2026-12-20T07:07:17.600Z",
+    "generatedAt": "2026-12-20T13:49:20.798Z",
     "date": "2026-12-20",
     "section": "ip-legal",
     "sectionTitle": "IP & Legal",
@@ -300,14 +300,14 @@ export const NEWS_DATA = {
     "articles": []
   },
   "latest": {
-    "generatedAt": "2026-12-20T07:07:17.603Z",
+    "generatedAt": "2026-12-20T13:49:20.801Z",
     "date": "2026-12-20",
     "sections": {
       "core-businesses": {
         "title": "Core Businesses",
         "articleCount": 13,
         "topHeadline": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-        "topHeadlineId": "a2",
+        "topHeadlineId": "a3",
         "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article). A total of 13 articles were aggregated from monitored sources."
       },
       "ip-legal": {
@@ -326,10 +326,10 @@ export const NEWS_DATA = {
       },
       "macro-environment": {
         "title": "Macro",
-        "articleCount": 19,
-        "topHeadline": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+        "articleCount": 16,
+        "topHeadline": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
         "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (4 articles). A total of 19 articles were aggregated from monitored sources."
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (12 articles), market-performance (4 articles). A total of 16 articles were aggregated from monitored sources."
       },
       "competitors": {
         "title": "Competitors",
@@ -340,24 +340,24 @@ export const NEWS_DATA = {
       },
       "stakeholders": {
         "title": "Key Stakeholders",
-        "articleCount": 5,
-        "topHeadline": "The year AI got better, and the backlash got worse",
-        "topHeadlineId": "a4",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources."
+        "articleCount": 6,
+        "topHeadline": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+        "topHeadlineId": "a1",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources."
       }
     },
-    "totalArticles": 37
+    "totalArticles": 35
   },
   "macro-environment": {
-    "generatedAt": "2026-12-20T07:07:17.600Z",
+    "generatedAt": "2026-12-20T13:49:20.798Z",
     "date": "2026-12-20",
     "section": "macro-environment",
     "sectionTitle": "Macro",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (4 articles). A total of 19 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (12 articles), market-performance (4 articles). A total of 16 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+          "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
           "articleIds": [
             "a1"
           ],
@@ -366,13 +366,34 @@ export const NEWS_DATA = {
         {
           "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
           "articleIds": [
-            "a4"
+            "a5"
           ],
           "subCategory": "market-performance"
         }
       ]
     },
     "articles": [
+      {
+        "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+        "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
+        "description": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+        "source": "IAM",
+        "sourceId": "iam",
+        "sourceGroup": "ip",
+        "publishedAt": "2026-12-20T11:30:00.000Z",
+        "fetchedAt": "2026-12-20T13:49:00.390Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [
+          "oem"
+        ],
+        "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+        "id": "a1"
+      },
       {
         "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
@@ -381,7 +402,7 @@ export const NEWS_DATA = {
         "sourceId": "bloomberg",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-20T00:00:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.675Z",
+        "fetchedAt": "2026-12-20T13:48:57.980Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -390,7 +411,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
-        "id": "a1"
+        "id": "a2"
       },
       {
         "title": "US Chip Export Controls Face Mounting Scrutiny",
@@ -400,7 +421,7 @@ export const NEWS_DATA = {
         "sourceId": "bloomberg",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-19T17:20:38.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.675Z",
+        "fetchedAt": "2026-12-20T13:48:57.981Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -409,7 +430,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reaching China.",
-        "id": "a3"
+        "id": "a4"
       },
       {
         "title": "The year AI got better, and the backlash got worse",
@@ -419,7 +440,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-19T15:00:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:12.009Z",
+        "fetchedAt": "2026-12-20T13:48:58.393Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -430,64 +451,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-        "id": "a4"
-      },
-      {
-        "title": "China pulls first screenings of ‘Dune: Part Three’",
-        "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-        "description": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
-        "source": "Financial Times",
-        "sourceId": "ft",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-19T11:39:02.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.888Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
         "id": "a5"
-      },
-      {
-        "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
-        "description": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-19T11:03:54.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.675Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
-        "id": "a6"
-      },
-      {
-        "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
-        "description": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-19T08:44:06.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.675Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
-        "id": "a7"
       },
       {
         "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -497,7 +461,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T22:43:03.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.661Z",
+        "fetchedAt": "2026-12-20T13:48:57.718Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -506,7 +470,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-        "id": "a8"
+        "id": "a6"
       },
       {
         "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
@@ -516,7 +480,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T21:47:27.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.661Z",
+        "fetchedAt": "2026-12-20T13:48:57.718Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -525,7 +489,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-        "id": "a9"
+        "id": "a7"
       },
       {
         "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -535,7 +499,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T21:38:05.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.661Z",
+        "fetchedAt": "2026-12-20T13:48:57.718Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -544,7 +508,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-        "id": "a10"
+        "id": "a8"
       },
       {
         "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -554,7 +518,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-18T20:48:26.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.574Z",
+        "fetchedAt": "2026-12-20T13:48:57.774Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -563,7 +527,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-        "id": "a11"
+        "id": "a9"
       },
       {
         "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -573,7 +537,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T19:58:58.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.661Z",
+        "fetchedAt": "2026-12-20T13:48:57.718Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -584,7 +548,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-        "id": "a12"
+        "id": "a10"
       },
       {
         "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
@@ -594,7 +558,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T19:31:20.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -602,7 +566,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm announced a fresh wave of layoffs, affecting former Alphawave employees. Here’s what the news means for QCOM stock.",
-        "id": "a13"
+        "id": "a11"
       },
       {
         "title": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
@@ -612,7 +576,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T14:08:05.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -620,26 +584,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "QUALCOMM has ridden a mixed share price path in recent years, with a strong 3 year gain sitting alongside weaker shorter term returns, and that raises a simple question for you as an investor. Is the current US$168.01 price properly supported by the cash the business is expected to generate, given how its role in smartphones, AI hardware and automotive chips is evolving? QUALCOMM has returned 25.6% over the past 3 years, which puts real weight on whether that climb matches the cash it can...",
-        "id": "a18"
-      },
-      {
-        "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-        "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-        "description": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-        "source": "CNBC",
-        "sourceId": "cnbc",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-18T13:49:13.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.661Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-        "id": "a19"
+        "id": "a16"
       },
       {
         "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -649,7 +594,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T12:30:17.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -660,7 +605,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-        "id": "a22"
+        "id": "a19"
       },
       {
         "title": "China unveils SEP licensing negotiation guide",
@@ -670,7 +615,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-18T09:00:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:14.276Z",
+        "fetchedAt": "2026-12-20T13:49:00.390Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -679,7 +624,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The nonbinding guide complements a new draft measure allowing for injunctions in administrative SEP cases",
-        "id": "a26"
+        "id": "a23"
       },
       {
         "title": "Chip Industry Week In Review",
@@ -689,7 +634,7 @@ export const NEWS_DATA = {
         "sourceId": "semiconductor-engineering",
         "sourceGroup": "semiconductor",
         "publishedAt": "2026-12-18T08:01:34.000Z",
-        "fetchedAt": "2026-12-20T07:07:13.010Z",
+        "fetchedAt": "2026-12-20T13:48:59.270Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -698,7 +643,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-        "id": "a27"
+        "id": "a24"
       },
       {
         "title": "China’s draft SEP rules offer alternative to litigation but with familiar hurdles",
@@ -708,7 +653,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-18T08:00:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:14.276Z",
+        "fetchedAt": "2026-12-20T13:49:00.390Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -717,7 +662,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Another route to dispute resolution becomes available to patent holders and implementers, but courts will likely remain the first choice, writes GEN Law’s Ning Dong",
-        "id": "a28"
+        "id": "a25"
       },
       {
         "title": "Mercor acknowledges customers paused projects after security incident",
@@ -727,7 +672,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-17T20:58:38.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.575Z",
+        "fetchedAt": "2026-12-20T13:48:57.774Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -736,7 +681,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "id": "a31"
+        "id": "a28"
       }
     ]
   },
@@ -932,44 +877,65 @@ export const NEWS_DATA = {
     }
   ],
   "stakeholders": {
-    "generatedAt": "2026-12-20T07:07:17.600Z",
+    "generatedAt": "2026-12-20T13:49:20.798Z",
     "date": "2026-12-20",
     "section": "stakeholders",
     "sectionTitle": "Key Stakeholders",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+          "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
           "articleIds": [
-            "a4"
-          ],
-          "subCategory": "market-performance"
-        },
-        {
-          "text": "Geopolitics & Export Controls: The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-          "articleIds": [
-            "a12"
+            "a1"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
+          "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+          "articleIds": [
+            "a5"
+          ],
+          "subCategory": "market-performance"
+        },
+        {
           "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
           "articleIds": [
-            "a17"
+            "a15"
           ],
           "subCategory": "semiconductors"
         },
         {
           "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
           "articleIds": [
-            "a25"
+            "a22"
           ],
           "subCategory": "wireless"
         }
       ]
     },
     "articles": [
+      {
+        "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+        "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
+        "description": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+        "source": "IAM",
+        "sourceId": "iam",
+        "sourceGroup": "ip",
+        "publishedAt": "2026-12-20T11:30:00.000Z",
+        "fetchedAt": "2026-12-20T13:49:00.390Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [
+          "oem"
+        ],
+        "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+        "id": "a1"
+      },
       {
         "title": "The year AI got better, and the backlash got worse",
         "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -978,7 +944,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-19T15:00:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:12.009Z",
+        "fetchedAt": "2026-12-20T13:48:58.393Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -989,7 +955,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-        "id": "a4"
+        "id": "a5"
       },
       {
         "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -999,7 +965,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T19:58:58.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.661Z",
+        "fetchedAt": "2026-12-20T13:48:57.718Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1010,7 +976,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-        "id": "a12"
+        "id": "a10"
       },
       {
         "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -1020,7 +986,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T14:40:00.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -1030,7 +996,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-        "id": "a17"
+        "id": "a15"
       },
       {
         "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -1040,7 +1006,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T12:30:17.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1051,7 +1017,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-        "id": "a22"
+        "id": "a19"
       },
       {
         "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -1061,7 +1027,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T10:40:56.000Z",
-        "fetchedAt": "2026-12-20T07:07:11.649Z",
+        "fetchedAt": "2026-12-20T13:48:57.825Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "wireless",
@@ -1071,7 +1037,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-        "id": "a25"
+        "id": "a22"
       }
     ]
   },
@@ -35816,11 +35782,11 @@ export const NEWS_DATA = {
     "totalArticles": 64
   },
   "archive-2026-12-20": {
-    "generatedAt": "2026-12-20T07:07:17.603Z",
+    "generatedAt": "2026-12-20T13:49:20.801Z",
     "date": "2026-12-20",
     "sections": {
       "core-businesses": {
-        "generatedAt": "2026-12-20T07:07:17.600Z",
+        "generatedAt": "2026-12-20T13:49:20.798Z",
         "date": "2026-12-20",
         "section": "core-businesses",
         "sectionTitle": "Core Businesses",
@@ -35830,14 +35796,14 @@ export const NEWS_DATA = {
             {
               "text": "Semiconductors: Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop fo",
               "articleIds": [
-                "a2"
+                "a3"
               ],
               "subCategory": "semiconductors"
             },
             {
               "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
               "articleIds": [
-                "a25"
+                "a22"
               ],
               "subCategory": "wireless"
             }
@@ -35852,7 +35818,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-19T21:08:12.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35860,7 +35826,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate.",
-            "id": "a2"
+            "id": "a3"
           },
           {
             "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
@@ -35870,7 +35836,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T18:08:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35878,7 +35844,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The chip maker has lagged the broader semiconductor sector this year.",
-            "id": "a14"
+            "id": "a12"
           },
           {
             "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
@@ -35888,7 +35854,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T16:21:30.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35896,7 +35862,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysHome Depot yields 2.",
-            "id": "a15"
+            "id": "a13"
           },
           {
             "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
@@ -35906,7 +35872,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T15:30:44.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35914,7 +35880,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
-            "id": "a16"
+            "id": "a14"
           },
           {
             "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -35924,7 +35890,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T14:40:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35934,7 +35900,7 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-            "id": "a17"
+            "id": "a15"
           },
           {
             "title": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn’t reduce headcount there",
@@ -35944,7 +35910,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T13:37:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35952,7 +35918,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "News of the layoffs, buried in a filing with the London Stock Exchange (LSE), comes one year after the two companies merged.",
-            "id": "a20"
+            "id": "a17"
           },
           {
             "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
@@ -35962,7 +35928,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T13:27:23.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35970,7 +35936,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "An ambitious growth strategy comes with an overlooked cost.",
-            "id": "a21"
+            "id": "a18"
           },
           {
             "title": "Qualcomm to cut about 5% of Alphawave staff in global headcount reduction",
@@ -35980,7 +35946,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T12:27:16.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -35988,7 +35954,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
-            "id": "a23"
+            "id": "a20"
           },
           {
             "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
@@ -35998,7 +35964,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T11:07:43.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -36006,7 +35972,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
-            "id": "a24"
+            "id": "a21"
           },
           {
             "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -36016,7 +35982,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T10:40:56.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "wireless",
@@ -36026,7 +35992,7 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-            "id": "a25"
+            "id": "a22"
           },
           {
             "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
@@ -36036,7 +36002,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T03:11:40.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -36044,7 +36010,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
-            "id": "a29"
+            "id": "a26"
           },
           {
             "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
@@ -36054,7 +36020,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T21:50:21.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -36062,7 +36028,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysQualcomm yields 2.",
-            "id": "a30"
+            "id": "a27"
           },
           {
             "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
@@ -36072,7 +36038,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-17T17:44:36.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -36080,12 +36046,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-            "id": "a32"
+            "id": "a29"
           }
         ]
       },
       "ip-legal": {
-        "generatedAt": "2026-12-20T07:07:17.600Z",
+        "generatedAt": "2026-12-20T13:49:20.798Z",
         "date": "2026-12-20",
         "section": "ip-legal",
         "sectionTitle": "IP & Legal",
@@ -36096,7 +36062,7 @@ export const NEWS_DATA = {
         "articles": []
       },
       "growth-areas": {
-        "generatedAt": "2026-12-20T07:07:17.600Z",
+        "generatedAt": "2026-12-20T13:49:20.798Z",
         "date": "2026-12-20",
         "section": "growth-areas",
         "sectionTitle": "Growth Areas",
@@ -36107,15 +36073,15 @@ export const NEWS_DATA = {
         "articles": []
       },
       "macro-environment": {
-        "generatedAt": "2026-12-20T07:07:17.600Z",
+        "generatedAt": "2026-12-20T13:49:20.798Z",
         "date": "2026-12-20",
         "section": "macro-environment",
         "sectionTitle": "Macro",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (4 articles). A total of 19 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (12 articles), market-performance (4 articles). A total of 16 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "Geopolitics & Export Controls: Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+              "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
               "articleIds": [
                 "a1"
               ],
@@ -36124,13 +36090,34 @@ export const NEWS_DATA = {
             {
               "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
               "articleIds": [
-                "a4"
+                "a5"
               ],
               "subCategory": "market-performance"
             }
           ]
         },
         "articles": [
+          {
+            "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+            "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
+            "description": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-20T11:30:00.000Z",
+            "fetchedAt": "2026-12-20T13:49:00.390Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "id": "a1"
+          },
           {
             "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
             "url": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
@@ -36139,7 +36126,7 @@ export const NEWS_DATA = {
             "sourceId": "bloomberg",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-20T00:00:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.675Z",
+            "fetchedAt": "2026-12-20T13:48:57.980Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36148,7 +36135,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
-            "id": "a1"
+            "id": "a2"
           },
           {
             "title": "US Chip Export Controls Face Mounting Scrutiny",
@@ -36158,7 +36145,7 @@ export const NEWS_DATA = {
             "sourceId": "bloomberg",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-19T17:20:38.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.675Z",
+            "fetchedAt": "2026-12-20T13:48:57.981Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36167,7 +36154,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reaching China.",
-            "id": "a3"
+            "id": "a4"
           },
           {
             "title": "The year AI got better, and the backlash got worse",
@@ -36177,7 +36164,7 @@ export const NEWS_DATA = {
             "sourceId": "the-verge",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-19T15:00:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:12.009Z",
+            "fetchedAt": "2026-12-20T13:48:58.393Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36188,64 +36175,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-            "id": "a4"
-          },
-          {
-            "title": "China pulls first screenings of ‘Dune: Part Three’",
-            "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-            "description": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
-            "source": "Financial Times",
-            "sourceId": "ft",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-19T11:39:02.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.888Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
             "id": "a5"
-          },
-          {
-            "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
-            "description": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
-            "source": "Bloomberg",
-            "sourceId": "bloomberg",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-19T11:03:54.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.675Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
-            "id": "a6"
-          },
-          {
-            "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
-            "description": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
-            "source": "Bloomberg",
-            "sourceId": "bloomberg",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-19T08:44:06.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.675Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
-            "id": "a7"
           },
           {
             "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -36255,7 +36185,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T22:43:03.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.661Z",
+            "fetchedAt": "2026-12-20T13:48:57.718Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36264,7 +36194,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-            "id": "a8"
+            "id": "a6"
           },
           {
             "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
@@ -36274,7 +36204,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T21:47:27.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.661Z",
+            "fetchedAt": "2026-12-20T13:48:57.718Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36283,7 +36213,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-            "id": "a9"
+            "id": "a7"
           },
           {
             "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -36293,7 +36223,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T21:38:05.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.661Z",
+            "fetchedAt": "2026-12-20T13:48:57.718Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36302,7 +36232,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-            "id": "a10"
+            "id": "a8"
           },
           {
             "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -36312,7 +36242,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-18T20:48:26.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.574Z",
+            "fetchedAt": "2026-12-20T13:48:57.774Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36321,7 +36251,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-            "id": "a11"
+            "id": "a9"
           },
           {
             "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -36331,7 +36261,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T19:58:58.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.661Z",
+            "fetchedAt": "2026-12-20T13:48:57.718Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36342,7 +36272,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-            "id": "a12"
+            "id": "a10"
           },
           {
             "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
@@ -36352,7 +36282,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T19:31:20.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -36360,7 +36290,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm announced a fresh wave of layoffs, affecting former Alphawave employees. Here’s what the news means for QCOM stock.",
-            "id": "a13"
+            "id": "a11"
           },
           {
             "title": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
@@ -36370,7 +36300,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T14:08:05.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -36378,26 +36308,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "QUALCOMM has ridden a mixed share price path in recent years, with a strong 3 year gain sitting alongside weaker shorter term returns, and that raises a simple question for you as an investor. Is the current US$168.01 price properly supported by the cash the business is expected to generate, given how its role in smartphones, AI hardware and automotive chips is evolving? QUALCOMM has returned 25.6% over the past 3 years, which puts real weight on whether that climb matches the cash it can...",
-            "id": "a18"
-          },
-          {
-            "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-            "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-            "description": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-            "source": "CNBC",
-            "sourceId": "cnbc",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-18T13:49:13.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.661Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-            "id": "a19"
+            "id": "a16"
           },
           {
             "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -36407,7 +36318,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T12:30:17.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36418,7 +36329,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-            "id": "a22"
+            "id": "a19"
           },
           {
             "title": "China unveils SEP licensing negotiation guide",
@@ -36428,7 +36339,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-18T09:00:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:14.276Z",
+            "fetchedAt": "2026-12-20T13:49:00.390Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36437,7 +36348,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The nonbinding guide complements a new draft measure allowing for injunctions in administrative SEP cases",
-            "id": "a26"
+            "id": "a23"
           },
           {
             "title": "Chip Industry Week In Review",
@@ -36447,7 +36358,7 @@ export const NEWS_DATA = {
             "sourceId": "semiconductor-engineering",
             "sourceGroup": "semiconductor",
             "publishedAt": "2026-12-18T08:01:34.000Z",
-            "fetchedAt": "2026-12-20T07:07:13.010Z",
+            "fetchedAt": "2026-12-20T13:48:59.270Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36456,7 +36367,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-            "id": "a27"
+            "id": "a24"
           },
           {
             "title": "China’s draft SEP rules offer alternative to litigation but with familiar hurdles",
@@ -36466,7 +36377,7 @@ export const NEWS_DATA = {
             "sourceId": "iam",
             "sourceGroup": "ip",
             "publishedAt": "2026-12-18T08:00:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:14.276Z",
+            "fetchedAt": "2026-12-20T13:49:00.390Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36475,7 +36386,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Another route to dispute resolution becomes available to patent holders and implementers, but courts will likely remain the first choice, writes GEN Law’s Ning Dong",
-            "id": "a28"
+            "id": "a25"
           },
           {
             "title": "Mercor acknowledges customers paused projects after security incident",
@@ -36485,7 +36396,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-17T20:58:38.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.575Z",
+            "fetchedAt": "2026-12-20T13:48:57.774Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36494,12 +36405,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-            "id": "a31"
+            "id": "a28"
           }
         ]
       },
       "competitors": {
-        "generatedAt": "2026-12-20T07:07:17.600Z",
+        "generatedAt": "2026-12-20T13:49:20.798Z",
         "date": "2026-12-20",
         "section": "competitors",
         "sectionTitle": "Competitors",
@@ -36510,44 +36421,65 @@ export const NEWS_DATA = {
         "articles": []
       },
       "stakeholders": {
-        "generatedAt": "2026-12-20T07:07:17.600Z",
+        "generatedAt": "2026-12-20T13:49:20.798Z",
         "date": "2026-12-20",
         "section": "stakeholders",
         "sectionTitle": "Key Stakeholders",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+              "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
               "articleIds": [
-                "a4"
-              ],
-              "subCategory": "market-performance"
-            },
-            {
-              "text": "Geopolitics & Export Controls: The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-              "articleIds": [
-                "a12"
+                "a1"
               ],
               "subCategory": "geopolitics-export-controls"
             },
             {
+              "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+              "articleIds": [
+                "a5"
+              ],
+              "subCategory": "market-performance"
+            },
+            {
               "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
               "articleIds": [
-                "a17"
+                "a15"
               ],
               "subCategory": "semiconductors"
             },
             {
               "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
               "articleIds": [
-                "a25"
+                "a22"
               ],
               "subCategory": "wireless"
             }
           ]
         },
         "articles": [
+          {
+            "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+            "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
+            "description": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-20T11:30:00.000Z",
+            "fetchedAt": "2026-12-20T13:49:00.390Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "id": "a1"
+          },
           {
             "title": "The year AI got better, and the backlash got worse",
             "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -36556,7 +36488,7 @@ export const NEWS_DATA = {
             "sourceId": "the-verge",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-19T15:00:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:12.009Z",
+            "fetchedAt": "2026-12-20T13:48:58.393Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36567,7 +36499,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-            "id": "a4"
+            "id": "a5"
           },
           {
             "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -36577,7 +36509,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T19:58:58.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.661Z",
+            "fetchedAt": "2026-12-20T13:48:57.718Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36588,7 +36520,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-            "id": "a12"
+            "id": "a10"
           },
           {
             "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -36598,7 +36530,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T14:40:00.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -36608,7 +36540,7 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-            "id": "a17"
+            "id": "a15"
           },
           {
             "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -36618,7 +36550,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T12:30:17.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -36629,7 +36561,7 @@ export const NEWS_DATA = {
               "platform-partner"
             ],
             "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-            "id": "a22"
+            "id": "a19"
           },
           {
             "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -36639,7 +36571,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-18T10:40:56.000Z",
-            "fetchedAt": "2026-12-20T07:07:11.649Z",
+            "fetchedAt": "2026-12-20T13:48:57.825Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "wireless",
@@ -36649,12 +36581,12 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-            "id": "a25"
+            "id": "a22"
           }
         ]
       }
     },
-    "totalArticles": 37
+    "totalArticles": 35
   }
 };
 
