@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-20T18:53:51.935Z",
+  "generatedAt": "2026-12-20T22:53:05.908Z",
   "date": "2026-12-21",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (11 articles), Wireless Communication (1 article). A total of 12 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (10 articles), Wireless Communication (1 article). A total of 11 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Semiconductors: Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop fo",
         "articleIds": [
-          "a30"
+          "a38"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
         "articleIds": [
-          "a47"
+          "a53"
         ],
         "subCategory": "wireless"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-19T21:08:12.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate.",
-      "id": "a30"
+      "id": "a38"
     },
     {
       "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T18:08:00.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The chip maker has lagged the broader semiconductor sector this year.",
-      "id": "a37"
+      "id": "a43"
     },
     {
       "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
@@ -67,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T16:21:30.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -75,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysHome Depot yields 2.",
-      "id": "a38"
+      "id": "a44"
     },
     {
       "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
@@ -85,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T15:30:44.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -93,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
-      "id": "a39"
+      "id": "a45"
     },
     {
       "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -103,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T14:40:00.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -113,7 +113,7 @@
         "oem"
       ],
       "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-      "id": "a40"
+      "id": "a46"
     },
     {
       "title": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn’t reduce headcount there",
@@ -123,7 +123,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T13:37:00.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -131,7 +131,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "News of the layoffs, buried in a filing with the London Stock Exchange (LSE), comes one year after the two companies merged.",
-      "id": "a42"
+      "id": "a48"
     },
     {
       "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
@@ -141,7 +141,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T13:27:23.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -149,7 +149,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "An ambitious growth strategy comes with an overlooked cost.",
-      "id": "a43"
+      "id": "a49"
     },
     {
       "title": "Qualcomm to cut about 5% of Alphawave staff in global headcount reduction",
@@ -159,7 +159,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T12:27:16.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -167,7 +167,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
-      "id": "a45"
+      "id": "a51"
     },
     {
       "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
@@ -177,7 +177,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T11:07:43.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -185,7 +185,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
-      "id": "a46"
+      "id": "a52"
     },
     {
       "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -195,7 +195,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T10:40:56.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -205,7 +205,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-      "id": "a47"
+      "id": "a53"
     },
     {
       "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
@@ -215,7 +215,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T03:11:40.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -223,25 +223,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
-      "id": "a51"
-    },
-    {
-      "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
-      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv&.tsrc=rss",
-      "description": "Key TakeawaysQualcomm yields 2. 2% and Cummins 2.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-17T21:50:21.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Key TakeawaysQualcomm yields 2.",
-      "id": "a52"
+      "id": "a57"
     }
   ]
 }

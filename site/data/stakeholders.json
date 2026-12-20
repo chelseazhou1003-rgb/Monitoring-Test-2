@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:53:51.935Z",
+  "generatedAt": "2026-12-20T22:53:05.908Z",
   "date": "2026-12-21",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,28 +9,28 @@
       {
         "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
         "articleIds": [
-          "a23"
+          "a32"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
         "articleIds": [
-          "a32"
+          "a39"
         ],
         "subCategory": "market-performance"
       },
       {
         "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
         "articleIds": [
-          "a40"
+          "a46"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
         "articleIds": [
-          "a47"
+          "a53"
         ],
         "subCategory": "wireless"
       }
@@ -45,7 +45,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-20T11:30:00.000Z",
-      "fetchedAt": "2026-12-20T18:53:48.043Z",
+      "fetchedAt": "2026-12-20T22:53:00.328Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -56,7 +56,7 @@
         "oem"
       ],
       "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-      "id": "a23"
+      "id": "a32"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -66,7 +66,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-19T15:00:00.000Z",
-      "fetchedAt": "2026-12-20T18:53:45.827Z",
+      "fetchedAt": "2026-12-20T22:52:58.404Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -77,7 +77,7 @@
         "platform-partner"
       ],
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-      "id": "a32"
+      "id": "a39"
     },
     {
       "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -87,7 +87,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T14:40:00.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -97,7 +97,7 @@
         "oem"
       ],
       "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-      "id": "a40"
+      "id": "a46"
     },
     {
       "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -107,7 +107,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T12:30:17.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -118,7 +118,7 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "id": "a44"
+      "id": "a50"
     },
     {
       "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -128,7 +128,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T10:40:56.000Z",
-      "fetchedAt": "2026-12-20T18:53:44.941Z",
+      "fetchedAt": "2026-12-20T22:52:57.695Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -138,7 +138,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-      "id": "a47"
+      "id": "a53"
     }
   ]
 }
