@@ -2,8 +2,8 @@
 
 export const NEWS_DATA = {
   "competitors": {
-    "generatedAt": "2026-12-20T13:49:20.798Z",
-    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T18:53:51.935Z",
+    "date": "2026-12-21",
     "section": "competitors",
     "sectionTitle": "Competitors",
     "briefing": {
@@ -13,24 +13,24 @@ export const NEWS_DATA = {
     "articles": []
   },
   "core-businesses": {
-    "generatedAt": "2026-12-20T13:49:20.798Z",
-    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T18:53:51.935Z",
+    "date": "2026-12-21",
     "section": "core-businesses",
     "sectionTitle": "Core Businesses",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article). A total of 13 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Semiconductors (11 articles), Wireless Communication (1 article). A total of 12 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
           "text": "Semiconductors: Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop fo",
           "articleIds": [
-            "a3"
+            "a30"
           ],
           "subCategory": "semiconductors"
         },
         {
           "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
           "articleIds": [
-            "a22"
+            "a47"
           ],
           "subCategory": "wireless"
         }
@@ -45,7 +45,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-19T21:08:12.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -53,7 +53,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate.",
-        "id": "a3"
+        "id": "a30"
       },
       {
         "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
@@ -63,7 +63,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T18:08:00.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -71,7 +71,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The chip maker has lagged the broader semiconductor sector this year.",
-        "id": "a12"
+        "id": "a37"
       },
       {
         "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
@@ -81,7 +81,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T16:21:30.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -89,7 +89,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysHome Depot yields 2.",
-        "id": "a13"
+        "id": "a38"
       },
       {
         "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
@@ -99,7 +99,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T15:30:44.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -107,7 +107,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
-        "id": "a14"
+        "id": "a39"
       },
       {
         "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -117,7 +117,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T14:40:00.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -127,7 +127,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-        "id": "a15"
+        "id": "a40"
       },
       {
         "title": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn’t reduce headcount there",
@@ -137,7 +137,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T13:37:00.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -145,7 +145,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "News of the layoffs, buried in a filing with the London Stock Exchange (LSE), comes one year after the two companies merged.",
-        "id": "a17"
+        "id": "a42"
       },
       {
         "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
@@ -155,7 +155,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T13:27:23.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -163,7 +163,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "An ambitious growth strategy comes with an overlooked cost.",
-        "id": "a18"
+        "id": "a43"
       },
       {
         "title": "Qualcomm to cut about 5% of Alphawave staff in global headcount reduction",
@@ -173,7 +173,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T12:27:16.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -181,7 +181,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
-        "id": "a20"
+        "id": "a45"
       },
       {
         "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
@@ -191,7 +191,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T11:07:43.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -199,7 +199,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
-        "id": "a21"
+        "id": "a46"
       },
       {
         "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -209,7 +209,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T10:40:56.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "wireless",
@@ -219,7 +219,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-        "id": "a22"
+        "id": "a47"
       },
       {
         "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
@@ -229,7 +229,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T03:11:40.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -237,7 +237,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
-        "id": "a26"
+        "id": "a51"
       },
       {
         "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
@@ -247,7 +247,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-17T21:50:21.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -255,31 +255,13 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysQualcomm yields 2.",
-        "id": "a27"
-      },
-      {
-        "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
-        "url": "https://www.tikr.com/blog/qualcomm-climbs-6-as-chip-rally-extends-on-trumps-reported-offer-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261217-29283g4v&.tsrc=rss",
-        "description": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-        "source": "Yahoo Finance",
-        "sourceId": "yahoo-finance",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-17T17:44:36.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
-        "fetchStrategy": "rss",
-        "section": "core-businesses",
-        "subCategory": "semiconductors",
-        "subLabel": "Semiconductors",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Key TakeawaysQualcomm shares rose 6% today as chip stocks extended a rally after China said President Trump told Xi Jinping the US was willing to export more chips. Qualcomm had no news of its own.",
-        "id": "a29"
+        "id": "a52"
       }
     ]
   },
   "growth-areas": {
-    "generatedAt": "2026-12-20T13:49:20.798Z",
-    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T18:53:51.935Z",
+    "date": "2026-12-21",
     "section": "growth-areas",
     "sectionTitle": "Growth Areas",
     "briefing": {
@@ -289,8 +271,8 @@ export const NEWS_DATA = {
     "articles": []
   },
   "ip-legal": {
-    "generatedAt": "2026-12-20T13:49:20.798Z",
-    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T18:53:51.935Z",
+    "date": "2026-12-21",
     "section": "ip-legal",
     "sectionTitle": "IP & Legal",
     "briefing": {
@@ -300,15 +282,15 @@ export const NEWS_DATA = {
     "articles": []
   },
   "latest": {
-    "generatedAt": "2026-12-20T13:49:20.801Z",
-    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T18:53:51.937Z",
+    "date": "2026-12-21",
     "sections": {
       "core-businesses": {
         "title": "Core Businesses",
-        "articleCount": 13,
+        "articleCount": 12,
         "topHeadline": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-        "topHeadlineId": "a3",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article). A total of 13 articles were aggregated from monitored sources."
+        "topHeadlineId": "a30",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (11 articles), Wireless Communication (1 article). A total of 12 articles were aggregated from monitored sources."
       },
       "ip-legal": {
         "title": "IP & Legal",
@@ -326,10 +308,10 @@ export const NEWS_DATA = {
       },
       "macro-environment": {
         "title": "Macro",
-        "articleCount": 16,
-        "topHeadline": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+        "articleCount": 40,
+        "topHeadline": "Senate Passes Chip Export Bills Amid Nvidia China Scandal - The Tech Buzz",
         "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (12 articles), market-performance (4 articles). A total of 16 articles were aggregated from monitored sources."
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (35 articles), market-performance (5 articles). A total of 40 articles were aggregated from monitored sources."
       },
       "competitors": {
         "title": "Competitors",
@@ -340,39 +322,476 @@ export const NEWS_DATA = {
       },
       "stakeholders": {
         "title": "Key Stakeholders",
-        "articleCount": 6,
+        "articleCount": 5,
         "topHeadline": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
-        "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources."
+        "topHeadlineId": "a23",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources."
       }
     },
-    "totalArticles": 35
+    "totalArticles": 57
   },
   "macro-environment": {
-    "generatedAt": "2026-12-20T13:49:20.798Z",
-    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T18:53:51.935Z",
+    "date": "2026-12-21",
     "section": "macro-environment",
     "sectionTitle": "Macro",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (12 articles), market-performance (4 articles). A total of 16 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (35 articles), market-performance (5 articles). A total of 40 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+          "text": "Geopolitics & Export Controls: Senate Passes Chip Export Bills Amid Nvidia China Scandal The Tech Buzz",
           "articleIds": [
             "a1"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
-          "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+          "text": "market-performance: Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm,",
           "articleIds": [
-            "a5"
+            "a21"
           ],
           "subCategory": "market-performance"
         }
       ]
     },
     "articles": [
+      {
+        "title": "Senate Passes Chip Export Bills Amid Nvidia China Scandal - The Tech Buzz",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkJoSnpKVGgyQWZWLURRV2xCVXd6RzhwS2hUQnd6WmRRRmdVSzc1VGs5czRjYXJXNUttS2FqdTFqUDV0dWNhWEpfZzhoSjl5RE5jRkptcy1TclFucG5ybi1zUUQyMDJaVVEwVW1TeGhFZ3AxblhTVExwOGRtbTdaakRweE5fQUxOS0JEaHY4WXRSSkFX?oc=5",
+        "description": "Senate Passes Chip Export Bills Amid Nvidia China Scandal The Tech Buzz",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T18:31:12.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Tech Buzz",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate Passes Chip Export Bills Amid Nvidia China Scandal The Tech Buzz",
+        "id": "a1"
+      },
+      {
+        "title": "US Senate passes chip export restrictions in wake of Nvidia scandal - Longbridge",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wRHJKblo3cm9JYTZaeGpjQnlkWmlpU3QtcnRsVEFpMS0tNko4LWNFVWNiM1J2cVJoTXdvYUN1d0t5cTJQbE9lOXVaa2Z0ajdPQWc?oc=5",
+        "description": "US Senate passes chip export restrictions in wake of Nvidia scandal Longbridge",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T18:02:43.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Longbridge",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "US Senate passes chip export restrictions in wake of Nvidia scandal Longbridge",
+        "id": "a2"
+      },
+      {
+        "title": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House - PrimeXBT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejNnTWN1eE03amJsam9ka2hPMkJHRHV1dmJzSDROaWN3cTNDYzhqYjVhYzFWd1hnX1c1aUJoQktndi1EUVF0aE83Z1hOZV9XVkU1VDFiTzFSOVEyNzNhemJXUmVnaG9kS1I5TWY2dGVONzBxQ3hTb2Z6dU5SZXdrN25NWEZjbUF1Qmdubmk0REt3cnZNOWhXby1aOUgydW9ZWDBoc1I3YXAtQQ?oc=5",
+        "description": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House PrimeXBT",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T18:02:05.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "PrimeXBT",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House PrimeXBT",
+        "id": "a3"
+      },
+      {
+        "title": "Senate passes chip export control bill in wake of Nvidia controversy - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5",
+        "description": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:57:03.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Washington Post",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
+        "id": "a4"
+      },
+      {
+        "title": "AI Chip and Equipment Export Control Bills Clear the Senate - Securities.io",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXlmRTJlaFFTNndvejlwaTZNc3cyOFo4SV9DQkFab0k4Y1AtMWhvRWp0cTl4b0E4UUttbUhYS2M0WHluWFBabllOck5kWDhrSTFVdzUwMEZyYk1sZy1IcDVnZGRxX3VPZWczVDFQeGt0OEdtWEJNS0lRUkVvaERiWEVnWDczajZQd1JTdFluYw?oc=5",
+        "description": "AI Chip and Equipment Export Control Bills Clear the Senate Securities.io",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:50:02.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Securities.io",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "AI Chip and Equipment Export Control Bills Clear the Senate Securities.io",
+        "id": "a5"
+      },
+      {
+        "title": "Senate unanimously passes chip export control bills targeting China, sends them to House - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxMlg4bXNTVU1JeVRkR05VeHFwWTFvbnpTbnpOZVdVODVFMFlDLURWajBqeXlTcWRBanpDTWFoS0F4WXlBTmczQzRiem1yNnh1MkxxeTFlV3JYbjA5TlBQZjlZV1VvcmkybWZWOE9lT01MZWFkWHc?oc=5",
+        "description": "Senate unanimously passes chip export control bills targeting China, sends them to House Crypto Briefing",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:48:11.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Crypto Briefing",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate unanimously passes chip export control bills targeting China, sends them to House Crypto Briefing",
+        "id": "a6"
+      },
+      {
+        "title": "Senate passes export control package targeting China chip access, sends to House - news.lavx.hu",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWEZ5a0liaWFiWm5zbGY3TjJEbXV0TUFyUFBuRkxhNkYxMV9hWGdpX2hoenFNN1NuRXRPSUNQNzJGeUI2U3NMVlBOUl9oaUlQanY2WjZWOV9fekNrS3NfWWlWVGFoYmdMeGxhM0dGM2RybExRQVRqTUZUMzlLRTJfRVFlV0Y5X09yaThQbno0eG9CZ1JtLTlDa2tWcFJYTjZYdFdZdDB2VnZlZW12?oc=5",
+        "description": "Senate passes export control package targeting China chip access, sends to House news.lavx.hu",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:45:52.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "news.lavx.hu",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate passes export control package targeting China chip access, sends to House news.lavx.hu",
+        "id": "a7"
+      },
+      {
+        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:39:54.000Z",
+        "fetchedAt": "2026-12-20T18:53:44.825Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+        "id": "a8"
+      },
+      {
+        "title": "Senate passes AI chip export controls package and sends it to the House - CASRAI",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWW8ybU5IRmhYN0ktZk9vbHN2MDY5a2ExYVFpUzZyZ0tCSHZaUHRUVlJhNWhWcVJwZ0RiVGNtbUtiVFN1a2ZrQUJHdnpmeUZPMklhNlc3OHpWc2xWaWNHRjBWTnpqSThUVmdJekMwUEdJTncwMW5aT2ZVNi1lcUF5MGRTSTg5Wm8?oc=5",
+        "description": "Senate passes AI chip export controls package and sends it to the House CASRAI",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:30:03.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "CASRAI",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate passes AI chip export controls package and sends it to the House CASRAI",
+        "id": "a9"
+      },
+      {
+        "title": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+        "description": "Chips Export Controls Pass Senate, Head to House for Votes Bloomberg",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:26:05.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Bloomberg",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Chips Export Controls Pass Senate, Head to House for Votes Bloomberg",
+        "id": "a10"
+      },
+      {
+        "title": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFVGSWprT3M2ekNsSThKZVZjT196VFdDTlJ4UW1tbUxYa1pJZzdnTmJxaExXWGY0c3FoTExRRUU2UGp2NG03SjMyRVFTMlFRQ3pRdnhteUE1MWVTMkJIb1JlUUo3UkpUc29XNzRwa2cwRzhoVV9DZXJUU1RmZ2pKem1ZWGHSAYoBQVVfeXFMTlladXBVREU1ZURReFROVnNDU2U3a2VCZXExSTdMSzdramtmbHBhdmdWYVN3YkJUSVd0SHBLR0MxXy10eTM4bkZQeGZIQ21mTTdyWUozRGFzSUN2UmphNXhzTWpoY3JSd0pYNkZLSWdJQWNfMlBOWVJNbVZ6NERNR3U4dWJmcmVld3hn?oc=5",
+        "description": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ The Hill",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T17:17:00.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Hill",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ The Hill",
+        "id": "a11"
+      },
+      {
+        "title": "Kim Demands Lutnick Resign and Accuses the Administration of Selling Out National Security Over Nvidia - Howl.link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KLUJ2SkJXTmYxWUl0NWZNUk5vc0xtWlhhWGdwQ3ZSVExVdUdsOHM2SDFIcHhFSExlNlNN?oc=5",
+        "description": "Kim Demands Lutnick Resign and Accuses the Administration of Selling Out National Security Over Nvidia Howl.link",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T16:52:19.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Howl.link",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Kim Demands Lutnick Resign and Accuses the Administration of Selling Out National Security Over Nvidia Howl.link",
+        "id": "a12"
+      },
+      {
+        "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling - Tom's Hardware",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUFNMHRaaGZQeXM3YmFfY3ZJQWJ5U2F0ZWJDUUQ4dGJLVHIxUFhISF9KS191YXJXUGF6Tm4tdjJkZUlBOEh2eldsXzhtdlRYM09QT1Z6Y0FLWEtpSlhJT19uVERPRkZrb0Exci1sckM5Ukl5ZDUxTTZ3VUpvZVhzaG1DdXdWMk1PWHg4V3VOOVR5U2pMT2U0MXJ0WDhFSHVaUjIwSGJLU0lpNVktcVVXT2piYzRJb3VOUnhqNHFPSklXdmxEQUhGSm8xdU9PZmhuelUyY0QtWWZfXzYtTmNzZzJxcXJhaVpOUGhDalYxQnIyR1FOdEdvXzluemU5TDhlcDBKcVpwbmZpcUJJeWUxVlA0QmY1ZjNGYnNaNjRjdUJkVVlKcFN1dGQyWW5fMFhrQlNsdHlnSzh5MTgyMV9pYURB?oc=5",
+        "description": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling Tom's Hardware",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T16:31:45.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Tom's Hardware",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling Tom's Hardware",
+        "id": "a13"
+      },
+      {
+        "title": "Senate passes chip export control legislation, sends package to House - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+        "description": "Senate passes chip export control legislation, sends package to House Yahoo Finance",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T16:22:20.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Yahoo Finance",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate passes chip export control legislation, sends package to House Yahoo Finance",
+        "id": "a14"
+      },
+      {
+        "title": "Scott Questions Lutnick Testimony on China Chip Diversion - Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Mi1yNGdqUGt4ZncwUF81TC0zNHh5Q29PYnJjVHJmdTJFOGRXR3NyQk4wenFHVXFOMEhoMHd1QkZhQ3Rkc2MwZ2NuUDVMTHFJM19NZjQ1NFlNNk96ZHJaaUpiSUU4UlF4dVppMWNn?oc=5",
+        "description": "Scott Questions Lutnick Testimony on China Chip Diversion Demokratis.co.id",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T16:13:43.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Demokratis.co.id",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Scott Questions Lutnick Testimony on China Chip Diversion Demokratis.co.id",
+        "id": "a15"
+      },
+      {
+        "title": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling - cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pcWUtODMyTHVmRjVmalNpdjNkTGZYcEdTc2kwWklSY214cFpUaGI1QVVMRWp0aWZJcV9iSTZQaFFoNHRiZTlEcTZNTkEtZGMxMzRyS2EyYlNnR2gtWnhLWUlTWkRrZTVhUF9uTHF3?oc=5",
+        "description": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling cwibc.co.id",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T16:11:48.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "cwibc.co.id",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling cwibc.co.id",
+        "id": "a16"
+      },
+      {
+        "title": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling - BeritaJejaring.co.id",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01a0hBYWFtR3lnNlJzVkc5VHVyMWU4VUdMZm1LenAxVEJMOFFYRm1kV0N4ZjBOX1hOX1JsZlVsbDh4ZHdmN3Y2ZDFTVTlwMXBlX0pZeXYwc3MyQWdfYm1kb0VTUVdMamtSajlDLQ?oc=5",
+        "description": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling BeritaJejaring.co.id",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T16:10:32.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "BeritaJejaring.co.id",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling BeritaJejaring.co.id",
+        "id": "a17"
+      },
+      {
+        "title": "U.S. Adds Korean Semiconductor Distributors to Export Control List - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVVXekEwWlJsV1hkVVcwNUVXTXEwQU91ZEVFWWkybVhpMkI2ak1ycDRZdWs4UElvLUZjUFFDUzBrSGxpY2Q1V3dCcUtJUDNHamNpeENDVEJZYVJTajNxTGJCaFE4YmZTZEYwMGNLQ3N0ZDR0cjh5QS02ek9paTZ2SUdnbmN1NE5j?oc=5",
+        "description": "U.S. Adds Korean Semiconductor Distributors to Export Control List 조선일보",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T15:35:28.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "조선일보",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Adds Korean Semiconductor Distributors to Export Control List 조선일보",
+        "id": "a18"
+      },
+      {
+        "title": "Senate Advances AI Chip Export Controls as US Tightens China Policy - Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wVl90dGEyc0NlZUVDRVg4NkozZW5Wa2ZCVTA2QlpNM1J2aHVWMlpidkY5UEN0LVpKNFNaR1ZMcFp3WHZTOEYyd1l0eWFBRU1NOFZQOWR3aWtrV1U1RTFoQ2NxMUZNS1RUc2c?oc=5",
+        "description": "Senate Advances AI Chip Export Controls as US Tightens China Policy Demokratis.co.id",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T14:39:40.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Demokratis.co.id",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Senate Advances AI Chip Export Controls as US Tightens China Policy Demokratis.co.id",
+        "id": "a19"
+      },
+      {
+        "title": "Ubitus to seek removal from US Entity List after listing over AI chip diversion - CASRAI",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTjZ1Uy1nNTBXcjRhV0F1cTBTU0xiU1EwWjd4WWpNSHVMX3NHR1p3SVFiZHNCVndLT0FwMzRyUzFIdnEyenFMU1J2VVZYUy1kYk1aRmxXb24xb0R3bXR3NE9qdlpUTEpGaEdqNXpGcW9ReWpBUkc4?oc=5",
+        "description": "Ubitus to seek removal from US Entity List after listing over AI chip diversion CASRAI",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T13:57:38.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "CASRAI",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Ubitus to seek removal from US Entity List after listing over AI chip diversion CASRAI",
+        "id": "a20"
+      },
+      {
+        "title": "Sandisk Is Up 211% This Year While Western Digital Is Only Up 112%: Which Is the Better Buy?",
+        "url": "https://www.tikr.com/blog/sandisk-is-up-211-this-year-while-western-digital-is-only-up-112-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261220-452x4x65&.tsrc=rss",
+        "description": "Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm, bearish price forecasts and Micron’s caution on flash demand drove the slide, even though Sandisk’s own results kept beating.",
+        "source": "Yahoo Finance",
+        "sourceId": "yahoo-finance",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T13:51:51.000Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
+        "fetchStrategy": "rss",
+        "section": "macro-environment",
+        "subCategory": "market-performance",
+        "subLabel": "market-performance",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm, bearish price forecasts and Micron’s caution on flash demand drove the slide, even though Sandisk’s own results kept beating.",
+        "id": "a21"
+      },
+      {
+        "title": "Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSk5ZWmRPN0JnNm9PSU81elRUSVJtYTJWeG8zMGdGa1dyWU45WkpVeVZ3SnVzZFRBZHZ1Q1ZOZWR5MmQxcWdVYmI4aFhtQlgzVWpRRUtORGZ1Sm90WklQUGhaTzdIdWtaOEI4TXNZOUhRdzVzV3d2Qmd6RnJPRV9yLWFTVjc0WnpQeFl6dmIyNnEyRzIzWU50bkVHc2hRTVRYYVRNRWRxdGFtOFRlZWJEZURFSEgzLXlpSTMybFh1SzFRSUt2a0RSdG9kazZIajhjYkRWR3ZiNWhzUTJXbU9mWjZLSzdFRkpEekVMZFpR?oc=5",
+        "description": "Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday TradingView",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T12:23:44.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "TradingView",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday TradingView",
+        "id": "a22"
+      },
       {
         "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
         "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
@@ -381,7 +800,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-20T11:30:00.000Z",
-        "fetchedAt": "2026-12-20T13:49:00.390Z",
+        "fetchedAt": "2026-12-20T18:53:48.043Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -392,7 +811,87 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-        "id": "a1"
+        "id": "a23"
+      },
+      {
+        "title": "Nvidia board consulted US national security officials before Huang's return - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZnBsQnc3LWUyN21VdkpUcGJ0R21RWXNBdjNDMjl4OFBpQ1RHQktybnlPaFhNdEdjLWxidEN3NlJRRXBQU2hEcjFMaUxTb09JLW1sZ050cVIzN1ZFUV9GRUdOUnNoX3dmZ0JCNEdnR2lubElVbWt1UlI4NWRidEJfNFBfRUlZR3JqVmRBVmVyWk5kLS0wT29OOGQ5T2ZBb2NWRXUtWHZKMWw2XzMxTVg1RGVxTHUxUHhqM0c5NDlLdVVtUDd2bnQweVFLc2FuYnNCcTNQZnN1Z9IB3AFBVV95cUxNUjFfcmdZTTdRZ0RCY1R4Z3pGWkR2Uk4wanpnb1lQOGtGZU9yNkNKWnU0blIyQjJJak1pWnNEMC1MeWdUaUVDdzIwRE1DTVJhbEVEV054b3ljU21ad0FNQjRCWkxkanl1VzRuVUItV3llc3c4Rk5CdzVOcFQwbTNrWkN0eFlzWTVjS3A0NnlacmY1VERoZU8zZkVhanE1dUhfU3VkWkRmYjMtb3Fyd0M2bXdFWUFBU1ozQU1GY3NtWGNMaU5wa0hqOF9PalJacEF6VFJfUU80aDRLYTUy?oc=5",
+        "description": "Nvidia board consulted US national security officials before Huang's return Business Standard",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T05:25:32.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Business Standard",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia board consulted US national security officials before Huang's return Business Standard",
+        "id": "a24"
+      },
+      {
+        "title": "Taiwan to probe firms sanctioned by US over chip diversion - The Business Times",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkZ3NjNVXzVtLWdkbWk1enJoS29sUTViZElmVTJEV2dKUEFQQ2JwcE41VlduXzNydmFRTVRkaDFxeXlfV2N4Tk5TdFhoS2JCQjZDZFQ3cjZXVDNab2gzVzgyTkpnNnJUbUd6eHB0TVBEVlNzSmc4VFJ6aEZtVmNEZzFwMDR2bmxvX2d6aWNTSHYxM1hwV1RLVUJseDhMZjdTSmU4czJnQTkxOHpvampJ?oc=5",
+        "description": "Taiwan to probe firms sanctioned by US over chip diversion The Business Times",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T03:21:00.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Business Times",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Taiwan to probe firms sanctioned by US over chip diversion The Business Times",
+        "id": "a25"
+      },
+      {
+        "title": "U.S. adds three Japanese companies to export control list - The Japan Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3BlbTFBbC11Q2VlcDBPbElNNFNpWnZKN0ZmRENZNFp1MjBjNzJ6bllaa2dLTGtGbUdkM05YNk9tQ3dndWxmQkZaYkoxZmFTVHczWnd0aUpicTlZdmhrR1F1MkpfRDBqQk91V2ZwZ3ZJcTRBeE5ISWh0Q3NJdGc2dmY5eDM1NmZwZWJGQ25OdHo5ekRnWktTZkxOS2xxdw?oc=5",
+        "description": "U.S. adds three Japanese companies to export control list The Japan Times",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T01:25:00.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Japan Times",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "adds three Japanese companies to export control list The Japan Times",
+        "id": "a26"
+      },
+      {
+        "title": "U.S. Adds 12 Taiwan Entities to Entity List Over Chip Transfers - TOKENPOST",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCR1c4Q0dROXRibk5McFBFOG4xTDVEQkRyN3FWY0RLNGM4OGprZUVoYWdoTVExYXFXMHJYT3I2akl4YjR4aFNzQ3d4cTJsTzdSSlBHQnhaWGpvOUU?oc=5",
+        "description": "U.S. Adds 12 Taiwan Entities to Entity List Over Chip Transfers TOKENPOST",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-20T01:05:00.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "TOKENPOST",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Adds 12 Taiwan Entities to Entity List Over Chip Transfers TOKENPOST",
+        "id": "a27"
       },
       {
         "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
@@ -402,7 +901,7 @@ export const NEWS_DATA = {
         "sourceId": "bloomberg",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-20T00:00:00.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.980Z",
+        "fetchedAt": "2026-12-20T18:53:45.107Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -411,26 +910,47 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
-        "id": "a2"
+        "id": "a28"
       },
       {
-        "title": "US Chip Export Controls Face Mounting Scrutiny",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
-        "description": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reaching China. (Source: Bloomberg)",
-        "source": "Bloomberg",
-        "sourceId": "bloomberg",
+        "title": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report - The Standard (HK)",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNzlISmJpekhhenJWX2lIZzdJNW82aDhvQnEtQkxmMmZQbW9md19ON2FfTDRpMDFuZXkyYUkyTDJfemJLS0ZyWnVXdUdldC0xdWlBWjhudVZNZllTREVvVG9jVWJuZFdvaXpycmpzQUk4NTExMUF5TUR4LVlmMkZXcVItUEFTd3p4RUJGRkpGY2dDMi1mbERXc3oyYUR5bUwwSEdLM2dNZ28yT1FzMGt6Nm1NZlYwSS1BZEpKek5LMkJVemhFT29pTS1JSGxia2UxYTY4Vw?oc=5",
+        "description": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report The Standard (HK)",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-19T17:20:38.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.981Z",
-        "fetchStrategy": "rss",
+        "publishedAt": "2026-12-19T21:47:31.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "The Standard (HK)",
         "geopoliticalBypass": true,
         "section": "macro-environment",
         "subCategory": "geopolitics-export-controls",
         "subLabel": "Geopolitics & Export Controls",
         "competitors": [],
         "stakeholders": [],
-        "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reaching China.",
-        "id": "a4"
+        "summary": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report The Standard (HK)",
+        "id": "a29"
+      },
+      {
+        "title": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities - Times Now",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV2xBcF9Wd0o1MFppMGZ1R1J0djJXeHUtU2dkSElwaTBSTGZCREJyRExlVEJ4NGxjMHRXdmlSQU5HUWFVTXFlcEN6RkxQcWl1d2E4YmU1UWhNeUF3VU5tUlQ2aTJUQkd6WGNzUEFaS3hrN3FUXzFtdFNiMFZqX21EZFJqdEx4M0xIQmtaQzl5enBhVFY5cFpDYjNFQm1tVS1idEJrME5kSC12WjVnUU5zSHVpRGhHc3FZc1QzR3NYZUVRdjJFN09GYWdEbWFWNVJqd0ZSNWQtdXLSAd4BQVVfeXFMTUcxeG5UemtOM2dIZHJ1TS10MFBlTE9laUtiRFRvVDlmUm5EYkx6Tk9zaW9nVklNUVFDbTk4N0Y5bjhZLUgzNGhRc2Fxd1dSZEVCYXJYbXdhcXFodnh0RUdNczhOTkEybEk1NHNFZ1l3blB6Uk02S0lJaWhtaldxVjlpU3hPTGtrR01EWkhUa2dXb1lQNFFDbGVnTnVZSGwtUmdNTUhaQklQU01oZVEtcjY1QUEtcGloTFgzR1lsYjNwNUZHMHRNdGtJY01EZHRMX3VfRUM3c0hYMVlGVmxR?oc=5",
+        "description": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities Times Now",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-19T20:15:32.000Z",
+        "fetchedAt": "2026-12-20T18:53:51.884Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Times Now",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities Times Now",
+        "id": "a31"
       },
       {
         "title": "The year AI got better, and the backlash got worse",
@@ -440,7 +960,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-19T15:00:00.000Z",
-        "fetchedAt": "2026-12-20T13:48:58.393Z",
+        "fetchedAt": "2026-12-20T18:53:45.827Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -451,7 +971,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-        "id": "a5"
+        "id": "a32"
       },
       {
         "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -461,7 +981,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T22:43:03.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.718Z",
+        "fetchedAt": "2026-12-20T18:53:44.826Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -470,26 +990,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-        "id": "a6"
-      },
-      {
-        "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-        "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-        "description": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-        "source": "CNBC",
-        "sourceId": "cnbc",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-18T21:47:27.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.718Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-        "id": "a7"
+        "id": "a33"
       },
       {
         "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -499,7 +1000,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T21:38:05.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.718Z",
+        "fetchedAt": "2026-12-20T18:53:44.826Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -508,7 +1009,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-        "id": "a8"
+        "id": "a34"
       },
       {
         "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -518,7 +1019,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-18T20:48:26.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.774Z",
+        "fetchedAt": "2026-12-20T18:53:44.820Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -527,28 +1028,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-        "id": "a9"
-      },
-      {
-        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-        "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-        "source": "CNBC",
-        "sourceId": "cnbc",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-18T19:58:58.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.718Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [
-          "platform-partner"
-        ],
-        "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-        "id": "a10"
+        "id": "a35"
       },
       {
         "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
@@ -558,7 +1038,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T19:31:20.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -566,7 +1046,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm announced a fresh wave of layoffs, affecting former Alphawave employees. Here’s what the news means for QCOM stock.",
-        "id": "a11"
+        "id": "a36"
       },
       {
         "title": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
@@ -576,7 +1056,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T14:08:05.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -584,7 +1064,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "QUALCOMM has ridden a mixed share price path in recent years, with a strong 3 year gain sitting alongside weaker shorter term returns, and that raises a simple question for you as an investor. Is the current US$168.01 price properly supported by the cash the business is expected to generate, given how its role in smartphones, AI hardware and automotive chips is evolving? QUALCOMM has returned 25.6% over the past 3 years, which puts real weight on whether that climb matches the cash it can...",
-        "id": "a16"
+        "id": "a41"
       },
       {
         "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -594,7 +1074,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T12:30:17.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -605,7 +1085,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-        "id": "a19"
+        "id": "a44"
       },
       {
         "title": "China unveils SEP licensing negotiation guide",
@@ -615,7 +1095,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-18T09:00:00.000Z",
-        "fetchedAt": "2026-12-20T13:49:00.390Z",
+        "fetchedAt": "2026-12-20T18:53:48.043Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -624,7 +1104,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The nonbinding guide complements a new draft measure allowing for injunctions in administrative SEP cases",
-        "id": "a23"
+        "id": "a48"
       },
       {
         "title": "Chip Industry Week In Review",
@@ -634,7 +1114,7 @@ export const NEWS_DATA = {
         "sourceId": "semiconductor-engineering",
         "sourceGroup": "semiconductor",
         "publishedAt": "2026-12-18T08:01:34.000Z",
-        "fetchedAt": "2026-12-20T13:48:59.270Z",
+        "fetchedAt": "2026-12-20T18:53:46.878Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -643,7 +1123,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-        "id": "a24"
+        "id": "a49"
       },
       {
         "title": "China’s draft SEP rules offer alternative to litigation but with familiar hurdles",
@@ -653,7 +1133,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-18T08:00:00.000Z",
-        "fetchedAt": "2026-12-20T13:49:00.390Z",
+        "fetchedAt": "2026-12-20T18:53:48.043Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -662,26 +1142,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Another route to dispute resolution becomes available to patent holders and implementers, but courts will likely remain the first choice, writes GEN Law’s Ning Dong",
-        "id": "a25"
-      },
-      {
-        "title": "Mercor acknowledges customers paused projects after security incident",
-        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-        "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "source": "TechCrunch",
-        "sourceId": "techcrunch",
-        "sourceGroup": "tech",
-        "publishedAt": "2026-12-17T20:58:38.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.774Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "id": "a28"
+        "id": "a50"
       }
     ]
   },
@@ -877,38 +1338,38 @@ export const NEWS_DATA = {
     }
   ],
   "stakeholders": {
-    "generatedAt": "2026-12-20T13:49:20.798Z",
-    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T18:53:51.935Z",
+    "date": "2026-12-21",
     "section": "stakeholders",
     "sectionTitle": "Key Stakeholders",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
           "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
           "articleIds": [
-            "a1"
+            "a23"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
           "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
           "articleIds": [
-            "a5"
+            "a32"
           ],
           "subCategory": "market-performance"
         },
         {
           "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
           "articleIds": [
-            "a15"
+            "a40"
           ],
           "subCategory": "semiconductors"
         },
         {
           "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
           "articleIds": [
-            "a22"
+            "a47"
           ],
           "subCategory": "wireless"
         }
@@ -923,7 +1384,7 @@ export const NEWS_DATA = {
         "sourceId": "iam",
         "sourceGroup": "ip",
         "publishedAt": "2026-12-20T11:30:00.000Z",
-        "fetchedAt": "2026-12-20T13:49:00.390Z",
+        "fetchedAt": "2026-12-20T18:53:48.043Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -934,7 +1395,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-        "id": "a1"
+        "id": "a23"
       },
       {
         "title": "The year AI got better, and the backlash got worse",
@@ -944,7 +1405,7 @@ export const NEWS_DATA = {
         "sourceId": "the-verge",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-19T15:00:00.000Z",
-        "fetchedAt": "2026-12-20T13:48:58.393Z",
+        "fetchedAt": "2026-12-20T18:53:45.827Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -955,28 +1416,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-        "id": "a5"
-      },
-      {
-        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-        "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-        "source": "CNBC",
-        "sourceId": "cnbc",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-18T19:58:58.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.718Z",
-        "fetchStrategy": "rss",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [
-          "platform-partner"
-        ],
-        "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-        "id": "a10"
+        "id": "a32"
       },
       {
         "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
@@ -986,7 +1426,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T14:40:00.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -996,7 +1436,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-        "id": "a15"
+        "id": "a40"
       },
       {
         "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -1006,7 +1446,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T12:30:17.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1017,7 +1457,7 @@ export const NEWS_DATA = {
           "platform-partner"
         ],
         "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-        "id": "a19"
+        "id": "a44"
       },
       {
         "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -1027,7 +1467,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-18T10:40:56.000Z",
-        "fetchedAt": "2026-12-20T13:48:57.825Z",
+        "fetchedAt": "2026-12-20T18:53:44.941Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "wireless",
@@ -1037,7 +1477,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-        "id": "a22"
+        "id": "a47"
       }
     ]
   },
@@ -36587,6 +37027,1253 @@ export const NEWS_DATA = {
       }
     },
     "totalArticles": 35
+  },
+  "archive-2026-12-21": {
+    "generatedAt": "2026-12-20T18:53:51.937Z",
+    "date": "2026-12-21",
+    "sections": {
+      "core-businesses": {
+        "generatedAt": "2026-12-20T18:53:51.935Z",
+        "date": "2026-12-21",
+        "section": "core-businesses",
+        "sectionTitle": "Core Businesses",
+        "briefing": {
+          "summary": "Today's Qualcomm coverage in this section spans Semiconductors (11 articles), Wireless Communication (1 article). A total of 12 articles were aggregated from monitored sources.",
+          "keyTakeaways": [
+            {
+              "text": "Semiconductors: Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop fo",
+              "articleIds": [
+                "a30"
+              ],
+              "subCategory": "semiconductors"
+            },
+            {
+              "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+              "articleIds": [
+                "a47"
+              ],
+              "subCategory": "wireless"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+            "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+            "description": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate. The...",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-19T21:08:12.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate.",
+            "id": "a30"
+          },
+          {
+            "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
+            "url": "https://finance.yahoo.com/m/c765b099-be1d-3389-9cee-8e87b263e9bc/qualcomm-layoffs-are-the.html?.tsrc=rss",
+            "description": "The chip maker has lagged the broader semiconductor sector this year.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T18:08:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The chip maker has lagged the broader semiconductor sector this year.",
+            "id": "a37"
+          },
+          {
+            "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
+            "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-home-depot?ref=yahoofinancedividend&tlnk=yf-261218-v44p956g&.tsrc=rss",
+            "description": "Key TakeawaysHome Depot yields 2. 8% and Qualcomm 2.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T16:21:30.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Key TakeawaysHome Depot yields 2.",
+            "id": "a38"
+          },
+          {
+            "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-slips-company-reveals-153044266.html?.tsrc=rss",
+            "description": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T15:30:44.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Qualcomm Confirms Job Cuts After Alphawave Acquisition, Reversing Earlier Workforce Outlook",
+            "id": "a39"
+          },
+          {
+            "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
+            "url": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
+            "description": "Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T14:40:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
+            "id": "a40"
+          },
+          {
+            "title": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn’t reduce headcount there",
+            "url": "https://www.fastcompany.com/91660570/qualcomm-layoffs-chip-giant-plans-to-slash-alphawave-jobs-after-saying-it-wouldnt-reduce-headcount-there?.tsrc=rss",
+            "description": "News of the layoffs, buried in a filing with the London Stock Exchange (LSE), comes one year after the two companies merged.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T13:37:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "News of the layoffs, buried in a filing with the London Stock Exchange (LSE), comes one year after the two companies merged.",
+            "id": "a42"
+          },
+          {
+            "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+            "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html?.tsrc=rss",
+            "description": "An ambitious growth strategy comes with an overlooked cost.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T13:27:23.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "An ambitious growth strategy comes with an overlooked cost.",
+            "id": "a43"
+          },
+          {
+            "title": "Qualcomm to cut about 5% of Alphawave staff in global headcount reduction",
+            "url": "https://finance.yahoo.com/technology/articles/qualcomm-cut-5-alphawave-staff-122716197.html?.tsrc=rss",
+            "description": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T12:27:16.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Investing.com -- Qualcomm expects to cut about 5% of the staff it took on when it acquired U.K. chip connectivity company Alphawave, as part of a wider reduction in its global workforce, according to a regulatory filing on Friday.",
+            "id": "a45"
+          },
+          {
+            "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
+            "url": "https://investorshub.advfn.com/market-news/article/42156/qualcomm-confirms-global-workforce-reductions-as-smartphone-chip-demand-remains-subdued?.tsrc=rss",
+            "description": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T11:07:43.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.",
+            "id": "a46"
+          },
+          {
+            "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
+            "url": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585&.tsrc=rss",
+            "description": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T10:40:56.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "wireless",
+            "subLabel": "Wireless Communication",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+            "id": "a47"
+          },
+          {
+            "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+            "url": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5?.tsrc=rss",
+            "description": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T03:11:40.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "BlackBerry CEO John Giamatteo touted industrial automation growth, while a 15% rise in third-quarter revenue kept sentiment ‘extremely bullish’.",
+            "id": "a51"
+          },
+          {
+            "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
+            "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv&.tsrc=rss",
+            "description": "Key TakeawaysQualcomm yields 2. 2% and Cummins 2.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-17T21:50:21.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Key TakeawaysQualcomm yields 2.",
+            "id": "a52"
+          }
+        ]
+      },
+      "ip-legal": {
+        "generatedAt": "2026-12-20T18:53:51.935Z",
+        "date": "2026-12-21",
+        "section": "ip-legal",
+        "sectionTitle": "IP & Legal",
+        "briefing": {
+          "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
+          "keyTakeaways": []
+        },
+        "articles": []
+      },
+      "growth-areas": {
+        "generatedAt": "2026-12-20T18:53:51.935Z",
+        "date": "2026-12-21",
+        "section": "growth-areas",
+        "sectionTitle": "Growth Areas",
+        "briefing": {
+          "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
+          "keyTakeaways": []
+        },
+        "articles": []
+      },
+      "macro-environment": {
+        "generatedAt": "2026-12-20T18:53:51.935Z",
+        "date": "2026-12-21",
+        "section": "macro-environment",
+        "sectionTitle": "Macro",
+        "briefing": {
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (35 articles), market-performance (5 articles). A total of 40 articles were aggregated from monitored sources.",
+          "keyTakeaways": [
+            {
+              "text": "Geopolitics & Export Controls: Senate Passes Chip Export Bills Amid Nvidia China Scandal The Tech Buzz",
+              "articleIds": [
+                "a1"
+              ],
+              "subCategory": "geopolitics-export-controls"
+            },
+            {
+              "text": "market-performance: Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm,",
+              "articleIds": [
+                "a21"
+              ],
+              "subCategory": "market-performance"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Senate Passes Chip Export Bills Amid Nvidia China Scandal - The Tech Buzz",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkJoSnpKVGgyQWZWLURRV2xCVXd6RzhwS2hUQnd6WmRRRmdVSzc1VGs5czRjYXJXNUttS2FqdTFqUDV0dWNhWEpfZzhoSjl5RE5jRkptcy1TclFucG5ybi1zUUQyMDJaVVEwVW1TeGhFZ3AxblhTVExwOGRtbTdaakRweE5fQUxOS0JEaHY4WXRSSkFX?oc=5",
+            "description": "Senate Passes Chip Export Bills Amid Nvidia China Scandal The Tech Buzz",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T18:31:12.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Tech Buzz",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate Passes Chip Export Bills Amid Nvidia China Scandal The Tech Buzz",
+            "id": "a1"
+          },
+          {
+            "title": "US Senate passes chip export restrictions in wake of Nvidia scandal - Longbridge",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wRHJKblo3cm9JYTZaeGpjQnlkWmlpU3QtcnRsVEFpMS0tNko4LWNFVWNiM1J2cVJoTXdvYUN1d0t5cTJQbE9lOXVaa2Z0ajdPQWc?oc=5",
+            "description": "US Senate passes chip export restrictions in wake of Nvidia scandal Longbridge",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T18:02:43.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Longbridge",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "US Senate passes chip export restrictions in wake of Nvidia scandal Longbridge",
+            "id": "a2"
+          },
+          {
+            "title": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House - PrimeXBT",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejNnTWN1eE03amJsam9ka2hPMkJHRHV1dmJzSDROaWN3cTNDYzhqYjVhYzFWd1hnX1c1aUJoQktndi1EUVF0aE83Z1hOZV9XVkU1VDFiTzFSOVEyNzNhemJXUmVnaG9kS1I5TWY2dGVONzBxQ3hTb2Z6dU5SZXdrN25NWEZjbUF1Qmdubmk0REt3cnZNOWhXby1aOUgydW9ZWDBoc1I3YXAtQQ?oc=5",
+            "description": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House PrimeXBT",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T18:02:05.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "PrimeXBT",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House PrimeXBT",
+            "id": "a3"
+          },
+          {
+            "title": "Senate passes chip export control bill in wake of Nvidia controversy - The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5",
+            "description": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:57:03.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Washington Post",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
+            "id": "a4"
+          },
+          {
+            "title": "AI Chip and Equipment Export Control Bills Clear the Senate - Securities.io",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXlmRTJlaFFTNndvejlwaTZNc3cyOFo4SV9DQkFab0k4Y1AtMWhvRWp0cTl4b0E4UUttbUhYS2M0WHluWFBabllOck5kWDhrSTFVdzUwMEZyYk1sZy1IcDVnZGRxX3VPZWczVDFQeGt0OEdtWEJNS0lRUkVvaERiWEVnWDczajZQd1JTdFluYw?oc=5",
+            "description": "AI Chip and Equipment Export Control Bills Clear the Senate Securities.io",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:50:02.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Securities.io",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "AI Chip and Equipment Export Control Bills Clear the Senate Securities.io",
+            "id": "a5"
+          },
+          {
+            "title": "Senate unanimously passes chip export control bills targeting China, sends them to House - Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxMlg4bXNTVU1JeVRkR05VeHFwWTFvbnpTbnpOZVdVODVFMFlDLURWajBqeXlTcWRBanpDTWFoS0F4WXlBTmczQzRiem1yNnh1MkxxeTFlV3JYbjA5TlBQZjlZV1VvcmkybWZWOE9lT01MZWFkWHc?oc=5",
+            "description": "Senate unanimously passes chip export control bills targeting China, sends them to House Crypto Briefing",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:48:11.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Crypto Briefing",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate unanimously passes chip export control bills targeting China, sends them to House Crypto Briefing",
+            "id": "a6"
+          },
+          {
+            "title": "Senate passes export control package targeting China chip access, sends to House - news.lavx.hu",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWEZ5a0liaWFiWm5zbGY3TjJEbXV0TUFyUFBuRkxhNkYxMV9hWGdpX2hoenFNN1NuRXRPSUNQNzJGeUI2U3NMVlBOUl9oaUlQanY2WjZWOV9fekNrS3NfWWlWVGFoYmdMeGxhM0dGM2RybExRQVRqTUZUMzlLRTJfRVFlV0Y5X09yaThQbno0eG9CZ1JtLTlDa2tWcFJYTjZYdFdZdDB2VnZlZW12?oc=5",
+            "description": "Senate passes export control package targeting China chip access, sends to House news.lavx.hu",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:45:52.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "news.lavx.hu",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate passes export control package targeting China chip access, sends to House news.lavx.hu",
+            "id": "a7"
+          },
+          {
+            "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+            "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+            "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:39:54.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.825Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+            "id": "a8"
+          },
+          {
+            "title": "Senate passes AI chip export controls package and sends it to the House - CASRAI",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWW8ybU5IRmhYN0ktZk9vbHN2MDY5a2ExYVFpUzZyZ0tCSHZaUHRUVlJhNWhWcVJwZ0RiVGNtbUtiVFN1a2ZrQUJHdnpmeUZPMklhNlc3OHpWc2xWaWNHRjBWTnpqSThUVmdJekMwUEdJTncwMW5aT2ZVNi1lcUF5MGRTSTg5Wm8?oc=5",
+            "description": "Senate passes AI chip export controls package and sends it to the House CASRAI",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:30:03.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "CASRAI",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate passes AI chip export controls package and sends it to the House CASRAI",
+            "id": "a9"
+          },
+          {
+            "title": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+            "description": "Chips Export Controls Pass Senate, Head to House for Votes Bloomberg",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:26:05.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Bloomberg",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Chips Export Controls Pass Senate, Head to House for Votes Bloomberg",
+            "id": "a10"
+          },
+          {
+            "title": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ - The Hill",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFVGSWprT3M2ekNsSThKZVZjT196VFdDTlJ4UW1tbUxYa1pJZzdnTmJxaExXWGY0c3FoTExRRUU2UGp2NG03SjMyRVFTMlFRQ3pRdnhteUE1MWVTMkJIb1JlUUo3UkpUc29XNzRwa2cwRzhoVV9DZXJUU1RmZ2pKem1ZWGHSAYoBQVVfeXFMTlladXBVREU1ZURReFROVnNDU2U3a2VCZXExSTdMSzdramtmbHBhdmdWYVN3YkJUSVd0SHBLR0MxXy10eTM4bkZQeGZIQ21mTTdyWUozRGFzSUN2UmphNXhzTWpoY3JSd0pYNkZLSWdJQWNfMlBOWVJNbVZ6NERNR3U4dWJmcmVld3hn?oc=5",
+            "description": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ The Hill",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T17:17:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Hill",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ The Hill",
+            "id": "a11"
+          },
+          {
+            "title": "Kim Demands Lutnick Resign and Accuses the Administration of Selling Out National Security Over Nvidia - Howl.link",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KLUJ2SkJXTmYxWUl0NWZNUk5vc0xtWlhhWGdwQ3ZSVExVdUdsOHM2SDFIcHhFSExlNlNN?oc=5",
+            "description": "Kim Demands Lutnick Resign and Accuses the Administration of Selling Out National Security Over Nvidia Howl.link",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T16:52:19.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Howl.link",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Kim Demands Lutnick Resign and Accuses the Administration of Selling Out National Security Over Nvidia Howl.link",
+            "id": "a12"
+          },
+          {
+            "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling - Tom's Hardware",
+            "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUFNMHRaaGZQeXM3YmFfY3ZJQWJ5U2F0ZWJDUUQ4dGJLVHIxUFhISF9KS191YXJXUGF6Tm4tdjJkZUlBOEh2eldsXzhtdlRYM09QT1Z6Y0FLWEtpSlhJT19uVERPRkZrb0Exci1sckM5Ukl5ZDUxTTZ3VUpvZVhzaG1DdXdWMk1PWHg4V3VOOVR5U2pMT2U0MXJ0WDhFSHVaUjIwSGJLU0lpNVktcVVXT2piYzRJb3VOUnhqNHFPSklXdmxEQUhGSm8xdU9PZmhuelUyY0QtWWZfXzYtTmNzZzJxcXJhaVpOUGhDalYxQnIyR1FOdEdvXzluemU5TDhlcDBKcVpwbmZpcUJJeWUxVlA0QmY1ZjNGYnNaNjRjdUJkVVlKcFN1dGQyWW5fMFhrQlNsdHlnSzh5MTgyMV9pYURB?oc=5",
+            "description": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling Tom's Hardware",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T16:31:45.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Tom's Hardware",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling Tom's Hardware",
+            "id": "a13"
+          },
+          {
+            "title": "Senate passes chip export control legislation, sends package to House - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+            "description": "Senate passes chip export control legislation, sends package to House Yahoo Finance",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T16:22:20.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Yahoo Finance",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate passes chip export control legislation, sends package to House Yahoo Finance",
+            "id": "a14"
+          },
+          {
+            "title": "Scott Questions Lutnick Testimony on China Chip Diversion - Demokratis.co.id",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Mi1yNGdqUGt4ZncwUF81TC0zNHh5Q29PYnJjVHJmdTJFOGRXR3NyQk4wenFHVXFOMEhoMHd1QkZhQ3Rkc2MwZ2NuUDVMTHFJM19NZjQ1NFlNNk96ZHJaaUpiSUU4UlF4dVppMWNn?oc=5",
+            "description": "Scott Questions Lutnick Testimony on China Chip Diversion Demokratis.co.id",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T16:13:43.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Demokratis.co.id",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Scott Questions Lutnick Testimony on China Chip Diversion Demokratis.co.id",
+            "id": "a15"
+          },
+          {
+            "title": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling - cwibc.co.id",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pcWUtODMyTHVmRjVmalNpdjNkTGZYcEdTc2kwWklSY214cFpUaGI1QVVMRWp0aWZJcV9iSTZQaFFoNHRiZTlEcTZNTkEtZGMxMzRyS2EyYlNnR2gtWnhLWUlTWkRrZTVhUF9uTHF3?oc=5",
+            "description": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling cwibc.co.id",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T16:11:48.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "cwibc.co.id",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling cwibc.co.id",
+            "id": "a16"
+          },
+          {
+            "title": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling - BeritaJejaring.co.id",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01a0hBYWFtR3lnNlJzVkc5VHVyMWU4VUdMZm1LenAxVEJMOFFYRm1kV0N4ZjBOX1hOX1JsZlVsbDh4ZHdmN3Y2ZDFTVTlwMXBlX0pZeXYwc3MyQWdfYm1kb0VTUVdMamtSajlDLQ?oc=5",
+            "description": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling BeritaJejaring.co.id",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T16:10:32.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "BeritaJejaring.co.id",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Tim Scott Questions Lutnick Testimony on China Chip Smuggling BeritaJejaring.co.id",
+            "id": "a17"
+          },
+          {
+            "title": "U.S. Adds Korean Semiconductor Distributors to Export Control List - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVVXekEwWlJsV1hkVVcwNUVXTXEwQU91ZEVFWWkybVhpMkI2ak1ycDRZdWs4UElvLUZjUFFDUzBrSGxpY2Q1V3dCcUtJUDNHamNpeENDVEJZYVJTajNxTGJCaFE4YmZTZEYwMGNLQ3N0ZDR0cjh5QS02ek9paTZ2SUdnbmN1NE5j?oc=5",
+            "description": "U.S. Adds Korean Semiconductor Distributors to Export Control List 조선일보",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T15:35:28.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "조선일보",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Adds Korean Semiconductor Distributors to Export Control List 조선일보",
+            "id": "a18"
+          },
+          {
+            "title": "Senate Advances AI Chip Export Controls as US Tightens China Policy - Demokratis.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wVl90dGEyc0NlZUVDRVg4NkozZW5Wa2ZCVTA2QlpNM1J2aHVWMlpidkY5UEN0LVpKNFNaR1ZMcFp3WHZTOEYyd1l0eWFBRU1NOFZQOWR3aWtrV1U1RTFoQ2NxMUZNS1RUc2c?oc=5",
+            "description": "Senate Advances AI Chip Export Controls as US Tightens China Policy Demokratis.co.id",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T14:39:40.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Demokratis.co.id",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Senate Advances AI Chip Export Controls as US Tightens China Policy Demokratis.co.id",
+            "id": "a19"
+          },
+          {
+            "title": "Ubitus to seek removal from US Entity List after listing over AI chip diversion - CASRAI",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTjZ1Uy1nNTBXcjRhV0F1cTBTU0xiU1EwWjd4WWpNSHVMX3NHR1p3SVFiZHNCVndLT0FwMzRyUzFIdnEyenFMU1J2VVZYUy1kYk1aRmxXb24xb0R3bXR3NE9qdlpUTEpGaEdqNXpGcW9ReWpBUkc4?oc=5",
+            "description": "Ubitus to seek removal from US Entity List after listing over AI chip diversion CASRAI",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T13:57:38.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "CASRAI",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Ubitus to seek removal from US Entity List after listing over AI chip diversion CASRAI",
+            "id": "a20"
+          },
+          {
+            "title": "Sandisk Is Up 211% This Year While Western Digital Is Only Up 112%: Which Is the Better Buy?",
+            "url": "https://www.tikr.com/blog/sandisk-is-up-211-this-year-while-western-digital-is-only-up-112-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261220-452x4x65&.tsrc=rss",
+            "description": "Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm, bearish price forecasts and Micron’s caution on flash demand drove the slide, even though Sandisk’s own results kept beating.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T13:51:51.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm, bearish price forecasts and Micron’s caution on flash demand drove the slide, even though Sandisk’s own results kept beating.",
+            "id": "a21"
+          },
+          {
+            "title": "Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSk5ZWmRPN0JnNm9PSU81elRUSVJtYTJWeG8zMGdGa1dyWU45WkpVeVZ3SnVzZFRBZHZ1Q1ZOZWR5MmQxcWdVYmI4aFhtQlgzVWpRRUtORGZ1Sm90WklQUGhaTzdIdWtaOEI4TXNZOUhRdzVzV3d2Qmd6RnJPRV9yLWFTVjc0WnpQeFl6dmIyNnEyRzIzWU50bkVHc2hRTVRYYVRNRWRxdGFtOFRlZWJEZURFSEgzLXlpSTMybFh1SzFRSUt2a0RSdG9kazZIajhjYkRWR3ZiNWhzUTJXbU9mWjZLSzdFRkpEekVMZFpR?oc=5",
+            "description": "Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday TradingView",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T12:23:44.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "TradingView",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday TradingView",
+            "id": "a22"
+          },
+          {
+            "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+            "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
+            "description": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-20T11:30:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:48.043Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "id": "a23"
+          },
+          {
+            "title": "Nvidia board consulted US national security officials before Huang's return - Business Standard",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZnBsQnc3LWUyN21VdkpUcGJ0R21RWXNBdjNDMjl4OFBpQ1RHQktybnlPaFhNdEdjLWxidEN3NlJRRXBQU2hEcjFMaUxTb09JLW1sZ050cVIzN1ZFUV9GRUdOUnNoX3dmZ0JCNEdnR2lubElVbWt1UlI4NWRidEJfNFBfRUlZR3JqVmRBVmVyWk5kLS0wT29OOGQ5T2ZBb2NWRXUtWHZKMWw2XzMxTVg1RGVxTHUxUHhqM0c5NDlLdVVtUDd2bnQweVFLc2FuYnNCcTNQZnN1Z9IB3AFBVV95cUxNUjFfcmdZTTdRZ0RCY1R4Z3pGWkR2Uk4wanpnb1lQOGtGZU9yNkNKWnU0blIyQjJJak1pWnNEMC1MeWdUaUVDdzIwRE1DTVJhbEVEV054b3ljU21ad0FNQjRCWkxkanl1VzRuVUItV3llc3c4Rk5CdzVOcFQwbTNrWkN0eFlzWTVjS3A0NnlacmY1VERoZU8zZkVhanE1dUhfU3VkWkRmYjMtb3Fyd0M2bXdFWUFBU1ozQU1GY3NtWGNMaU5wa0hqOF9PalJacEF6VFJfUU80aDRLYTUy?oc=5",
+            "description": "Nvidia board consulted US national security officials before Huang's return Business Standard",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T05:25:32.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Business Standard",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia board consulted US national security officials before Huang's return Business Standard",
+            "id": "a24"
+          },
+          {
+            "title": "Taiwan to probe firms sanctioned by US over chip diversion - The Business Times",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkZ3NjNVXzVtLWdkbWk1enJoS29sUTViZElmVTJEV2dKUEFQQ2JwcE41VlduXzNydmFRTVRkaDFxeXlfV2N4Tk5TdFhoS2JCQjZDZFQ3cjZXVDNab2gzVzgyTkpnNnJUbUd6eHB0TVBEVlNzSmc4VFJ6aEZtVmNEZzFwMDR2bmxvX2d6aWNTSHYxM1hwV1RLVUJseDhMZjdTSmU4czJnQTkxOHpvampJ?oc=5",
+            "description": "Taiwan to probe firms sanctioned by US over chip diversion The Business Times",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T03:21:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Business Times",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Taiwan to probe firms sanctioned by US over chip diversion The Business Times",
+            "id": "a25"
+          },
+          {
+            "title": "U.S. adds three Japanese companies to export control list - The Japan Times",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3BlbTFBbC11Q2VlcDBPbElNNFNpWnZKN0ZmRENZNFp1MjBjNzJ6bllaa2dLTGtGbUdkM05YNk9tQ3dndWxmQkZaYkoxZmFTVHczWnd0aUpicTlZdmhrR1F1MkpfRDBqQk91V2ZwZ3ZJcTRBeE5ISWh0Q3NJdGc2dmY5eDM1NmZwZWJGQ25OdHo5ekRnWktTZkxOS2xxdw?oc=5",
+            "description": "U.S. adds three Japanese companies to export control list The Japan Times",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T01:25:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Japan Times",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "adds three Japanese companies to export control list The Japan Times",
+            "id": "a26"
+          },
+          {
+            "title": "U.S. Adds 12 Taiwan Entities to Entity List Over Chip Transfers - TOKENPOST",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCR1c4Q0dROXRibk5McFBFOG4xTDVEQkRyN3FWY0RLNGM4OGprZUVoYWdoTVExYXFXMHJYT3I2akl4YjR4aFNzQ3d4cTJsTzdSSlBHQnhaWGpvOUU?oc=5",
+            "description": "U.S. Adds 12 Taiwan Entities to Entity List Over Chip Transfers TOKENPOST",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T01:05:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "TOKENPOST",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Adds 12 Taiwan Entities to Entity List Over Chip Transfers TOKENPOST",
+            "id": "a27"
+          },
+          {
+            "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
+            "description": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+            "source": "Bloomberg",
+            "sourceId": "bloomberg",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-20T00:00:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:45.107Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+            "id": "a28"
+          },
+          {
+            "title": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report - The Standard (HK)",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNzlISmJpekhhenJWX2lIZzdJNW82aDhvQnEtQkxmMmZQbW9md19ON2FfTDRpMDFuZXkyYUkyTDJfemJLS0ZyWnVXdUdldC0xdWlBWjhudVZNZllTREVvVG9jVWJuZFdvaXpycmpzQUk4NTExMUF5TUR4LVlmMkZXcVItUEFTd3p4RUJGRkpGY2dDMi1mbERXc3oyYUR5bUwwSEdLM2dNZ28yT1FzMGt6Nm1NZlYwSS1BZEpKek5LMkJVemhFT29pTS1JSGxia2UxYTY4Vw?oc=5",
+            "description": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report The Standard (HK)",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-19T21:47:31.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "The Standard (HK)",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report The Standard (HK)",
+            "id": "a29"
+          },
+          {
+            "title": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities - Times Now",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV2xBcF9Wd0o1MFppMGZ1R1J0djJXeHUtU2dkSElwaTBSTGZCREJyRExlVEJ4NGxjMHRXdmlSQU5HUWFVTXFlcEN6RkxQcWl1d2E4YmU1UWhNeUF3VU5tUlQ2aTJUQkd6WGNzUEFaS3hrN3FUXzFtdFNiMFZqX21EZFJqdEx4M0xIQmtaQzl5enBhVFY5cFpDYjNFQm1tVS1idEJrME5kSC12WjVnUU5zSHVpRGhHc3FZc1QzR3NYZUVRdjJFN09GYWdEbWFWNVJqd0ZSNWQtdXLSAd4BQVVfeXFMTUcxeG5UemtOM2dIZHJ1TS10MFBlTE9laUtiRFRvVDlmUm5EYkx6Tk9zaW9nVklNUVFDbTk4N0Y5bjhZLUgzNGhRc2Fxd1dSZEVCYXJYbXdhcXFodnh0RUdNczhOTkEybEk1NHNFZ1l3blB6Uk02S0lJaWhtaldxVjlpU3hPTGtrR01EWkhUa2dXb1lQNFFDbGVnTnVZSGwtUmdNTUhaQklQU01oZVEtcjY1QUEtcGloTFgzR1lsYjNwNUZHMHRNdGtJY01EZHRMX3VfRUM3c0hYMVlGVmxR?oc=5",
+            "description": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities Times Now",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-19T20:15:32.000Z",
+            "fetchedAt": "2026-12-20T18:53:51.884Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Times Now",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities Times Now",
+            "id": "a31"
+          },
+          {
+            "title": "The year AI got better, and the backlash got worse",
+            "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+            "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment. I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It’s free, but you’ll need to RSVP at theverge.com/decoderlive. There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks. And as always, don’t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: The Verge’s Senior AI Reporter Hayden Field. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Hayden Field, you’re senior AI reporter here at The Verge. Welcome back to Decoder. Thanks so much. Can I tell you something? I was going to wear a leather jacket today in honor of our end-of-year AI wrap-up prediction mailbag episode, and I had it on. It’s sitting right over there. And I thought to myself, no one who sees a clip of us talking on Instagram or TikTok will understand that this is a joke. True. You’re getting a lot of questions about your denim jacket already, so you can’t risk it. And so I was defeated. I was defeated by clip culture with my wardrobe joke for today. I almost wore one too, because I wear one a lot. Yes. But mine got a little rip in it, so it was kind of fate. So neither of us have one on, and I think it’s saying something. It’s fate. But the difference is you’re a fashionable young person. I’m an old guy in a leather jacket. It’s very different leather jacket vibes for us. We’ve got to rotate a bunch. We’ve got to get some new ones. Jensen hasn’t been wearing his, so maybe we can reclaim the narrative. I saw a very fancy CEO at a dinner the other day, and he was like, “Jensen’s in his cotton era.” Those are the words that he used. It’s hilarious that what he wore to his hearings and stuff does make an impact.People are looking for the leather jacket. He needs to be not a bad boy, not a rebel. He’s really in his cotton era. So yeah, linen, cotton. All-natural fabrics, humble fabrics, really. Humble fabrics. Jensen is going to come up on this episode a lot. It is one of those stories that feels like it’s going to be one of the biggest stories of next year as well, as Democrats come into power in Congress and there are ever more hearings and we see what goes on with the AI industry as a whole. But what the Decoder team did, what our producer Nick did, was we went and looked at all of the comments on our AI episodes from the past year, all the things people have been saying to me in our email and on Bluesky and Threads, and pulled out a bunch of questions and themes to try to wrap up our coverage of 2026. I actually want to start with the big one. I know you think about it a lot, Hayden. We get a lot of feedback at The Verge and Decoder about how and why we cover AI — whether we are boosting this industry, whether we’re overly skeptical. Again, my joke is that the audience will never be happy unless I arrest the CEOs who come on the show. The perfect Decoder episode ends with an arrest, and one day we’re going to make it happen. The industry has changed a lot this year. I can tell we started out the year vastly more skeptical of whether the models could do everything these companies claimed they could do. You and I are recording this episode a day after OpenAI released Skydive, which is just a remarkable-looking tool that can use a computer as fast as anyone can use a computer. So the capabilities of the models have increased. Whether or not those capabilities result in anything other than really upset mathematicians, I think is still hazy. But the outright skepticism of whether or not the tools can do anything useful at all has definitely faded. How are you calibrating that after this year of development? That’s a really great question. I’ve been on the AI beat for seven years now, so it’s been a long time. I was on it way before ChatGPT ever came out, back when I was reporting on racist or sexist mortgage algorithms or credit card fraud algorithms and how they worked. So I had a good foundation for being able to understand how the technology worked back then, which meant I wasn’t totally flying by the seat of my pants when generative AI started coming out, because I had some understanding of the technology from speaking to academics and engineers for hours every day and fact-checking every single thing I wrote for years before that. Our job as journalists is to be honest and always question what we believe and let what we hear and see and discover and uncover inform what we believe.Every year is different for me. I take a reporting trip every single year that’s not tied to any type of story necessarily. It’s just for me to learn where the industry is right now, talk to researchers, talk to people using the technology in different industries, and see how things are being used and just listening and not talking a lot, with no agenda on what to cover. That one trip that I take every year, it’s always to a different place. But it always greatly informs how I feel about AI the following year because it changes so quickly. It’s unlike so many other industries. The technology changes so quickly that if you stay stuck in the past and you don’t keep learning all the time, you will be behind. I wouldn’t have survived this long as an AI reporter without doing this, because the things I thought five years ago, four years ago, are not the same as the things I think now. One way that people describe active listening is being willing to change your mind. That’s what journalists do. We listen and then we let that inform what we think about the industry. When people think we’re too anti-AI or too pro-AI or whatever, we’re not either of those things. We’re just looking at what the industry is telling us and what people who hate the industry are telling us and what people who love the industry are telling us and the actual documents that are underpinning this whole industry. And then not only drawing our own conclusions, but also really just presenting it to the reader and saying, “Here’s all the information. You decide how you feel about it. We’re not trying to convince you of anything. Draw your own conclusions here.” That’s what’s important to remember about covering AI in this day and age. The other thing is whenever anyone says a journalist is too negative on the AI industry, I always say there are quite enough “AI can do no wrong” proponents out there. It’s insane how many there are. Just follow the money and see who’s being paid to really prop up the industry. And then it’s journalists’ job to examine that stuff and then ask the questions that poke holes in it. If something’s worth a lot of hype, we can say that, but we’re also tasked with pouring cold water when things aren’t. I think that’s the most important thing to remember about being an AI reporter of any kind today. Just to add to that, the amount of money pouring through the creator ecosystem from AI companies is out of control. Yes. It is often funny when people accuse us of being too negative as though we can stop it. fFrom either side, when we get the people who are really anti-AI complaining to us that we’re not negative enough, or we get people who are really pro-AI complaining that we’re too negative, we are just one voice in an ecosystem. The role we play in the ecosystem is to do the reporting — to provide the primary source reporting without the creator economy brand deals or whatever. I think that often gets lost, truly lost. An important part of this whole thing for me at The Verge is we review the products. We evaluate the products. Whether or not the products can do what the companies say they can do is tremendously important to this conversation because they’re… the phrase the AI companies use is “jagged,” right? They have jagged capabilities. They can do a lot of things, but they also can’t do a lot of things. They’re incredibly brittle sometimes. It’s also about the way people are using these tools. Even if something is super impressive, if no one’s using it, it’s still getting lost in the shuffle. When a company needs to make money, especially this year, that’s going to be an interesting part of things. A lot of people say Muse isn’t the best AI agent, but it is the most used, or at least it was when it was starting to top the app store charts. So I think that’s important too. How good are these products? Can they do what they say they’re going to do? Who’s using them? What are the huge red flags in them? What are the safeguards like, if any? Tell me about those conversations with you. We have a lot of questions here about why we even ever talk to AI CEOs or people making AI products. Obviously all those folks are talking their book and they’re trying to hype their products. I hope that we do a good job on this show and on our site of pushing back. But I don’t think that’s where you get your best stuff from as a reporter. It’s researchers, it’s people building stuff, it’s people using the stuff. Tell me about that dynamic. There’s how Dario [Amodei] and Sam [Altman] and Sundar [Pichai] and all the rest talk about their companies and their businesses and the stakes, and then there’s how the researchers and the engineers and the software developers talk about it. Is that gap getting bigger or wider? Way wider. It’s getting so much wider. When these companies were smaller and more aligned on mission, everyone bought in. There was not that much of a gap there. The people at the lower levels of some of these companies believed what the people at the higher levels believed. Now I’m seeing that break down more than ever before. I’m talking to employees across these labs in a ton of different roles and ex-employees at these labs who have plenty of money. They aren’t disgruntled. They left of their own accord. But they went into a different industry or an industry that’s designed to hold these labs accountable. All my best stories have always come from people who are actually involved in building the technology or very close to those who are involved in building the technology because they’re the ones who really know what’s going on and they have real concerns. A lot of the time, those concerns aren’t heard. I think the gap between levels in power at these companies is growing because people are often afraid to voice their concerns. Or if they do voice their concerns, sometimes the public perception at the company is that it’s okay, and then they end up fired later. So it’s interesting to see that dynamic intensifying. A lot of times that tension is where a journalist comes in. If someone’s afraid to talk about how they feel or what they’re concerned about and they haven’t left their job yet, we can do that for them and platform a lot of the concerns of the people that know the most about this technology because they’re the ones in the trenches with it every single day. Let me connect those dots to where I think the public is. This was a huge year for the AI industry. Products like Meta’s Muse launched. We went from a chatbot era to maybe the beginning of an agent era. The capabilities rose spectacularly. And then everyone hates these companies and they hate the money and they hate the data centers and they hate the corruption of all the tech CEOs at the White House. Do you think that’s all related, that the gap inside the companies between business and ideals, or capitalism and the pursuit of AGI, has gotten wider and the public can sense it or the public can sense that the business is winning out over the idealism? It’s interesting. I think the public just cares about their own future and their reality right now. I mean, they’re seeing AI enter every aspect of their work life. Some of them are getting laid off because of AI or they’re having to completely change their day-to-day jobs. In the case of many software engineers I’ve been speaking to for the past month that work at every big tech company, they feel like they’re just babysitting AI agents all day and the art form of coding, for example, is kind of lost to them. I think the public is just seeing what their new reality is now, and then they’re also seeing the trajectory that these things could take because AI CEOs are talking about how bad things could be, and that’s going viral. But separately at the labs, I’m seeing a big gap grow because there are cracks forming in the idealism. A lot of these employees used to trust their leaders with no questions, and now they’re starting to have a lot of questions. That’s only growing and the tension is growing. That’s where good journalism comes in. . So this is another big set of questions we got, just about what kind of companies these are, especially now that they have to be businesses. Anthropic went public this year. It’s a big company. It’s on track to become the biggest company. It has to make a lot of money to fund its own ambitions. It has investors. It has a very unique corporate structure, but it still has investors in the public markets. We anticipate that OpenAI will go public in the next year or so. It seems like they still want to do that. Microsoft and Google and Amazon are big public companies, they have to return on these investments and the pressure to do that seems like it’s higher than ever. Is 2027 the year when the business pressure takes over this industry and it stops being an idea in the distance, or are they going to be able to push it out longer until they can turn the knob and become real businesses? It’s interesting. I feel like there are two goals here. There was one main goal for a long time, but now there are two main goals. For a long time, the goal was just push the frontier, win superintelligence. That was it. There were also some smaller goals in the meantime like, “Oh, let’s get more users,” but the main goal was always that. Now they’re having to really juggle two goals, one of which is to push the frontier of superintelligence and keep it going. They’re getting that pressure from the Trump administration and from each other. They all think that they’re the best one to win the race and that if one of their competitors wins the race, or China, then all hope is lost. Yet also they’re all, like you said, going public, and there’s pressure to show investors the money, to drive more revenue than ever before. We’ve had that pressure building, but it’s realer now than it ever was. So I think expanding usership and reaching new parts of the population, not just delivering products to power users, but expanding that usage in the way that Meta did with Muse and working on making AI agents actually useful and spreading the word that they are actually useful now, things like that. There are two priorities now when there was one main priority before and that’s just going to intensify the dichotomy here. That pressure to somehow make money is right next to the fact that the amount of money flooding in from private credit markets, from investors, is starting to slow down. You can see that the incoming amount of money from other wealthy parties has just slowed and some data center projects are slowing. There’s some shakiness in some of these big companies and their financials based on how much money they’re able to raise. It feels to me like a big story of 2027 is whether or not the amount of money coming in from private capital goes down faster than the amount of money coming in from revenue. If they can’t flip the curve fast enough, there are going to be some pretty shaky quarters in the middle. That to me feels like a big danger, just a straightforward business danger. And maybe one way you would deal with it is to not blow money chasing AGI for five minutes. You would just focus on your business. Do you think any of the big companies can do that? To stop being idealistic for five minutes and just focus on being a business? I don’t think so, because none of the others are going to do it. That’s the thing. If they all finally come together about this slowdown that they all say they want, yeah, but I don’t see that happening yet. Hopefully it does in the next year because I think that’s something they all say they want and that is paramount for humanity, but they haven’t come together yet, they’ve just been tweeting. So I think they can’t slow down yet and I think they can’t drop that idealistic vision of achieving superintelligence and pushing everything forward. They’re still chasing recursive self-improvement (RSI). They’re super gung-ho about that. And after a while, when that milestone is reached, they won’t have to spend as many resources of certain types bettering the models anymore, the models will be doing that themselves. They’re not going to slow down because of either that or just the fact that there’s too much competition. Plus investor dollars do… Imagine Anthropic pulls way ahead and OpenAI slowed down a little bit, becoming a real business. They’re going to lose money from investors even if they’re gaining money from revenue. So I think it’s going to be a two-priority system. Okay, so this is going to be the headiest and most existential story, I think, of the next year. I’m going to try to articulate it to you because it’s what I’ve been thinking about a lot. We’ve mentioned Muse several times. Claude Duet just launched. That’s Anthropic’s agent platform. OpenAI has Dots. There’s Grok Bot. Instinct is going to launch an app soon. I’ve got all these on my phone. Every morning I wake up to just a dozen very eager butlers having read my email being like, “Do you want me to follow up with the school?” Every single morning. And I actually never want them to follow up with the school. The school has long been followed up with. We’re good. It occurs to me that the consumer product is whatever personality or character is on top of the model, and the model is sort of irrelevant in that world. It doesn’t matter to me what model Meta has decided Muse should use to accomplish whatever task. What actually matters to me is Muse has a browser and can go click around on the web and they’ve added an ability for it to call my pharmacy and punch through the automated phone tree to request a refill on a prescription. That stuff is really cool and impressive to me. Whether Meta Superintelligence Labs is at the frontier or not is totally irrelevant to the experience of using these consumer agent products. I feel that way about all of them. There’s long been this debate about whether the model is the product or you’re going to build products that wrap around the models. It feels like if one of these agents takes off and actually collects all of my data and has all of the context and can do all of the things, the cost of switching to another one, even if the underlying model is better, might be too high. If I was to give in to Mark Zuckerberg, which I’m very hesitant to do, and let Muse do all of the things that it wants to do, it might just be too smart. It might literally have too much context about me for me to be like, “Well, I’m going to shut it all down and switch to Dots.” This isn’t a dig, but it’s just true. People are kind of lazy, they’re busy, and they don’t want friction. And this is the general population. IA lot of people are power users and they care deeply about what model and having control and things like that. That’s not the type of person I’m talking about here. The general public does not care about what model is underpinning what’s going on. They don’t care about which lab has the best computer use tool. They don’t care about what it’s called. They just want something that makes their life easier, if that exists. That’s what we’re going to see. It’s just funny to me that a lot of these tools and updates are more iterative and then we see them actually rolled out and merged with the main product and that’s what people want. A lot of people don’t care which model is the best, they care which is the easiest for them to use with the most seamless integrations. That’s why when I was talking to OpenAI around DevDay, they said, “Look, we may not have as seamless of an integration with some of Google’s products, for example, as Google will, but we’re going for quantity and pretty good integrations across a lot of products and hoping that will bring people in.” Whereas Google will have amazing integrations with Google’s products and then who knows how good its integrations will be with other products. Every single AI lab I’ve ever spoken to in years has said the moat is the main thing here. Creating a moat, getting people loyal to your agent or whatever tool you’re offering, and then just making them want to stay because of all the other surrounding infrastructure. We may eventually see the type of law that makes it easy or as easy as possible for you to download your data and move it to a new agent. We’ve seen that with other tech, but that’s not here right now. So we’ll see. Yeah. We’ll see if the European Union mandates interoperability, because that’s where it would come from. Yeah. It would not come from our government. The reason I ask that is, until now, the race to AGI is a race about model capability, right? The models are going to get better and better and better and eventually we’ll get to RSI and that will lead to AGI. That really implies that there’s some condition that’s worth investing all that money in. You’re going to get to AGI and then something magical will happen and you will have won and you’ll make all the money, or at least if you’re one of the CEOs of these companies, you will transcend your human body and go to space, or whatever it is they think that’s going to happen when they get to AGI. By the way, that feels like it’s on the list. “Transcend my human body and go to space” feels… It’s more real in these conversations than not. [Laughs] Yeah, it’s really a thing for them. That’s a whole other episode of Decoder Yeah. Somewhere under that is, “Well, you could just build the agent that works and collect all the money from the people today and you don’t have to be such a wild-eyed idealist about model capability.” If that’s true, then intelligence becomes a commodity. I think one of the big stories for me in this next year is, “does it start to feel like intelligence is just a commodity and it doesn’t really matter which chatbot I’m talking to because they’re all just a much fancier Google that can browse the web and book a restaurant or whatever it is these companies think they’re going to do.” If all the companies know that the moat is the important thing, reducing all the interfaces to exactly the same thing destroys their moats because your switching cost is zero. I think that’s what we’re going to see them pushing for. Because for a while it was reputation, right? Certain labs had better reputations than others or reputations for safety. Anthropic had that. They were putting a lot of resources into safety. Now, a lot of people hate a lot of labs or they love a lot of labs. There’s less differentiation between one lab and another now in some ways. Again, I’m going to see so many people making caveats here. Yes, it all depends, and also there are two types of people. There are people that care deeply about which model they’re using and having all the power to choose, and how far it’s going, and all of that. And there are people that do not care and they don’t want to know. It just depends on the type of person you are. But yes, it’s exactly what you’re saying. I think this is the year of AI companies needing desperately to expand the type of people that are using their products, and trying to expand that usage in any way they can. Muse, for example, saw such historic download numbers because it was free, easy to download, one tap. Meta is pushing it out to everyone saying, “Please try it, please try it.” It’s really about what’s free, what’s easy to use. And that’s why I think we may see Google pull ahead here, because they have enough money, they don’t have as much pressure and constrained compute as some of the other labs. Muse is a really interesting case. We keep coming back to it. It was arguably the splashiest launch of the year. It’s Meta’s reentrance into the frontier of the race and of the models. Big splashy download buttons and huge marketing from Meta across their platforms. They flexed every ounce of distribution muscle they had to get people to download Muse. And then the usage numbers appear to have dropped. There’s a lot of data out there saying, people try it, and they give up on it. Why do you think that is? A lot of people don’t trust Meta with their data. A lot of people don’t trust a lot of AI companies. This tool expanded, like went really beyond the typical person that’s going to download an AI agent. That’s why we saw such historic download numbers. And they were really pushing it on everyone. I saw my friend’s mom make an AI image for her and her brother with Muse. But was she using it nonstop for the weeks following that? Probably not. We saw a lot of different people download Muse just because they were like, “Oh, what is this? Let me try it out.” So it’s natural that the usage numbers would drop. Plus, a lot of people say it’s not even the best agent. It was just the easiest and the freest. I predicted this even back when Muse was offered. I said, “A lot of people are going to download it and a lot of people are going to drop it, because it’s not necessarily the best product. It’s just the easiest.” I think that’s natural. A lot of people got their exposure to AI agents through it, and we’ll see who takes up the slack. Now, all these labs are trying desperately to lure those people who tried Muse for the first time and are like, “Oh wow, I’m kind of interested in AI. But, eh. This one’s okay.” They’re going to all try to lure those customers to themselves. Muse was still a big inflection point, but it wasn’t really about how many people stuck around with Muse. It was more about just expanding that user base, which is what all these labs are desperate to do this year. Meta’s reputation issues are fascinating in this context. Nobody trusts this company, just flat out. I feel very comfortable saying nobody trusts this company. In our data, in our comments, whenever we publish anything, you can see in public polling that Mark Zuckerberg personally is not trusted by the majority of Americans. Right next to that is the reputation of the rest of these companies. I point to Anthropic. Anthropic’s reputation this year changed dramatically. This was a pretty sleepy enterprise company that most of the general public had never thought of and most people outside of software engineering had never even really heard of. Then they got into a fight with the Pentagon about what the Pentagon could do with their models. They caused the first cybersecurity kerfuffle of the year with Mythos. Researcher Jacob Coxon resigned, because he said they might kill everyone. Dario Amodei is Time’s Person of the Year. I would point out that Time is owned by Marc Benioff, one of Anthropic’s biggest partners, but he’s a famous guy now. Anthropic is a famous company. It’s one of the big dogs. It went public first. Do you think that Anthropic has emerged as the good guy, or did they become a villain by sheer dint of their size? There’s something about Anthropic’s reputation that is just fascinating to me, into this next year. It’s so fascinating because there’s so much tension there, and that’s why it’s really fascinated the public. The executives who started Anthropic came from OpenAI because they had this idealistic vision that they say, or imply, that OpenAI didn’t support, but also that they care about safety, and they’re the only ones, and they must win at all costs. They did not emerge as the good guys this year, though. It was interesting because in the first maybe six months of the year, they did have that reputation. Everyone was like, “Oh, the little guy is standing up to the Pentagon. They care about safety.” Yeah, they’re the woke guys. “They won’t compromise. They’re the only ones with any integrity.” Again, I was not saying this, but many people were. People that hadn’t heard of Anthropic before said, “Wow, this is really great.” Some of the employees were really believing in that too, saying, “Yeah, wow, this is why I wanted to work here.” Anthropic was also hiring people away from other AI labs because of this. Then, the cracks started to form later in the year because Anthropic was going public and now they have to make money. The narrative that’s being spun within Anthropic is starting to rub a lot of employees the wrong way. That “we have to win at all costs, because we’re the only ones who will do it responsibly” narrative started to feel, to a lot of people, like what a villain would say. Like, “Oh, for the greater good, we have to race forward, because we are the only ones who can handle this responsibility.” And then people started to realize, especially within these companies and Anthropic, “Oh, if we’re racing forward and we have to win, that means we’re also pushing the race forward for everyone,” which is what a lot of them don’t want. They want to slow down. Thousands, thousands and thousands of them have signed letters, letter after letter this year saying, “Please, we’ve got to slow down.” Meanwhile, Dario is pushing the race ahead because Anthropic must win at all costs, because they’re the “only responsible ones.” And a lot of AI labs are saying this, not just Anthropic I just want to point out if you’re an audio listener, Hayden made scare quotes when she said “only responsible ones,” with her fingers. Yes, yes. I’m not saying that. That’s how they are marketing themselves. I’m seeing a lot of cracks forming at Anthropic. People are quitting because they’re saying, “Oh, I can no longer support the fact that we’re pushing this race forward and speeding it up for everyone involved at the cost of what I don’t believe in.” They want a slowdown. It’s tough. For a while this year, Anthropic had a great reputation. But at the end of the year, they’re coming out looking a lot like the rivals that they had kind of put down before. Especially because they’re a public company now. Right. We’ll see. Being a big public company, especially at their scale, will change how they behave. The other player whose reputation drastically changed this year is Jensen Huang, who was Mr. Run-run-run, “go as fast as you can, and don’t worry about it because it’s just software. I’ll figure it out.” He was the face of this industry, for better or worse. I always thought it was wild that he was the face of the industry, because he makes none of the products, but he obviously makes the chips that go in the data centers. But there’s not a consumer AI product that Nvidia is responsible for. It’s intermediated by one of the model companies, or one of the labs. So the fact that he was the face of the industry, when the actual products of the industry are competitive but running on his hardware, always seemed a little weird to me. No matter who won or lost, Nvidia was winning. So of course his message was, “Run as fast as you can.” And then all of the things happened. Megaspeed was accused of smuggling chips; the affair with Alice Huang was discovered. He first lied about it officially to shareholders through a statement from a named spokesperson. Then he admitted that was a lie, then he admitted to Congress it was a lie. There’s going to be a Democratic Congress, there’s going to be a massive amount of oversight of this whole industry. It feels like for Jensen, as a character, it’s not going to be the same for him anymore. He’s going to be in his cotton suit era, not his leather jacket era. How do you think that changes the dynamic of this industry? It’s interesting. He was the face of the industry, within the industry. But I will say externally, no one I knew knew who he was, if they weren’t in tech. They all knew who Sam Altman was. They didn’t know Dario either, but they knew Mark Zuckerberg, Sam Altman, and some of them didn’t even know the Google CEO, to be honest. I think Sundar likes it that way, to be perfectly clear. Agreed, agreed. Jensen though, like you said, was always the face of the industry to the people in power. He was the one holding the strings. They were all desperate to get their hands on Nvidia chips, and the supply was always less than the demand. It’s interesting because it seems like a “too big to fail” situation, back as we saw in the financial crisis. Now it’s a man at the helm of the industry. His closeness to Trump really saved him, in this way. We saw it play out in the headlines and in public statements over the course of days. It’s undeniable that Trump saved him. Now, we’re going to see what’s going to happen with that with the new Congress. He’s going to be in the spotlight. So far his testimony has been pretty damning, according to the accounts of a lot of people. Basically lawmakers are saying to him, “Are you naive, or are you lying?” It’s got to be one or the other, and he can’t really give an answer either way. So it’s going to be interesting to see what happens this year. I do think Nvidia is going to be fine. People want the chips. Yeah, people want the chips. Nothing’s going to change there. But it is interesting that in the past eight months, we’ve seen more scrutiny than ever on the people leading this industry, and a lot of people saying, “Oh, are these the right people to be in charge?” A lot of people think not. Let’s end on some predictions. Actually, my first one for you: How do you see the AI backlash evolving next year? Because all of these things are at play and if you’re an incoming member of Congress, all you want is that Elizabeth Warren moment where you ask Jensen if he’s lying. Congress is just a content farm. It’s fine. They’re running a content house just like the Hype House. They need to generate their TikTok clips like everybody else. They’re all going to want it. So does the backlash get even hotter? For sure. There’s no way it couldn’t, with the blue wave and everything. I also think the general public’s AI backlash will intensify and they’ll be calling for this type of thing. I hear a talking point sometimes from some people in AI where they think people that are anti-AI and say they don’t use it are secretly going home and using it every day and they’re just being hypocrites. That’s not happening for a lot of people. Some people, probably, but a lot of these people, what do they have to gain from lying about the fact they’re not using AI? No, a lot of them really believe in this stuff and they’re sticking to their guns. So it’s funny to me that that’s a talking point and kind of an “explain away” thing within the industry sometimes. The backlash is only growing from the public and from lawmakers, and 2027 is going to be a huge inflection point as the tension comes to a breaking point. So that’s not going anywhere, it’s only intensifying, especially as people are getting laid off from AI and seeing it impact their day-to-day jobs. Even software engineers at every big tech company have been telling me their jobs are unrecognizable. The tension is growing in a ton of different industries, and in the general public, and in Congress. So there’s no way this isn’t going to be a huge situation in 2027. I think that’s connected to my next question here. We think OpenAI is going to go public in 2027. I’ve seen Sarah Friar, the CFO of OpenAI, talk a few times now, and she’s headed that way. I’ve also seen OpenAI executives say things like, “We annualized our ad revenue, based on one day of sales,” which was Cyber Monday. I’m like, “Great.” There’s a lot of excitement over there, expressed in a lot of different ways. But this is a lot of pressure. It’s a lot of pressure on the business. It might lead to some real regulation, some real reform. Do you think OpenAI goes public next year? For sure. They’ve already pushed it off one time. I don’t think they can push it off again, but that’s just my prediction. What do you think? I think it almost entirely depends on what happens with Nvidia, to be perfectly honest. OpenAI of all the labs has the deepest dependence on Nvidia. True. If you look at Anthropic’s S-1, it actually communicates that they don’t have a dependency on Nvidia, which they do. All the labs do, in some big important way. Anthropic is like, “We have a fungible pool of compute.” What they’re trying to signal is, “Yeah, we don’t need them as much as everybody else thinks we do.” OpenAI is just an Nvidia shop, dead ahead. There’s a lot of interdependency between Nvidia and OpenAI. They are making their own chip, and I’m sure they’ll do that, and I’m sure they’ll diversify in other ways, but if Nvidia gets shaky… I think OpenAI has to show that it can generate revenue and grow and compete on the next set of models without that backstop, without the neoclouds that Nvidia is propping up. I don’t know. I’m punting my prediction, because I don’t know what’s going to happen with Nvidia. That’s fair. This is my next question for you. I think we’re past the “bubble’s going to pop because AI is fake” claim. That was the claim for years: “This is all fake. It’s all smoke and mirrors. It’s just next-token prediction.” I’m absolutely not AGI-pilled in any way, shape, or form, I still think it’s brittle in big ways, but it can do a lot of stuff. If you ran a small business today and you weren’t asking, “How do I spend some tokens to make my business more efficient?” I think you’re making a mistake. In some small, very focused enterprise applications, the thing works and it can do stuff for you. But that doesn’t mean it works at the highest level. It doesn’t mean that the Fortune 500 is using the software at the rates or at the cost that everyone else needs to. It doesn’t mean that will happen in the coming year. If the bubble was going to pop because AI was fake, I think we’re past that. Now it’s like, “the bubble’s going to pop because Nvidia’s circular financing won’t hold up under all of the scrutiny,” or “the Fortune 500 doesn’t actually want a product like OpenAI’s Skydive.” They don’t want vast floors of bankers screaming at Excel, they actually just want the bankers to use Excel. You know what I mean? There still isn’t a product-market fit. Do you think that there’s a danger that the bubble pops this year? I don’t think I can even speak to that, because the bubble has just been swelling and swelling every year. Who knows when it’s going to pop, if ever. I do think that you’re right about the fact that “AI is fake” is just not a thing anymore. We’ve seen agents get a lot better. Honestly, what really is indicative of this to me is the fact that I’ve spoken to so many companies in really niche industries that are using AI in really niche ways, and they’re deeply invested in creating their own kind of back-end benchmarks internally to see which models they should use for which thing, and how they can save money. Legal industry startups that are really niche are doing all this stuff. We did that story earlier this year. Terrence O’Brien, our weekend editor, did a great story earlier this year about people vibe-coding their own firmware for synthesizers and other musical instruments. I thought, “This is the coolest thing I’ve ever seen.” It’s so cool to see a DIY community build its own stuff. And then I thought, “There’s no way that anyone is making money on this.” The people vibe-coding their own firmware aren’t making any money. They’re certainly not paying high enough rates to the model companies to generate all this code. “OpenAI lost a lot of money because someone reprogrammed their keyboard” is just a wild place to be in the history of technology. Until there’s some gigantic multibillion dollar AI deployment at some huge company that shows a positive return, which I’m confident once there is, we will hear about it endlessly. Oh, yeah. But we haven’t heard about one yet. Do you know what I mean? In fact, we’ve heard that they’re not working. So until that happens, I think this bubble might get bigger, but it’s still in danger because no one has proven the case yet. Yeah. Right now we’re in the VC-subsidized era of AI. It reminds me of grocery delivery. I lived in Williamsburg in Brooklyn in 2011. I took $5 Uber rides all over town. Totally. Ubers were like $2 for me when they started. Gemini being free for me to make a whole website, there’s a lot of subsidization happening right now. All right, let’s end on a more optimistic note. I think we just predicted the bubble will pop, but let’s end on a happy note. If 2023 to 2024 was the chatbot era, then 2026 really was about agents, right? This is the moment we’re in, where everyone’s talking about agents. The OpenClaw moment occurred. Muse happened. That’s what this looks like for the next turn. You said it changes every year. What are the glimmers of change you are seeing that might illustrate the next era? Every year when I talk to industry experts and researchers, they call it a different year in terms of AI agents. We had the year of ideation, the year of deployment, the year of experimentation. I think this year was the year of trying to make them actually useful, actually. In a lot of ways the industry succeeded. There’s still a lot to be desired, but agents are now comparatively actually useful in some ways. I think next year is going to be the year of expanding usership and trying to get past the bad PR of, “Oh, AI doesn’t do anything,” and trying to show people that it can help them in X, Y, and Z ways. But it’s hard. It’s going to take probably more than a year to do that, but I think that’s what they’re focusing on — expanding usership, trying to get their numbers up, and prove that this is going to be used by people and that people want it. We’ll see how that goes. My big prediction is that the industry realizes that good consumer products do the marketing, not creator economy budgets. You can’t fake it. Eventually people have to download the app and use it themselves and it has to lead to some results. One person saying, “I really liked using this,” is 10 times more effective than any paid promotion that you’re going to do or any podcast with your own investors you’re going to be on. I hope that clicks over this year, because it would indicate that there’s confidence in the products, and right now there’s so much spaghetti at the wall. Even Skydive, which looks really cool, is just a little more spaghetti at the wall. It’s like a lot of iterative products. That said, I’ve vibe-coded 15 of my own very custom applications. I know it’s coming at enormous costs to this industry, so my other prediction is that I literally just pop the bubble myself. [Laughs] Get it while you can. It’s free now. Is there an agent watching this Google calendar to import it to our Skylight calendar? There sure is. There’s no way that I’m paying enough money to make that worth it, given the amount of compute it uses. So thank you, Sam and Dario for subsidizing my calendar, personally. I appreciate it. Hayden, it’s always a pleasure having you on the show. We’re going to have you on lots and lots next year. Thanks for being on. Can’t wait. Thanks so much. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
+            "source": "The Verge",
+            "sourceId": "the-verge",
+            "sourceGroup": "tech",
+            "publishedAt": "2026-12-19T15:00:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:45.827Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [
+              "platform-partner"
+            ],
+            "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
+            "id": "a32"
+          },
+          {
+            "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+            "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+            "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T22:43:03.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.826Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+            "id": "a33"
+          },
+          {
+            "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+            "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+            "description": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T21:38:05.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.826Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+            "id": "a34"
+          },
+          {
+            "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+            "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+            "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+            "source": "TechCrunch",
+            "sourceId": "techcrunch",
+            "sourceGroup": "tech",
+            "publishedAt": "2026-12-18T20:48:26.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.820Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+            "id": "a35"
+          },
+          {
+            "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
+            "url": "https://www.barchart.com/story/news/9354597/qcom-stock-alert-how-to-play-shares-as-qualcomm-slashes-5-of-alphawave-jobs?.tsrc=rss",
+            "description": "Qualcomm announced a fresh wave of layoffs, affecting former Alphawave employees. Here’s what the news means for QCOM stock.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T19:31:20.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Qualcomm announced a fresh wave of layoffs, affecting former Alphawave employees. Here’s what the news means for QCOM stock.",
+            "id": "a36"
+          },
+          {
+            "title": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-trades-below-140805181.html?.tsrc=rss",
+            "description": "QUALCOMM has ridden a mixed share price path in recent years, with a strong 3 year gain sitting alongside weaker shorter term returns, and that raises a simple question for you as an investor. Is the current US$168.01 price properly supported by the cash the business is expected to generate, given how its role in smartphones, AI hardware and automotive chips is evolving? QUALCOMM has returned 25.6% over the past 3 years, which puts real weight on whether that climb matches the cash it can...",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T14:08:05.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "QUALCOMM has ridden a mixed share price path in recent years, with a strong 3 year gain sitting alongside weaker shorter term returns, and that raises a simple question for you as an investor. Is the current US$168.01 price properly supported by the cash the business is expected to generate, given how its role in smartphones, AI hardware and automotive chips is evolving? QUALCOMM has returned 25.6% over the past 3 years, which puts real weight on whether that climb matches the cash it can...",
+            "id": "a41"
+          },
+          {
+            "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
+            "url": "https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18?.tsrc=rss",
+            "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T12:30:17.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "platform-partner"
+            ],
+            "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+            "id": "a44"
+          },
+          {
+            "title": "China unveils SEP licensing negotiation guide",
+            "url": "https://www.iam-media.com/article/china-unveils-sep-licensing-negotiation-guide",
+            "description": "The nonbinding guide complements a new draft measure allowing for injunctions in administrative SEP cases",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-18T09:00:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:48.043Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "The nonbinding guide complements a new draft measure allowing for injunctions in administrative SEP cases",
+            "id": "a48"
+          },
+          {
+            "title": "Chip Industry Week In Review",
+            "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
+            "description": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
+            "source": "Semiconductor Engineering",
+            "sourceId": "semiconductor-engineering",
+            "sourceGroup": "semiconductor",
+            "publishedAt": "2026-12-18T08:01:34.000Z",
+            "fetchedAt": "2026-12-20T18:53:46.878Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
+            "id": "a49"
+          },
+          {
+            "title": "China’s draft SEP rules offer alternative to litigation but with familiar hurdles",
+            "url": "https://www.iam-media.com/article/chinas-draft-sep-rules-offer-alternative-litigation-familiar-hurdles",
+            "description": "Another route to dispute resolution becomes available to patent holders and implementers, but courts will likely remain the first choice, writes GEN Law’s Ning Dong",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-18T08:00:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:48.043Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Another route to dispute resolution becomes available to patent holders and implementers, but courts will likely remain the first choice, writes GEN Law’s Ning Dong",
+            "id": "a50"
+          }
+        ]
+      },
+      "competitors": {
+        "generatedAt": "2026-12-20T18:53:51.935Z",
+        "date": "2026-12-21",
+        "section": "competitors",
+        "sectionTitle": "Competitors",
+        "briefing": {
+          "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
+          "keyTakeaways": []
+        },
+        "articles": []
+      },
+      "stakeholders": {
+        "generatedAt": "2026-12-20T18:53:51.935Z",
+        "date": "2026-12-21",
+        "section": "stakeholders",
+        "sectionTitle": "Key Stakeholders",
+        "briefing": {
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources.",
+          "keyTakeaways": [
+            {
+              "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+              "articleIds": [
+                "a23"
+              ],
+              "subCategory": "geopolitics-export-controls"
+            },
+            {
+              "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+              "articleIds": [
+                "a32"
+              ],
+              "subCategory": "market-performance"
+            },
+            {
+              "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
+              "articleIds": [
+                "a40"
+              ],
+              "subCategory": "semiconductors"
+            },
+            {
+              "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+              "articleIds": [
+                "a47"
+              ],
+              "subCategory": "wireless"
+            }
+          ]
+        },
+        "articles": [
+          {
+            "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+            "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
+            "description": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "source": "IAM",
+            "sourceId": "iam",
+            "sourceGroup": "ip",
+            "publishedAt": "2026-12-20T11:30:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:48.043Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+            "id": "a23"
+          },
+          {
+            "title": "The year AI got better, and the backlash got worse",
+            "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+            "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment. I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It’s free, but you’ll need to RSVP at theverge.com/decoderlive. There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks. And as always, don’t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: The Verge’s Senior AI Reporter Hayden Field. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Hayden Field, you’re senior AI reporter here at The Verge. Welcome back to Decoder. Thanks so much. Can I tell you something? I was going to wear a leather jacket today in honor of our end-of-year AI wrap-up prediction mailbag episode, and I had it on. It’s sitting right over there. And I thought to myself, no one who sees a clip of us talking on Instagram or TikTok will understand that this is a joke. True. You’re getting a lot of questions about your denim jacket already, so you can’t risk it. And so I was defeated. I was defeated by clip culture with my wardrobe joke for today. I almost wore one too, because I wear one a lot. Yes. But mine got a little rip in it, so it was kind of fate. So neither of us have one on, and I think it’s saying something. It’s fate. But the difference is you’re a fashionable young person. I’m an old guy in a leather jacket. It’s very different leather jacket vibes for us. We’ve got to rotate a bunch. We’ve got to get some new ones. Jensen hasn’t been wearing his, so maybe we can reclaim the narrative. I saw a very fancy CEO at a dinner the other day, and he was like, “Jensen’s in his cotton era.” Those are the words that he used. It’s hilarious that what he wore to his hearings and stuff does make an impact.People are looking for the leather jacket. He needs to be not a bad boy, not a rebel. He’s really in his cotton era. So yeah, linen, cotton. All-natural fabrics, humble fabrics, really. Humble fabrics. Jensen is going to come up on this episode a lot. It is one of those stories that feels like it’s going to be one of the biggest stories of next year as well, as Democrats come into power in Congress and there are ever more hearings and we see what goes on with the AI industry as a whole. But what the Decoder team did, what our producer Nick did, was we went and looked at all of the comments on our AI episodes from the past year, all the things people have been saying to me in our email and on Bluesky and Threads, and pulled out a bunch of questions and themes to try to wrap up our coverage of 2026. I actually want to start with the big one. I know you think about it a lot, Hayden. We get a lot of feedback at The Verge and Decoder about how and why we cover AI — whether we are boosting this industry, whether we’re overly skeptical. Again, my joke is that the audience will never be happy unless I arrest the CEOs who come on the show. The perfect Decoder episode ends with an arrest, and one day we’re going to make it happen. The industry has changed a lot this year. I can tell we started out the year vastly more skeptical of whether the models could do everything these companies claimed they could do. You and I are recording this episode a day after OpenAI released Skydive, which is just a remarkable-looking tool that can use a computer as fast as anyone can use a computer. So the capabilities of the models have increased. Whether or not those capabilities result in anything other than really upset mathematicians, I think is still hazy. But the outright skepticism of whether or not the tools can do anything useful at all has definitely faded. How are you calibrating that after this year of development? That’s a really great question. I’ve been on the AI beat for seven years now, so it’s been a long time. I was on it way before ChatGPT ever came out, back when I was reporting on racist or sexist mortgage algorithms or credit card fraud algorithms and how they worked. So I had a good foundation for being able to understand how the technology worked back then, which meant I wasn’t totally flying by the seat of my pants when generative AI started coming out, because I had some understanding of the technology from speaking to academics and engineers for hours every day and fact-checking every single thing I wrote for years before that. Our job as journalists is to be honest and always question what we believe and let what we hear and see and discover and uncover inform what we believe.Every year is different for me. I take a reporting trip every single year that’s not tied to any type of story necessarily. It’s just for me to learn where the industry is right now, talk to researchers, talk to people using the technology in different industries, and see how things are being used and just listening and not talking a lot, with no agenda on what to cover. That one trip that I take every year, it’s always to a different place. But it always greatly informs how I feel about AI the following year because it changes so quickly. It’s unlike so many other industries. The technology changes so quickly that if you stay stuck in the past and you don’t keep learning all the time, you will be behind. I wouldn’t have survived this long as an AI reporter without doing this, because the things I thought five years ago, four years ago, are not the same as the things I think now. One way that people describe active listening is being willing to change your mind. That’s what journalists do. We listen and then we let that inform what we think about the industry. When people think we’re too anti-AI or too pro-AI or whatever, we’re not either of those things. We’re just looking at what the industry is telling us and what people who hate the industry are telling us and what people who love the industry are telling us and the actual documents that are underpinning this whole industry. And then not only drawing our own conclusions, but also really just presenting it to the reader and saying, “Here’s all the information. You decide how you feel about it. We’re not trying to convince you of anything. Draw your own conclusions here.” That’s what’s important to remember about covering AI in this day and age. The other thing is whenever anyone says a journalist is too negative on the AI industry, I always say there are quite enough “AI can do no wrong” proponents out there. It’s insane how many there are. Just follow the money and see who’s being paid to really prop up the industry. And then it’s journalists’ job to examine that stuff and then ask the questions that poke holes in it. If something’s worth a lot of hype, we can say that, but we’re also tasked with pouring cold water when things aren’t. I think that’s the most important thing to remember about being an AI reporter of any kind today. Just to add to that, the amount of money pouring through the creator ecosystem from AI companies is out of control. Yes. It is often funny when people accuse us of being too negative as though we can stop it. fFrom either side, when we get the people who are really anti-AI complaining to us that we’re not negative enough, or we get people who are really pro-AI complaining that we’re too negative, we are just one voice in an ecosystem. The role we play in the ecosystem is to do the reporting — to provide the primary source reporting without the creator economy brand deals or whatever. I think that often gets lost, truly lost. An important part of this whole thing for me at The Verge is we review the products. We evaluate the products. Whether or not the products can do what the companies say they can do is tremendously important to this conversation because they’re… the phrase the AI companies use is “jagged,” right? They have jagged capabilities. They can do a lot of things, but they also can’t do a lot of things. They’re incredibly brittle sometimes. It’s also about the way people are using these tools. Even if something is super impressive, if no one’s using it, it’s still getting lost in the shuffle. When a company needs to make money, especially this year, that’s going to be an interesting part of things. A lot of people say Muse isn’t the best AI agent, but it is the most used, or at least it was when it was starting to top the app store charts. So I think that’s important too. How good are these products? Can they do what they say they’re going to do? Who’s using them? What are the huge red flags in them? What are the safeguards like, if any? Tell me about those conversations with you. We have a lot of questions here about why we even ever talk to AI CEOs or people making AI products. Obviously all those folks are talking their book and they’re trying to hype their products. I hope that we do a good job on this show and on our site of pushing back. But I don’t think that’s where you get your best stuff from as a reporter. It’s researchers, it’s people building stuff, it’s people using the stuff. Tell me about that dynamic. There’s how Dario [Amodei] and Sam [Altman] and Sundar [Pichai] and all the rest talk about their companies and their businesses and the stakes, and then there’s how the researchers and the engineers and the software developers talk about it. Is that gap getting bigger or wider? Way wider. It’s getting so much wider. When these companies were smaller and more aligned on mission, everyone bought in. There was not that much of a gap there. The people at the lower levels of some of these companies believed what the people at the higher levels believed. Now I’m seeing that break down more than ever before. I’m talking to employees across these labs in a ton of different roles and ex-employees at these labs who have plenty of money. They aren’t disgruntled. They left of their own accord. But they went into a different industry or an industry that’s designed to hold these labs accountable. All my best stories have always come from people who are actually involved in building the technology or very close to those who are involved in building the technology because they’re the ones who really know what’s going on and they have real concerns. A lot of the time, those concerns aren’t heard. I think the gap between levels in power at these companies is growing because people are often afraid to voice their concerns. Or if they do voice their concerns, sometimes the public perception at the company is that it’s okay, and then they end up fired later. So it’s interesting to see that dynamic intensifying. A lot of times that tension is where a journalist comes in. If someone’s afraid to talk about how they feel or what they’re concerned about and they haven’t left their job yet, we can do that for them and platform a lot of the concerns of the people that know the most about this technology because they’re the ones in the trenches with it every single day. Let me connect those dots to where I think the public is. This was a huge year for the AI industry. Products like Meta’s Muse launched. We went from a chatbot era to maybe the beginning of an agent era. The capabilities rose spectacularly. And then everyone hates these companies and they hate the money and they hate the data centers and they hate the corruption of all the tech CEOs at the White House. Do you think that’s all related, that the gap inside the companies between business and ideals, or capitalism and the pursuit of AGI, has gotten wider and the public can sense it or the public can sense that the business is winning out over the idealism? It’s interesting. I think the public just cares about their own future and their reality right now. I mean, they’re seeing AI enter every aspect of their work life. Some of them are getting laid off because of AI or they’re having to completely change their day-to-day jobs. In the case of many software engineers I’ve been speaking to for the past month that work at every big tech company, they feel like they’re just babysitting AI agents all day and the art form of coding, for example, is kind of lost to them. I think the public is just seeing what their new reality is now, and then they’re also seeing the trajectory that these things could take because AI CEOs are talking about how bad things could be, and that’s going viral. But separately at the labs, I’m seeing a big gap grow because there are cracks forming in the idealism. A lot of these employees used to trust their leaders with no questions, and now they’re starting to have a lot of questions. That’s only growing and the tension is growing. That’s where good journalism comes in. . So this is another big set of questions we got, just about what kind of companies these are, especially now that they have to be businesses. Anthropic went public this year. It’s a big company. It’s on track to become the biggest company. It has to make a lot of money to fund its own ambitions. It has investors. It has a very unique corporate structure, but it still has investors in the public markets. We anticipate that OpenAI will go public in the next year or so. It seems like they still want to do that. Microsoft and Google and Amazon are big public companies, they have to return on these investments and the pressure to do that seems like it’s higher than ever. Is 2027 the year when the business pressure takes over this industry and it stops being an idea in the distance, or are they going to be able to push it out longer until they can turn the knob and become real businesses? It’s interesting. I feel like there are two goals here. There was one main goal for a long time, but now there are two main goals. For a long time, the goal was just push the frontier, win superintelligence. That was it. There were also some smaller goals in the meantime like, “Oh, let’s get more users,” but the main goal was always that. Now they’re having to really juggle two goals, one of which is to push the frontier of superintelligence and keep it going. They’re getting that pressure from the Trump administration and from each other. They all think that they’re the best one to win the race and that if one of their competitors wins the race, or China, then all hope is lost. Yet also they’re all, like you said, going public, and there’s pressure to show investors the money, to drive more revenue than ever before. We’ve had that pressure building, but it’s realer now than it ever was. So I think expanding usership and reaching new parts of the population, not just delivering products to power users, but expanding that usage in the way that Meta did with Muse and working on making AI agents actually useful and spreading the word that they are actually useful now, things like that. There are two priorities now when there was one main priority before and that’s just going to intensify the dichotomy here. That pressure to somehow make money is right next to the fact that the amount of money flooding in from private credit markets, from investors, is starting to slow down. You can see that the incoming amount of money from other wealthy parties has just slowed and some data center projects are slowing. There’s some shakiness in some of these big companies and their financials based on how much money they’re able to raise. It feels to me like a big story of 2027 is whether or not the amount of money coming in from private capital goes down faster than the amount of money coming in from revenue. If they can’t flip the curve fast enough, there are going to be some pretty shaky quarters in the middle. That to me feels like a big danger, just a straightforward business danger. And maybe one way you would deal with it is to not blow money chasing AGI for five minutes. You would just focus on your business. Do you think any of the big companies can do that? To stop being idealistic for five minutes and just focus on being a business? I don’t think so, because none of the others are going to do it. That’s the thing. If they all finally come together about this slowdown that they all say they want, yeah, but I don’t see that happening yet. Hopefully it does in the next year because I think that’s something they all say they want and that is paramount for humanity, but they haven’t come together yet, they’ve just been tweeting. So I think they can’t slow down yet and I think they can’t drop that idealistic vision of achieving superintelligence and pushing everything forward. They’re still chasing recursive self-improvement (RSI). They’re super gung-ho about that. And after a while, when that milestone is reached, they won’t have to spend as many resources of certain types bettering the models anymore, the models will be doing that themselves. They’re not going to slow down because of either that or just the fact that there’s too much competition. Plus investor dollars do… Imagine Anthropic pulls way ahead and OpenAI slowed down a little bit, becoming a real business. They’re going to lose money from investors even if they’re gaining money from revenue. So I think it’s going to be a two-priority system. Okay, so this is going to be the headiest and most existential story, I think, of the next year. I’m going to try to articulate it to you because it’s what I’ve been thinking about a lot. We’ve mentioned Muse several times. Claude Duet just launched. That’s Anthropic’s agent platform. OpenAI has Dots. There’s Grok Bot. Instinct is going to launch an app soon. I’ve got all these on my phone. Every morning I wake up to just a dozen very eager butlers having read my email being like, “Do you want me to follow up with the school?” Every single morning. And I actually never want them to follow up with the school. The school has long been followed up with. We’re good. It occurs to me that the consumer product is whatever personality or character is on top of the model, and the model is sort of irrelevant in that world. It doesn’t matter to me what model Meta has decided Muse should use to accomplish whatever task. What actually matters to me is Muse has a browser and can go click around on the web and they’ve added an ability for it to call my pharmacy and punch through the automated phone tree to request a refill on a prescription. That stuff is really cool and impressive to me. Whether Meta Superintelligence Labs is at the frontier or not is totally irrelevant to the experience of using these consumer agent products. I feel that way about all of them. There’s long been this debate about whether the model is the product or you’re going to build products that wrap around the models. It feels like if one of these agents takes off and actually collects all of my data and has all of the context and can do all of the things, the cost of switching to another one, even if the underlying model is better, might be too high. If I was to give in to Mark Zuckerberg, which I’m very hesitant to do, and let Muse do all of the things that it wants to do, it might just be too smart. It might literally have too much context about me for me to be like, “Well, I’m going to shut it all down and switch to Dots.” This isn’t a dig, but it’s just true. People are kind of lazy, they’re busy, and they don’t want friction. And this is the general population. IA lot of people are power users and they care deeply about what model and having control and things like that. That’s not the type of person I’m talking about here. The general public does not care about what model is underpinning what’s going on. They don’t care about which lab has the best computer use tool. They don’t care about what it’s called. They just want something that makes their life easier, if that exists. That’s what we’re going to see. It’s just funny to me that a lot of these tools and updates are more iterative and then we see them actually rolled out and merged with the main product and that’s what people want. A lot of people don’t care which model is the best, they care which is the easiest for them to use with the most seamless integrations. That’s why when I was talking to OpenAI around DevDay, they said, “Look, we may not have as seamless of an integration with some of Google’s products, for example, as Google will, but we’re going for quantity and pretty good integrations across a lot of products and hoping that will bring people in.” Whereas Google will have amazing integrations with Google’s products and then who knows how good its integrations will be with other products. Every single AI lab I’ve ever spoken to in years has said the moat is the main thing here. Creating a moat, getting people loyal to your agent or whatever tool you’re offering, and then just making them want to stay because of all the other surrounding infrastructure. We may eventually see the type of law that makes it easy or as easy as possible for you to download your data and move it to a new agent. We’ve seen that with other tech, but that’s not here right now. So we’ll see. Yeah. We’ll see if the European Union mandates interoperability, because that’s where it would come from. Yeah. It would not come from our government. The reason I ask that is, until now, the race to AGI is a race about model capability, right? The models are going to get better and better and better and eventually we’ll get to RSI and that will lead to AGI. That really implies that there’s some condition that’s worth investing all that money in. You’re going to get to AGI and then something magical will happen and you will have won and you’ll make all the money, or at least if you’re one of the CEOs of these companies, you will transcend your human body and go to space, or whatever it is they think that’s going to happen when they get to AGI. By the way, that feels like it’s on the list. “Transcend my human body and go to space” feels… It’s more real in these conversations than not. [Laughs] Yeah, it’s really a thing for them. That’s a whole other episode of Decoder Yeah. Somewhere under that is, “Well, you could just build the agent that works and collect all the money from the people today and you don’t have to be such a wild-eyed idealist about model capability.” If that’s true, then intelligence becomes a commodity. I think one of the big stories for me in this next year is, “does it start to feel like intelligence is just a commodity and it doesn’t really matter which chatbot I’m talking to because they’re all just a much fancier Google that can browse the web and book a restaurant or whatever it is these companies think they’re going to do.” If all the companies know that the moat is the important thing, reducing all the interfaces to exactly the same thing destroys their moats because your switching cost is zero. I think that’s what we’re going to see them pushing for. Because for a while it was reputation, right? Certain labs had better reputations than others or reputations for safety. Anthropic had that. They were putting a lot of resources into safety. Now, a lot of people hate a lot of labs or they love a lot of labs. There’s less differentiation between one lab and another now in some ways. Again, I’m going to see so many people making caveats here. Yes, it all depends, and also there are two types of people. There are people that care deeply about which model they’re using and having all the power to choose, and how far it’s going, and all of that. And there are people that do not care and they don’t want to know. It just depends on the type of person you are. But yes, it’s exactly what you’re saying. I think this is the year of AI companies needing desperately to expand the type of people that are using their products, and trying to expand that usage in any way they can. Muse, for example, saw such historic download numbers because it was free, easy to download, one tap. Meta is pushing it out to everyone saying, “Please try it, please try it.” It’s really about what’s free, what’s easy to use. And that’s why I think we may see Google pull ahead here, because they have enough money, they don’t have as much pressure and constrained compute as some of the other labs. Muse is a really interesting case. We keep coming back to it. It was arguably the splashiest launch of the year. It’s Meta’s reentrance into the frontier of the race and of the models. Big splashy download buttons and huge marketing from Meta across their platforms. They flexed every ounce of distribution muscle they had to get people to download Muse. And then the usage numbers appear to have dropped. There’s a lot of data out there saying, people try it, and they give up on it. Why do you think that is? A lot of people don’t trust Meta with their data. A lot of people don’t trust a lot of AI companies. This tool expanded, like went really beyond the typical person that’s going to download an AI agent. That’s why we saw such historic download numbers. And they were really pushing it on everyone. I saw my friend’s mom make an AI image for her and her brother with Muse. But was she using it nonstop for the weeks following that? Probably not. We saw a lot of different people download Muse just because they were like, “Oh, what is this? Let me try it out.” So it’s natural that the usage numbers would drop. Plus, a lot of people say it’s not even the best agent. It was just the easiest and the freest. I predicted this even back when Muse was offered. I said, “A lot of people are going to download it and a lot of people are going to drop it, because it’s not necessarily the best product. It’s just the easiest.” I think that’s natural. A lot of people got their exposure to AI agents through it, and we’ll see who takes up the slack. Now, all these labs are trying desperately to lure those people who tried Muse for the first time and are like, “Oh wow, I’m kind of interested in AI. But, eh. This one’s okay.” They’re going to all try to lure those customers to themselves. Muse was still a big inflection point, but it wasn’t really about how many people stuck around with Muse. It was more about just expanding that user base, which is what all these labs are desperate to do this year. Meta’s reputation issues are fascinating in this context. Nobody trusts this company, just flat out. I feel very comfortable saying nobody trusts this company. In our data, in our comments, whenever we publish anything, you can see in public polling that Mark Zuckerberg personally is not trusted by the majority of Americans. Right next to that is the reputation of the rest of these companies. I point to Anthropic. Anthropic’s reputation this year changed dramatically. This was a pretty sleepy enterprise company that most of the general public had never thought of and most people outside of software engineering had never even really heard of. Then they got into a fight with the Pentagon about what the Pentagon could do with their models. They caused the first cybersecurity kerfuffle of the year with Mythos. Researcher Jacob Coxon resigned, because he said they might kill everyone. Dario Amodei is Time’s Person of the Year. I would point out that Time is owned by Marc Benioff, one of Anthropic’s biggest partners, but he’s a famous guy now. Anthropic is a famous company. It’s one of the big dogs. It went public first. Do you think that Anthropic has emerged as the good guy, or did they become a villain by sheer dint of their size? There’s something about Anthropic’s reputation that is just fascinating to me, into this next year. It’s so fascinating because there’s so much tension there, and that’s why it’s really fascinated the public. The executives who started Anthropic came from OpenAI because they had this idealistic vision that they say, or imply, that OpenAI didn’t support, but also that they care about safety, and they’re the only ones, and they must win at all costs. They did not emerge as the good guys this year, though. It was interesting because in the first maybe six months of the year, they did have that reputation. Everyone was like, “Oh, the little guy is standing up to the Pentagon. They care about safety.” Yeah, they’re the woke guys. “They won’t compromise. They’re the only ones with any integrity.” Again, I was not saying this, but many people were. People that hadn’t heard of Anthropic before said, “Wow, this is really great.” Some of the employees were really believing in that too, saying, “Yeah, wow, this is why I wanted to work here.” Anthropic was also hiring people away from other AI labs because of this. Then, the cracks started to form later in the year because Anthropic was going public and now they have to make money. The narrative that’s being spun within Anthropic is starting to rub a lot of employees the wrong way. That “we have to win at all costs, because we’re the only ones who will do it responsibly” narrative started to feel, to a lot of people, like what a villain would say. Like, “Oh, for the greater good, we have to race forward, because we are the only ones who can handle this responsibility.” And then people started to realize, especially within these companies and Anthropic, “Oh, if we’re racing forward and we have to win, that means we’re also pushing the race forward for everyone,” which is what a lot of them don’t want. They want to slow down. Thousands, thousands and thousands of them have signed letters, letter after letter this year saying, “Please, we’ve got to slow down.” Meanwhile, Dario is pushing the race ahead because Anthropic must win at all costs, because they’re the “only responsible ones.” And a lot of AI labs are saying this, not just Anthropic I just want to point out if you’re an audio listener, Hayden made scare quotes when she said “only responsible ones,” with her fingers. Yes, yes. I’m not saying that. That’s how they are marketing themselves. I’m seeing a lot of cracks forming at Anthropic. People are quitting because they’re saying, “Oh, I can no longer support the fact that we’re pushing this race forward and speeding it up for everyone involved at the cost of what I don’t believe in.” They want a slowdown. It’s tough. For a while this year, Anthropic had a great reputation. But at the end of the year, they’re coming out looking a lot like the rivals that they had kind of put down before. Especially because they’re a public company now. Right. We’ll see. Being a big public company, especially at their scale, will change how they behave. The other player whose reputation drastically changed this year is Jensen Huang, who was Mr. Run-run-run, “go as fast as you can, and don’t worry about it because it’s just software. I’ll figure it out.” He was the face of this industry, for better or worse. I always thought it was wild that he was the face of the industry, because he makes none of the products, but he obviously makes the chips that go in the data centers. But there’s not a consumer AI product that Nvidia is responsible for. It’s intermediated by one of the model companies, or one of the labs. So the fact that he was the face of the industry, when the actual products of the industry are competitive but running on his hardware, always seemed a little weird to me. No matter who won or lost, Nvidia was winning. So of course his message was, “Run as fast as you can.” And then all of the things happened. Megaspeed was accused of smuggling chips; the affair with Alice Huang was discovered. He first lied about it officially to shareholders through a statement from a named spokesperson. Then he admitted that was a lie, then he admitted to Congress it was a lie. There’s going to be a Democratic Congress, there’s going to be a massive amount of oversight of this whole industry. It feels like for Jensen, as a character, it’s not going to be the same for him anymore. He’s going to be in his cotton suit era, not his leather jacket era. How do you think that changes the dynamic of this industry? It’s interesting. He was the face of the industry, within the industry. But I will say externally, no one I knew knew who he was, if they weren’t in tech. They all knew who Sam Altman was. They didn’t know Dario either, but they knew Mark Zuckerberg, Sam Altman, and some of them didn’t even know the Google CEO, to be honest. I think Sundar likes it that way, to be perfectly clear. Agreed, agreed. Jensen though, like you said, was always the face of the industry to the people in power. He was the one holding the strings. They were all desperate to get their hands on Nvidia chips, and the supply was always less than the demand. It’s interesting because it seems like a “too big to fail” situation, back as we saw in the financial crisis. Now it’s a man at the helm of the industry. His closeness to Trump really saved him, in this way. We saw it play out in the headlines and in public statements over the course of days. It’s undeniable that Trump saved him. Now, we’re going to see what’s going to happen with that with the new Congress. He’s going to be in the spotlight. So far his testimony has been pretty damning, according to the accounts of a lot of people. Basically lawmakers are saying to him, “Are you naive, or are you lying?” It’s got to be one or the other, and he can’t really give an answer either way. So it’s going to be interesting to see what happens this year. I do think Nvidia is going to be fine. People want the chips. Yeah, people want the chips. Nothing’s going to change there. But it is interesting that in the past eight months, we’ve seen more scrutiny than ever on the people leading this industry, and a lot of people saying, “Oh, are these the right people to be in charge?” A lot of people think not. Let’s end on some predictions. Actually, my first one for you: How do you see the AI backlash evolving next year? Because all of these things are at play and if you’re an incoming member of Congress, all you want is that Elizabeth Warren moment where you ask Jensen if he’s lying. Congress is just a content farm. It’s fine. They’re running a content house just like the Hype House. They need to generate their TikTok clips like everybody else. They’re all going to want it. So does the backlash get even hotter? For sure. There’s no way it couldn’t, with the blue wave and everything. I also think the general public’s AI backlash will intensify and they’ll be calling for this type of thing. I hear a talking point sometimes from some people in AI where they think people that are anti-AI and say they don’t use it are secretly going home and using it every day and they’re just being hypocrites. That’s not happening for a lot of people. Some people, probably, but a lot of these people, what do they have to gain from lying about the fact they’re not using AI? No, a lot of them really believe in this stuff and they’re sticking to their guns. So it’s funny to me that that’s a talking point and kind of an “explain away” thing within the industry sometimes. The backlash is only growing from the public and from lawmakers, and 2027 is going to be a huge inflection point as the tension comes to a breaking point. So that’s not going anywhere, it’s only intensifying, especially as people are getting laid off from AI and seeing it impact their day-to-day jobs. Even software engineers at every big tech company have been telling me their jobs are unrecognizable. The tension is growing in a ton of different industries, and in the general public, and in Congress. So there’s no way this isn’t going to be a huge situation in 2027. I think that’s connected to my next question here. We think OpenAI is going to go public in 2027. I’ve seen Sarah Friar, the CFO of OpenAI, talk a few times now, and she’s headed that way. I’ve also seen OpenAI executives say things like, “We annualized our ad revenue, based on one day of sales,” which was Cyber Monday. I’m like, “Great.” There’s a lot of excitement over there, expressed in a lot of different ways. But this is a lot of pressure. It’s a lot of pressure on the business. It might lead to some real regulation, some real reform. Do you think OpenAI goes public next year? For sure. They’ve already pushed it off one time. I don’t think they can push it off again, but that’s just my prediction. What do you think? I think it almost entirely depends on what happens with Nvidia, to be perfectly honest. OpenAI of all the labs has the deepest dependence on Nvidia. True. If you look at Anthropic’s S-1, it actually communicates that they don’t have a dependency on Nvidia, which they do. All the labs do, in some big important way. Anthropic is like, “We have a fungible pool of compute.” What they’re trying to signal is, “Yeah, we don’t need them as much as everybody else thinks we do.” OpenAI is just an Nvidia shop, dead ahead. There’s a lot of interdependency between Nvidia and OpenAI. They are making their own chip, and I’m sure they’ll do that, and I’m sure they’ll diversify in other ways, but if Nvidia gets shaky… I think OpenAI has to show that it can generate revenue and grow and compete on the next set of models without that backstop, without the neoclouds that Nvidia is propping up. I don’t know. I’m punting my prediction, because I don’t know what’s going to happen with Nvidia. That’s fair. This is my next question for you. I think we’re past the “bubble’s going to pop because AI is fake” claim. That was the claim for years: “This is all fake. It’s all smoke and mirrors. It’s just next-token prediction.” I’m absolutely not AGI-pilled in any way, shape, or form, I still think it’s brittle in big ways, but it can do a lot of stuff. If you ran a small business today and you weren’t asking, “How do I spend some tokens to make my business more efficient?” I think you’re making a mistake. In some small, very focused enterprise applications, the thing works and it can do stuff for you. But that doesn’t mean it works at the highest level. It doesn’t mean that the Fortune 500 is using the software at the rates or at the cost that everyone else needs to. It doesn’t mean that will happen in the coming year. If the bubble was going to pop because AI was fake, I think we’re past that. Now it’s like, “the bubble’s going to pop because Nvidia’s circular financing won’t hold up under all of the scrutiny,” or “the Fortune 500 doesn’t actually want a product like OpenAI’s Skydive.” They don’t want vast floors of bankers screaming at Excel, they actually just want the bankers to use Excel. You know what I mean? There still isn’t a product-market fit. Do you think that there’s a danger that the bubble pops this year? I don’t think I can even speak to that, because the bubble has just been swelling and swelling every year. Who knows when it’s going to pop, if ever. I do think that you’re right about the fact that “AI is fake” is just not a thing anymore. We’ve seen agents get a lot better. Honestly, what really is indicative of this to me is the fact that I’ve spoken to so many companies in really niche industries that are using AI in really niche ways, and they’re deeply invested in creating their own kind of back-end benchmarks internally to see which models they should use for which thing, and how they can save money. Legal industry startups that are really niche are doing all this stuff. We did that story earlier this year. Terrence O’Brien, our weekend editor, did a great story earlier this year about people vibe-coding their own firmware for synthesizers and other musical instruments. I thought, “This is the coolest thing I’ve ever seen.” It’s so cool to see a DIY community build its own stuff. And then I thought, “There’s no way that anyone is making money on this.” The people vibe-coding their own firmware aren’t making any money. They’re certainly not paying high enough rates to the model companies to generate all this code. “OpenAI lost a lot of money because someone reprogrammed their keyboard” is just a wild place to be in the history of technology. Until there’s some gigantic multibillion dollar AI deployment at some huge company that shows a positive return, which I’m confident once there is, we will hear about it endlessly. Oh, yeah. But we haven’t heard about one yet. Do you know what I mean? In fact, we’ve heard that they’re not working. So until that happens, I think this bubble might get bigger, but it’s still in danger because no one has proven the case yet. Yeah. Right now we’re in the VC-subsidized era of AI. It reminds me of grocery delivery. I lived in Williamsburg in Brooklyn in 2011. I took $5 Uber rides all over town. Totally. Ubers were like $2 for me when they started. Gemini being free for me to make a whole website, there’s a lot of subsidization happening right now. All right, let’s end on a more optimistic note. I think we just predicted the bubble will pop, but let’s end on a happy note. If 2023 to 2024 was the chatbot era, then 2026 really was about agents, right? This is the moment we’re in, where everyone’s talking about agents. The OpenClaw moment occurred. Muse happened. That’s what this looks like for the next turn. You said it changes every year. What are the glimmers of change you are seeing that might illustrate the next era? Every year when I talk to industry experts and researchers, they call it a different year in terms of AI agents. We had the year of ideation, the year of deployment, the year of experimentation. I think this year was the year of trying to make them actually useful, actually. In a lot of ways the industry succeeded. There’s still a lot to be desired, but agents are now comparatively actually useful in some ways. I think next year is going to be the year of expanding usership and trying to get past the bad PR of, “Oh, AI doesn’t do anything,” and trying to show people that it can help them in X, Y, and Z ways. But it’s hard. It’s going to take probably more than a year to do that, but I think that’s what they’re focusing on — expanding usership, trying to get their numbers up, and prove that this is going to be used by people and that people want it. We’ll see how that goes. My big prediction is that the industry realizes that good consumer products do the marketing, not creator economy budgets. You can’t fake it. Eventually people have to download the app and use it themselves and it has to lead to some results. One person saying, “I really liked using this,” is 10 times more effective than any paid promotion that you’re going to do or any podcast with your own investors you’re going to be on. I hope that clicks over this year, because it would indicate that there’s confidence in the products, and right now there’s so much spaghetti at the wall. Even Skydive, which looks really cool, is just a little more spaghetti at the wall. It’s like a lot of iterative products. That said, I’ve vibe-coded 15 of my own very custom applications. I know it’s coming at enormous costs to this industry, so my other prediction is that I literally just pop the bubble myself. [Laughs] Get it while you can. It’s free now. Is there an agent watching this Google calendar to import it to our Skylight calendar? There sure is. There’s no way that I’m paying enough money to make that worth it, given the amount of compute it uses. So thank you, Sam and Dario for subsidizing my calendar, personally. I appreciate it. Hayden, it’s always a pleasure having you on the show. We’re going to have you on lots and lots next year. Thanks for being on. Can’t wait. Thanks so much. Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
+            "source": "The Verge",
+            "sourceId": "the-verge",
+            "sourceGroup": "tech",
+            "publishedAt": "2026-12-19T15:00:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:45.827Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [
+              "platform-partner"
+            ],
+            "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
+            "id": "a32"
+          },
+          {
+            "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
+            "url": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
+            "description": "Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T14:40:00.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
+            "id": "a40"
+          },
+          {
+            "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
+            "url": "https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18?.tsrc=rss",
+            "description": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T12:30:17.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [
+              "platform-partner"
+            ],
+            "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+            "id": "a44"
+          },
+          {
+            "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
+            "url": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585&.tsrc=rss",
+            "description": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-18T10:40:56.000Z",
+            "fetchedAt": "2026-12-20T18:53:44.941Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "wireless",
+            "subLabel": "Wireless Communication",
+            "competitors": [],
+            "stakeholders": [
+              "oem"
+            ],
+            "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
+            "id": "a47"
+          }
+        ]
+      }
+    },
+    "totalArticles": 57
   }
 };
 
