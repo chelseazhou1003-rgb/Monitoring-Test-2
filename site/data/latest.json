@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T01:28:25.105Z",
+  "generatedAt": "2026-12-20T07:07:17.603Z",
   "date": "2026-12-20",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 13,
       "topHeadline": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-      "topHeadlineId": "a4",
+      "topHeadlineId": "a2",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (12 articles), Wireless Communication (1 article). A total of 13 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 37,
-      "topHeadline": "U.S. Adds 12 Taiwan Entities to Entity List Over Chip Transfers - www.tokenpost.com",
+      "articleCount": 19,
+      "topHeadline": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (33 articles), market-performance (4 articles). A total of 37 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (4 articles). A total of 19 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 5,
       "topHeadline": "The year AI got better, and the backlash got worse",
-      "topHeadlineId": "a10",
+      "topHeadlineId": "a4",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 55
+  "totalArticles": 37
 }

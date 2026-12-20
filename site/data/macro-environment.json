@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T01:28:25.102Z",
+  "generatedAt": "2026-12-20T07:07:17.600Z",
   "date": "2026-12-20",
   "section": "macro-environment",
   "sectionTitle": "Macro",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (33 articles), market-performance (4 articles). A total of 37 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (15 articles), market-performance (4 articles). A total of 19 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Adds 12 Taiwan Entities to Entity List Over Chip Transfers www.tokenpost.com",
+        "text": "Geopolitics & Export Controls: Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
         "articleIds": [
           "a1"
         ],
@@ -16,33 +16,13 @@
       {
         "text": "market-performance: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
         "articleIds": [
-          "a10"
+          "a4"
         ],
         "subCategory": "market-performance"
       }
     ]
   },
   "articles": [
-    {
-      "title": "U.S. Adds 12 Taiwan Entities to Entity List Over Chip Transfers - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCR1c4Q0dROXRibk5McFBFOG4xTDVEQkRyN3FWY0RLNGM4OGprZUVoYWdoTVExYXFXMHJYT3I2akl4YjR4aFNzQ3d4cTJsTzdSSlBHQnhaWGpvOUU?oc=5",
-      "description": "U.S. Adds 12 Taiwan Entities to Entity List Over Chip Transfers www.tokenpost.com",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-20T01:05:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "www.tokenpost.com",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Adds 12 Taiwan Entities to Entity List Over Chip Transfers www.tokenpost.com",
-      "id": "a1"
-    },
     {
       "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
@@ -51,7 +31,7 @@
       "sourceId": "bloomberg",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.581Z",
+      "fetchedAt": "2026-12-20T07:07:11.675Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -60,107 +40,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
-      "id": "a2"
-    },
-    {
-      "title": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNzlISmJpekhhenJWX2lIZzdJNW82aDhvQnEtQkxmMmZQbW9md19ON2FfTDRpMDFuZXkyYUkyTDJfemJLS0ZyWnVXdUdldC0xdWlBWjhudVZNZllTREVvVG9jVWJuZFdvaXpycmpzQUk4NTExMUF5TUR4LVlmMkZXcVItUEFTd3p4RUJGRkpGY2dDMi1mbERXc3oyYUR5bUwwSEdLM2dNZ28yT1FzMGt6Nm1NZlYwSS1BZEpKek5LMkJVemhFT29pTS1JSGxia2UxYTY4Vw?oc=5",
-      "description": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report The Standard (HK)",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T21:47:31.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "The Standard (HK)",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Nvidia chief Jensen Huang aggressively lobbied Biden team over China chip curbs: report The Standard (HK)",
-      "id": "a3"
-    },
-    {
-      "title": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities - Times Now",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV2xBcF9Wd0o1MFppMGZ1R1J0djJXeHUtU2dkSElwaTBSTGZCREJyRExlVEJ4NGxjMHRXdmlSQU5HUWFVTXFlcEN6RkxQcWl1d2E4YmU1UWhNeUF3VU5tUlQ2aTJUQkd6WGNzUEFaS3hrN3FUXzFtdFNiMFZqX21EZFJqdEx4M0xIQmtaQzl5enBhVFY5cFpDYjNFQm1tVS1idEJrME5kSC12WjVnUU5zSHVpRGhHc3FZc1QzR3NYZUVRdjJFN09GYWdEbWFWNVJqd0ZSNWQtdXLSAd4BQVVfeXFMTUcxeG5UemtOM2dIZHJ1TS10MFBlTE9laUtiRFRvVDlmUm5EYkx6Tk9zaW9nVklNUVFDbTk4N0Y5bjhZLUgzNGhRc2Fxd1dSZEVCYXJYbXdhcXFodnh0RUdNczhOTkEybEk1NHNFZ1l3blB6Uk02S0lJaWhtaldxVjlpU3hPTGtrR01EWkhUa2dXb1lQNFFDbGVnTnVZSGwtUmdNTUhaQklQU01oZVEtcjY1QUEtcGloTFgzR1lsYjNwNUZHMHRNdGtJY01EZHRMX3VfRUM3c0hYMVlGVmxR?oc=5",
-      "description": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities Times Now",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T20:15:32.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.044Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "Times Now",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "US Turns Up Heat On China Chip Smuggling, Slaps Export Curbs On 47 Entities Times Now",
-      "id": "a5"
-    },
-    {
-      "title": "Scott Demands Agency Records in Nvidia National Security Probe - Newsmax",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTWtUR1U0QWpQSEZUOElaSWNJc3h5VGd1S3lVWjJRRU05N2hoOUM4YVZ5U0MwUTJLNV9KTzNhODNQT2RfMkRsa2ZSSDVpbkdLX1VwNmVvRVZMQTlDQXd2MHNzbzFlOTRfRlNPTldROGRTRF9yR0J2djVldkZ0UTZubDRR?oc=5",
-      "description": "Scott Demands Agency Records in Nvidia National Security Probe Newsmax",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T18:36:41.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.044Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "Newsmax",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Scott Demands Agency Records in Nvidia National Security Probe Newsmax",
-      "id": "a6"
-    },
-    {
-      "title": "US Intensifies AI Chip Export Controls as China Smuggling Allegations Raise National Security Concerns - BBN Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdWdiRUdIckVBQjBwcENNZTNJem9INU9kRHlUc3FnU0U3eWs4QmduNlZjbnFQNGRzMWFtbTNZZnRRVTRnZFdNT21ZMEFtc3M0dHp4N0F6UXVXelJTbjVBMFBuVjZIanRRYkx1YUJNS21rdnlXTnVkbHJzbTRoaVNPVW9zUVJsaXZqbmJfLWNqM19GV1Z1eDNWaEVzN2U5Nm9CNGdwUlRZaENaVkVxR09LVVdGWkJtY3lVVk8tSEN0QUdERmY4Yk9IZ3hSWWFZQUw5RElXUi1BOHNJQQ?oc=5",
-      "description": "US Intensifies AI Chip Export Controls as China Smuggling Allegations Raise National Security Concerns BBN Times",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T17:57:17.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "BBN Times",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "US Intensifies AI Chip Export Controls as China Smuggling Allegations Raise National Security Concerns BBN Times",
-      "id": "a7"
-    },
-    {
-      "title": "US Senate Presses Lutnick Over China AI Chip Smuggling Delays - https://streamlinefeed.co.ke/",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmtFa2tTY0pDYXItX3dQWHdhcnJYZmJDTmU4N3hHb01SOW1obGMxREhDTVNBR2RtVm1GQ1dfaDRiYXZBMnpZSjJRcXM5VV9jTm50Tktqemd2ZFFyd3RrcUdiOGx0T0p0cFlscVg4NG5kWWF0T0xwQjZVNXdGSlhLdkttZWZXdzdkRjllVlpjVEx1VUt2eDlJRXNRYw?oc=5",
-      "description": "US Senate Presses Lutnick Over China AI Chip Smuggling Delays https://streamlinefeed.co.ke/",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T17:53:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.044Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "https://streamlinefeed.co.ke/",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "US Senate Presses Lutnick Over China AI Chip Smuggling Delays https://streamlinefeed.co.ke/",
-      "id": "a8"
+      "id": "a1"
     },
     {
       "title": "US Chip Export Controls Face Mounting Scrutiny",
@@ -170,7 +50,7 @@
       "sourceId": "bloomberg",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-19T17:20:38.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.581Z",
+      "fetchedAt": "2026-12-20T07:07:11.675Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -179,7 +59,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reaching China.",
-      "id": "a9"
+      "id": "a3"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -189,7 +69,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-19T15:00:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.883Z",
+      "fetchedAt": "2026-12-20T07:07:12.009Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -200,67 +80,7 @@
         "platform-partner"
       ],
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next.",
-      "id": "a10"
-    },
-    {
-      "title": "Before Trump, Jensen Huang reportedly pushed another president on China chip rules - primetimer.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmQ0R0w1c2d1NVVkaTVKNkRzLXJWWm9aV0dmY25rb1lKd2tRUHpmMDdUay1DeVBlaE13cUJwZ2VPeW16cVF0SHFrY1ZaTHFiRWRuQkZGYWVWeDhacFpSV2ZZaHZRYWJ3TkRrYnh5UnFUZ3AwNE80ekJpX2JXSFNMb3lHbDliYjdqOUh0SHVwWFByVV9zMG9fQXM0Q3NDQ1dIajVXRUJMMlJiSkFBMkh2RnZCTXQwQQ?oc=5",
-      "description": "Before Trump, Jensen Huang reportedly pushed another president on China chip rules primetimer.com",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T14:26:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "primetimer.com",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Before Trump, Jensen Huang reportedly pushed another president on China chip rules primetimer.com",
-      "id": "a11"
-    },
-    {
-      "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
-      "description": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion Bloomberg",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T13:17:31.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "Bloomberg",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion Bloomberg",
-      "id": "a12"
-    },
-    {
-      "title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVERCMVRhamdtUXpZcC16NzRyTThQUXV0X1ZMcWlJbW1aSVVKSlNmOHZoMktiUDJEWUZWblZjTXhoVTEzUXVlU0pvalJEekFEalpjbm9vRE9INHZpQVdjcFJPaUhFV196U2s4YnVaODJBeVpVZDRSTFVyRnJnR1hSOW9XRnhXdUMxRXlDVnp1aERSbS1PYzNmaUotSURlRGdEWm1MdTdnWi1WZ1FUUmQ2LTM4bk5yUQ?oc=5",
-      "description": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List 24/7 Wall St.",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T13:03:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "24/7 Wall St.",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List 24/7 Wall St.",
-      "id": "a13"
+      "id": "a4"
     },
     {
       "title": "China pulls first screenings of ‘Dune: Part Three’",
@@ -270,7 +90,7 @@
       "sourceId": "ft",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-19T11:39:02.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.827Z",
+      "fetchedAt": "2026-12-20T07:07:11.888Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -279,7 +99,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
-      "id": "a14"
+      "id": "a5"
     },
     {
       "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
@@ -289,7 +109,7 @@
       "sourceId": "bloomberg",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-19T11:03:54.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.581Z",
+      "fetchedAt": "2026-12-20T07:07:11.675Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -298,27 +118,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
-      "id": "a15"
-    },
-    {
-      "title": "Nvidia expands export control checks, requires AI cloud providers to vet “customers’ customers” - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcVBrN01mWTE3ZnNiMzUtcU42WExOSFVOOU5fTmZINnJvc2c3dzU4Z2F2Sk1nMEJlMFBLeFo0RW5kSzNIalMxNUk2dXJGOE91bUdXQUdmQ09fdlVrMURodnNSbmZILXZrTE9ObGhMLXFJVzhjLUxCWWJBa25vVmRYcE0wOFlPMW13Y1NFUVhLeHRXeUhyR2RqQ0ZPZVZNNlVISTM0WEZqdDRSMm9NbVlKWGU4VFlyYjZ2Q25KTmtISk1xNklHdG5Z?oc=5",
-      "description": "Nvidia expands export control checks, requires AI cloud providers to vet “customers’ customers” 联合早报",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T10:15:48.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "联合早报",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Nvidia expands export control checks, requires AI cloud providers to vet “customers’ customers” 联合早报",
-      "id": "a16"
+      "id": "a6"
     },
     {
       "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
@@ -328,7 +128,7 @@
       "sourceId": "bloomberg",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-19T08:44:06.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.581Z",
+      "fetchedAt": "2026-12-20T07:07:11.675Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -337,167 +137,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
-      "id": "a17"
-    },
-    {
-      "title": "Senators Ask Nvidia Chairman to Testify Publicly on Alleged AI Chip Smuggling to China - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSmxGNXV1MFhvMk9wQ1ZBWlVDNGZzbkh1ZGhRNUxzTzlOTnFQNnp4WF92Wm1RUy1ldnZXeF93b01BTzR2VU9pYXlPWVpwU0hmVU45MXBPZzFQWHp5aEp0aU1pd0lRSmtISDhRdE1Zc2VKUG9OTzNxeTZpUmZ5V3p5LU9YdjBQT05zVjJlZmRVeWE2aEJpblFqcllJZWtIYkdDTFNJeHByWTZqWjR3M0FrdmVPUWdtMjFKbmo4YlVRekpSLWNTalZBczV5b3Y2NG9wVGhNX1BGRVBRVzF0RXc?oc=5",
-      "description": "Senators Ask Nvidia Chairman to Testify Publicly on Alleged AI Chip Smuggling to China NewsBreak: Local News & Alerts",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T08:32:25.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Senators Ask Nvidia Chairman to Testify Publicly on Alleged AI Chip Smuggling to China NewsBreak: Local News & Alerts",
-      "id": "a18"
-    },
-    {
-      "title": "Nvidia reportedly calls on customers to help comply with export controls - KATU",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQXc4XzVGQ3poQm5GSGtvUVpCTHcxV1lYdTZ5bmJFSVhqWjhZbDNWQlJ0RXJueFVRWmxqbXRYaWFuV3hhV1hBZTlHUmU3RHdXWmNmbHNtb2dxUEtObmdYLXJacE5zaXRtWlNPbEkyZmtYaXBHWktxcURqTDBETGxaLS1uWk16NXhXLU5KeHBmQ2pNUzJ3ekxHaHBlUTNWeUxXUE04OFIzSFBOQTgxLVhyVHhzTVRjc0NWWEhoWVRORGk4Z0lWZ3hybU5JWFZsVk5q?oc=5",
-      "description": "Nvidia reportedly calls on customers to help comply with export controls KATU",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T07:51:37.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "KATU",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Nvidia reportedly calls on customers to help comply with export controls KATU",
-      "id": "a19"
-    },
-    {
-      "title": "Trump says Lutnick and Bessent 'straightened out' their China chip feud - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWlFGSkVlOFYyRVpmcGVXUUU0Q28tcWV0TklDcFYweUN3WWpULUd3RTdKTk5Ea0czc3dIUXNEa192UEtsdzV3OHFMVU1IZ2lhdGFLUkNNeFdNUUc2SVFHVVhkWTVzcWpqME1qOWZGX1EyUktmVXVMZ294aU1IQTdlWlZXV0o0YjhVWFBvd3ZqS25ERGwz?oc=5",
-      "description": "Trump says Lutnick and Bessent 'straightened out' their China chip feud MLQ.ai",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T05:06:05.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "MLQ.ai",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Trump says Lutnick and Bessent 'straightened out' their China chip feud MLQ.ai",
-      "id": "a20"
-    },
-    {
-      "title": "US adds 47 firms to export control list in crackdown on chip smuggling - TVB",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTgtRm15Vl9WWkFKaTktS2NvVy1aTVNqX2JtR3VGcnY1WVRlQl9LN3pSVjY1N2t6VElDbE4wM1BzcVRaSlFTTXgzUWFhR3VxRXVNdFBLSXVwTGVrdm11ODZsWmRDVU8yX3pYNXhaSER4WllUdVJyYzF4dWkwdzhDdEVLcHdDLXJLMUMwbm5hVXJqUi1D?oc=5",
-      "description": "US adds 47 firms to export control list in crackdown on chip smuggling TVB",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T04:57:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "TVB",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "US adds 47 firms to export control list in crackdown on chip smuggling TVB",
-      "id": "a21"
-    },
-    {
-      "title": "NYT: Jensen Huang Lobbied Biden Administration in Attempt to Block AI Chip Export Controls on China - VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SdlFBaHhtOW5TSHI3TFoxQzlJNGN0bGVNM1hDRU96VFBQM2lTaVpiY29oNWNXM3NHUTVKUVIwdVZSNnB6bXRYVHhxcWs3R2ppVGZTUGFka3hwVUVYRVZjRmNLX3J6VlBwVFJiVTRkNmxtSzRqYzBrOFFxNA?oc=5",
-      "description": "NYT: Jensen Huang Lobbied Biden Administration in Attempt to Block AI Chip Export Controls on China VOCO News",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T03:12:17.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.044Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "VOCO News",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "NYT: Jensen Huang Lobbied Biden Administration in Attempt to Block AI Chip Export Controls on China VOCO News",
-      "id": "a22"
-    },
-    {
-      "title": "US tightens grip on AI chip shipments to China amid Nvidia row; adds 47 more entities to trade blacklist - ET Now",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTWFmZ3diQmszejlfWG5qblF0TlhTUS1TV0xMUVJsRGRiUklxMWxpbUZ1M3AtU0hPWndJQk54cGRkRTlKSWFpc0YxWE9qUUNDd3VZengzVjVNYjJONmRyUV9oVEEyd29Ta2xWaWJ0dWk1NDdqdEVnOTJPSlRjUU4tOS1CQUxvMlZZWk9MYXpiTFYwd0dSUjZxZndDNDR4UEVxSzJDaXp1SmJNcEtudUlSUlYtc1RnVGFvckcwS3E2TGVUdm9LX0RwRGJBSTRhTjdzWnN3Y20wNkJZQ0lXRUlYZWNrblRGRDDSAewBQVVfeXFMTXc1M0pCV2xKMGtyejJoWnkxbGdBQUQ5RW1yTW9weGVIUzBucHpvdjNOWEtwak8yVGFHUjMwZENmTkZsSGRhTDliaGdla05wcWV0eExsTEY2ZklQeHdSLWpZT0tHUzBVRzFOLUxEMkwtQzFERlhaRWlYaHlrUHV1X2VKNTVJVlgzcFhKRG9vX0QtdVc5bVkyUTFfRk5mdUZKYVY2RkxFTi1Rb2o4MVl1LTRNQkxnQW1uN0E5Mkh6MUtaMFhJb0RuaVBPVFNJNGdJeURLT3VHWl9CR2dwV2RxTUU5Q0dSUDdKSFk3Y08?oc=5",
-      "description": "US tightens grip on AI chip shipments to China amid Nvidia row; adds 47 more entities to trade blacklist ET Now",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T03:07:16.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.044Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "ET Now",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "US tightens grip on AI chip shipments to China amid Nvidia row; adds 47 more entities to trade blacklist ET Now",
-      "id": "a23"
-    },
-    {
-      "title": "Nvidia reportedly calls on customers to help comply with export controls - WBFF",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONjJaTW5keS03eHB2ZnJaSVdTQ290UWlXS08wUXpUbXFRR2N0Yk9COU5sT1N4SU9yR0tnZVBRREpmcEF4ejI5UGtVN3FNQzQycVp2dW1sR3hEUHFyTlh4Nm53TTY1ekprY2pEY0pONzhieFZpX2tEa3lsMWJvU2Fld2JWOFRvZE9ObjgydGlpaTZaNjVjdDl5eElSUXBTMlRRTmF5b0JnOUczb01MVTcxOHRGSzNadVVsLV9DekhaRG5pelJkZmgyVFVjaU81d2EzMXVVY3dn?oc=5",
-      "description": "Nvidia reportedly calls on customers to help comply with export controls WBFF",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T02:27:56.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "WBFF",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Nvidia reportedly calls on customers to help comply with export controls WBFF",
-      "id": "a24"
-    },
-    {
-      "title": "Nvidia board consulted US national security officials before Huang's return - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3dLdExKZEJaT0JJY2U2Nm5FMXp6bjFPa3ZLTnJuYjg5OEFpcW1id2owOENkd3dxT3RaamhtaWtPWmhmZmZsd1FJYVZJaTRIQWxDb2JqeWVOVkwxRWxoa1U1Ymdsa3VXd0dROTFDTy1uM0lncjhIYXo3Qy1ZaWMwcU1LWmtlaXBnd25UYTE0MWpuaVR6UXA2UTZ1LWVSbU1xcGYzMUE4dVhyMVBKY2lVbXpuUk9BMERjODI5RDFld29kMlJsT1NOc09tQ0xwekd6REJza0trdFF1NlhTSWF1bHRiNXQ1TmRlYTBwTNIB8gFBVV95cUxQQ0dKWU56NVloSEE1cF9id0lYdjZHTjl0eHJaRUxKeWFlUTMybHdIOGx2UERCVm5NSDEtX0lPb2tWNTRyMzVyWmgtTVduMkNxblhOX19waVNGdjhRMkR4djdObVdjNnZHbWFHMlNHZjNrc0tqc1h0ODVtMU1LUWp0S1dsdzJnQVpZSHA1ZEhCOXQ3SnhrN3VHZG50c0tQVEZaa1VjQlA2MDZSN05pSXlOQkc3UURHUEFZdklOODZBQ1QwVXhJYXZnRlphZlVXUUZodXdJN3JHc2d4VG5Kb2x6eFhmRTlwV2xOM0RfMl9OS1ZWQQ?oc=5",
-      "description": "Nvidia board consulted US national security officials before Huang's return The Economic Times",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T02:14:52.000Z",
-      "fetchedAt": "2026-12-20T01:28:25.043Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "The Economic Times",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Nvidia board consulted US national security officials before Huang's return The Economic Times",
-      "id": "a25"
+      "id": "a7"
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -507,7 +147,7 @@
       "sourceId": "cnbc",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T22:43:03.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.502Z",
+      "fetchedAt": "2026-12-20T07:07:11.661Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -516,7 +156,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "id": "a26"
+      "id": "a8"
     },
     {
       "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
@@ -526,7 +166,7 @@
       "sourceId": "cnbc",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T21:47:27.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.502Z",
+      "fetchedAt": "2026-12-20T07:07:11.661Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -535,7 +175,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-      "id": "a27"
+      "id": "a9"
     },
     {
       "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -545,7 +185,7 @@
       "sourceId": "cnbc",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T21:38:05.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.502Z",
+      "fetchedAt": "2026-12-20T07:07:11.661Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -554,7 +194,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-      "id": "a28"
+      "id": "a10"
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -564,7 +204,7 @@
       "sourceId": "techcrunch",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-18T20:48:26.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.429Z",
+      "fetchedAt": "2026-12-20T07:07:11.574Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -573,7 +213,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "id": "a29"
+      "id": "a11"
     },
     {
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -583,7 +223,7 @@
       "sourceId": "cnbc",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T19:58:58.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.502Z",
+      "fetchedAt": "2026-12-20T07:07:11.661Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -594,7 +234,7 @@
         "platform-partner"
       ],
       "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-      "id": "a30"
+      "id": "a12"
     },
     {
       "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
@@ -604,7 +244,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T19:31:20.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.517Z",
+      "fetchedAt": "2026-12-20T07:07:11.649Z",
       "fetchStrategy": "rss",
       "section": "macro-environment",
       "subCategory": "market-performance",
@@ -612,7 +252,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm announced a fresh wave of layoffs, affecting former Alphawave employees. Here’s what the news means for QCOM stock.",
-      "id": "a31"
+      "id": "a13"
     },
     {
       "title": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
@@ -622,7 +262,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T14:08:05.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.517Z",
+      "fetchedAt": "2026-12-20T07:07:11.649Z",
       "fetchStrategy": "rss",
       "section": "macro-environment",
       "subCategory": "market-performance",
@@ -630,7 +270,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "QUALCOMM has ridden a mixed share price path in recent years, with a strong 3 year gain sitting alongside weaker shorter term returns, and that raises a simple question for you as an investor. Is the current US$168.01 price properly supported by the cash the business is expected to generate, given how its role in smartphones, AI hardware and automotive chips is evolving? QUALCOMM has returned 25.6% over the past 3 years, which puts real weight on whether that climb matches the cash it can...",
-      "id": "a36"
+      "id": "a18"
     },
     {
       "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
@@ -640,7 +280,7 @@
       "sourceId": "cnbc",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T13:49:13.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.502Z",
+      "fetchedAt": "2026-12-20T07:07:11.661Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -649,7 +289,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-      "id": "a37"
+      "id": "a19"
     },
     {
       "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -659,7 +299,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T12:30:17.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.517Z",
+      "fetchedAt": "2026-12-20T07:07:11.649Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -670,7 +310,7 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "id": "a40"
+      "id": "a22"
     },
     {
       "title": "China unveils SEP licensing negotiation guide",
@@ -680,7 +320,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-18T09:00:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:21.518Z",
+      "fetchedAt": "2026-12-20T07:07:14.276Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -689,7 +329,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The nonbinding guide complements a new draft measure allowing for injunctions in administrative SEP cases",
-      "id": "a44"
+      "id": "a26"
     },
     {
       "title": "Chip Industry Week In Review",
@@ -699,7 +339,7 @@
       "sourceId": "semiconductor-engineering",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-18T08:01:34.000Z",
-      "fetchedAt": "2026-12-20T01:28:20.886Z",
+      "fetchedAt": "2026-12-20T07:07:13.010Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -708,7 +348,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
-      "id": "a45"
+      "id": "a27"
     },
     {
       "title": "China’s draft SEP rules offer alternative to litigation but with familiar hurdles",
@@ -718,7 +358,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "fetchedAt": "2026-12-20T01:28:21.518Z",
+      "fetchedAt": "2026-12-20T07:07:14.276Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -727,7 +367,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Another route to dispute resolution becomes available to patent holders and implementers, but courts will likely remain the first choice, writes GEN Law’s Ning Dong",
-      "id": "a46"
+      "id": "a28"
     },
     {
       "title": "Mercor acknowledges customers paused projects after security incident",
@@ -737,7 +377,7 @@
       "sourceId": "techcrunch",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-17T20:58:38.000Z",
-      "fetchedAt": "2026-12-20T01:28:19.429Z",
+      "fetchedAt": "2026-12-20T07:07:11.575Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -746,7 +386,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "id": "a49"
+      "id": "a31"
     }
   ]
 }
