@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T02:42:57.195Z",
+  "generatedAt": "2026-12-21T09:46:19.923Z",
   "date": "2026-12-21",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 10,
+      "articleCount": 9,
       "topHeadline": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-      "topHeadlineId": "a38",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (9 articles), Wireless Communication (1 article). A total of 10 articles were aggregated from monitored sources."
+      "topHeadlineId": "a11",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (8 articles), Wireless Communication (1 article). A total of 9 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 45,
-      "topHeadline": "Nvidia Chip Flow Into China Controversy Escalates as Republican Senators Demand Commerce Secretary Hand Over Phone, Text Records - BigGo Finance",
+      "articleCount": 15,
+      "topHeadline": "US Passes Chip Export Controls & OpenAI Agent Pursues Own Goals | Daybreak Europe 12/21/2026",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (5 articles). A total of 45 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (10 articles), market-performance (5 articles). A total of 15 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 6,
-      "topHeadline": "SIA statement on updates to the Entity List - DQ",
-      "topHeadlineId": "a27",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources."
+      "articleCount": 5,
+      "topHeadline": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+      "topHeadlineId": "a10",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 61
+  "totalArticles": 29
 }
