@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T22:53:05.908Z",
+  "generatedAt": "2026-12-21T02:42:57.192Z",
   "date": "2026-12-21",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), market-performance (1 article), Semiconductors (1 article). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), market-performance (1 article), Semiconductors (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
+        "text": "Geopolitics & Export Controls: SIA statement on updates to the Entity List DQ",
         "articleIds": [
-          "a32"
+          "a27"
         ],
         "subCategory": "geopolitics-export-controls"
       },
@@ -23,20 +23,42 @@
       {
         "text": "Semiconductors: 18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued a",
         "articleIds": [
-          "a46"
+          "a44"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
         "articleIds": [
-          "a53"
+          "a51"
         ],
         "subCategory": "wireless"
       }
     ]
   },
   "articles": [
+    {
+      "title": "SIA statement on updates to the Entity List - DQ",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXN1dnh1cW5GLXh5SmFDWmNxSm9hLXYwYnVCY2dndG5CLWk2VkZSLU9wcGoyQ0VpeWNQVlVxNjF6cUpDa3VfcS1FUFZtd1hJaFlLZDZ0d3Y4TDZXZTB1T084cFM5aWR0OGRJU2pPOFlmSlowMjFLalRfLUYxUDRkNmNOd3BlbVIyTEtXd2t6eGE4NzZjckHSAZYBQVVfeXFMTkFzdXZ4dXFuRi14eUphQ1pjcUpvYS12MGJ1QmNnZ3RuQi1pNlZGUi1PcHBqMkNFaXljUFZVcTYxenFKQ2t1X3EtRVBWbXdYSWhZS2Q2dHd2OEw2V2UwdU9POHBTOWlkdDhkSVNqTzhZZkpaMDIxS2pUXy1GMVA0ZDZjTndwZW1SMkxLV3drenhhODc2Y3JB?oc=5",
+      "description": "SIA statement on updates to the Entity List DQ",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-20T17:00:37.000Z",
+      "fetchedAt": "2026-12-21T02:42:57.128Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "DQ",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "industry-assoc"
+      ],
+      "summary": "SIA statement on updates to the Entity List DQ",
+      "id": "a27"
+    },
     {
       "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
       "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
@@ -45,7 +67,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-20T11:30:00.000Z",
-      "fetchedAt": "2026-12-20T22:53:00.328Z",
+      "fetchedAt": "2026-12-21T02:42:52.157Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -56,7 +78,7 @@
         "oem"
       ],
       "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-      "id": "a32"
+      "id": "a36"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -66,7 +88,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-19T15:00:00.000Z",
-      "fetchedAt": "2026-12-20T22:52:58.404Z",
+      "fetchedAt": "2026-12-21T02:42:50.166Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -87,7 +109,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T14:40:00.000Z",
-      "fetchedAt": "2026-12-20T22:52:57.695Z",
+      "fetchedAt": "2026-12-21T02:42:49.613Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -97,7 +119,7 @@
         "oem"
       ],
       "summary": "18, 2026 (GLOBE NEWSWIRE) -- \"System-on-a-Chip (SoC) - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global System-on-a-Chip (SoC) market was valued at US$201.1 billion in 2025 and is projected to reach US$327.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 7.2%. Market growth is supported by rising demand for high-performance, energy-efficient semiconductor solutions across consumer electronics, automotive sy",
-      "id": "a46"
+      "id": "a44"
     },
     {
       "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
@@ -107,7 +129,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T12:30:17.000Z",
-      "fetchedAt": "2026-12-20T22:52:57.695Z",
+      "fetchedAt": "2026-12-21T02:42:49.613Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -118,7 +140,7 @@
         "platform-partner"
       ],
       "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "id": "a50"
+      "id": "a48"
     },
     {
       "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
@@ -128,7 +150,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-18T10:40:56.000Z",
-      "fetchedAt": "2026-12-20T22:52:57.695Z",
+      "fetchedAt": "2026-12-21T02:42:49.613Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -138,7 +160,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysApple committed about $8. 5 billion to buy memory from Micron for its own 5G modems, with production from 2028 running past 2030.",
-      "id": "a53"
+      "id": "a51"
     }
   ]
 }
