@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T02:25:51.293Z",
+  "generatedAt": "2026-12-22T09:35:52.914Z",
   "date": "2026-12-22",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 4,
-      "topHeadline": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "topHeadlineId": "a23",
+      "topHeadline": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
+      "topHeadlineId": "a8",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 2,
       "topHeadline": "China Autonomous Driving Domain Controller and CCU Industry Report 2026: One-Chip Solutions Forecast to Reach 3.6 Million Vehicles by 2030, Profiling Desay SV, Huawei, Bosch & Other Key Players",
-      "topHeadlineId": "a49",
+      "topHeadlineId": "a24",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Infotainment & ADAS (1 article), Embodied AI & Robotics (1 article). A total of 2 articles were aggregated from monitored sources."
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 73,
-      "topHeadline": "US Congress passes strict AI chip export control legislation, Europe raises objections - Lokmat Times",
+      "articleCount": 24,
+      "topHeadline": "Chip stocks fall after House passes bill tightening AI export controls",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (70 articles), market-performance (2 articles), Supply Chain (1 article). A total of 73 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (20 articles), Supply Chain (2 articles), market-performance (2 articles). A total of 24 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 5,
+      "articleCount": 4,
       "topHeadline": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "topHeadlineId": "a23",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 5 articles were aggregated from monitored sources."
+      "topHeadlineId": "a15",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 84
+  "totalArticles": 34
 }
