@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-22T17:16:23.968Z",
+  "generatedAt": "2026-12-22T22:29:54.227Z",
   "date": "2026-12-23",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Wireless Communication (1 article). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Wireless Communication (1 article). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Semiconductors: Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprisin",
         "articleIds": [
-          "a2"
+          "a27"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Wireless Communication: A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency",
         "articleIds": [
-          "a22"
+          "a94"
         ],
         "subCategory": "wireless"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T16:33:52.000Z",
-      "fetchedAt": "2026-12-22T17:16:11.635Z",
+      "fetchedAt": "2026-12-22T22:29:47.748Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,26 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
-      "id": "a2"
+      "id": "a27"
+    },
+    {
+      "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qM0tRaV9FcWNTMEQwRWVFOHRLV0hmQ0l3S0FBT2NoNnp5LXdDWUV4dExBbE5YTWFBdUxaT0ZJcHcwQTJuZDBtS2g0ZkVTbmpYc0RhaFUyd2dmUHdpTkIwMWwwVkNBY0JyczJpdDFEeDh1YklqTExz?oc=5",
+      "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
+      "source": "Wall Street Journal",
+      "sourceId": "wsj",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-22T02:48:00.000Z",
+      "fetchedAt": "2026-12-22T22:29:52.809Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "WSJ",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
+      "id": "a79"
     },
     {
       "title": "6G Communications Optics and Optronics Report 2027-2047 Maps Opportunities in Optical RIS, Terabit Links and Passive Cooling, Profiling Qualcomm, Samsung Electronics, ZTE & 32 Other Key Players",
@@ -49,7 +68,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-21T14:38:00.000Z",
-      "fetchedAt": "2026-12-22T17:16:11.635Z",
+      "fetchedAt": "2026-12-22T22:29:47.748Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -59,7 +78,7 @@
         "oem"
       ],
       "summary": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-      "id": "a22"
+      "id": "a94"
     }
   ]
 }
