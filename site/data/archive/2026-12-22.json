@@ -1,26 +1,33 @@
 {
-  "generatedAt": "2026-12-21T19:57:59.990Z",
+  "generatedAt": "2026-12-22T02:25:51.293Z",
   "date": "2026-12-22",
   "sections": {
     "core-businesses": {
-      "generatedAt": "2026-12-21T19:57:59.987Z",
+      "generatedAt": "2026-12-22T02:25:51.290Z",
       "date": "2026-12-22",
       "section": "core-businesses",
       "sectionTitle": "Core Businesses",
       "briefing": {
-        "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Wireless Communication (1 article). A total of 3 articles were aggregated from monitored sources.",
+        "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources.",
         "keyTakeaways": [
+          {
+            "text": "Mobile Chips: With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
+            "articleIds": [
+              "a23"
+            ],
+            "subCategory": "mobile-chips"
+          },
           {
             "text": "Semiconductors: Qualcomm shares drop amid chip export control vote StreetInsider",
             "articleIds": [
-              "a11"
+              "a40"
             ],
             "subCategory": "semiconductors"
           },
           {
             "text": "Wireless Communication: A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency",
             "articleIds": [
-              "a17"
+              "a46"
             ],
             "subCategory": "wireless"
           }
@@ -28,14 +35,34 @@
       },
       "articles": [
         {
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago … Read the full story at The Verge.",
+          "source": "The Verge",
+          "sourceId": "the-verge",
+          "sourceGroup": "tech",
+          "publishedAt": "2026-12-21T21:42:20.000Z",
+          "fetchedAt": "2026-12-22T02:25:40.069Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "mobile-chips",
+          "subLabel": "Mobile Chips",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago … Read the full story at The Verge.",
+          "id": "a23"
+        },
+        {
           "title": "Qualcomm shares drop amid chip export control vote - StreetInsider",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVZPTU0tejJkckNsVDBQVHlZcEZQZDFabTY5eHRaeEUtaGViTGtWVXd3RGZid21adVBYdkxhRjQybVdveWo0NjZYWkt5YzF4bWpHelEtVFV1elZvTWZpay11QkU2QUtYN3BPdHBVQWxlSlZOSGdoUE5uWlRUajhZTHdvTThzc21ZOFFKQ1NkM2NJUE9zTGxvbkRZbFZVRnNBam5NdktKTQ?oc=5",
           "description": "Qualcomm shares drop amid chip export control vote StreetInsider",
           "source": "Geopolitics",
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T15:25:17.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "publishedAt": "2026-12-21T15:26:37.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "StreetInsider",
           "section": "core-businesses",
@@ -44,7 +71,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Qualcomm shares drop amid chip export control vote StreetInsider",
-          "id": "a11"
+          "id": "a40"
         },
         {
           "title": "6G Communications Optics and Optronics Report 2027-2047 Maps Opportunities in Optical RIS, Terabit Links and Passive Cooling, Profiling Qualcomm, Samsung Electronics, ZTE & 32 Other Key Players",
@@ -54,7 +81,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T14:38:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.001Z",
+          "fetchedAt": "2026-12-22T02:25:39.572Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "wireless",
@@ -64,7 +91,7 @@
             "oem"
           ],
           "summary": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-          "id": "a17"
+          "id": "a46"
         },
         {
           "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
@@ -74,7 +101,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-19T21:08:12.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.001Z",
+          "fetchedAt": "2026-12-22T02:25:39.572Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -82,12 +109,12 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate.",
-          "id": "a68"
+          "id": "a79"
         }
       ]
     },
     "ip-legal": {
-      "generatedAt": "2026-12-21T19:57:59.987Z",
+      "generatedAt": "2026-12-22T02:25:51.290Z",
       "date": "2026-12-22",
       "section": "ip-legal",
       "sectionTitle": "IP & Legal",
@@ -98,7 +125,7 @@
       "articles": []
     },
     "growth-areas": {
-      "generatedAt": "2026-12-21T19:57:59.987Z",
+      "generatedAt": "2026-12-22T02:25:51.290Z",
       "date": "2026-12-22",
       "section": "growth-areas",
       "sectionTitle": "Growth Areas",
@@ -108,14 +135,14 @@
           {
             "text": "Infotainment & ADAS: A mandatory L3 safety standard takes effect in July 2027 as Li Auto, XPeng and BYD scale self-developed chips and Qualcomm, Horizon Robotics and Black Sesame cockpit-driving platforms enter production",
             "articleIds": [
-              "a19"
+              "a49"
             ],
             "subCategory": "in-vehicle-infotainment-adas"
           },
           {
             "text": "Embodied AI & Robotics: General-purpose embodied AI robot shipments are set to rise from about 13,000 in 2025 to over 50,000 in 2026, as chipmakers bundle processors, toolchains and joint-control MCUs and buyers weigh perfor",
             "articleIds": [
-              "a20"
+              "a50"
             ],
             "subCategory": "embodied-ai-robotics"
           }
@@ -130,7 +157,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T14:19:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.001Z",
+          "fetchedAt": "2026-12-22T02:25:39.572Z",
           "fetchStrategy": "rss",
           "section": "growth-areas",
           "subCategory": "in-vehicle-infotainment-adas",
@@ -138,7 +165,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "A mandatory L3 safety standard takes effect in July 2027 as Li Auto, XPeng and BYD scale self-developed chips and Qualcomm, Horizon Robotics and Black Sesame cockpit-driving platforms enter production.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Autonomous Driving Domain Controller and Central Computing Unit (CCU) Industry Report, 2026\" has been added to ResearchAndMarkets.com's offering. China's Autonomous Driving Domain Controller Market Accelerates One-Chip CCU Adoption China's passenger vehicl",
-          "id": "a19"
+          "id": "a49"
         },
         {
           "title": "Embodied AI Main Control SoC Report 2026: Robot Shipments to Exceed 50,000 Units as Full-Stack Chip Platforms Emerge, Profiling NVIDIA, Qualcomm, SemiDrive & 23 Other Key Players",
@@ -148,7 +175,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T14:13:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.001Z",
+          "fetchedAt": "2026-12-22T02:25:39.572Z",
           "fetchStrategy": "rss",
           "section": "growth-areas",
           "subCategory": "embodied-ai-robotics",
@@ -156,51 +183,131 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "General-purpose embodied AI robot shipments are set to rise from about 13,000 in 2025 to over 50,000 in 2026, as chipmakers bundle processors, toolchains and joint-control MCUs and buyers weigh performance per watt.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Embodied AI (Humanoid Robot) Main Control SoC Research Report, 2026\" has been added to ResearchAndMarkets.com's offering. Embodied AI Chip Market Shifts Toward Full-Stack Platforms as Robot Computing Demand Accelerates According to the report",
-          "id": "a20"
+          "id": "a50"
         }
       ]
     },
     "macro-environment": {
-      "generatedAt": "2026-12-21T19:57:59.987Z",
+      "generatedAt": "2026-12-22T02:25:51.290Z",
       "date": "2026-12-22",
       "section": "macro-environment",
       "sectionTitle": "Macro",
       "briefing": {
-        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (61 articles), Supply Chain (1 article), market-performance (1 article). A total of 63 articles were aggregated from monitored sources.",
+        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (70 articles), market-performance (2 articles), Supply Chain (1 article). A total of 73 articles were aggregated from monitored sources.",
         "keyTakeaways": [
           {
-            "text": "Geopolitics & Export Controls: Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+            "text": "Geopolitics & Export Controls: US Congress passes strict AI chip export control legislation, Europe raises objections Lokmat Times",
             "articleIds": [
               "a1"
             ],
             "subCategory": "geopolitics-export-controls"
           },
           {
-            "text": "Supply Chain: SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhi",
+            "text": "market-performance: Semiconductor Export Control Bill Passes...South Korean Stocks Expected to Open Lower [Good Morning Stock Market] 아시아경제",
             "articleIds": [
-              "a10"
-            ],
-            "subCategory": "supply-chain"
-          },
-          {
-            "text": "market-performance: Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm,",
-            "articleIds": [
-              "a66"
+              "a11"
             ],
             "subCategory": "market-performance"
+          },
+          {
+            "text": "Supply Chain: SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhi",
+            "articleIds": [
+              "a39"
+            ],
+            "subCategory": "supply-chain"
           }
         ]
       },
       "articles": [
         {
-          "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-          "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-          "source": "CNBC",
-          "sourceId": "cnbc",
+          "title": "US Congress passes strict AI chip export control legislation, Europe raises objections - Lokmat Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0swTF9RbnVLYlV2MGp2VUlHUWRjNjluYzZDM2VYalBGaXNtRzhKQ2RRdTIyZUpMSkg4cGlsQVNJekhMZGNBeUQzMGdNRDlyd0FZMVVETzZtWk80X2RPc1pBUUNzbkZoSnE2RFp1STJKN3NjTWw5Wmx6ZnNaTms3Z1pFbWxsX29HeTRrSjlpMUR4LXVUWGFZSFNqMkh5WDdkUHZRYXByUTQtcXl3c1ZLOTk0ZlJadjJuX0k5YTdmbkdtbTF4c1VIZHVKVzjSAdIBQVVfeXFMUGJRd2FrdkxZckNvUE9DZks2QS1aVExoaFY5Umljc3RWWGxuSGNMZjhUbHZiLUNrMHlzbGNRcTQyN3p0VXZ5TmdKMXo0ckhnR1BYOFdIb3kwRTJ4NEVaRnB1QmJhQVo3WW5HMUo2LS1pRmpnOWFGWGMtaXNrLTh4VXhtSkp6S3ZESl9VZ3V1MXZZR0VpUFhhS1huSjJwdHJudmtvRzUxZXlobS1KaXVuYW1vS2k5M3RiMlhySnBJZEhhU0dHNTVxd0dnNURRSDNVaHln?oc=5",
+          "description": "US Congress passes strict AI chip export control legislation, Europe raises objections Lokmat Times",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
           "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T19:56:26.000Z",
-          "fetchedAt": "2026-12-21T19:57:50.968Z",
+          "publishedAt": "2026-12-22T01:28:45.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Lokmat Times",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "US Congress passes strict AI chip export control legislation, Europe raises objections Lokmat Times",
+          "id": "a1"
+        },
+        {
+          "title": "US Congress passes legislation aimed at strict AI Chip export control, Europe raises objections - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNmQ5bFhYUnV5U19FUEZDLXF6bWVBOGRSSFNxeXF1dTNkNFJpbUpWV2J2dlFRSkM0VHZYZTFKREJYVVNLWGw1OWJPT001akZtX0RBZklOckl0bU5NMGZpTE9Ud2NGT2tucFBCQ2R5M3daZjUxUmwyUmhLSlVrbnJLV092U3cyNDZSODV3d0VFREZ1c3V2cXpTc3NrU2NRVnVXVlJtRjQ4dDJKa0lDTldMZ0pjNUd3Z1BoVFJFMFJVYjhxSHJvd0xMUlVNTld4WTFHc3BjZjV6N3FFa29KN0dv?oc=5",
+          "description": "US Congress passes legislation aimed at strict AI Chip export control, Europe raises objections ANI News",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-22T01:28:00.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "ANI News",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "US Congress passes legislation aimed at strict AI Chip export control, Europe raises objections ANI News",
+          "id": "a2"
+        },
+        {
+          "title": "House Passes Chip Export Control Bill by Unanimous Vote - Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWEp3ZG10YXdJMXRscUVYZVg4TU04OWFseUVfa0FjQWRlbHN3Nzk1RW5EbU1XR0xCTG9sWTBsWWZPNjJXYzh5MGduamppRkkwMDlNRDhFbUxuRFlZSjYzNUEzV3BTdEdDQmVESC05dzY4aDA1VWFMUGZzUE9BRXN4RHpTRVFCem5hTWtWRV9CbVBtOG5TM2w0VmRjOWpuNWZWdWw4M0xJRHl1M0U?oc=5",
+          "description": "House Passes Chip Export Control Bill by Unanimous Vote Gizmodo",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-22T01:25:16.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.195Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Gizmodo",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "House Passes Chip Export Control Bill by Unanimous Vote Gizmodo",
+          "id": "a3"
+        },
+        {
+          "title": "Opinion | The national security chip - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkVpNXJtcXExQWlGM3liZlBrRks3aWtqNjhtWFJ3ZmdNNnpLYS13V1JJQVY5YWM2NEI2MmFBbFhaUm00OHJQUXpOdFB5eDRzSjUxWmlkRnRpOG9XR3VaanEwLXlPMjlISWtFZS0taUxRNzhMQTktZ0d0Vko5V3pYRWtfNnctMG9vNEQwSlZyMEN4OXhtQlRvd2FSQTBqWFE1dnlTdGRNdDc2eTRReWZ1TA?oc=5",
+          "description": "Opinion | The national security chip The Washington Post",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-22T01:19:16.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "The Washington Post",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Opinion | The national security chip The Washington Post",
+          "id": "a4"
+        },
+        {
+          "title": "China Warns Against AI ‘Silicon Curtain’ as US Prepares More Curbs",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video",
+          "description": "US Congress has passed tougher restrictions on China’s ability to access artificial intelligence chips and advanced chipmaking equipment, sending to President Donald Trump a measure that marks a major escalation of US export controls in a move that risks reprisal by Beijing. Bloomberg’s Minmin Low has more. (Source: Bloomberg)",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-22T01:13:49.000Z",
+          "fetchedAt": "2026-12-22T02:25:39.530Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -208,8 +315,465 @@
           "subLabel": "Geopolitics & Export Controls",
           "competitors": [],
           "stakeholders": [],
-          "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-          "id": "a1"
+          "summary": "US Congress has passed tougher restrictions on China’s ability to access artificial intelligence chips and advanced chipmaking equipment, sending to President Donald Trump a measure that marks a major escalation of US export controls in a move that risks reprisal by Beijing. Bloomberg’s Minmin Low has more.",
+          "id": "a5"
+        },
+        {
+          "title": "Senate Passes Chip Export Control Legislation, Sends Package to House - HotAir",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXRkT1labDRqNHR6a2xraEJGenBqWFJNUUdBUVNRZ0VXZXpqYmMtR1c1U3BIaXdaT3hTeDhkanJ6U0ZiVkZyLTJ4MkFDeXRjcU5xdmwwRXFacGczcndiYWozZ0xiNDNId3Z2eVFxZkk2QlZobWttVU5uMmRWa0xnOVdTMjgzQmtQX2ZxdVpacm0zZGo3M1FNVVhDbGhDVktsWVdJOWE4R01oV3c0V2J3LTM3NGFpZGlI?oc=5",
+          "description": "Senate Passes Chip Export Control Legislation, Sends Package to House HotAir",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-22T01:00:00.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "HotAir",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Senate Passes Chip Export Control Legislation, Sends Package to House HotAir",
+          "id": "a6"
+        },
+        {
+          "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+          "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+          "description": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+          "source": "Financial Times",
+          "sourceId": "ft",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-22T00:55:14.000Z",
+          "fetchedAt": "2026-12-22T02:25:39.994Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+          "id": "a7"
+        },
+        {
+          "title": "U.S. House Passes Chip Export Control Bill 331-0, Sends It to Trump for Signature - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZG9HQjlBdXpMYXRYYVVTcGVJX1RyZHZmNmtoOUxpeHE2OThiMHBpUjRRY0RBODNnM2NYZHZvbjk5RF94ZmV4VkpDTzE3eXZxNVRaaEV6QlA2Y2dnX2k4bDR5U0duVkZZMzNQRHVoMW9zamgzVGc?oc=5",
+          "description": "U.S. House Passes Chip Export Control Bill 331-0, Sends It to Trump for Signature BigGo Finance",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-22T00:05:00.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "BigGo Finance",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "House Passes Chip Export Control Bill 331-0, Sends It to Trump for Signature BigGo Finance",
+          "id": "a8"
+        },
+        {
+          "title": "U.S. Semiconductor Export Control Bill Passes Unanimously... Will Trump Veto? - 아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Tmc2aDRaRm5lZGVYdGVYUEhlRWFoOUdZRmxMU1NOVmlmaHhjNTRHNEtnSVdNZC1jMm1ER2VlLXRBV1ZlN3ZLYkktcXc1cmRibGw2SVJ3WnFfTzlQMTdzSWhvYms?oc=5",
+          "description": "U.S. Semiconductor Export Control Bill Passes Unanimously... Will Trump Veto? 아시아경제",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T23:52:56.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "아시아경제",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Semiconductor Export Control Bill Passes Unanimously...",
+          "id": "a9"
+        },
+        {
+          "title": "U.S. Passes Export Control Modernization Act Targeting China's AI and Semiconductors - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUdyQnhvNWtIeTJJOEFKZVdHOEtXQXgxbkJDRktaSDhxYnRzU1hoNmhQS0J2bjdObmExa05nTE1HSlNUVGFqbnJpUHBwWGZnemt6dWhIS0lPREdzOXF3NTlnTjNkMVVxeHROM1hZY0hfcloxSm9HVmpZdFJJZnQ1WnhCdDlQenc4?oc=5",
+          "description": "U.S. Passes Export Control Modernization Act Targeting China's AI and Semiconductors 조선일보",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T23:21:42.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "조선일보",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Passes Export Control Modernization Act Targeting China's AI and Semiconductors 조선일보",
+          "id": "a10"
+        },
+        {
+          "title": "U.S. Semiconductor Export Control Bill Passes...South Korean Stocks Expected to Open Lower [Good Morning Stock Market] - 아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTWdXXzFFYlVwckpXM1RPSFgtN3N5M1FwQXdfWjlqYTNpeEVwaThMX1Uwc1lLWGhZQlFMbUd2M3ZOUXpzZ3lZQXhWQVUyN3FYOGNKT0RsS2J1dnFoRHdWaXQ5R0Q?oc=5",
+          "description": "U.S. Semiconductor Export Control Bill Passes...South Korean Stocks Expected to Open Lower [Good Morning Stock Market] 아시아경제",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T23:19:13.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "아시아경제",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "market-performance",
+          "subLabel": "market-performance",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Semiconductor Export Control Bill Passes...South Korean Stocks Expected to Open Lower [Good Morning Stock Market] 아시아경제",
+          "id": "a11"
+        },
+        {
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak … Read the full story at The Verge.",
+          "source": "The Verge",
+          "sourceId": "the-verge",
+          "sourceGroup": "tech",
+          "publishedAt": "2026-12-21T23:05:26.000Z",
+          "fetchedAt": "2026-12-22T02:25:40.069Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak … Read the full story at The Verge.",
+          "id": "a12"
+        },
+        {
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+          "description": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times.",
+          "source": "EE Times",
+          "sourceId": "eetimes",
+          "sourceGroup": "semiconductor",
+          "publishedAt": "2026-12-21T23:00:00.000Z",
+          "fetchedAt": "2026-12-22T02:25:40.209Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times.",
+          "id": "a13"
+        },
+        {
+          "title": "What’s in the US Congress’s new AI chip export control legislation? - The Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUVSVG5TNF9ZRWxuNzZfRUUzZ2hYc050TC1xeG1vd3d5Q0NoX1RRN2dFU2tLM2hkTUFIQWZMdHh0c0xIOG0zNkFLd3JGaHl3X0hXMGZSZHNGalJ4ajlnUElQTjlQdkZZNndXOGxmWFlpSmZxNGk2Nl9rTk1hZm9IclNLSXNIZWI3bzNjNkhtRnZrYkxuT09DRlJrYXNqcUlYdG9FeF8xRm1sN0g1?oc=5",
+          "description": "What’s in the US Congress’s new AI chip export control legislation? The Business Standard",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T22:49:01.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "The Business Standard",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "What’s in the US Congress’s new AI chip export control legislation? The Business Standard",
+          "id": "a14"
+        },
+        {
+          "title": "House passes AI export control bills 331-0 after Nvidia scandal - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQkZHZkNiQjN6YUdJdDV1RXlDaUExQU5NLXlCMkdtRC1lZEVnc2dmamhNTnJvWU1fSkNzcmkzUW0xck5ManI2TEY2dzVLNWtiZTQwNkpfbUJNZkJUcnVjVGt4SzY4R2x0R1BpTE1aaXNGdmtPdU5MSXZnaVFYbFBaWG9rYXpSc1hMRzBxY1ZSUWF4bVBJS0tj?oc=5",
+          "description": "House passes AI export control bills 331-0 after Nvidia scandal news.lavx.hu",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T22:45:38.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "news.lavx.hu",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "House passes AI export control bills 331-0 after Nvidia scandal news.lavx.hu",
+          "id": "a15"
+        },
+        {
+          "title": "US Congress sends Trump sweeping chip export control bill targeting China - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaVcxNjdfb0FpS2xWMUxucWlZaExYME10cmdHeWxuOU9iUmJCakI3ellwQkZxNWFDaTlYMzhXVDJ1alhyd0JXWFdYQW96MWEydE9QY2Y5Z2k0VlNieklnSXN3X1QwVUtRVXVVSzR6WF93ODZfT0FsZ0dpejZjcmcycDE2RjFoQVdNRDMwVmFDMHVyOFBXb2xCUmlGcVFXUlN0TkxWQ0laMkdZTUNnTEUydGQ5Qm1NR2Nvd01rSUtvXzF0eEpEemxCdkpGbF9ickNWVHBwQlZENzJSdzRPVE9JOdIB4AFBVV95cUxNbjQ1OEI5d3YtTHpXWTN3dG5GQkpvZEZPQ3hqMGRpRVJCY2FhSXBWWUlOaVQtdnk5TEtaYlh5SU03Z21ZTV9ZNmVBN1NrYzZCenplYzVnem01SFJiTF9hbFk4RkdvQ0FPNGFpazU2Nnh0REtaUzJfal9BRzV3VTdPT0thMURVZzJnU0ROUXBtM1FvVXBnTnJoaV8xbjROSUkwYkRZSDVfTjBHQ3huY0RYM2x0MFZFLWtfNUtoVGRSU0F3cHdwVTFqcFBaeXN5RTFxbVdRN1BYcTJDQ25fOWNsdQ?oc=5",
+          "description": "US Congress sends Trump sweeping chip export control bill targeting China South China Morning Post",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T22:41:37.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "South China Morning Post",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "US Congress sends Trump sweeping chip export control bill targeting China South China Morning Post",
+          "id": "a16"
+        },
+        {
+          "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2J5ZUUySVhaU3VQVDd2TEgyb29Dc1A1Z1NyN3cwTlczMEgyNmF1RFBBblNpM3QzT2c3Z21JT0NiTHI0eEJMam9NTm8wVTAwdmtSWHBtaFF1cWNSd0QzbERVeUNueXRCLTk0UmtsUk1pdWRrX0ZoUGQyQ1hQTk1qQTlMVktsdk42eTZ0ZlJHNkpTZFNiTFRmZjQ5XzA0UnNmR0HSAacBQVVfeXFMTk51d1RYODZ0WUJ0QkRzekxyTWNlVl9UbUlhU05NWER3TzczZzdZZUpOTEtTb0RJTlZCU29peGkwM0tTOWNfYXQyclk2Yk1HaWlWT1J4ZFdld1ZjVzBwZjhXdWk0N1h0SS1wel9lcGtDaG9uei0wMHRsMmpBaFgwZHpiZ053Uk9sRmh6aFRmamhucXJqdm5TSnlQV2N2TUQ3SUJzT1BQck0?oc=5",
+          "description": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings ABC News - Breaking News, Latest News and Videos",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T22:41:20.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.195Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "ABC News - Breaking News, Latest News and Videos",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings ABC News - Breaking News, Latest News and Videos",
+          "id": "a17"
+        },
+        {
+          "title": "House unanimously passes chip export control package after Senate does the same - AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oYnFzZ0t4ZWRzMmdUcDlaRlNILWwzdE0yTWVQdVQxRDZGb2pOS0xsR0dfTXJoS2E1RXRmOXlpSDVFbjJsY2llQk5SSTBFRUprdWJDZGdQUTBPMzhsOWlRMV9TRG1tTE5MTS1HbXFDbFU4ZmpFdjRFOVFFSG1GQQ?oc=5",
+          "description": "House unanimously passes chip export control package after Senate does the same AOL.com",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T22:26:54.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "AOL.com",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "House unanimously passes chip export control package after Senate does the same AOL.com",
+          "id": "a18"
+        },
+        {
+          "title": "How could new US chip export restrictions reshape the global technology rivalry? - Latest news from Azerbaijan",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDJNRnM3SHJqSm9udy1JejlJdEZEazEzazhBTUV3T2pUS2VtTWE3QzJMZGxQVVV6SEoxaVVSaFZ2TjluMmhNTmdzejctX1VxRUtzMGhuUVlmMTRDNEl5NFc1dFZtMHk0LVUtSEI4SUhWcF9OQnVPZXN1dU8xZ0d5MmZVX2tkWjQzSDhpUlc5dHhOMm9PdVoyMHByclB1bjFES2c?oc=5",
+          "description": "How could new US chip export restrictions reshape the global technology rivalry? Latest news from Azerbaijan",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T22:26:10.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Latest news from Azerbaijan",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "How could new US chip export restrictions reshape the global technology rivalry? Latest news from Azerbaijan",
+          "id": "a19"
+        },
+        {
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T22:08:11.000Z",
+          "fetchedAt": "2026-12-22T02:25:39.452Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+          "id": "a20"
+        },
+        {
+          "title": "Castor Votes to Strengthen National Security, Crack Down on Chip Exports to China in Ongoing NVIDIA Scandal - U.S. Representative Kathy Castor (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SYlA1UU5nUUw1SmlxZldVYUoxSmg5T2ZxZWVvN19UZ3hEeVRaZ01BQUYtUEV6LU9iY2czemF6NzNyQ3NrZ2UzUXNXQU1VTmVHSEFTUlViZ1M2eDJ1dWhHNFFXbUs3MVl6YnhBMHZMVVl1ZkpKZGc?oc=5",
+          "description": "Castor Votes to Strengthen National Security, Crack Down on Chip Exports to China in Ongoing NVIDIA Scandal U.S. Representative Kathy Castor (.gov)",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T21:55:39.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.195Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "U.S. Representative Kathy Castor (.gov)",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Castor Votes to Strengthen National Security, Crack Down on Chip Exports to China in Ongoing NVIDIA Scandal U.S. Representative Kathy Castor (.gov)",
+          "id": "a21"
+        },
+        {
+          "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal - Yahoo News Canada",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FZ0xNenZFaWJrbTVwUmhteW9oWWJiQ3Rubl9FWV9jUFFnV0JRUHdpTEZYMUh6R2xUTTJaMnBGMXBFdTJsbWVQcFlGYl91RnlNX3lUTEplOVNKTzVBallhNkV2UVZRODVzRVFydFN2ZVJfVi1nOXVTOVFRLV93U1E?oc=5",
+          "description": "US Congress passes AI chip export control legislation in wake of Nvidia scandal Yahoo News Canada",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T21:52:10.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Yahoo News Canada",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "US Congress passes AI chip export control legislation in wake of Nvidia scandal Yahoo News Canada",
+          "id": "a22"
+        },
+        {
+          "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5",
+          "description": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk Yahoo Finance",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T21:40:17.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Yahoo Finance",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk Yahoo Finance",
+          "id": "a24"
+        },
+        {
+          "title": "SIA Statement on Congressional Passage of Semiconductor Export Control Legislation - Semiconductor Industry Association | SIA",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFdZU2poWENIbWctaFFrQWJrUTZEdkFwT0xoMDViMndIeFNTcXgxc1djYXE4OUhJbU92NFdaTGNsWGh2TDZZbmdpTzJlNHByX05hc0ZnOVdaZmJUZ1pVdDNIaWQ5ajZQOUxkWTRWbm9PSGZ5NDZURzU0bmZqRWlhbWVrVklaZ2p2QjNHN3pwelQ1ZW5aeFFOVHNTM3ZzbXU1RUZSdzlrUU1PLXZKbm5CUXpPNGU?oc=5",
+          "description": "SIA Statement on Congressional Passage of Semiconductor Export Control Legislation Semiconductor Industry Association | SIA",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T21:38:09.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Semiconductor Industry Association | SIA",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "industry-assoc"
+          ],
+          "summary": "SIA Statement on Congressional Passage of Semiconductor Export Control Legislation Semiconductor Industry Association | SIA",
+          "id": "a25"
+        },
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "source": "TechCrunch",
+          "sourceId": "techcrunch",
+          "sourceGroup": "tech",
+          "publishedAt": "2026-12-21T21:35:40.000Z",
+          "fetchedAt": "2026-12-22T02:25:39.412Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "id": "a26"
+        },
+        {
+          "title": "After Nvidia scandal, Congress tightens chip export control laws - Washington Times",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaloyRWlMYmRVQS1QQ2JoM0I4UXJkb3A4bGpzOEpQVnR5Z3BqNHJ1a2dqUG9JMU9oZWZWYmk5UG4tQ0taQkNhRHhxSXg3elFCYlFnbHhpZHdkWm5DU1BnVGtOR2diZVQ1TDRnUnpTTG1zX0VZa1dGYnlHOVBVaDAzbXlnbjVEUWdmMmpIZ2dmSnR6SjFwVGZpZ0tIMFIxWXJKTlBqTUk1eURyQjA?oc=5",
+          "description": "After Nvidia scandal, Congress tightens chip export control laws Washington Times",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T21:11:06.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Washington Times",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "After Nvidia scandal, Congress tightens chip export control laws Washington Times",
+          "id": "a27"
+        },
+        {
+          "title": "Congress tightens chip export control laws in wake of Nvidia scandal - Washington Times",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SdXR0bkhNRGFEVENGOExkWmZad1dUMGI5SHVWZ1N5c3pjTHBsTXhSMzRDak9WVkVucmRpenV1dmZhcGV2ZzE3WXVPUVVwcXNSQlZURmpsZ1BIWU9fcDkwWWZkTlFneXdXTzB1dDdGMU5SUnFHblVzTEEzSWN3QQ?oc=5",
+          "description": "Congress tightens chip export control laws in wake of Nvidia scandal Washington Times",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T21:11:06.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Washington Times",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Congress tightens chip export control laws in wake of Nvidia scandal Washington Times",
+          "id": "a28"
+        },
+        {
+          "title": "House poised to pass Senate-approved chip export control bill - qz.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTNiNTUwOC1ham9yRGNRY2RaSVlVUF9rWWN2b0tmR1R6czV0cmd6c1ltY3RXMmpCZFVrbEkxdjFyaHMweG5xNHk3emx4RTllNE5LakRmT3hfQk5WUGhvVENsY0FhLXRkcDJNTGFJQ01fUnpEeHI0N0FMOFlLY0E1STZad0paN2M?oc=5",
+          "description": "House poised to pass Senate-approved chip export control bill qz.com",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T20:48:45.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "qz.com",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "House poised to pass Senate-approved chip export control bill qz.com",
+          "id": "a29"
         },
         {
           "title": "Watch House Expects to Pass Chip Export Control Bill - Bloomberg.com",
@@ -219,7 +783,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T19:40:28.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.903Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Bloomberg.com",
           "geopoliticalBypass": true,
@@ -229,7 +793,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Watch House Expects to Pass Chip Export Control Bill Bloomberg.com",
-          "id": "a2"
+          "id": "a30"
         },
         {
           "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
@@ -239,7 +803,7 @@
           "sourceId": "bloomberg",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T19:30:44.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.088Z",
+          "fetchedAt": "2026-12-22T02:25:39.531Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -248,7 +812,26 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Anthropic PBC is releasing two new artificial intelligence models that are meant to be better at complex business tasks without costing more, part of the company’s bid to keep ahead of rivals following its blockbuster public listing.",
-          "id": "a3"
+          "id": "a31"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa … Read the full story at The Verge.",
+          "source": "The Verge",
+          "sourceId": "the-verge",
+          "sourceGroup": "tech",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "fetchedAt": "2026-12-22T02:25:40.069Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa … Read the full story at The Verge.",
+          "id": "a32"
         },
         {
           "title": "'Can't Let China Win': After Nvidia Scandal, Trump's AI Chip Export Control Benefits India? Vantage - Firstpost",
@@ -258,7 +841,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T18:09:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Firstpost",
           "geopoliticalBypass": true,
@@ -268,7 +851,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "'Can't Let China Win': After Nvidia Scandal, Trump's AI Chip Export Control Benefits India?",
-          "id": "a4"
+          "id": "a33"
         },
         {
           "title": "In apparent first, Hague District Court applies ECJ’s BSH ruling to Chinese patents: asserts jurisdiction over infringement in China and even validity",
@@ -278,7 +861,7 @@
           "sourceId": "ip-fray",
           "sourceGroup": "ip",
           "publishedAt": "2026-12-21T17:59:43.000Z",
-          "fetchedAt": "2026-12-21T19:57:56.216Z",
+          "fetchedAt": "2026-12-22T02:25:49.509Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -287,47 +870,47 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Applying BSH in a dispute between two Dutch companies, the Hague District Court has seen no jurisdictional obstacle to enjoining manufacturing in China or even assessing Chinese patents’ validity despite pending invalidation proceedings there.",
-          "id": "a5"
+          "id": "a34"
         },
         {
-          "title": "House to vote on Senate-passed chip export control package - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2J5ZUUySVhaU3VQVDd2TEgyb29Dc1A1Z1NyN3cwTlczMEgyNmF1RFBBblNpM3QzT2c3Z21JT0NiTHI0eEJMam9NTm8wVTAwdmtSWHBtaFF1cWNSd0QzbERVeUNueXRCLTk0UmtsUk1pdWRrX0ZoUGQyQ1hQTk1qQTlMVktsdk42eTZ0ZlJHNkpTZFNiTFRmZjQ5XzA0UnNmR0HSAacBQVVfeXFMTk51d1RYODZ0WUJ0QkRzekxyTWNlVl9UbUlhU05NWER3TzczZzdZZUpOTEtTb0RJTlZCU29peGkwM0tTOWNfYXQyclk2Yk1HaWlWT1J4ZFdld1ZjVzBwZjhXdWk0N1h0SS1wel9lcGtDaG9uei0wMHRsMmpBaFgwZHpiZ053Uk9sRmh6aFRmamhucXJqdm5TSnlQV2N2TUQ3SUJzT1BQck0?oc=5",
-          "description": "House to vote on Senate-passed chip export control package ABC News - Breaking News, Latest News and Videos",
+          "title": "Senate Unanimously Approves Three Export-Control Bills After Nvidia Chips Reach China: 34 outlets compared - NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaHhHU3pPU1lzazN2RkpKbzNRNGZweDNIY3VxQk15OEJXbWswakdQb1dGRlM5dUM2U2Y1WE9IMUgxYmZud2F4SHM3ci1iME0xWTJrYmR5R0s1YTJwcEdIUk82c3ZyYURCVlJPN0x2RVBNNUZHRmhESkxzMnc2WEpqU2xTeDFGdWdwRnRXdEM1bWVhbGxRSk1RVXp3X1VNSFJOLXFKWXBIYnZOMW5yTmg4MmZnRUlrRnQxWmJHOEVlOVJ3VzhxUDY1TVQ0Q1pLRTFSa29Rek5INzdZVWpu?oc=5",
+          "description": "Senate Unanimously Approves Three Export-Control Bills After Nvidia Chips Reach China: 34 outlets compared NewsCord",
           "source": "Geopolitics",
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T17:26:55.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.903Z",
+          "publishedAt": "2026-12-21T16:15:58.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
-          "googleNewsSource": "ABC News - Breaking News, Latest News and Videos",
+          "googleNewsSource": "NewsCord",
           "geopoliticalBypass": true,
           "section": "macro-environment",
           "subCategory": "geopolitics-export-controls",
           "subLabel": "Geopolitics & Export Controls",
           "competitors": [],
           "stakeholders": [],
-          "summary": "House to vote on Senate-passed chip export control package ABC News - Breaking News, Latest News and Videos",
-          "id": "a6"
+          "summary": "Senate Unanimously Approves Three Export-Control Bills After Nvidia Chips Reach China: 34 outlets compared NewsCord",
+          "id": "a35"
         },
         {
-          "title": "U.S. Passes Export Control Modernization Act Targeting China - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUdyQnhvNWtIeTJJOEFKZVdHOEtXQXgxbkJDRktaSDhxYnRzU1hoNmhQS0J2bjdObmExa05nTE1HSlNUVGFqbnJpUHBwWGZnemt6dWhIS0lPREdzOXF3NTlnTjNkMVVxeHROM1hZY0hfcloxSm9HVmpZdFJJZnQ1WnhCdDlQenc4?oc=5",
-          "description": "U.S. Passes Export Control Modernization Act Targeting China 조선일보",
+          "title": "US entity list adds three Japanese AI firms, including Nvidia-backed Ubitus - Tech Edition",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTJDaDNGelJKZW40bW5GMHdmcnJJUmZSeDF1T0VBeGlBUDdoTXdqWEdBbTFsR091RVhoSE93dVZITnM4RmQyRF9GUm9ReldpcHFwRXREOXg1UkROSTNOZWhEZ0hUeExQa3BOZHRVNXRJcENnb05KRGcxNWNVLS01Y1BhZGd6NW9UdXpTRG15YmtEU2REc25LOThtYkw1WGM?oc=5",
+          "description": "US entity list adds three Japanese AI firms, including Nvidia-backed Ubitus Tech Edition",
           "source": "Geopolitics",
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T15:52:36.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "publishedAt": "2026-12-21T16:03:57.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
-          "googleNewsSource": "조선일보",
+          "googleNewsSource": "Tech Edition",
           "geopoliticalBypass": true,
           "section": "macro-environment",
           "subCategory": "geopolitics-export-controls",
           "subLabel": "Geopolitics & Export Controls",
           "competitors": [],
           "stakeholders": [],
-          "summary": "Passes Export Control Modernization Act Targeting China 조선일보",
-          "id": "a7"
+          "summary": "US entity list adds three Japanese AI firms, including Nvidia-backed Ubitus Tech Edition",
+          "id": "a36"
         },
         {
           "title": "AMD shares slip as House prepares AI chip export control vote - StreetInsider",
@@ -336,8 +919,8 @@
           "source": "Geopolitics",
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T15:40:56.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "publishedAt": "2026-12-21T15:44:38.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "StreetInsider",
           "geopoliticalBypass": true,
@@ -347,7 +930,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "AMD shares slip as House prepares AI chip export control vote StreetInsider",
-          "id": "a8"
+          "id": "a37"
         },
         {
           "title": "Nvidia Chip Smuggling Scandal Makes Odd Bedfellows as Senate Rushes Through Bipartisan Export Control Package - Talking Points Memo",
@@ -357,7 +940,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T15:32:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Talking Points Memo",
           "geopoliticalBypass": true,
@@ -367,7 +950,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Nvidia Chip Smuggling Scandal Makes Odd Bedfellows as Senate Rushes Through Bipartisan Export Control Package Talking Points Memo",
-          "id": "a9"
+          "id": "a38"
         },
         {
           "title": "Link the Supply Chain for Shared Resilience",
@@ -377,7 +960,7 @@
           "sourceId": "eetimes",
           "sourceGroup": "semiconductor",
           "publishedAt": "2026-12-21T15:30:45.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.594Z",
+          "fetchedAt": "2026-12-22T02:25:40.209Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -386,7 +969,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events. Discussions spanned industry trends shaped by AI, efforts to rebuild supply chain resilience, and […] The post Link the Supply Chain for Shared Resilience appeared first on EE Times.",
-          "id": "a10"
+          "id": "a39"
         },
         {
           "title": "Smarter Chip for A Clearer View Ahead",
@@ -396,7 +979,7 @@
           "sourceId": "eetimes",
           "sourceGroup": "semiconductor",
           "publishedAt": "2026-12-21T15:15:20.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.594Z",
+          "fetchedAt": "2026-12-22T02:25:40.209Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -405,7 +988,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, technical exchanges, high-level industry summits, and specialist forums. It gathers global expertise to explore […] The post Smarter Chip for A Clearer View Ahead appeared first on EE Times.",
-          "id": "a12"
+          "id": "a41"
         },
         {
           "title": "US Stock Market Movements | Chip Export Control Bill Awaits House Vote; NVIDIA (NVDA.US) Opens Up Over 2% - 富途牛牛",
@@ -415,7 +998,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T15:11:38.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "富途牛牛",
           "geopoliticalBypass": true,
@@ -425,7 +1008,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Stock Market Movements | Chip Export Control Bill Awaits House Vote; NVIDIA (NVDA.US) Opens Up Over 2% 富途牛牛",
-          "id": "a13"
+          "id": "a42"
         },
         {
           "title": "China warns of resolute measures against U.S. AI chip export-control bill - MLQ.ai",
@@ -435,7 +1018,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T15:03:53.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "MLQ.ai",
           "geopoliticalBypass": true,
@@ -445,7 +1028,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China warns of resolute measures against U.S. AI chip export-control bill MLQ.ai",
-          "id": "a14"
+          "id": "a43"
         },
         {
           "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -455,7 +1038,7 @@
           "sourceId": "the-verge",
           "sourceGroup": "tech",
           "publishedAt": "2026-12-21T15:00:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.464Z",
+          "fetchedAt": "2026-12-22T02:25:40.073Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -468,7 +1051,7 @@
             "platform-partner"
           ],
           "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper.",
-          "id": "a15"
+          "id": "a44"
         },
         {
           "title": "Kennedy on export control changes: ‘This is pancreatic-cancer serious’ - https://www.nxsmediawire.com/",
@@ -478,7 +1061,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T14:39:25.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "https://www.nxsmediawire.com/",
           "geopoliticalBypass": true,
@@ -488,7 +1071,27 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Kennedy on export control changes: ‘This is pancreatic-cancer serious’ https://www.nxsmediawire.com/",
-          "id": "a16"
+          "id": "a45"
+        },
+        {
+          "title": "Senate passes chip export control legislation, House vote set for Monday - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSHNTNThTYmx0SktZOElrUEVzQ29aUjlqR0sxTXloUkFaMU95MnI0U0ZBX3VFNDJ4Z0s5dmZLcnl3aGt2bzgxaEc3MU5jSGp3bFZfeXJaMGsyelB4RE12cUJ5ell2ODV3blhhSm10MjZZX01jenc1VTFiQlBxSjZ6VkdZS2xRdGNncW1QaTg4aXQtNnZESUpDc2F0MXpzSWRuMjQwTjRSV3JSVkRtbFlaZ0d1RWhYTVRLZ0ZQWC1USWpEd1ZaTXdB?oc=5",
+          "description": "Senate passes chip export control legislation, House vote set for Monday Yahoo Finance",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T14:29:19.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Yahoo Finance",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Senate passes chip export control legislation, House vote set for Monday Yahoo Finance",
+          "id": "a47"
         },
         {
           "title": "Washington: Senate Unanimously Passes AI Chip Export Control… - Buttondown",
@@ -498,7 +1101,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T14:24:33.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Buttondown",
           "geopoliticalBypass": true,
@@ -508,7 +1111,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Washington: Senate Unanimously Passes AI Chip Export Control… Buttondown",
-          "id": "a18"
+          "id": "a48"
         },
         {
           "title": "US Senate passes chip export control bill aimed at China amid Nvidia scandal - Cryptopolitan",
@@ -518,7 +1121,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T14:06:20.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Cryptopolitan",
           "geopoliticalBypass": true,
@@ -528,7 +1131,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Senate passes chip export control bill aimed at China amid Nvidia scandal Cryptopolitan",
-          "id": "a21"
+          "id": "a51"
         },
         {
           "title": "China Threatens Retaliation as US Tightens AI Chip Controls - Demokratis.co.id",
@@ -538,7 +1141,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T13:42:14.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.198Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Demokratis.co.id",
           "geopoliticalBypass": true,
@@ -548,7 +1151,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China Threatens Retaliation as US Tightens AI Chip Controls Demokratis.co.id",
-          "id": "a22"
+          "id": "a52"
         },
         {
           "title": "Senate passes AI-chip export control package by unanimous consent, X accounts report - Digg",
@@ -558,7 +1161,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T12:21:02.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Digg",
           "geopoliticalBypass": true,
@@ -568,45 +1171,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Senate passes AI-chip export control package by unanimous consent, X accounts report Digg",
-          "id": "a23"
-        },
-        {
-          "title": "When we look at AI all we see is ourselves",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-          "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as \"anti-woke\" and \"progressive,\" depending on who happens to be occupying the halls of power. It's not just the rich and famous guys. A friend - a programmer - had used … Read the full story at The Verge.",
-          "source": "The Verge",
-          "sourceId": "the-verge",
-          "sourceGroup": "tech",
-          "publishedAt": "2026-12-21T12:00:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.464Z",
-          "fetchStrategy": "rss",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as \"anti-woke\" and \"progressive,\" depending on who happens to be occupying the halls of power. It's not just the rich and famous guys. A friend - a programmer - had used … Read the full story at The Verge.",
-          "id": "a24"
-        },
-        {
-          "title": "The Pulse 12/21/2026",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-pulse-12-21-2026-video",
-          "description": "The US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China’s access to the technology following the controversy surrounding Nvidia Chief Executive Jensen Huang. Investors piled into Anthropic as it prepares to enter the Nasdaq 100. Meanwhile OpenAI says it shut down an experimental artificial intelligence model after agents began pursuing their own goals. And oil pulled back after three days of gains, as Iran intensifies attacks on shipping, and Houthi rebels target a Saudi Arabian port. Today's guests: Iain Stealey, JPMorgan Asset Management, Fixed Income International CIO; Cristina Caffarra, EuroStack Initiative Foundation, Co-Founder; Benjamin Haddad, France Minister Delegate for Europe. (Source: Bloomberg)",
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T11:47:49.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.088Z",
-          "fetchStrategy": "rss",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "The US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China’s access to the technology following the controversy surrounding Nvidia Chief Executive Jensen Huang. Investors piled into Anthropic as it prepares to enter the Nasdaq 100. Meanwhile OpenAI says it shut down an experimental artificial intelligence model after agents began pursuing their own goals. And oil pulled back after three days of gains, as Iran intensifies attacks on shipping, and Houthi rebels target a Saudi Arabian port. Today's guests: Iain Stealey, JPMorgan Asset Management, Fixed Income International CIO; Cristina Caffarra, EuroStack Initiative Foundation, Co-Founder; Benjamin Haddad, France Minister Delegate for Europe.",
-          "id": "a25"
+          "id": "a53"
         },
         {
           "title": "US Senate passes sweeping chip export control package, raising concerns over global semiconductor supply chains - Global Times",
@@ -616,7 +1181,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T11:39:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Global Times",
           "geopoliticalBypass": true,
@@ -626,7 +1191,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Senate passes sweeping chip export control package, raising concerns over global semiconductor supply chains Global Times",
-          "id": "a26"
+          "id": "a54"
         },
         {
           "title": "U.S. Senate passes overnight chip export control package targeting China — five-act measure aims to block Nvidia Blackwell GPUs, restrict chipmaking tool servicing, and add chip tracking - Tom's Hardware",
@@ -636,7 +1201,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T11:20:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Tom's Hardware",
           "geopoliticalBypass": true,
@@ -646,7 +1211,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Senate passes overnight chip export control package targeting China — five-act measure aims to block Nvidia Blackwell GPUs, restrict chipmaking tool servicing, and add chip tracking Tom's Hardware",
-          "id": "a27"
+          "id": "a55"
         },
         {
           "title": "US Senate Passes Proposed Chip Export Control Legislation - marketscreener.com",
@@ -656,7 +1221,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T10:39:24.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "marketscreener.com",
           "geopoliticalBypass": true,
@@ -666,27 +1231,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Senate Passes Proposed Chip Export Control Legislation marketscreener.com",
-          "id": "a28"
-        },
-        {
-          "title": "What’s in the US Congress’s new AI chip export control legislation? - The Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUVSVG5TNF9ZRWxuNzZfRUUzZ2hYc050TC1xeG1vd3d5Q0NoX1RRN2dFU2tLM2hkTUFIQWZMdHh0c0xIOG0zNkFLd3JGaHl3X0hXMGZSZHNGalJ4ajlnUElQTjlQdkZZNndXOGxmWFlpSmZxNGk2Nl9rTk1hZm9IclNLSXNIZWI3bzNjNkhtRnZrYkxuT09DRlJrYXNqcUlYdG9FeF8xRm1sN0g1?oc=5",
-          "description": "What’s in the US Congress’s new AI chip export control legislation? The Business Standard",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T10:30:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "The Business Standard",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "What’s in the US Congress’s new AI chip export control legislation? The Business Standard",
-          "id": "a29"
+          "id": "a56"
         },
         {
           "title": "US Entity List Adds Nvidia-Backed Ubitus and 46 Others Over AI Chip Diversion, and Targets Rented Compute Too - Hardware Busters",
@@ -696,7 +1241,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T10:09:05.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Hardware Busters",
           "geopoliticalBypass": true,
@@ -706,7 +1251,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Entity List Adds Nvidia-Backed Ubitus and 46 Others Over AI Chip Diversion, and Targets Rented Compute Too Hardware Busters",
-          "id": "a30"
+          "id": "a57"
         },
         {
           "title": "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal - City AM",
@@ -716,7 +1261,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T09:55:44.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "City AM",
           "geopoliticalBypass": true,
@@ -726,7 +1271,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal City AM",
-          "id": "a31"
+          "id": "a58"
         },
         {
           "title": "Business - US Senate passes AI chip export control bill in wake of Nvidia scandal - France 24",
@@ -736,7 +1281,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T09:50:19.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "France 24",
           "geopoliticalBypass": true,
@@ -746,7 +1291,27 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Business - US Senate passes AI chip export control bill in wake of Nvidia scandal France 24",
-          "id": "a32"
+          "id": "a59"
+        },
+        {
+          "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTI0a0VScGx6cm5IWmVrT2dzX3l4U2RCS3dYdFoyeUpnT0ViYS1CN0tlSFhldXFYODFQSEljMVp0dWtjaDlVTnI0TVNpVkhJd1RfcDI2WjQ3LS1kU0EwdndSQXdOdmh2aE10MUszcmJuMTlxdGItdkh2aldmZk9iNEctNEszMmR3dUlTUDV2ZTFlb3VvbjlVMTYwQUlUb05pUm15N2xPSkh5OUJaeUtYenBaUU9KNTNWWHN2TzNCMjVrUGlkUWJpRg?oc=5",
+          "description": "US Senate passes AI chip export control bill in wake of Nvidia scandal NewsBreak: Local News & Alerts",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T09:50:19.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.198Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "NewsBreak: Local News &amp; Alerts",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "US Senate passes AI chip export control bill in wake of Nvidia scandal NewsBreak: Local News & Alerts",
+          "id": "a60"
         },
         {
           "title": "China warns of ‘resolute measures’ after US Senate clears bill to tighten export control of advanced chips to Beijing - Livemint",
@@ -756,7 +1321,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T09:31:56.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Livemint",
           "geopoliticalBypass": true,
@@ -766,27 +1331,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China warns of ‘resolute measures’ after US Senate clears bill to tighten export control of advanced chips to Beijing Livemint",
-          "id": "a33"
-        },
-        {
-          "title": "Senate passes chip export control legislation, sends package to House - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
-          "description": "Senate passes chip export control legislation, sends package to House Yahoo Finance",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T09:25:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Yahoo Finance",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Senate passes chip export control legislation, sends package to House Yahoo Finance",
-          "id": "a34"
+          "id": "a61"
         },
         {
           "title": "China Slams US Export Control Bill as 'Illegal Sanctions,' Vows Firm Measures - news.sbs.co.kr",
@@ -796,7 +1341,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T08:43:52.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "news.sbs.co.kr",
           "geopoliticalBypass": true,
@@ -806,7 +1351,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China Slams US Export Control Bill as 'Illegal Sanctions,' Vows Firm Measures news.sbs.co.kr",
-          "id": "a35"
+          "id": "a62"
         },
         {
           "title": "BIS Adds 10 Taiwanese Companies to Entity List in AI Chip Probe - www.tokenpost.com",
@@ -816,7 +1361,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T08:20:08.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "www.tokenpost.com",
           "geopoliticalBypass": true,
@@ -826,7 +1371,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "BIS Adds 10 Taiwanese Companies to Entity List in AI Chip Probe www.tokenpost.com",
-          "id": "a36"
+          "id": "a63"
         },
         {
           "title": "Senate passes AI chip export control package, sending it to the House - ValueWalk",
@@ -836,7 +1381,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T08:20:05.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "ValueWalk",
           "geopoliticalBypass": true,
@@ -846,7 +1391,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Senate passes AI chip export control package, sending it to the House ValueWalk",
-          "id": "a37"
+          "id": "a64"
         },
         {
           "title": "US Senate Passes AI Chip Export Control Bill; China's Foreign Ministry Says It Will Take Resolute Measures to Safeguard Chinese Companies' Rights - BigGo Finance",
@@ -856,7 +1401,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T08:05:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "BigGo Finance",
           "geopoliticalBypass": true,
@@ -866,7 +1411,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Senate Passes AI Chip Export Control Bill; China's Foreign Ministry Says It Will Take Resolute Measures to Safeguard Chinese Companies' Rights BigGo Finance",
-          "id": "a38"
+          "id": "a65"
         },
         {
           "title": "China urges US to stop politicizing economic and trade issues after Senate passes chip export-control legislation - Global Times",
@@ -876,7 +1421,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T08:00:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Global Times",
           "geopoliticalBypass": true,
@@ -886,7 +1431,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China urges US to stop politicizing economic and trade issues after Senate passes chip export-control legislation Global Times",
-          "id": "a39"
+          "id": "a66"
         },
         {
           "title": "Markets shrug off US export control legislation on chip s... - London School of Business and Research (LSBR)",
@@ -896,7 +1441,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T07:22:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "London School of Business and Research (LSBR)",
           "geopoliticalBypass": true,
@@ -906,7 +1451,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Markets shrug off US export control legislation on chip s... London School of Business and Research (LSBR)",
-          "id": "a40"
+          "id": "a67"
         },
         {
           "title": "China's optical firms ride turbulent AI market",
@@ -916,7 +1461,7 @@
           "sourceId": "light-reading",
           "sourceGroup": "telecom",
           "publishedAt": "2026-12-21T07:00:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:58.400Z",
+          "fetchedAt": "2026-12-22T02:25:49.560Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -925,7 +1470,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Optical component makers have reported bumper earnings and full order books this year despite a volatile environment.",
-          "id": "a41"
+          "id": "a68"
         },
         {
           "title": "AI Chip Export Control Bill: Senate Passes It, House Votes Next - Univest",
@@ -935,7 +1480,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T05:07:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Univest",
           "geopoliticalBypass": true,
@@ -945,7 +1490,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "AI Chip Export Control Bill: Senate Passes It, House Votes Next Univest",
-          "id": "a42"
+          "id": "a69"
         },
         {
           "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
@@ -955,7 +1500,7 @@
           "sourceId": "ft",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T05:00:04.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.408Z",
+          "fetchedAt": "2026-12-22T02:25:39.994Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -964,7 +1509,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
-          "id": "a43"
+          "id": "a70"
         },
         {
           "title": "House to consider chip export control bill pass by Senate - TVB",
@@ -974,7 +1519,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T05:00:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "TVB",
           "geopoliticalBypass": true,
@@ -984,7 +1529,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "House to consider chip export control bill pass by Senate TVB",
-          "id": "a44"
+          "id": "a71"
         },
         {
           "title": "US Senate Passes Tougher AI Chip Export Control Bill Following Nvidia Scandal - kaohoon international",
@@ -994,7 +1539,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T04:07:33.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "kaohoon international",
           "geopoliticalBypass": true,
@@ -1004,7 +1549,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US Senate Passes Tougher AI Chip Export Control Bill Following Nvidia Scandal kaohoon international",
-          "id": "a45"
+          "id": "a72"
         },
         {
           "title": "The strictest chip ban in history was issued overnight, turning the Christmas week into a week of strategic games! - Longbridge",
@@ -1014,7 +1559,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T02:57:01.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Longbridge",
           "geopoliticalBypass": true,
@@ -1024,7 +1569,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "The strictest chip ban in history was issued overnight, turning the Christmas week into a week of strategic games!",
-          "id": "a46"
+          "id": "a73"
         },
         {
           "title": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks? - Livemint",
@@ -1034,7 +1579,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T02:47:38.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Livemint",
           "geopoliticalBypass": true,
@@ -1044,7 +1589,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks?",
-          "id": "a47"
+          "id": "a74"
         },
         {
           "title": "Nvidia Chip Flow Into China Controversy Escalates as Republican Senators Demand Commerce Secretary Hand Over Phone, Text Records - BigGo Finance",
@@ -1054,7 +1599,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T02:35:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
+          "fetchedAt": "2026-12-22T02:25:51.197Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "BigGo Finance",
           "geopoliticalBypass": true,
@@ -1064,267 +1609,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Nvidia Chip Flow Into China Controversy Escalates as Republican Senators Demand Commerce Secretary Hand Over Phone, Text Records BigGo Finance",
-          "id": "a48"
-        },
-        {
-          "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
-          "description": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds WSJ",
-          "source": "Wall Street Journal",
-          "sourceId": "wsj",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T02:00:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:58.725Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "WSJ",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds WSJ",
-          "id": "a49"
-        },
-        {
-          "title": "US Senate Passes China AI Chip Export Control Bill: What Impact Will Nvidia Face? - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1BRblh4VlhQTDhQbWMxVG5ud2xSQ1poZ0hPRmkxNUNpUFhSWlFNcHRNeDdBdkxvRUUtVndpV19NX29HZzBKMGlUOXA5Wk9IMGhaaEhOMUluRjZQZGpkLVdLREt4NGRJOTBvcUNFYnFsUW1RelNPOUFYUUt0YlBhU1hfQmhaYVljcW9zZmdDVy1KTUZmZk5aTHR5Z3o5T1g2TVV4WTRyWk1hYWFGckw1MkFSRXZZTW9UZ2xFbA?oc=5",
-          "description": "US Senate Passes China AI Chip Export Control Bill: What Impact Will Nvidia Face? TradingKey",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T01:52:24.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "TradingKey",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "US Senate Passes China AI Chip Export Control Bill: What Impact Will Nvidia Face?",
-          "id": "a50"
-        },
-        {
-          "title": "US Senate clears bill to tighten export control of advanced chips to China amid Nvidia, Huang controversy: What we know - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZjFzV1RpOG9KMkJiRDNOUFMxMWU3eHgzR2kxdnVsbkRzT3hrN2Fva0xQYXBRVld4YXZKZGxORFRqWlNFcFRoY2hYNmxKeW9sNWlrcmhyRDhzZHZhVHBuY3dDRFpxNC1sZHNGZGJXdVp4WTAtSmZBRGFYdlk5b0NHRTVHclVYcl83dldhcUJLUDhkdzBmUC0ycmlzMXdEZURxWWlrOGhZYUtRWEFkYTZicW5YQ2lBeGQ1ZHc3bWVmTnJacEFESU1QUzVvekNad25uajJxOEpDMFRScnJqWDNQTDZmcDFzcnRkbUZXNEhoYmZrb0pZVWs5Y3c5dFZnb29PZjNoS2JB0gGLAkFVX3lxTE1UcFpxcjlDM2x2UjB1eUFQMW96bVU0cFJucXBxLUNnZTI0S0pKYUs3QXJGMUhKb05tWTN5SmU2WVFrT2M0V2dUM3NkOXJlOUNPTGtBS1RueXUyck9mZi1VbW11QVBxZy1sZFZiV2tReWV4cmhUZGdqbzdTMkE5TFQtWk8tYmYwYWExVnE2Z2RfSUhrWDNaUjYtYzBOMWdZMVE1UlRtaVJWZjB6dHBsVkRUUFJfMWtIQmdzcXpnREdmMDEwY1RIMHpNaTByRS00Q1o4aGU4d3g5WmkwR2hOVGtjekt3T2dZNk5PM0IyM3RPak5aNDNZX2hHVDNZYmI2Q3lJYlN0bUxDSzI5VQ?oc=5",
-          "description": "US Senate clears bill to tighten export control of advanced chips to China amid Nvidia, Huang controversy: What we know Livemint",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T01:34:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Livemint",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "US Senate clears bill to tighten export control of advanced chips to China amid Nvidia, Huang controversy: What we know Livemint",
-          "id": "a51"
-        },
-        {
-          "title": "Taiwan to Audit 10 Local Firms on New US Entity List Over China Chip Diversion Fears - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfNWFTZC14YU9UNnFsNko1U0stajJfNHM4TWNacWtIWGQtZGF1YWxvcmF6MWhCalpQdGkybnVscjVTbGVvb05QdnU5UmlqeTBBZUJKWWZGZXlZWjFiYjR0VTVmUUFUR3V0TEdUaVE0dFFsWXV6MXc?oc=5",
-          "description": "Taiwan to Audit 10 Local Firms on New US Entity List Over China Chip Diversion Fears BigGo Finance",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T01:25:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "BigGo Finance",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Taiwan to Audit 10 Local Firms on New US Entity List Over China Chip Diversion Fears BigGo Finance",
-          "id": "a52"
-        },
-        {
-          "title": "What are the risks of the US Senate passing export control bills, including the Artificial Intelligence Regulation Act and the Chip Security Act? - TOP1markets",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZklQUXBNeTd6aWtiS3pLZTc5OGlPYUIzMzZMUWFacERQYWRRWUFvODlJdjRYdVMtbEpSYlVqbWY2cUhzeWdJNzZDbGlMcVBBTGNRVzhvdWhWQmtncjdrdnhMM0F3bGEwRHB3UXlnZEU2QldaRjNWSVZIT1dmUFJMT0dLcTRZYXZFUmhIUl9FQkloU0dtRU0xSVFWT1UtZGlaMjZ2MlVQaGdoQ3NVMVEzZi1fSXBVYVFlTUhjbXJSbzAwTmJGazlwT19kZDhsRWlveW5PcGtPaUk5TGlKT25Zd1NBdUE4VTEySURKc29Rd24wU3VZUmkwc1NsOXZkUi1uQzZzWTRpdw?oc=5",
-          "description": "What are the risks of the US Senate passing export control bills, including the Artificial Intelligence Regulation Act and the Chip Security Act? TOP1markets",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T01:24:39.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "TOP1markets",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "What are the risks of the US Senate passing export control bills, including the Artificial Intelligence Regulation Act and the Chip Security Act?",
-          "id": "a53"
-        },
-        {
-          "title": "Senate passes chip export control bill in wake of Nvidia controversy - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5",
-          "description": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T01:05:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "The Washington Post",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
-          "id": "a54"
-        },
-        {
-          "title": "AI chip export controls pass U.S. Senate in measure aimed at China - The Japan Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hKdFJZX1dLNUExVHJ2Q3JfWGZfYktWczlpYndZY3RLZmc4eHVYTk5QbjRSSnc3cUhlY09KV2RLLXdQMHhNZEdneEdCVl9haFFyUmd6Z3pCVkZWRHc4bzZCUS1RWFpJaWVNcWpJbEQtZE1aRUMzRDBGcTdvR29BMVlRSFU?oc=5",
-          "description": "AI chip export controls pass U.S. Senate in measure aimed at China The Japan Times",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T00:40:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "The Japan Times",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "AI chip export controls pass U.S. Senate in measure aimed at China The Japan Times",
-          "id": "a55"
-        },
-        {
-          "title": "AI chip export control laws win Senate approval amid Nvidia scandal - www.tmgm.com",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLThrWFZRVnJIMGVCbDd1bHdHbXJxNnZtN0FHUmI0WFZTQ1l1cUhzTm91MEZpM0tja2dYc21oNWJqNE11WkxFVzE5SnI3SGdpRFRFLXduNmtubldZUUp1R3dacG81NUk3UW5HdWJ1a0U2VmRCS0k0S2Jocms3Z1BncmktX0ZjVlBva2tXZ0RpdkpjNE1LUkk5U1dkelNidjhSblRtM1FpbmtBRFZFa25oOGE1YlEtQkxGVnk1WmxDQ04zcXZCSzJTaVEwOHA?oc=5",
-          "description": "AI chip export control laws win Senate approval amid Nvidia scandal www.tmgm.com",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T00:22:50.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "www.tmgm.com",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "AI chip export control laws win Senate approval amid Nvidia scandal www.tmgm.com",
-          "id": "a56"
-        },
-        {
-          "title": "AI chip export control laws secure Senate approval amid Nvidia scandal - www.tmgm.com",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYmdwWHNWMk9zZEJFQk1RRHJiOThLY1FjUFRmSzBRQUswa2lmN2ZodmQ3OTZ2a0JXZmJwU0pBN1hrSFltZUNucHBMeUxfeTRNSjdRbFJlNnQyM0QtQ3g5R3ZGNWVMRHBTWVJyUURDV1JGbjZmaE1fSHcwM3pHSUdFeU4wSWREQ09hUC1sVHV6My1vcENqWENUNURZdnFNLW94UzQ2MW1DX19XMDhTR0YzcmVSLWFEYl9PbVFhNFljblRPNFZ0NGxQMTdlQlE?oc=5",
-          "description": "AI chip export control laws secure Senate approval amid Nvidia scandal www.tmgm.com",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T00:08:42.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "www.tmgm.com",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "AI chip export control laws secure Senate approval amid Nvidia scandal www.tmgm.com",
-          "id": "a57"
-        },
-        {
-          "title": "Senate approves AI chip export control laws amid Nvidia scandal - FXStreet",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0FQcDI4T0g5MVFNRkZpeTZ5bnc2MVlHaUVzVWNSLUpLREc4TTE5OWM2QkdLRmxoUWQ0ajVOT3R1bnBaOHZkX0czckdlaVBqQTlBV1JHWmNjb3Mzc0gzMG51clFKUjBuY1JuVng3dGVGMGxPQ0ZTR1pRTF9hY3Z0bVlyeTcxZHc3UDk0bTA5dHY1YmxfTi14dUdhWWdybTY1dlBsbTNXVEpPUQ?oc=5",
-          "description": "Senate approves AI chip export control laws amid Nvidia scandal FXStreet",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-21T00:04:57.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "FXStreet",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Senate approves AI chip export control laws amid Nvidia scandal FXStreet",
-          "id": "a58"
-        },
-        {
-          "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame - digitimes",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
-          "description": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame digitimes",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-20T23:33:34.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "digitimes",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame digitimes",
-          "id": "a59"
-        },
-        {
-          "title": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnFTT3otUGFOWlYwdWtjQUcwSVJfZVJRcWtlVzF4Yl94ZDZoSlpvUlBETW53RG1JS2Q2aEI2dXVDZTJNOHA2RU9jRUloMVdDTWl3NVhEajc1WEhrN1dSbWQ5QmpGYnUySEtFeGl1Y3FSSEFVR1VIaUFIZjdOY0pUVXJ0RnFGd0t2VjRLRDJjM1NkQXl3RVRNOVQtVEt0dl8xV2E1V3dVSE5zcFctdzNHYlIzWmxaSjVHc3hQOGhB?oc=5",
-          "description": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling SiliconANGLE",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-20T22:31:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "SiliconANGLE",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling SiliconANGLE",
-          "id": "a60"
-        },
-        {
-          "title": "U.S. Senate Unanimously Passes China AI Chip Export Control Package; House Vote Imminent - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUjJtLVFGRmJmQXA0U01tME40QlhLZTVoNDJyOXNVa29oMTNNSWdkRkptRzJjaFlja0lDaTIzSER5elh3WjFKSTBhYURwaWNwalJOQ0ZzbVg1OGNlYVo2b0o2WUtJVEZlbXZDUl9fWUNiTnMtdnc?oc=5",
-          "description": "U.S. Senate Unanimously Passes China AI Chip Export Control Package; House Vote Imminent BigGo Finance",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-20T22:05:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "BigGo Finance",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Senate Unanimously Passes China AI Chip Export Control Package; House Vote Imminent BigGo Finance",
-          "id": "a61"
+          "id": "a75"
         },
         {
           "title": "US Senate passes new chip export controls",
@@ -1334,7 +1619,7 @@
           "sourceId": "techcrunch",
           "sourceGroup": "tech",
           "publishedAt": "2026-12-20T21:05:06.000Z",
-          "fetchedAt": "2026-12-21T19:57:50.980Z",
+          "fetchedAt": "2026-12-22T02:25:39.412Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -1343,67 +1628,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "The House could take up the bill on Monday.",
-          "id": "a62"
-        },
-        {
-          "title": "U.S. Adds Korean Semiconductor Distributor to Export Control List - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVVXekEwWlJsV1hkVVcwNUVXTXEwQU91ZEVFWWkybVhpMkI2ak1ycDRZdWs4UElvLUZjUFFDUzBrSGxpY2Q1V3dCcUtJUDNHamNpeENDVEJZYVJTajNxTGJCaFE4YmZTZEYwMGNLQ3N0ZDR0cjh5QS02ek9paTZ2SUdnbmN1NE5j?oc=5",
-          "description": "U.S. Adds Korean Semiconductor Distributor to Export Control List 조선일보",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-20T20:53:01.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "조선일보",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Adds Korean Semiconductor Distributor to Export Control List 조선일보",
-          "id": "a63"
-        },
-        {
-          "title": "U.S. Senate Unanimously Passes Semiconductor Export Control Act Targeting China - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYMWh6WHI1U2ZnWTA1V19sYXdpNGpVRUZBUGlSYkNPNi1yRGFtZFEyYnpxS3gwTDB5UUFMWFY5bndWVXdBd0s3OFYxWm00R3NEUUlfeU1SNjczVWpwTTZEZU1B?oc=5",
-          "description": "U.S. Senate Unanimously Passes Semiconductor Export Control Act Targeting China 재경일보",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-20T20:30:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "재경일보",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Senate Unanimously Passes Semiconductor Export Control Act Targeting China 재경일보",
-          "id": "a64"
-        },
-        {
-          "title": "\"Stop Chip Leaks\": U.S. Senate Unanimously Passes Semiconductor Export Control Bill - 국민일보",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13a0pqWV9sakdvX05OYldPUXJRODdTWnBVZVFRYkszaHIzOXBlaFU1Q05PbnF0TzNJbjhTOTFDcXpSMmJPZEg3TkdhY2pwVW9aZEhlRkhQcEdtUVpI?oc=5",
-          "description": "\"Stop Chip Leaks\": U.S. Senate Unanimously Passes Semiconductor Export Control Bill 국민일보",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-20T20:23:14.000Z",
-          "fetchedAt": "2026-12-21T19:57:59.904Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "국민일보",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "\"Stop Chip Leaks\": U.S. Senate Unanimously Passes Semiconductor Export Control Bill 국민일보",
-          "id": "a65"
+          "id": "a76"
         },
         {
           "title": "Sandisk Is Up 211% This Year While Western Digital Is Only Up 112%: Which Is the Better Buy?",
@@ -1413,7 +1638,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-20T13:51:51.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.001Z",
+          "fetchedAt": "2026-12-22T02:25:39.572Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -1421,7 +1646,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Key TakeawaysSandisk is up 211% in 2026, well ahead of Western Digital and Micron, but it sits 68% below its June high as investors brace for flash prices to peak. A memory-cost warning from Qualcomm, bearish price forecasts and Micron’s caution on flash demand drove the slide, even though Sandisk’s own results kept beating.",
-          "id": "a66"
+          "id": "a77"
         },
         {
           "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
@@ -1431,7 +1656,7 @@
           "sourceId": "iam",
           "sourceGroup": "ip",
           "publishedAt": "2026-12-20T11:30:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:53.338Z",
+          "fetchedAt": "2026-12-22T02:25:41.880Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -1442,12 +1667,12 @@
             "oem"
           ],
           "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-          "id": "a67"
+          "id": "a78"
         }
       ]
     },
     "competitors": {
-      "generatedAt": "2026-12-21T19:57:59.987Z",
+      "generatedAt": "2026-12-22T02:25:51.290Z",
       "date": "2026-12-22",
       "section": "competitors",
       "sectionTitle": "Competitors",
@@ -1458,30 +1683,79 @@
       "articles": []
     },
     "stakeholders": {
-      "generatedAt": "2026-12-21T19:57:59.987Z",
+      "generatedAt": "2026-12-22T02:25:51.290Z",
       "date": "2026-12-22",
       "section": "stakeholders",
       "sectionTitle": "Key Stakeholders",
       "briefing": {
-        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Wireless Communication (1 article). A total of 3 articles were aggregated from monitored sources.",
+        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 5 articles were aggregated from monitored sources.",
         "keyTakeaways": [
           {
-            "text": "Geopolitics & Export Controls: This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the ",
+            "text": "Mobile Chips: With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
             "articleIds": [
-              "a15"
+              "a23"
+            ],
+            "subCategory": "mobile-chips"
+          },
+          {
+            "text": "Geopolitics & Export Controls: SIA Statement on Congressional Passage of Semiconductor Export Control Legislation Semiconductor Industry Association | SIA",
+            "articleIds": [
+              "a25"
             ],
             "subCategory": "geopolitics-export-controls"
           },
           {
             "text": "Wireless Communication: A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency",
             "articleIds": [
-              "a17"
+              "a46"
             ],
             "subCategory": "wireless"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago … Read the full story at The Verge.",
+          "source": "The Verge",
+          "sourceId": "the-verge",
+          "sourceGroup": "tech",
+          "publishedAt": "2026-12-21T21:42:20.000Z",
+          "fetchedAt": "2026-12-22T02:25:40.069Z",
+          "fetchStrategy": "rss",
+          "section": "core-businesses",
+          "subCategory": "mobile-chips",
+          "subLabel": "Mobile Chips",
+          "competitors": [],
+          "stakeholders": [
+            "oem"
+          ],
+          "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago … Read the full story at The Verge.",
+          "id": "a23"
+        },
+        {
+          "title": "SIA Statement on Congressional Passage of Semiconductor Export Control Legislation - Semiconductor Industry Association | SIA",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFdZU2poWENIbWctaFFrQWJrUTZEdkFwT0xoMDViMndIeFNTcXgxc1djYXE4OUhJbU92NFdaTGNsWGh2TDZZbmdpTzJlNHByX05hc0ZnOVdaZmJUZ1pVdDNIaWQ5ajZQOUxkWTRWbm9PSGZ5NDZURzU0bmZqRWlhbWVrVklaZ2p2QjNHN3pwelQ1ZW5aeFFOVHNTM3ZzbXU1RUZSdzlrUU1PLXZKbm5CUXpPNGU?oc=5",
+          "description": "SIA Statement on Congressional Passage of Semiconductor Export Control Legislation Semiconductor Industry Association | SIA",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-21T21:38:09.000Z",
+          "fetchedAt": "2026-12-22T02:25:51.196Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Semiconductor Industry Association | SIA",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [
+            "industry-assoc"
+          ],
+          "summary": "SIA Statement on Congressional Passage of Semiconductor Export Control Legislation Semiconductor Industry Association | SIA",
+          "id": "a25"
+        },
         {
           "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
           "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
@@ -1490,7 +1764,7 @@
           "sourceId": "the-verge",
           "sourceGroup": "tech",
           "publishedAt": "2026-12-21T15:00:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.464Z",
+          "fetchedAt": "2026-12-22T02:25:40.073Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -1503,7 +1777,7 @@
             "platform-partner"
           ],
           "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper.",
-          "id": "a15"
+          "id": "a44"
         },
         {
           "title": "6G Communications Optics and Optronics Report 2027-2047 Maps Opportunities in Optical RIS, Terabit Links and Passive Cooling, Profiling Qualcomm, Samsung Electronics, ZTE & 32 Other Key Players",
@@ -1513,7 +1787,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-21T14:38:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:51.001Z",
+          "fetchedAt": "2026-12-22T02:25:39.572Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "wireless",
@@ -1523,7 +1797,7 @@
             "oem"
           ],
           "summary": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-          "id": "a17"
+          "id": "a46"
         },
         {
           "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
@@ -1533,7 +1807,7 @@
           "sourceId": "iam",
           "sourceGroup": "ip",
           "publishedAt": "2026-12-20T11:30:00.000Z",
-          "fetchedAt": "2026-12-21T19:57:53.338Z",
+          "fetchedAt": "2026-12-22T02:25:41.880Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -1544,10 +1818,10 @@
             "oem"
           ],
           "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-          "id": "a67"
+          "id": "a78"
         }
       ]
     }
   },
-  "totalArticles": 71
+  "totalArticles": 84
 }
