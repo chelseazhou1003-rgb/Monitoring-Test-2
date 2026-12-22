@@ -1,29 +1,22 @@
 {
-  "generatedAt": "2026-12-22T09:35:52.911Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T17:16:23.968Z",
+  "date": "2026-12-23",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article), Wireless Communication (1 article). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (1 article), Wireless Communication (1 article). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: (QCOM) Financials - The Wall Street Journal WSJ",
+        "text": "Semiconductors: Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprisin",
         "articleIds": [
-          "a8"
+          "a2"
         ],
         "subCategory": "semiconductors"
       },
       {
-        "text": "Mobile Chips: With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
-        "articleIds": [
-          "a15"
-        ],
-        "subCategory": "mobile-chips"
-      },
-      {
         "text": "Wireless Communication: A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency",
         "articleIds": [
-          "a23"
+          "a22"
         ],
         "subCategory": "wireless"
       }
@@ -31,43 +24,22 @@
   },
   "articles": [
     {
-      "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qM0tRaV9FcWNTMEQwRWVFOHRLV0hmQ0l3S0FBT2NoNnp5LXdDWUV4dExBbE5YTWFBdUxaT0ZJcHcwQTJuZDBtS2g0ZkVTbmpYc0RhaFUyd2dmUHdpTkIwMWwwVkNBY0JyczJpdDFEeDh1YklqTExz?oc=5",
-      "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
-      "source": "Wall Street Journal",
-      "sourceId": "wsj",
+      "title": "Qualcomm’s Next Growth Story Could Have Very Little to Do With Smartphones",
+      "url": "https://247wallst.com/investing/2026/12/22/qualcomms-next-growth-story-could-have-very-little-to-do-with-smartphones/?.tsrc=rss",
+      "description": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
-      "publishedAt": "2026-12-22T02:48:00.000Z",
-      "fetchedAt": "2026-12-22T09:35:51.615Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "WSJ",
+      "publishedAt": "2026-12-22T16:33:52.000Z",
+      "fetchedAt": "2026-12-22T17:16:11.635Z",
+      "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
       "subLabel": "Semiconductors",
       "competitors": [],
       "stakeholders": [],
-      "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
-      "id": "a8"
-    },
-    {
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago … Read the full story at The Verge.",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "sourceGroup": "tech",
-      "publishedAt": "2026-12-21T21:42:20.000Z",
-      "fetchedAt": "2026-12-22T09:35:45.250Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "subLabel": "Mobile Chips",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago … Read the full story at The Verge.",
-      "id": "a15"
+      "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
+      "id": "a2"
     },
     {
       "title": "6G Communications Optics and Optronics Report 2027-2047 Maps Opportunities in Optical RIS, Terabit Links and Passive Cooling, Profiling Qualcomm, Samsung Electronics, ZTE & 32 Other Key Players",
@@ -77,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-21T14:38:00.000Z",
-      "fetchedAt": "2026-12-22T09:35:44.701Z",
+      "fetchedAt": "2026-12-22T17:16:11.635Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "wireless",
@@ -87,25 +59,7 @@
         "oem"
       ],
       "summary": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-      "id": "a23"
-    },
-    {
-      "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
-      "description": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate. The...",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-19T21:08:12.000Z",
-      "fetchedAt": "2026-12-22T09:35:44.701Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate.",
-      "id": "a30"
+      "id": "a22"
     }
   ]
 }
