@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T18:14:37.667Z",
+  "generatedAt": "2026-12-23T23:32:54.401Z",
   "date": "2026-12-24",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 5,
-      "topHeadline": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
-      "topHeadlineId": "a4",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources."
+      "articleCount": 6,
+      "topHeadline": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
+      "topHeadlineId": "a5",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 93,
-      "topHeadline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "articleCount": 82,
+      "topHeadline": "New US chip export control bill raises concerns - China Daily",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (85 articles), market-performance (7 articles), Supply Chain (1 article). A total of 93 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (76 articles), market-performance (6 articles). A total of 82 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 5,
       "topHeadline": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
-      "topHeadlineId": "a6",
+      "topHeadlineId": "a15",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 103
+  "totalArticles": 93
 }
