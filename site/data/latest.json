@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T10:58:03.767Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:14:37.667Z",
+  "date": "2026-12-24",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 3,
-      "topHeadline": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "topHeadlineId": "a9",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources."
+      "articleCount": 5,
+      "topHeadline": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
+      "topHeadlineId": "a4",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -18,17 +18,17 @@
     },
     "growth-areas": {
       "title": "Growth Areas",
-      "articleCount": 1,
-      "topHeadline": "Qualcomm (QCOM) Is Becoming A Key AI Chip Vendor For Robotics And Autonomy",
-      "topHeadlineId": "a82",
-      "briefingSummary": "One article today covering Embodied AI & Robotics. QUALCOMM (NasdaqGS:QCOM) is emerging as a key supplier of integrated full stack AI chip platforms for embodied robotics in 2026. The firm is reported "
+      "articleCount": 0,
+      "topHeadline": null,
+      "topHeadlineId": null,
+      "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
     },
     "macro-environment": {
       "title": "Macro",
       "articleCount": 93,
-      "topHeadline": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
+      "topHeadline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (83 articles), market-performance (7 articles), Supply Chain (3 articles). A total of 93 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (85 articles), market-performance (7 articles), Supply Chain (1 article). A total of 93 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,10 +39,10 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 6,
-      "topHeadline": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 - BigGo Finance",
-      "topHeadlineId": "a18",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (5 articles), Supply Chain (1 article). A total of 6 articles were aggregated from monitored sources."
+      "articleCount": 5,
+      "topHeadline": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
+      "topHeadlineId": "a6",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources."
     }
   },
   "totalArticles": 103

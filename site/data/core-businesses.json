@@ -1,21 +1,66 @@
 {
-  "generatedAt": "2026-12-23T10:58:03.765Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:14:37.664Z",
+  "date": "2026-12-24",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: (QCOM) Financials - The Wall Street Journal WSJ",
+        "text": "Semiconductors: Key TakeawaysTigress Financial kept its Buy rating on Qualcomm on Dec. 22 and lifted its price target to $285.",
         "articleIds": [
-          "a9"
+          "a4"
         ],
         "subCategory": "semiconductors"
+      },
+      {
+        "text": "Mobile Chips: Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste",
+        "articleIds": [
+          "a6"
+        ],
+        "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
+      "url": "https://www.tikr.com/blog/qualcomm-keeps-sliding-tigress-financial-sees-76-upside?ref=yahoofinance&tlnk=yf-261223-6w3jvh7f&.tsrc=rss",
+      "description": "Key TakeawaysTigress Financial kept its Buy rating on Qualcomm on Dec. 22 and lifted its price target to $285.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T16:20:32.000Z",
+      "fetchedAt": "2026-12-23T18:14:31.536Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Key TakeawaysTigress Financial kept its Buy rating on Qualcomm on Dec. 22 and lifted its price target to $285.",
+      "id": "a4"
+    },
+    {
+      "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
+      "url": "https://www.trefis.com/stock/qcom/articles/637958/is-qcom-stock-s-drop-a-chance-to-buy/2026-12-23?.tsrc=rss",
+      "description": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T15:52:13.000Z",
+      "fetchedAt": "2026-12-23T18:14:31.536Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "subLabel": "Mobile Chips",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
+      "id": "a6"
+    },
     {
       "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByZVNVSU8tbzdhdXZETV9KUFpBTG0wc1dISGpSUUVRckpVVGt3dlA0TDg4bk9JWm9tUkhkYVF0ZElvRkkzbUQtbkc0VFFHWHA2QWNWdnM4Q1Y5YkZLeG1DRGRTR0F5MXpvRU9kUDlxREt0Q2pzMGRJemZR?oc=5",
@@ -24,7 +69,7 @@
       "sourceId": "wsj",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T05:43:00.000Z",
-      "fetchedAt": "2026-12-23T10:58:02.397Z",
+      "fetchedAt": "2026-12-23T18:14:36.301Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "WSJ",
       "section": "core-businesses",
@@ -33,7 +78,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
-      "id": "a9"
+      "id": "a38"
     },
     {
       "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
@@ -43,7 +88,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T02:20:02.000Z",
-      "fetchedAt": "2026-12-23T10:57:56.910Z",
+      "fetchedAt": "2026-12-23T18:14:31.536Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -51,7 +96,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
-      "id": "a15"
+      "id": "a50"
     },
     {
       "title": "Qualcomm’s Next Growth Story Could Have Very Little to Do With Smartphones",
@@ -61,7 +106,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T16:33:52.000Z",
-      "fetchedAt": "2026-12-23T10:57:56.910Z",
+      "fetchedAt": "2026-12-23T18:14:31.536Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -69,7 +114,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
-      "id": "a59"
+      "id": "a90"
     }
   ]
 }

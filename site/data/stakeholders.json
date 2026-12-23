@@ -1,28 +1,70 @@
 {
-  "generatedAt": "2026-12-23T10:58:03.765Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:14:37.664Z",
+  "date": "2026-12-24",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (5 articles), Supply Chain (1 article). A total of 6 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 BigGo Finance",
+        "text": "Mobile Chips: Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste",
         "articleIds": [
-          "a18"
+          "a6"
         ],
-        "subCategory": "geopolitics-export-controls"
+        "subCategory": "mobile-chips"
       },
       {
-        "text": "Supply Chain: The CRKD Atom Plus is a cheap mobile controller that doesn’t suck. It’s actually quite good for $30. | Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive g",
+        "text": "Geopolitics & Export Controls: China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips VOCO News",
         "articleIds": [
-          "a72"
+          "a39"
         ],
-        "subCategory": "supply-chain"
+        "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
+      "url": "https://www.trefis.com/stock/qcom/articles/637958/is-qcom-stock-s-drop-a-chance-to-buy/2026-12-23?.tsrc=rss",
+      "description": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T15:52:13.000Z",
+      "fetchedAt": "2026-12-23T18:14:31.536Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "subLabel": "Mobile Chips",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
+      "id": "a6"
+    },
+    {
+      "title": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips - VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJemtxX0pPZ2JEN1NIZGZhXzk0aVlIRjBLZU16R0VmeWZhaGNwNlZTY1ZiVTlUSHdFU2NFVmEwcDlHSEdYVnNWWVdGUGY4UlRWaEN2SThnZHlhTmk5U2tfYjVia3hUSmp0enRiZnRpWE5LdnFLRDRjZS0xWQ?oc=5",
+      "description": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips VOCO News",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T05:36:15.000Z",
+      "fetchedAt": "2026-12-23T18:14:37.543Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "VOCO News",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "industry-assoc"
+      ],
+      "summary": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips VOCO News",
+      "id": "a39"
+    },
     {
       "title": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UeS01eGN3Y1B0SHh1T2s2TVZVV0pxSHIyNHMtOTFmbXl5WmhITFUzRzVXSzFzT05rRGhhek4tVjY1NVFZUnpMZUptNVpTVXRpRlhOcG5jMVNxQkFUN09HbWEwSS1jOWNOcXJoNjdOYnNVdEVDTVE?oc=5",
@@ -31,7 +73,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T01:45:00.000Z",
-      "fetchedAt": "2026-12-23T10:58:03.684Z",
+      "fetchedAt": "2026-12-23T18:14:37.542Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "BigGo Finance",
       "geopoliticalBypass": true,
@@ -43,7 +85,7 @@
         "foundry"
       ],
       "summary": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 BigGo Finance",
-      "id": "a18"
+      "id": "a52"
     },
     {
       "title": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law - BigGo Finance",
@@ -53,7 +95,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T01:05:00.000Z",
-      "fetchedAt": "2026-12-23T10:58:03.684Z",
+      "fetchedAt": "2026-12-23T18:14:37.542Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "BigGo Finance",
       "geopoliticalBypass": true,
@@ -65,7 +107,7 @@
         "industry-assoc"
       ],
       "summary": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law BigGo Finance",
-      "id": "a21"
+      "id": "a56"
     },
     {
       "title": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
@@ -75,7 +117,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-22T18:40:09.000Z",
-      "fetchedAt": "2026-12-23T10:58:01.086Z",
+      "fetchedAt": "2026-12-23T18:14:35.082Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -86,71 +128,7 @@
         "industry-assoc"
       ],
       "summary": "The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including the Chip Security Act. The post SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation appeared first on Semiconductor Digest.",
-      "id": "a52"
-    },
-    {
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "description": "The CRKD Atom Plus is a cheap mobile controller that doesn’t suck. It’s actually quite good for $30. | Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time has passed since our last version of this running series, and now we have a slate of new recommendations that cost, for the most part, between $10 and $50. This year, everything felt more expensive — especially if you enjoy keeping up with the latest tech, as if you needed us to remind you. The ongoing RAM shortage, aka RAMageddon, played a major role in the upward swing of gadget prices during a time when groceries, gas, and the overall cost of living already feel high. So, let’s dig into our latest (and final for 2026) installment of the best cheap stuff we bought this year. Wad-Free detangling tool Wad-Free for Bed Sheets Where to Buy: $19.99 at Amazon $19.99 at Walmart $19.99 at Wad-Free The Wad-Free is the laundry gadget I never knew I needed and now can’t live without. You clip each corner of your sheet onto the small square gadget and throw them in the wash. Somehow, this keeps the sheets from tangling, twisting, and trapping other items while in the washer and dryer. They’re a bit fiddly to put on, but a game changer on laundry day, making drying much faster and keeping everything from getting tangled. — Jennifer Pattison Tuohy, senior reviewer Sugru silicone moldable glue Sugru Mouldable Glue Where to Buy: $19.7 at Amazon Not everyone has the space or money for 3D printers. Sugru’s silicone molding glue isn’t quite a 1:1 alternative, but it might be what you need when you need something — anything — to make quick fixes that hold up and look good. At around $20, it’s suitable for both indoor and outdoor fixes, along with big-brained organization ideas; it’s also weatherproof once cured and sticks to glass, ceramic, wood, and most other materials. — Cameron Faulkner, commerce editor 8BitDo FlipPad mobile controller 8BitDo FlipPad controller Where to Buy: $29.99 at Amazon $29.99 at 8BitDo If you want to game on your smartphone without relying on a touchscreen or having to remember to charge another accessory, 8BitDo’s $29.99 FlipPad is a Game Boy-inspired controller that connects and draws all the power it needs from your phone’s USB-C port. It’s far more pocketable than Backbone’s clamp-on mobile controllers and thinner, lighter, and cheaper than GameSir’s like-minded Pocket Taco. Its buttons feel great, and as the name implies, the FlipPad’s hinged USB-C connector flips out of the way, giving you full access to your phone’s screen instead of having to disconnect it first. — Andrew Liszewski, senior reporter Retro Kodak SlideTag photo frame tracker Kodak SlideTag Keychain Photo Display and Tracker Where to Buy: $34.99 at Amazon $34.99 at B&H Photo $34.99 at Kodak It’s not as fully featured as an Apple AirTag, but if you use a tracker to keep tabs on your keys, the $34.99 Kodak SlideTag does more than just hang off your keychain until it’s misplaced. Inspired by film slides used to project photos decades ago, the SlideTag features a 1.54-inch color E Ink screen that can display or cycle through up to 12 photos transferred to the tracker over Bluetooth from a mobile app. — Andrew Liszewski, senior reporter ProtoArc ergonomic folding wireless keyboard ProtoArc XK03 Foldable Ergonomic Keyboard Where to Buy: $55.99 at Amazon $59.99 at Best Buy $59.99 $44.99 at ProtoArc My wife was complaining of wrist cramps from using her MacBook Air. (To be fair, she wrote an entire book.) As someone who uses a split ergonomic keyboard for work, I figured a more ergonomically friendly board would help her. She wanted something very low-profile that could be easily stowed (this describes zero ergonomic keyboards to a tee), but I found something that works for her needs: ProtoArc’s Xk03, which usually costs around $50. The folding Bluetooth keyboard doesn’t offer adjustable height, but its V-shaped design promotes a more comfortable default typing position. — Cameron Faulkner, commerce editor Third Reality garage door opener ThirdReality Smart Garage Door Opener Where to Buy: $49.99 at Amazon $49.99 $43.99 at ThirdReality The ThirdReality garage door opener is the simplest, most Chamberlain-proof smart garage door controller you can get. It literally just pushes the button on your remote control to open or close your door. It also works with Matter so you can add it to Apple Home, Amazon Alexa, or Google Home, letting you open and close your door with your voice and add it to automations and scenes. Because it appears as a switch in these systems, this also gets around those frustrating restrictions many of these platforms place on opening security devices with your voice. True smart home freedom. — Jennifer Pattison Tuohy, senior reviewer CRKD Atom Plus wireless controller CRKD Atom Plus Where to Buy: $29.99 at Amazon (retro purple edition) $29.99 at Amazon (gray edition) $29.99 at CRKD (gray edition) The Switch is great for gaming on the go, but Nintendo’s first-party Joy-Con controllers aren’t ideal for multiplayer, and the Switch Pro Controller takes up a lot of space in a carry-on. The $29.99 CRKD Atom Plus is a smaller alternative that doesn’t skimp on functionality. It has a pair of anti-drift tunneling magnetoresistance thumbsticks, shoulder buttons and triggers, a dedicated home button, rumble feedback, a home button, and the ability to customize or remap buttons using CRKD’s mobile app. — Andrew Liszewski, senior reporter Genki Grips case for Nintendo Switch 2 Genki Grips case Where to Buy: $29 at Genki Few Nintendo Switch 2 cases let you easily dock your console to your TV. Thankfully, Genki’s Grips ecosystem of cases and modular grip attachments doesn’t get in the way of docking, whether you want a case that covers the entire system ($29) or one that offers breakaway Joy-Con sections. The add-on grips cost $25 for a three-pack and add both color and comfort to the Switch 2, which is sorely needed for large-handed gamers. — Cameron Faulkner, commerce editor PopSockets Low-Pro Grip PopSockets MagSafe Low-Pro Grip & Stand Where to Buy: $40 $35.99 at Amazon $39.95 at Apple $40 at PopSockets Is it any surprise that the company that invented the smartphone grip currently offers one of the best solutions? The $39.99 Low-Pro Grip costs the same as the OhSnap Snap Grip 5, but when collapsed, it’s roughly the same thickness as two stacked dimes, making it thinner than OhSnap’s latest. The PopSockets Low-Pro Grip is also more comfortable to hold between your fingers thanks to a squishy polymer expansion layer, and it incorporates a fold-out metal ring so the grip can be used as a hands-free phone stand. — Andrew Liszewski, senior reporter Ugreen Nexode Pro 65W GaN charger Ugreen Nexode Pro 65W 3-Port Ultra-Slim Charger Where to Buy: $55.99 $44.99 at Amazon $55.99 $44.99 at Ugreen (with code UL15817) I’ve been tempted by many powerful wall chargers, but I still think the best ones for me are flat, low-profile models with ports on the bottom. I’ve been using RavPower’s 45W USB-C GaN charger since it came out in 2018, but during Black Friday I finally upgraded to Ugreen’s 65W three-port USB charger, which is also flat. It has two USB-C ports and a single USB-A port, making up for the RavPower’s singular flaw, which is that it has but one port. (Anker’s two-headed USB-C cable helped me work around it, but now I don’t have to use it to charge more devices.) — Cameron Faulkner, commerce editor Roam Bluetooth tracker Roam Smart Tracker Where to Buy: $29.99 $11.99 at Amazon $29.99 at Target $29.99 $24.99 at Roam As a Pixel 9 Pro owner, I could get one of Google’s sleek Pixel Tags. But at $29 each, I’d rather get something quite a bit cheaper that I can still use if I choose to someday switch to an iPhone. I’ve recently been testing one of Roam’s Bluetooth trackers, and it suits my needs. It works with either Apple’s Find My or Google’s Find Hub networks, and its replaceable battery can last over a year. I like its built-in loop, which lets it clip onto keychains or bags without an extra accessory. It also has an IP67 waterproof rating, a speaker that beeps to help me find it, and a QR code that anyone can scan to help reunite it with me. Admittedly, I haven’t used it yet for travel, attached to a piece of luggage, which is the real test of a tracker’s capabilities. But I’ll probably rely on it for that someday. — Cameron Faulkner, commerce editor",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "sourceGroup": "tech",
-      "publishedAt": "2026-12-22T14:44:11.000Z",
-      "fetchedAt": "2026-12-23T10:57:57.567Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "supply-chain",
-      "subLabel": "Supply Chain",
-      "competitors": [],
-      "stakeholders": [
-        "oem",
-        "platform-partner"
-      ],
-      "summary": "The CRKD Atom Plus is a cheap mobile controller that doesn’t suck. It’s actually quite good for $30. | Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic.",
-      "id": "a72"
-    },
-    {
-      "title": "Trump Calls Taiwan’s Chips “Made in China.” TSMC’s $288 Billion US Build Is Its Answer",
-      "url": "https://www.tikr.com/blog/trump-calls-taiwans-chips-made-in-china-tsmcs-288-billion-us-build-is-its-answer?ref=yahoofinance&tlnk=yf-261222-q52x24gg&.tsrc=rss",
-      "description": "Key TakeawaysPresident Trump called chips made in Taiwan “made in China” on Dec. 18, though a US official said US chip export policy hadn’t changed.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-22T10:49:22.000Z",
-      "fetchedAt": "2026-12-23T10:57:56.911Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "foundry"
-      ],
-      "summary": "Key TakeawaysPresident Trump called chips made in Taiwan “made in China” on Dec. 18, though a US official said US chip export policy hadn’t changed.",
-      "id": "a88"
-    },
-    {
-      "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
-      "url": "https://www.iam-media.com/article/oppo-interview-exclusive-ericsson-cto-6g-nokia-inks-auto-deals-canva-ip-litigation-insider-china-unveils-sep-licensing-guide-plus-much-more",
-      "description": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-      "source": "IAM",
-      "sourceId": "iam",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-20T11:30:00.000Z",
-      "fetchedAt": "2026-12-23T10:57:59.560Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-      "id": "a97"
+      "id": "a86"
     }
   ]
 }
