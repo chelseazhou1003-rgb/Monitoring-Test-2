@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:57:22.173Z",
+  "generatedAt": "2026-12-23T10:58:03.765Z",
   "date": "2026-12-23",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -7,22 +7,66 @@
     "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (5 articles), Supply Chain (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including t",
+        "text": "Geopolitics & Export Controls: US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 BigGo Finance",
         "articleIds": [
-          "a41"
+          "a18"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Supply Chain: The CRKD Atom Plus is a cheap mobile controller that doesn’t suck. It’s actually quite good for $30. | Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive g",
         "articleIds": [
-          "a58"
+          "a72"
         ],
         "subCategory": "supply-chain"
       }
     ]
   },
   "articles": [
+    {
+      "title": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UeS01eGN3Y1B0SHh1T2s2TVZVV0pxSHIyNHMtOTFmbXl5WmhITFUzRzVXSzFzT05rRGhhek4tVjY1NVFZUnpMZUptNVpTVXRpRlhOcG5jMVNxQkFUN09HbWEwSS1jOWNOcXJoNjdOYnNVdEVDTVE?oc=5",
+      "description": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 BigGo Finance",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T01:45:00.000Z",
+      "fetchedAt": "2026-12-23T10:58:03.684Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "BigGo Finance",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "foundry"
+      ],
+      "summary": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 BigGo Finance",
+      "id": "a18"
+    },
+    {
+      "title": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxWDhmWjhNckJKb1V4UndEOG5YZ25KMFNwWTFFX0JIcndySVFEUWtzQ25XelRQb0U2Y1hJLWtKWUZkeUFqMnhBZkZ1QndsY0xUc3hGOTd5bldkWHV4aVFLSHhZdWt2UTRzOWZWdVkzUWozQmpHbXc?oc=5",
+      "description": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law BigGo Finance",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T01:05:00.000Z",
+      "fetchedAt": "2026-12-23T10:58:03.684Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "BigGo Finance",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "industry-assoc"
+      ],
+      "summary": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law BigGo Finance",
+      "id": "a21"
+    },
     {
       "title": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
       "url": "https://www.semiconductor-digest.com/sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation/?utm_source=rss&utm_medium=rss&utm_campaign=sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation",
@@ -31,7 +75,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-22T18:40:09.000Z",
-      "fetchedAt": "2026-12-23T02:57:19.634Z",
+      "fetchedAt": "2026-12-23T10:58:01.086Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,7 +86,7 @@
         "industry-assoc"
       ],
       "summary": "The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including the Chip Security Act. The post SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation appeared first on Semiconductor Digest.",
-      "id": "a41"
+      "id": "a52"
     },
     {
       "title": "Cheap stuff that doesn’t suck, take 4",
@@ -52,7 +96,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-22T14:44:11.000Z",
-      "fetchedAt": "2026-12-23T02:57:16.136Z",
+      "fetchedAt": "2026-12-23T10:57:57.567Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -64,7 +108,7 @@
         "platform-partner"
       ],
       "summary": "The CRKD Atom Plus is a cheap mobile controller that doesn’t suck. It’s actually quite good for $30. | Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic.",
-      "id": "a58"
+      "id": "a72"
     },
     {
       "title": "Trump Calls Taiwan’s Chips “Made in China.” TSMC’s $288 Billion US Build Is Its Answer",
@@ -74,7 +118,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T10:49:22.000Z",
-      "fetchedAt": "2026-12-23T02:57:15.831Z",
+      "fetchedAt": "2026-12-23T10:57:56.911Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -85,51 +129,7 @@
         "foundry"
       ],
       "summary": "Key TakeawaysPresident Trump called chips made in Taiwan “made in China” on Dec. 18, though a US official said US chip export policy hadn’t changed.",
-      "id": "a75"
-    },
-    {
-      "title": "Samsung Electronics, SK hynix plunge as U.S. semiconductor export control bill advances; KOSPI falls below 5,200 - www.theconnectmoney.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJOHRoTzBvZGRuT1A0bGdnbzM5Qy1QUVlyUFdVZVpsdFJ2Qm1NVkYtN1F0M2RfY2QzMFJEdFh2Rl9peG54UTBrcmZVMU9LRzVjYnlXMkcyUktqYmV4d2tOVg?oc=5",
-      "description": "Samsung Electronics, SK hynix plunge as U.S. semiconductor export control bill advances; KOSPI falls below 5,200 www.theconnectmoney.com",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-22T08:55:00.000Z",
-      "fetchedAt": "2026-12-23T02:57:22.072Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "www.theconnectmoney.com",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Samsung Electronics, SK hynix plunge as U.S. semiconductor export control bill advances; KOSPI falls below 5,200 www.theconnectmoney.com",
-      "id": "a79"
-    },
-    {
-      "title": "European Commission regrets adoption of US chip export control bill - MLex",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTFKd2RLd3kzYlNocTFXVXVuU29YNS1aUUtqNHhNcnZQNU9sZUhuMlhidzhVMTE1bHRZLWRPNnBDcUlnbGV0b2hHOVkwNnJDZ3h0eVRsMmNTMjJWeWlqSFFWZnFWMm92T3l5cjAxbzhmaWhnZUlFdDhMUm9NTE1malAxTDRkYi1xakRoa3AzSlVYVVcwc3RsRjNEZENYS2gyMGxXMmxyWUtCRHgxc3RJVm9jeGxxSnPSAVpBVV95cUxPdlAyTEszME1ualBzeEVuM283N1FzaVNLRnRGTTFxcXgzQVRsM09KaXFRd09RZGJtR2FtbmFFTmUtY0JEakFGNzVEUERhVFB2a2tuaDk3dm8ta1E?oc=5",
-      "description": "European Commission regrets adoption of US chip export control bill MLex",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-22T07:25:39.000Z",
-      "fetchedAt": "2026-12-23T02:57:22.072Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "MLex",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "regulators"
-      ],
-      "summary": "European Commission regrets adoption of US chip export control bill MLex",
-      "id": "a87"
+      "id": "a88"
     },
     {
       "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
@@ -139,7 +139,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-20T11:30:00.000Z",
-      "fetchedAt": "2026-12-23T02:57:17.841Z",
+      "fetchedAt": "2026-12-23T10:57:59.560Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -150,7 +150,7 @@
         "oem"
       ],
       "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-      "id": "a100"
+      "id": "a97"
     }
   ]
 }

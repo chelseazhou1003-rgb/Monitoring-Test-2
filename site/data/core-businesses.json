@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:57:22.173Z",
+  "generatedAt": "2026-12-23T10:58:03.765Z",
   "date": "2026-12-23",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -7,15 +7,34 @@
     "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
+        "text": "Semiconductors: (QCOM) Financials - The Wall Street Journal WSJ",
         "articleIds": [
-          "a2"
+          "a9"
         ],
         "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByZVNVSU8tbzdhdXZETV9KUFpBTG0wc1dISGpSUUVRckpVVGt3dlA0TDg4bk9JWm9tUkhkYVF0ZElvRkkzbUQtbkc0VFFHWHA2QWNWdnM4Q1Y5YkZLeG1DRGRTR0F5MXpvRU9kUDlxREt0Q2pzMGRJemZR?oc=5",
+      "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
+      "source": "Wall Street Journal",
+      "sourceId": "wsj",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T05:43:00.000Z",
+      "fetchedAt": "2026-12-23T10:58:02.397Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "WSJ",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
+      "id": "a9"
+    },
     {
       "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
       "url": "https://www.fool.com/coverage/better-buy/2026/12/22/intel-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
@@ -24,7 +43,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T02:20:02.000Z",
-      "fetchedAt": "2026-12-23T02:57:15.831Z",
+      "fetchedAt": "2026-12-23T10:57:56.910Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -32,7 +51,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
-      "id": "a2"
+      "id": "a15"
     },
     {
       "title": "Qualcomm’s Next Growth Story Could Have Very Little to Do With Smartphones",
@@ -42,7 +61,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T16:33:52.000Z",
-      "fetchedAt": "2026-12-23T02:57:15.831Z",
+      "fetchedAt": "2026-12-23T10:57:56.910Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -50,26 +69,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
-      "id": "a47"
-    },
-    {
-      "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVjhiY3FZcHRFYjdKY3pldTZ1UDUwT2xoREY4SnBLS3NzSHZ2U3Z6V3B6SU5QTzQ1YXdSRmFCd3pCOWFmTUdIZzBwbFAzNDNlMU1XM1JnZU1zWEtpUzRzc0FtbVpSeFRvQVlzaHhUQnhJdjhmRmJoZFZVR190aE85TFJJaw?oc=5",
-      "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
-      "source": "Wall Street Journal",
-      "sourceId": "wsj",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-22T03:10:00.000Z",
-      "fetchedAt": "2026-12-23T02:57:20.744Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "WSJ",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
-      "id": "a92"
+      "id": "a59"
     }
   ]
 }

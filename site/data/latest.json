@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T02:57:22.175Z",
+  "generatedAt": "2026-12-23T10:58:03.767Z",
   "date": "2026-12-23",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 3,
-      "topHeadline": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-      "topHeadlineId": "a2",
+      "topHeadline": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
+      "topHeadlineId": "a9",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -20,15 +20,15 @@
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "Qualcomm (QCOM) Is Becoming A Key AI Chip Vendor For Robotics And Autonomy",
-      "topHeadlineId": "a69",
+      "topHeadlineId": "a82",
       "briefingSummary": "One article today covering Embodied AI & Robotics. QUALCOMM (NasdaqGS:QCOM) is emerging as a key supplier of integrated full stack AI chip platforms for embodied robotics in 2026. The firm is reported "
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 96,
-      "topHeadline": "U.S. Congress Tightens Semiconductor Export Controls, Sparking Pushback From China, Allies - 조선일보",
+      "articleCount": 93,
+      "topHeadline": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (84 articles), market-performance (9 articles), Supply Chain (3 articles). A total of 96 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (83 articles), market-performance (7 articles), Supply Chain (3 articles). A total of 93 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -40,10 +40,10 @@
     "stakeholders": {
       "title": "Key Stakeholders",
       "articleCount": 6,
-      "topHeadline": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
-      "topHeadlineId": "a41",
+      "topHeadline": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 - BigGo Finance",
+      "topHeadlineId": "a18",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (5 articles), Supply Chain (1 article). A total of 6 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 106
+  "totalArticles": 103
 }
