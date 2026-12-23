@@ -1,24 +1,17 @@
 {
-  "generatedAt": "2026-12-22T22:29:54.227Z",
+  "generatedAt": "2026-12-23T02:57:22.173Z",
   "date": "2026-12-23",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Embodied AI & Robotics (1 article), Infotainment & ADAS (1 article). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "One article today covering Embodied AI & Robotics. QUALCOMM (NasdaqGS:QCOM) is emerging as a key supplier of integrated full stack AI chip platforms for embodied robotics in 2026. The firm is reported ",
     "keyTakeaways": [
       {
         "text": "Embodied AI & Robotics: QUALCOMM (NasdaqGS:QCOM) is emerging as a key supplier of integrated full stack AI chip platforms for embodied robotics in 2026. The firm is reported to be a central technology provider for China's ra",
         "articleIds": [
-          "a49"
+          "a69"
         ],
         "subCategory": "embodied-ai-robotics"
-      },
-      {
-        "text": "Infotainment & ADAS: A mandatory L3 safety standard takes effect in July 2027 as Li Auto, XPeng and BYD scale self-developed chips and Qualcomm, Horizon Robotics and Black Sesame cockpit-driving platforms enter production",
-        "articleIds": [
-          "a95"
-        ],
-        "subCategory": "in-vehicle-infotainment-adas"
       }
     ]
   },
@@ -31,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T12:10:21.000Z",
-      "fetchedAt": "2026-12-22T22:29:47.748Z",
+      "fetchedAt": "2026-12-23T02:57:15.831Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "embodied-ai-robotics",
@@ -39,25 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "QUALCOMM (NasdaqGS:QCOM) is emerging as a key supplier of integrated full stack AI chip platforms for embodied robotics in 2026. The firm is reported to be a central technology provider for China's rapid rollout of advanced autonomous driving using its Snapdragon 8797 platform. Analysts and industry partners are flagging these AI robotics and automotive programs as important to Qualcomm's non handset revenue mix. The move into embodied AI robotics platforms and China's Snapdragon 8797...",
-      "id": "a49"
-    },
-    {
-      "title": "China Autonomous Driving Domain Controller and CCU Industry Report 2026: One-Chip Solutions Forecast to Reach 3.6 Million Vehicles by 2030, Profiling Desay SV, Huawei, Bosch & Other Key Players",
-      "url": "https://finance.yahoo.com/technology/ai/articles/china-autonomous-driving-domain-controller-141900155.html?.tsrc=rss",
-      "description": "A mandatory L3 safety standard takes effect in July 2027 as Li Auto, XPeng and BYD scale self-developed chips and Qualcomm, Horizon Robotics and Black Sesame cockpit-driving platforms enter production.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Autonomous Driving Domain Controller and Central Computing Unit (CCU) Industry Report, 2026\" has been added to ResearchAndMarkets.com's offering. China's Autonomous Driving Domain Controller Market Accelerates One-Chip CCU Adoption China's passenger vehicl",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-21T14:19:00.000Z",
-      "fetchedAt": "2026-12-22T22:29:47.748Z",
-      "fetchStrategy": "rss",
-      "section": "growth-areas",
-      "subCategory": "in-vehicle-infotainment-adas",
-      "subLabel": "Infotainment & ADAS",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "A mandatory L3 safety standard takes effect in July 2027 as Li Auto, XPeng and BYD scale self-developed chips and Qualcomm, Horizon Robotics and Black Sesame cockpit-driving platforms enter production.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Autonomous Driving Domain Controller and Central Computing Unit (CCU) Industry Report, 2026\" has been added to ResearchAndMarkets.com's offering. China's Autonomous Driving Domain Controller Market Accelerates One-Chip CCU Adoption China's passenger vehicl",
-      "id": "a95"
+      "id": "a69"
     }
   ]
 }

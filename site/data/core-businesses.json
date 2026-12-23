@@ -1,28 +1,39 @@
 {
-  "generatedAt": "2026-12-22T22:29:54.227Z",
+  "generatedAt": "2026-12-23T02:57:22.173Z",
   "date": "2026-12-23",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Wireless Communication (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprisin",
+        "text": "Semiconductors: Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
         "articleIds": [
-          "a27"
+          "a2"
         ],
         "subCategory": "semiconductors"
-      },
-      {
-        "text": "Wireless Communication: A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency",
-        "articleIds": [
-          "a94"
-        ],
-        "subCategory": "wireless"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/22/intel-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "description": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-23T02:20:02.000Z",
+      "fetchedAt": "2026-12-23T02:57:15.831Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
+      "id": "a2"
+    },
     {
       "title": "Qualcomm’s Next Growth Story Could Have Very Little to Do With Smartphones",
       "url": "https://247wallst.com/investing/2026/12/22/qualcomms-next-growth-story-could-have-very-little-to-do-with-smartphones/?.tsrc=rss",
@@ -31,7 +42,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T16:33:52.000Z",
-      "fetchedAt": "2026-12-22T22:29:47.748Z",
+      "fetchedAt": "2026-12-23T02:57:15.831Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,17 +50,17 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
-      "id": "a27"
+      "id": "a47"
     },
     {
       "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qM0tRaV9FcWNTMEQwRWVFOHRLV0hmQ0l3S0FBT2NoNnp5LXdDWUV4dExBbE5YTWFBdUxaT0ZJcHcwQTJuZDBtS2g0ZkVTbmpYc0RhaFUyd2dmUHdpTkIwMWwwVkNBY0JyczJpdDFEeDh1YklqTExz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVjhiY3FZcHRFYjdKY3pldTZ1UDUwT2xoREY4SnBLS3NzSHZ2U3Z6V3B6SU5QTzQ1YXdSRmFCd3pCOWFmTUdIZzBwbFAzNDNlMU1XM1JnZU1zWEtpUzRzc0FtbVpSeFRvQVlzaHhUQnhJdjhmRmJoZFZVR190aE85TFJJaw?oc=5",
       "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
       "source": "Wall Street Journal",
       "sourceId": "wsj",
       "sourceGroup": "finance",
-      "publishedAt": "2026-12-22T02:48:00.000Z",
-      "fetchedAt": "2026-12-22T22:29:52.809Z",
+      "publishedAt": "2026-12-22T03:10:00.000Z",
+      "fetchedAt": "2026-12-23T02:57:20.744Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "WSJ",
       "section": "core-businesses",
@@ -58,27 +69,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
-      "id": "a79"
-    },
-    {
-      "title": "6G Communications Optics and Optronics Report 2027-2047 Maps Opportunities in Optical RIS, Terabit Links and Passive Cooling, Profiling Qualcomm, Samsung Electronics, ZTE & 32 Other Key Players",
-      "url": "https://finance.yahoo.com/technology/articles/6g-communications-optics-optronics-report-143800350.html?.tsrc=rss",
-      "description": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-21T14:38:00.000Z",
-      "fetchedAt": "2026-12-22T22:29:47.748Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "wireless",
-      "subLabel": "Wireless Communication",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-      "id": "a94"
+      "id": "a92"
     }
   ]
 }

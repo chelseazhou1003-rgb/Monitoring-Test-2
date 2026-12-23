@@ -1,31 +1,24 @@
 {
-  "generatedAt": "2026-12-22T22:29:54.227Z",
+  "generatedAt": "2026-12-23T02:57:22.173Z",
   "date": "2026-12-23",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (5 articles), Supply Chain (1 article), Wireless Communication (1 article). A total of 7 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (5 articles), Supply Chain (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Geopolitics & Export Controls: The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including t",
         "articleIds": [
-          "a20"
+          "a41"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Supply Chain: The CRKD Atom Plus is a cheap mobile controller that doesn’t suck. It’s actually quite good for $30. | Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive g",
         "articleIds": [
-          "a39"
+          "a58"
         ],
         "subCategory": "supply-chain"
-      },
-      {
-        "text": "Wireless Communication: A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency",
-        "articleIds": [
-          "a94"
-        ],
-        "subCategory": "wireless"
       }
     ]
   },
@@ -38,7 +31,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-22T18:40:09.000Z",
-      "fetchedAt": "2026-12-22T22:29:51.634Z",
+      "fetchedAt": "2026-12-23T02:57:19.634Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -49,7 +42,7 @@
         "industry-assoc"
       ],
       "summary": "The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including the Chip Security Act. The post SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation appeared first on Semiconductor Digest.",
-      "id": "a20"
+      "id": "a41"
     },
     {
       "title": "Cheap stuff that doesn’t suck, take 4",
@@ -59,7 +52,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-22T14:44:11.000Z",
-      "fetchedAt": "2026-12-22T22:29:48.184Z",
+      "fetchedAt": "2026-12-23T02:57:16.136Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -71,7 +64,7 @@
         "platform-partner"
       ],
       "summary": "The CRKD Atom Plus is a cheap mobile controller that doesn’t suck. It’s actually quite good for $30. | Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic.",
-      "id": "a39"
+      "id": "a58"
     },
     {
       "title": "Trump Calls Taiwan’s Chips “Made in China.” TSMC’s $288 Billion US Build Is Its Answer",
@@ -81,7 +74,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T10:49:22.000Z",
-      "fetchedAt": "2026-12-22T22:29:47.748Z",
+      "fetchedAt": "2026-12-23T02:57:15.831Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -92,7 +85,7 @@
         "foundry"
       ],
       "summary": "Key TakeawaysPresident Trump called chips made in Taiwan “made in China” on Dec. 18, though a US official said US chip export policy hadn’t changed.",
-      "id": "a56"
+      "id": "a75"
     },
     {
       "title": "Samsung Electronics, SK hynix plunge as U.S. semiconductor export control bill advances; KOSPI falls below 5,200 - www.theconnectmoney.com",
@@ -102,7 +95,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T08:55:00.000Z",
-      "fetchedAt": "2026-12-22T22:29:54.107Z",
+      "fetchedAt": "2026-12-23T02:57:22.072Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "www.theconnectmoney.com",
       "geopoliticalBypass": true,
@@ -114,7 +107,7 @@
         "oem"
       ],
       "summary": "Samsung Electronics, SK hynix plunge as U.S. semiconductor export control bill advances; KOSPI falls below 5,200 www.theconnectmoney.com",
-      "id": "a63"
+      "id": "a79"
     },
     {
       "title": "European Commission regrets adoption of US chip export control bill - MLex",
@@ -124,7 +117,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T07:25:39.000Z",
-      "fetchedAt": "2026-12-22T22:29:54.107Z",
+      "fetchedAt": "2026-12-23T02:57:22.072Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "MLex",
       "geopoliticalBypass": true,
@@ -136,27 +129,7 @@
         "regulators"
       ],
       "summary": "European Commission regrets adoption of US chip export control bill MLex",
-      "id": "a71"
-    },
-    {
-      "title": "6G Communications Optics and Optronics Report 2027-2047 Maps Opportunities in Optical RIS, Terabit Links and Passive Cooling, Profiling Qualcomm, Samsung Electronics, ZTE & 32 Other Key Players",
-      "url": "https://finance.yahoo.com/technology/articles/6g-communications-optics-optronics-report-143800350.html?.tsrc=rss",
-      "description": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-21T14:38:00.000Z",
-      "fetchedAt": "2026-12-22T22:29:47.748Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "wireless",
-      "subLabel": "Wireless Communication",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "A more optical second phase of 6G after 2030 will need visible light and THz links, optical reconfigurable surfaces, fiber and passive radiative cooling to reach Tbps rates and sub-millisecond latency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"6G Communications Optics and Optronics Opportunities in Transmission, RIS, Reception, Cable, Processing, Tuning, Cooling, Self-Powering, Sensors: Markets, Technologies 2027-2047\" has been added to ResearchAndMarkets.com's offering. Optics and Optronics Cre",
-      "id": "a94"
+      "id": "a87"
     },
     {
       "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
@@ -166,7 +139,7 @@
       "sourceId": "iam",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-20T11:30:00.000Z",
-      "fetchedAt": "2026-12-22T22:29:49.854Z",
+      "fetchedAt": "2026-12-23T02:57:17.841Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -177,7 +150,7 @@
         "oem"
       ],
       "summary": "Our final summary of all the stories posted on the IAM platform over the past seven days for 2026",
-      "id": "a97"
+      "id": "a100"
     }
   ]
 }
