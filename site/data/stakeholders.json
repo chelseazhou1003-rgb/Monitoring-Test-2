@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T10:58:23.327Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T17:57:02.061Z",
+  "date": "2026-12-25",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
@@ -9,14 +9,14 @@
       {
         "text": "Geopolitics & Export Controls: Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise 재경일보",
         "articleIds": [
-          "a11"
+          "a35"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Mobile Chips: Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste",
         "articleIds": [
-          "a29"
+          "a58"
         ],
         "subCategory": "mobile-chips"
       }
@@ -31,7 +31,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T02:50:08.000Z",
-      "fetchedAt": "2026-12-24T10:58:23.263Z",
+      "fetchedAt": "2026-12-24T17:57:02.004Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "재경일보",
       "geopoliticalBypass": true,
@@ -43,7 +43,7 @@
         "oem"
       ],
       "summary": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise 재경일보",
-      "id": "a11"
+      "id": "a35"
     },
     {
       "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
@@ -53,7 +53,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T15:52:13.000Z",
-      "fetchedAt": "2026-12-24T10:58:16.613Z",
+      "fetchedAt": "2026-12-24T17:56:55.676Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -63,7 +63,7 @@
         "oem"
       ],
       "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
-      "id": "a29"
+      "id": "a58"
     },
     {
       "title": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
@@ -73,7 +73,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-22T18:40:09.000Z",
-      "fetchedAt": "2026-12-24T10:58:21.041Z",
+      "fetchedAt": "2026-12-24T17:56:59.675Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -84,7 +84,7 @@
         "industry-assoc"
       ],
       "summary": "The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including the Chip Security Act. The post SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation appeared first on Semiconductor Digest.",
-      "id": "a51"
+      "id": "a65"
     }
   ]
 }

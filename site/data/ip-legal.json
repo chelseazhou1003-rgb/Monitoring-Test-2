@@ -1,11 +1,56 @@
 {
-  "generatedAt": "2026-12-24T10:58:23.327Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T17:57:02.061Z",
+  "date": "2026-12-25",
   "section": "ip-legal",
   "sectionTitle": "IP & Legal",
   "briefing": {
-    "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
-    "keyTakeaways": []
+    "summary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources.",
+    "keyTakeaways": [
+      {
+        "text": "IP / Intellectual Property: One wireless patent giant rewards shareholders with a steady check, while the other is surging on AI demand but pays out cash it may not have. For investors who need their portfolio to fund real life,",
+        "articleIds": [
+          "a12"
+        ],
+        "subCategory": "ip"
+      }
+    ]
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
+      "url": "https://247wallst.com/investing/2026/12/24/qualcomm-pays-more-and-earns-more-nokia-has-the-momentum-which-stock-is-better-for-retirees/?.tsrc=rss",
+      "description": "One wireless patent giant rewards shareholders with a steady check, while the other is surging on AI demand but pays out cash it may not have. For investors who need their portfolio to fund real life, the smarter pick may not be the hotter stock.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-24T12:55:54.000Z",
+      "fetchedAt": "2026-12-24T17:56:55.676Z",
+      "fetchStrategy": "rss",
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "One wireless patent giant rewards shareholders with a steady check, while the other is surging on AI demand but pays out cash it may not have. For investors who need their portfolio to fund real life, the smarter pick may not be the hotter stock.",
+      "id": "a12"
+    },
+    {
+      "title": "FedEx patent partially survives IPR on remand in Qualcomm wireless dispute",
+      "url": "https://ipfray.com/fedex-patents-survive-ipr-on-remand-in-qualcomm-wireless-dispute/",
+      "description": "One of four patents challenged by Qualcomm in a six-year dispute with FedEx has been mostly upheld by the USPTO PTAB.",
+      "source": "IP Fray",
+      "sourceId": "ip-fray",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-24T11:45:01.000Z",
+      "fetchedAt": "2026-12-24T17:57:00.234Z",
+      "fetchStrategy": "rss",
+      "section": "ip-legal",
+      "subCategory": "ip",
+      "subLabel": "IP / Intellectual Property",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "One of four patents challenged by Qualcomm in a six-year dispute with FedEx has been mostly upheld by the USPTO PTAB.",
+      "id": "a15"
+    }
+  ]
 }
