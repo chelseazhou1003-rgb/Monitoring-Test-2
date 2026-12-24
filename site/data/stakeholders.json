@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-24T03:43:36.948Z",
+  "generatedAt": "2026-12-24T10:58:23.327Z",
   "date": "2026-12-24",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Geopolitics & Export Controls: Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise 재경일보",
         "articleIds": [
-          "a2"
+          "a11"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Mobile Chips: Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste",
         "articleIds": [
-          "a23"
+          "a29"
         ],
         "subCategory": "mobile-chips"
       }
@@ -31,7 +31,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T02:50:08.000Z",
-      "fetchedAt": "2026-12-24T03:43:36.899Z",
+      "fetchedAt": "2026-12-24T10:58:23.263Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "재경일보",
       "geopoliticalBypass": true,
@@ -43,7 +43,7 @@
         "oem"
       ],
       "summary": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise 재경일보",
-      "id": "a2"
+      "id": "a11"
     },
     {
       "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
@@ -53,7 +53,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T15:52:13.000Z",
-      "fetchedAt": "2026-12-24T03:43:31.538Z",
+      "fetchedAt": "2026-12-24T10:58:16.613Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -63,29 +63,7 @@
         "oem"
       ],
       "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
-      "id": "a23"
-    },
-    {
-      "title": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips - VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJemtxX0pPZ2JEN1NIZGZhXzk0aVlIRjBLZU16R0VmeWZhaGNwNlZTY1ZiVTlUSHdFU2NFVmEwcDlHSEdYVnNWWVdGUGY4UlRWaEN2SThnZHlhTmk5U2tfYjVia3hUSmp0enRiZnRpWE5LdnFLRDRjZS0xWQ?oc=5",
-      "description": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips VOCO News",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-23T05:36:15.000Z",
-      "fetchedAt": "2026-12-24T03:43:36.899Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "VOCO News",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "industry-assoc"
-      ],
-      "summary": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips VOCO News",
-      "id": "a55"
+      "id": "a29"
     },
     {
       "title": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
@@ -95,7 +73,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-22T18:40:09.000Z",
-      "fetchedAt": "2026-12-24T03:43:34.739Z",
+      "fetchedAt": "2026-12-24T10:58:21.041Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -106,7 +84,7 @@
         "industry-assoc"
       ],
       "summary": "The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including the Chip Security Act. The post SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation appeared first on Semiconductor Digest.",
-      "id": "a64"
+      "id": "a51"
     }
   ]
 }

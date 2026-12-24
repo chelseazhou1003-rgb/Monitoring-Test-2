@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T03:43:36.949Z",
+  "generatedAt": "2026-12-24T10:58:23.329Z",
   "date": "2026-12-24",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 5,
-      "topHeadline": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
-      "topHeadlineId": "a11",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources."
+      "articleCount": 6,
+      "topHeadline": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
+      "topHeadlineId": "a3",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 69,
-      "topHeadline": "OpenAI Resumes Use of Experimental AI Under Stronger Controls",
+      "articleCount": 53,
+      "topHeadline": "Chinese business community firmly opposes US export control bill, warns of damage to global industrial innovation - Global Times",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (62 articles), market-performance (6 articles), Supply Chain (1 article). A total of 69 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (47 articles), market-performance (5 articles), Supply Chain (1 article). A total of 53 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 4,
+      "articleCount": 3,
       "topHeadline": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise - 재경일보",
-      "topHeadlineId": "a2",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources."
+      "topHeadlineId": "a11",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 78
+  "totalArticles": 62
 }
