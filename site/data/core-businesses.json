@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-23T23:32:54.398Z",
+  "generatedAt": "2026-12-24T03:43:36.948Z",
   "date": "2026-12-24",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (1 article). A total of 6 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Semiconductors: Key TakeawaysQualcomm yields 2. 2% and Energy Transfer yields 7.",
         "articleIds": [
-          "a5"
+          "a11"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste",
         "articleIds": [
-          "a15"
+          "a23"
         ],
         "subCategory": "mobile-chips"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T21:36:52.000Z",
-      "fetchedAt": "2026-12-23T23:32:48.394Z",
+      "fetchedAt": "2026-12-24T03:43:31.538Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm yields 2. 2% and Energy Transfer yields 7.",
-      "id": "a5"
+      "id": "a11"
     },
     {
       "title": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T16:20:32.000Z",
-      "fetchedAt": "2026-12-23T23:32:48.394Z",
+      "fetchedAt": "2026-12-24T03:43:31.538Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysTigress Financial kept its Buy rating on Qualcomm on Dec. 22 and lifted its price target to $285.",
-      "id": "a13"
+      "id": "a21"
     },
     {
       "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
@@ -67,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T15:52:13.000Z",
-      "fetchedAt": "2026-12-23T23:32:48.394Z",
+      "fetchedAt": "2026-12-24T03:43:31.538Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -77,7 +77,7 @@
         "oem"
       ],
       "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
-      "id": "a15"
+      "id": "a23"
     },
     {
       "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
@@ -87,7 +87,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T02:20:02.000Z",
-      "fetchedAt": "2026-12-23T23:32:48.394Z",
+      "fetchedAt": "2026-12-24T03:43:31.538Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -95,26 +95,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
-      "id": "a59"
-    },
-    {
-      "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mb2traHllYWlxMHVsUlg2RWxYRHpLS3lKQUo5SmQ3X0V6NWZnZzZUV0NScnF2ZG1MUzBYa3NKVEdRUXpTWnBNOUtMaUY4QTJkeU1hanNFc05LZmFNSjhRLVY4ZHBYajNmc0hUaXAxRjlOQmg3NURsTHlPazFSYXM?oc=5",
-      "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
-      "source": "Wall Street Journal",
-      "sourceId": "wsj",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-22T23:51:00.000Z",
-      "fetchedAt": "2026-12-23T23:32:53.108Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "WSJ",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
-      "id": "a73"
+      "id": "a61"
     },
     {
       "title": "Qualcomm’s Next Growth Story Could Have Very Little to Do With Smartphones",
@@ -124,7 +105,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-22T16:33:52.000Z",
-      "fetchedAt": "2026-12-23T23:32:48.394Z",
+      "fetchedAt": "2026-12-24T03:43:31.538Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -132,7 +113,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
-      "id": "a80"
+      "id": "a67"
     }
   ]
 }

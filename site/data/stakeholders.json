@@ -1,28 +1,50 @@
 {
-  "generatedAt": "2026-12-23T23:32:54.398Z",
+  "generatedAt": "2026-12-24T03:43:36.948Z",
   "date": "2026-12-24",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (4 articles), Mobile Chips (1 article). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Geopolitics & Export Controls: Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise 재경일보",
+        "articleIds": [
+          "a2"
+        ],
+        "subCategory": "geopolitics-export-controls"
+      },
       {
         "text": "Mobile Chips: Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste",
         "articleIds": [
-          "a15"
+          "a23"
         ],
         "subCategory": "mobile-chips"
-      },
-      {
-        "text": "Geopolitics & Export Controls: China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips VOCO News",
-        "articleIds": [
-          "a48"
-        ],
-        "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidFBYamF6cllCRThqbnFLa1NQQzZiUWZwTVNyRFF2V05LODA5UmNhMjJaRXZwUEd5cjFsTjF2clEtZ19BaE1hcTBYbWI0ckdvZTd6MWtWVUVRQkpiQVJ0X3N3?oc=5",
+      "description": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise 재경일보",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-24T02:50:08.000Z",
+      "fetchedAt": "2026-12-24T03:43:36.899Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "재경일보",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise 재경일보",
+      "id": "a2"
+    },
     {
       "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
       "url": "https://www.trefis.com/stock/qcom/articles/637958/is-qcom-stock-s-drop-a-chance-to-buy/2026-12-23?.tsrc=rss",
@@ -31,7 +53,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T15:52:13.000Z",
-      "fetchedAt": "2026-12-23T23:32:48.394Z",
+      "fetchedAt": "2026-12-24T03:43:31.538Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -41,7 +63,7 @@
         "oem"
       ],
       "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
-      "id": "a15"
+      "id": "a23"
     },
     {
       "title": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips - VOCO News",
@@ -51,7 +73,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T05:36:15.000Z",
-      "fetchedAt": "2026-12-23T23:32:54.291Z",
+      "fetchedAt": "2026-12-24T03:43:36.899Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "VOCO News",
       "geopoliticalBypass": true,
@@ -63,51 +85,7 @@
         "industry-assoc"
       ],
       "summary": "China Semiconductor Industry Association Calls for Targeted Sanctions on Foreign Entities; Expert Warns of Origin Risks for Taiwan-Made Chips VOCO News",
-      "id": "a48"
-    },
-    {
-      "title": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UeS01eGN3Y1B0SHh1T2s2TVZVV0pxSHIyNHMtOTFmbXl5WmhITFUzRzVXSzFzT05rRGhhek4tVjY1NVFZUnpMZUptNVpTVXRpRlhOcG5jMVNxQkFUN09HbWEwSS1jOWNOcXJoNjdOYnNVdEVDTVE?oc=5",
-      "description": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 BigGo Finance",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-23T01:45:00.000Z",
-      "fetchedAt": "2026-12-23T23:32:54.291Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "BigGo Finance",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "foundry"
-      ],
-      "summary": "US Chip Export Control Bill Triggers Selloff; Taiwan Stocks Plunge More Than 460 Points in Early Trading, TSMC Falls NT$30 BigGo Finance",
-      "id": "a63"
-    },
-    {
-      "title": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxWDhmWjhNckJKb1V4UndEOG5YZ25KMFNwWTFFX0JIcndySVFEUWtzQ25XelRQb0U2Y1hJLWtKWUZkeUFqMnhBZkZ1QndsY0xUc3hGOTd5bldkWHV4aVFLSHhZdWt2UTRzOWZWdVkzUWozQmpHbXc?oc=5",
-      "description": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law BigGo Finance",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-23T01:05:00.000Z",
-      "fetchedAt": "2026-12-23T23:32:54.291Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "BigGo Finance",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "industry-assoc"
-      ],
-      "summary": "JD.com Injects Capital to Stabilize Dreame Technology; China Semiconductor Industry Association Urges Countermeasures Against New U.S. Export Control Law BigGo Finance",
-      "id": "a67"
+      "id": "a55"
     },
     {
       "title": "SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation",
@@ -117,7 +95,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-22T18:40:09.000Z",
-      "fetchedAt": "2026-12-23T23:32:51.959Z",
+      "fetchedAt": "2026-12-24T03:43:34.739Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -128,7 +106,7 @@
         "industry-assoc"
       ],
       "summary": "The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including the Chip Security Act. The post SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation appeared first on Semiconductor Digest.",
-      "id": "a77"
+      "id": "a64"
     }
   ]
 }
