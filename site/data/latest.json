@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-25T03:24:51.624Z",
+  "generatedAt": "2026-12-25T11:08:36.276Z",
   "date": "2026-12-25",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 7,
       "topHeadline": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "topHeadlineId": "a37",
+      "topHeadlineId": "a45",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (2 articles). A total of 7 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
       "articleCount": 2,
       "topHeadline": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
-      "topHeadlineId": "a48",
+      "topHeadlineId": "a56",
       "briefingSummary": "Today's Qualcomm coverage in this section spans IP / Intellectual Property (2 articles). A total of 2 articles were aggregated from monitored sources."
     },
     "growth-areas": {
       "title": "Growth Areas",
       "articleCount": 1,
       "topHeadline": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
-      "topHeadlineId": "a38",
+      "topHeadlineId": "a46",
       "briefingSummary": "One article today covering Data Center. After the US House passed the MATCH Act earlier this week, new export limits on advanced AI chips and equipment increased policy risk for Qualcomm’s C"
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 65,
-      "topHeadline": "Nikkei Falls on Semiconductor Export Control Concerns; Down 299 Yen at 60,316 in Morning Session - BigGo Finance",
+      "articleCount": 64,
+      "topHeadline": "Trump confirms he will sign AI chip export control bill | Tap to know more | Inshorts - Inshorts",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (58 articles), market-performance (7 articles). A total of 65 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (57 articles), market-performance (7 articles). A total of 64 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 2,
       "topHeadline": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
-      "topHeadlineId": "a67",
+      "topHeadlineId": "a66",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Mobile Chips (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 77
+  "totalArticles": 76
 }
