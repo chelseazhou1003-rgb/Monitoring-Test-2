@@ -1,47 +1,28 @@
 {
-  "generatedAt": "2026-12-25T11:08:36.274Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T17:57:18.492Z",
+  "date": "2026-12-26",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (2 articles). A total of 7 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (2 articles). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: (QCOM) Financials - The Wall Street Journal WSJ",
+        "text": "Semiconductors: The number that should worry a Qualcomm holder is its operating margin, the share of sales left as profit after running the business. It fell to about 13% in the quarter ended September, its third dro",
         "articleIds": [
-          "a45"
+          "a54"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become ",
         "articleIds": [
-          "a53"
+          "a56"
         ],
         "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
-    {
-      "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByZVNVSU8tbzdhdXZETV9KUFpBTG0wc1dISGpSUUVRckpVVGt3dlA0TDg4bk9JWm9tUkhkYVF0ZElvRkkzbUQtbkc0VFFHWHA2QWNWdnM4Q1Y5YkZLeG1DRGRTR0F5MXpvRU9kUDlxREt0Q2pzMGRJemZR?oc=5",
-      "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
-      "source": "Wall Street Journal",
-      "sourceId": "wsj",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-24T17:14:00.000Z",
-      "fetchedAt": "2026-12-25T11:08:34.867Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "WSJ",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
-      "id": "a45"
-    },
     {
       "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
       "url": "https://www.trefis.com/stock/qcom/articles/638283/should-qualcomm-stock-holders-sell-over-a-halved-number/2026-12-24?.tsrc=rss",
@@ -50,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:30:30.000Z",
-      "fetchedAt": "2026-12-25T11:08:28.773Z",
+      "fetchedAt": "2026-12-25T17:57:10.926Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -58,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The number that should worry a Qualcomm holder is its operating margin, the share of sales left as profit after running the business. It fell to about 13% in the quarter ended September, its third drop in a row since the quarter ended December 2025. A company that keeps less of each sale has less to invest and return to shareholders. So what is squeezing Qualcomm's profit.",
-      "id": "a50"
+      "id": "a54"
     },
     {
       "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
@@ -68,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:03:19.000Z",
-      "fetchedAt": "2026-12-25T11:08:28.773Z",
+      "fetchedAt": "2026-12-25T17:57:10.926Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -76,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become an AI winner?",
-      "id": "a53"
+      "id": "a56"
     },
     {
       "title": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
@@ -86,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T21:36:52.000Z",
-      "fetchedAt": "2026-12-25T11:08:28.773Z",
+      "fetchedAt": "2026-12-25T17:57:10.926Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -104,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T16:20:32.000Z",
-      "fetchedAt": "2026-12-25T11:08:28.773Z",
+      "fetchedAt": "2026-12-25T17:57:10.926Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -122,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T15:52:13.000Z",
-      "fetchedAt": "2026-12-25T11:08:28.773Z",
+      "fetchedAt": "2026-12-25T17:57:10.926Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -142,7 +123,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T02:20:02.000Z",
-      "fetchedAt": "2026-12-25T11:08:28.773Z",
+      "fetchedAt": "2026-12-25T17:57:10.926Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",

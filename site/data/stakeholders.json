@@ -1,28 +1,49 @@
 {
-  "generatedAt": "2026-12-25T11:08:36.274Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T17:57:18.492Z",
+  "date": "2026-12-26",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Mobile Chips (1 article), Geopolitics & Export Controls (1 article). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
+      {
+        "text": "Geopolitics & Export Controls: The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
+        "articleIds": [
+          "a4"
+        ],
+        "subCategory": "geopolitics-export-controls"
+      },
       {
         "text": "Mobile Chips: Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste",
         "articleIds": [
           "a66"
         ],
         "subCategory": "mobile-chips"
-      },
-      {
-        "text": "Geopolitics & Export Controls: The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including t",
-        "articleIds": [
-          "a73"
-        ],
-        "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
+    {
+      "title": "DOJ challenges Bayer’s patent-based antitrust defenses in corn seed licensing dispute",
+      "url": "https://ipfray.com/doj-challenges-bayers-patent-based-antitrust-defenses-in-corn-seed-licensing-dispute/",
+      "description": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
+      "source": "IP Fray",
+      "sourceId": "ip-fray",
+      "sourceGroup": "ip",
+      "publishedAt": "2026-12-25T15:10:57.000Z",
+      "fetchedAt": "2026-12-25T17:57:16.529Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "regulators"
+      ],
+      "summary": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
+      "id": "a4"
+    },
     {
       "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
       "url": "https://www.trefis.com/stock/qcom/articles/637958/is-qcom-stock-s-drop-a-chance-to-buy/2026-12-23?.tsrc=rss",
@@ -31,7 +52,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T15:52:13.000Z",
-      "fetchedAt": "2026-12-25T11:08:28.773Z",
+      "fetchedAt": "2026-12-25T17:57:10.926Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -51,7 +72,7 @@
       "sourceId": "semiconductor-digest",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-22T18:40:09.000Z",
-      "fetchedAt": "2026-12-25T11:08:33.851Z",
+      "fetchedAt": "2026-12-25T17:57:16.089Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
