@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:40:40.624Z",
+  "generatedAt": "2026-12-26T20:30:05.442Z",
   "date": "2026-12-27",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,7 +9,7 @@
       {
         "text": "Geopolitics & Export Controls: Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms International Business Times",
         "articleIds": [
-          "a20"
+          "a22"
         ],
         "subCategory": "geopolitics-export-controls"
       }
@@ -24,7 +24,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-26T04:06:47.000Z",
-      "fetchedAt": "2026-12-26T16:40:40.564Z",
+      "fetchedAt": "2026-12-26T20:30:05.379Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "International Business Times",
       "geopoliticalBypass": true,
@@ -36,7 +36,7 @@
         "foundry"
       ],
       "summary": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms International Business Times",
-      "id": "a20"
+      "id": "a22"
     },
     {
       "title": "Tariff War Paused, but Semiconductor War Continues, Uncertainty Over 'Samsung-SK hynix' Shares Remains - 뉴스1",
@@ -46,7 +46,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-25T21:06:54.000Z",
-      "fetchedAt": "2026-12-26T16:40:40.565Z",
+      "fetchedAt": "2026-12-26T20:30:05.380Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "뉴스1",
       "geopoliticalBypass": true,
@@ -58,7 +58,7 @@
         "oem"
       ],
       "summary": "Tariff War Paused, but Semiconductor War Continues, Uncertainty Over 'Samsung-SK hynix' Shares Remains 뉴스1",
-      "id": "a37"
+      "id": "a42"
     },
     {
       "title": "DOJ challenges Bayer’s patent-based antitrust defenses in corn seed licensing dispute",
@@ -68,7 +68,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-25T15:10:57.000Z",
-      "fetchedAt": "2026-12-26T16:40:38.919Z",
+      "fetchedAt": "2026-12-26T20:30:03.638Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -79,7 +79,7 @@
         "regulators"
       ],
       "summary": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
-      "id": "a46"
+      "id": "a44"
     }
   ]
 }

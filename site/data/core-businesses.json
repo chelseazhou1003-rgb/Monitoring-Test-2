@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:40:40.624Z",
+  "generatedAt": "2026-12-26T20:30:05.442Z",
   "date": "2026-12-27",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,14 +9,14 @@
       {
         "text": "Semiconductors: Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
         "articleIds": [
-          "a41"
+          "a43"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become ",
         "articleIds": [
-          "a50"
+          "a48"
         ],
         "subCategory": "mobile-chips"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-25T18:37:00.000Z",
-      "fetchedAt": "2026-12-26T16:40:33.638Z",
+      "fetchedAt": "2026-12-26T20:29:55.386Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
-      "id": "a41"
+      "id": "a43"
     },
     {
       "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:30:30.000Z",
-      "fetchedAt": "2026-12-26T16:40:33.638Z",
+      "fetchedAt": "2026-12-26T20:29:55.386Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The number that should worry a Qualcomm holder is its operating margin, the share of sales left as profit after running the business. It fell to about 13% in the quarter ended September, its third drop in a row since the quarter ended December 2025. A company that keeps less of each sale has less to invest and return to shareholders. So what is squeezing Qualcomm's profit.",
-      "id": "a49"
+      "id": "a47"
     },
     {
       "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
@@ -67,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:03:19.000Z",
-      "fetchedAt": "2026-12-26T16:40:33.638Z",
+      "fetchedAt": "2026-12-26T20:29:55.386Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -75,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become an AI winner?",
-      "id": "a50"
+      "id": "a48"
     },
     {
       "title": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
@@ -85,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T21:36:52.000Z",
-      "fetchedAt": "2026-12-26T16:40:33.638Z",
+      "fetchedAt": "2026-12-26T20:29:55.386Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -93,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm yields 2. 2% and Energy Transfer yields 7.",
-      "id": "a55"
+      "id": "a53"
     }
   ]
 }
