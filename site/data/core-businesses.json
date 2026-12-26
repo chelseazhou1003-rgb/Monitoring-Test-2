@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-25T23:13:17.590Z",
+  "generatedAt": "2026-12-26T03:24:32.319Z",
   "date": "2026-12-26",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), Mobile Chips (2 articles). A total of 7 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), Mobile Chips (2 articles). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Semiconductors: Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
         "articleIds": [
-          "a3"
+          "a7"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become ",
         "articleIds": [
-          "a39"
+          "a38"
         ],
         "subCategory": "mobile-chips"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-25T18:37:00.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
+      "fetchedAt": "2026-12-26T03:24:25.098Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
-      "id": "a3"
+      "id": "a7"
     },
     {
       "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:30:30.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
+      "fetchedAt": "2026-12-26T03:24:25.098Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The number that should worry a Qualcomm holder is its operating margin, the share of sales left as profit after running the business. It fell to about 13% in the quarter ended September, its third drop in a row since the quarter ended December 2025. A company that keeps less of each sale has less to invest and return to shareholders. So what is squeezing Qualcomm's profit.",
-      "id": "a38"
+      "id": "a37"
     },
     {
       "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
@@ -67,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:03:19.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
+      "fetchedAt": "2026-12-26T03:24:25.098Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -75,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become an AI winner?",
-      "id": "a39"
+      "id": "a38"
     },
     {
       "title": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
@@ -85,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T21:36:52.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
+      "fetchedAt": "2026-12-26T03:24:25.098Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -93,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm yields 2. 2% and Energy Transfer yields 7.",
-      "id": "a45"
+      "id": "a44"
     },
     {
       "title": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
@@ -103,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T16:20:32.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
+      "fetchedAt": "2026-12-26T03:24:25.098Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -111,7 +111,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysTigress Financial kept its Buy rating on Qualcomm on Dec. 22 and lifted its price target to $285.",
-      "id": "a48"
+      "id": "a47"
     },
     {
       "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
@@ -121,7 +121,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-23T15:52:13.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
+      "fetchedAt": "2026-12-26T03:24:25.098Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -131,25 +131,7 @@
         "oem"
       ],
       "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing fastest is chips for cars, and it may matter more to the stock than the phone news suggests. You may still think phones decide everything, especially with total revenue down about 8% from a year earlier in the quarter that ended in September. So how big has the car business become.",
-      "id": "a49"
-    },
-    {
-      "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/22/intel-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "description": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-23T02:20:02.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
-      "id": "a54"
+      "id": "a48"
     }
   ]
 }

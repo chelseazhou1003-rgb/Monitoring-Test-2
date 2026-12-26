@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:13:17.590Z",
+  "generatedAt": "2026-12-26T03:24:32.319Z",
   "date": "2026-12-26",
   "section": "growth-areas",
   "sectionTitle": "Growth Areas",
@@ -9,7 +9,7 @@
       {
         "text": "Data Center: After the US House passed the MATCH Act earlier this week, new export limits on advanced AI chips and equipment increased policy risk for Qualcomm’s China exposed businesses, including automotive and ",
         "articleIds": [
-          "a37"
+          "a36"
         ],
         "subCategory": "data-center"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T17:08:39.000Z",
-      "fetchedAt": "2026-12-25T23:13:10.712Z",
+      "fetchedAt": "2026-12-26T03:24:25.098Z",
       "fetchStrategy": "rss",
       "section": "growth-areas",
       "subCategory": "data-center",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "After the US House passed the MATCH Act earlier this week, new export limits on advanced AI chips and equipment increased policy risk for Qualcomm’s China exposed businesses, including automotive and data center hardware. The tighter export regime directly intersects with Qualcomm’s push to grow non handset revenue from AI, automotive and data center chips, raising questions about how much of that opportunity depends on Chinese demand and supply chains. We will now look at how Qualcomm's...",
-      "id": "a37"
+      "id": "a36"
     }
   ]
 }
