@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:24:32.319Z",
+  "generatedAt": "2026-12-26T10:39:08.391Z",
   "date": "2026-12-26",
   "section": "ip-legal",
   "sectionTitle": "IP & Legal",
@@ -9,7 +9,7 @@
       {
         "text": "IP / Intellectual Property: One wireless patent giant rewards shareholders with a steady check, while the other is surging on AI demand but pays out cash it may not have. For investors who need their portfolio to fund real life,",
         "articleIds": [
-          "a39"
+          "a55"
         ],
         "subCategory": "ip"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T12:55:54.000Z",
-      "fetchedAt": "2026-12-26T03:24:25.098Z",
+      "fetchedAt": "2026-12-26T10:39:01.528Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "One wireless patent giant rewards shareholders with a steady check, while the other is surging on AI demand but pays out cash it may not have. For investors who need their portfolio to fund real life, the smarter pick may not be the hotter stock.",
-      "id": "a39"
+      "id": "a55"
     },
     {
       "title": "FedEx patent partially survives IPR on remand in Qualcomm wireless dispute",
@@ -42,7 +42,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-24T11:45:01.000Z",
-      "fetchedAt": "2026-12-26T03:24:30.781Z",
+      "fetchedAt": "2026-12-26T10:39:06.860Z",
       "fetchStrategy": "rss",
       "section": "ip-legal",
       "subCategory": "ip",
@@ -50,7 +50,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "One of four patents challenged by Qualcomm in a six-year dispute with FedEx has been mostly upheld by the USPTO PTAB.",
-      "id": "a41"
+      "id": "a57"
     }
   ]
 }
