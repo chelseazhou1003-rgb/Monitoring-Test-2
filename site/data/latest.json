@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T14:01:36.879Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T19:11:52.297Z",
+  "date": "2026-12-28",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 4,
+      "articleCount": 2,
       "topHeadline": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
-      "topHeadlineId": "a8",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources."
+      "topHeadlineId": "a14",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles). A total of 2 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -18,17 +18,17 @@
     },
     "growth-areas": {
       "title": "Growth Areas",
-      "articleCount": 1,
-      "topHeadline": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
-      "topHeadlineId": "a40",
-      "briefingSummary": "One article today covering Data Center. After the US House passed the MATCH Act earlier this week, new export limits on advanced AI chips and equipment increased policy risk for Qualcomm’s C"
+      "articleCount": 0,
+      "topHeadline": null,
+      "topHeadlineId": null,
+      "briefingSummary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST."
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 37,
-      "topHeadline": "China completes trade barrier probes into US actions - 香港電台",
+      "articleCount": 33,
+      "topHeadline": "Asia-Pacific ends 2026 on high cyber alert",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (37 articles). A total of 37 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (33 articles). A total of 33 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 1,
       "topHeadline": "DOJ challenges Bayer’s patent-based antitrust defenses in corn seed licensing dispute",
-      "topHeadlineId": "a38",
+      "topHeadlineId": "a34",
       "briefingSummary": "One article today covering Geopolitics & Export Controls. The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust s"
     }
   },
-  "totalArticles": 43
+  "totalArticles": 36
 }
