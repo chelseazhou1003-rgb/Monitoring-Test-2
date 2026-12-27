@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T20:30:05.442Z",
+  "generatedAt": "2026-12-27T00:08:23.986Z",
   "date": "2026-12-27",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Geopolitics & Export Controls: Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms International Business Times",
         "articleIds": [
-          "a22"
+          "a25"
         ],
         "subCategory": "geopolitics-export-controls"
       }
@@ -24,7 +24,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-26T04:06:47.000Z",
-      "fetchedAt": "2026-12-26T20:30:05.379Z",
+      "fetchedAt": "2026-12-27T00:08:23.949Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "International Business Times",
       "geopoliticalBypass": true,
@@ -36,29 +36,7 @@
         "foundry"
       ],
       "summary": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms International Business Times",
-      "id": "a22"
-    },
-    {
-      "title": "Tariff War Paused, but Semiconductor War Continues, Uncertainty Over 'Samsung-SK hynix' Shares Remains - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKMTAtMG9MOU1aaW5WZ3pkdE9DV1hVOFlBTkM3eWhxejJVVWxjNDU1dDRWWkk4d1ZaY2hYRWxDVmowR3R2TWF6UzA0b1ZwUVR2eV8xQQ?oc=5",
-      "description": "Tariff War Paused, but Semiconductor War Continues, Uncertainty Over 'Samsung-SK hynix' Shares Remains 뉴스1",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-25T21:06:54.000Z",
-      "fetchedAt": "2026-12-26T20:30:05.380Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "뉴스1",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Tariff War Paused, but Semiconductor War Continues, Uncertainty Over 'Samsung-SK hynix' Shares Remains 뉴스1",
-      "id": "a42"
+      "id": "a25"
     },
     {
       "title": "DOJ challenges Bayer’s patent-based antitrust defenses in corn seed licensing dispute",
@@ -68,7 +46,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-25T15:10:57.000Z",
-      "fetchedAt": "2026-12-26T20:30:03.638Z",
+      "fetchedAt": "2026-12-27T00:08:22.230Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -79,7 +57,7 @@
         "regulators"
       ],
       "summary": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
-      "id": "a44"
+      "id": "a38"
     }
   ]
 }
