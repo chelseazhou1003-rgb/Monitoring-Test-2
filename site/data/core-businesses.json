@@ -1,28 +1,46 @@
 {
-  "generatedAt": "2026-12-27T06:38:23.233Z",
+  "generatedAt": "2026-12-27T14:01:36.878Z",
   "date": "2026-12-27",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles), Mobile Chips (1 article). A total of 4 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
+        "text": "Semiconductors: Key TakeawaysPepsiCo yields 4.",
         "articleIds": [
-          "a35"
+          "a8"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become ",
         "articleIds": [
-          "a40"
+          "a42"
         ],
         "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-pepsico-vs-qualcomm?ref=yahoofinancedividend&tlnk=yf-261227-hm538xxp&.tsrc=rss",
+      "description": "Key TakeawaysPepsiCo yields 4. 2% and Qualcomm 2.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-27T10:10:54.000Z",
+      "fetchedAt": "2026-12-27T14:01:28.645Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Key TakeawaysPepsiCo yields 4.",
+      "id": "a8"
+    },
     {
       "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
       "url": "https://www.tikr.com/blog/qualcomm-or-abm-industries-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261225-928v7f76&.tsrc=rss",
@@ -31,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-25T18:37:00.000Z",
-      "fetchedAt": "2026-12-27T06:38:17.346Z",
+      "fetchedAt": "2026-12-27T14:01:28.645Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
-      "id": "a35"
+      "id": "a37"
     },
     {
       "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
@@ -49,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:30:30.000Z",
-      "fetchedAt": "2026-12-27T06:38:17.346Z",
+      "fetchedAt": "2026-12-27T14:01:28.646Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The number that should worry a Qualcomm holder is its operating margin, the share of sales left as profit after running the business. It fell to about 13% in the quarter ended September, its third drop in a row since the quarter ended December 2025. A company that keeps less of each sale has less to invest and return to shareholders. So what is squeezing Qualcomm's profit.",
-      "id": "a39"
+      "id": "a41"
     },
     {
       "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
@@ -67,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-24T14:03:19.000Z",
-      "fetchedAt": "2026-12-27T06:38:17.346Z",
+      "fetchedAt": "2026-12-27T14:01:28.646Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -75,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become an AI winner?",
-      "id": "a40"
+      "id": "a42"
     }
   ]
 }
