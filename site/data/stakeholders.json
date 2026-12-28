@@ -1,21 +1,43 @@
 {
-  "generatedAt": "2026-12-28T03:23:17.576Z",
+  "generatedAt": "2026-12-28T12:31:37.169Z",
   "date": "2026-12-28",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "One article today covering Geopolitics & Export Controls. The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust s",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles). A total of 2 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
+        "text": "Geopolitics & Export Controls: US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day BigGo Finance",
         "articleIds": [
-          "a64"
+          "a41"
         ],
         "subCategory": "geopolitics-export-controls"
       }
     ]
   },
   "articles": [
+    {
+      "title": "US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83YWJkaUNzdHNocDZaQzFwWllsZ0pxNjJJbzlHUzFCZm5YWDVIbzJlUjlXSHdfLXllcnVzQXNGN0U2eWV6Qm84cXlDM3NHYWowSnRYRk1hSDVCa1dpUTJMLTNKRjZaUXNSSlZ3OG9FUklUWTJsc0E?oc=5",
+      "description": "US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day BigGo Finance",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-28T00:35:00.000Z",
+      "fetchedAt": "2026-12-28T12:31:37.095Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "BigGo Finance",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day BigGo Finance",
+      "id": "a41"
+    },
     {
       "title": "DOJ challenges Bayer’s patent-based antitrust defenses in corn seed licensing dispute",
       "url": "https://ipfray.com/doj-challenges-bayers-patent-based-antitrust-defenses-in-corn-seed-licensing-dispute/",
@@ -24,7 +46,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-25T15:10:57.000Z",
-      "fetchedAt": "2026-12-28T03:23:15.328Z",
+      "fetchedAt": "2026-12-28T12:31:35.185Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -35,7 +57,7 @@
         "regulators"
       ],
       "summary": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
-      "id": "a64"
+      "id": "a86"
     }
   ]
 }
