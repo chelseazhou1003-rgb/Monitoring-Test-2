@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:18:21.682Z",
+  "generatedAt": "2026-12-28T03:23:17.576Z",
   "date": "2026-12-28",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,7 +9,7 @@
       {
         "text": "Semiconductors: Key TakeawaysPepsiCo yields 4.",
         "articleIds": [
-          "a44"
+          "a57"
         ],
         "subCategory": "semiconductors"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-27T10:10:54.000Z",
-      "fetchedAt": "2026-12-27T23:18:14.540Z",
+      "fetchedAt": "2026-12-28T03:23:08.905Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysPepsiCo yields 4.",
-      "id": "a44"
+      "id": "a57"
     },
     {
       "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
@@ -42,7 +42,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-25T18:37:00.000Z",
-      "fetchedAt": "2026-12-27T23:18:14.540Z",
+      "fetchedAt": "2026-12-28T03:23:08.905Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -50,7 +50,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
-      "id": "a53"
+      "id": "a63"
     }
   ]
 }

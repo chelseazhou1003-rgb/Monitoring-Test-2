@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:18:21.682Z",
+  "generatedAt": "2026-12-28T03:23:17.576Z",
   "date": "2026-12-28",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,7 +9,7 @@
       {
         "text": "Geopolitics & Export Controls: The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
         "articleIds": [
-          "a54"
+          "a64"
         ],
         "subCategory": "geopolitics-export-controls"
       }
@@ -24,7 +24,7 @@
       "sourceId": "ip-fray",
       "sourceGroup": "ip",
       "publishedAt": "2026-12-25T15:10:57.000Z",
-      "fetchedAt": "2026-12-27T23:18:19.999Z",
+      "fetchedAt": "2026-12-28T03:23:15.328Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -35,7 +35,7 @@
         "regulators"
       ],
       "summary": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
-      "id": "a54"
+      "id": "a64"
     }
   ]
 }
