@@ -1,21 +1,59 @@
 {
-  "generatedAt": "2026-12-28T12:31:37.169Z",
-  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T23:01:25.723Z",
+  "date": "2026-12-29",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Key TakeawaysPepsiCo yields 4.",
+        "text": "Semiconductors: Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on ",
         "articleIds": [
-          "a82"
+          "a1"
         ],
         "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
+    {
+      "title": "NXPI vs QCOM: value and growth compared",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nxpi-vs-qcom-value-growth-191321912.html?.tsrc=rss",
+      "description": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-28T19:13:21.000Z",
+      "fetchedAt": "2026-12-28T23:01:13.742Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
+      "id": "a1"
+    },
+    {
+      "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
+      "url": "https://www.trefis.com/stock/qcom/articles/638985/qualcomm-owners-should-worry-more-about-phones-than-apple/2026-12-28?.tsrc=rss",
+      "description": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-28T14:00:13.000Z",
+      "fetchedAt": "2026-12-28T23:01:13.742Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
+      "id": "a6"
+    },
     {
       "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
       "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-pepsico-vs-qualcomm?ref=yahoofinancedividend&tlnk=yf-261227-hm538xxp&.tsrc=rss",
@@ -24,7 +62,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-27T10:10:54.000Z",
-      "fetchedAt": "2026-12-28T12:31:31.230Z",
+      "fetchedAt": "2026-12-28T23:01:13.742Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -32,25 +70,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysPepsiCo yields 4.",
-      "id": "a82"
-    },
-    {
-      "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
-      "url": "https://www.tikr.com/blog/qualcomm-or-abm-industries-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261225-928v7f76&.tsrc=rss",
-      "description": "Key TakeawaysABM Industries raised its quarterly dividend 11% to $0. 3225 a share on Dec.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-25T18:37:00.000Z",
-      "fetchedAt": "2026-12-28T12:31:31.230Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "Key TakeawaysABM Industries raised its quarterly dividend 11% to $0.",
-      "id": "a85"
+      "id": "a14"
     }
   ]
 }

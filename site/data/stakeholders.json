@@ -1,63 +1,40 @@
 {
-  "generatedAt": "2026-12-28T12:31:37.169Z",
-  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T23:01:25.723Z",
+  "date": "2026-12-29",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "One article today covering Semiconductors. Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that chang",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day BigGo Finance",
+        "text": "Semiconductors: Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. I",
         "articleIds": [
-          "a41"
+          "a6"
         ],
-        "subCategory": "geopolitics-export-controls"
+        "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
     {
-      "title": "US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83YWJkaUNzdHNocDZaQzFwWllsZ0pxNjJJbzlHUzFCZm5YWDVIbzJlUjlXSHdfLXllcnVzQXNGN0U2eWV6Qm84cXlDM3NHYWowSnRYRk1hSDVCa1dpUTJMLTNKRjZaUXNSSlZ3OG9FUklUWTJsc0E?oc=5",
-      "description": "US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day BigGo Finance",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
+      "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
+      "url": "https://www.trefis.com/stock/qcom/articles/638985/qualcomm-owners-should-worry-more-about-phones-than-apple/2026-12-28?.tsrc=rss",
+      "description": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
-      "publishedAt": "2026-12-28T00:35:00.000Z",
-      "fetchedAt": "2026-12-28T12:31:37.095Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "BigGo Finance",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
+      "publishedAt": "2026-12-28T14:00:13.000Z",
+      "fetchedAt": "2026-12-28T23:01:13.742Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
       "competitors": [],
       "stakeholders": [
         "oem"
       ],
-      "summary": "US Export Control Modernization Act Effectively Confirmed... Samsung Electronics, SK Hynix Down ~1% in Premarket Despite Final Dividend Buying Day BigGo Finance",
-      "id": "a41"
-    },
-    {
-      "title": "DOJ challenges Bayer’s patent-based antitrust defenses in corn seed licensing dispute",
-      "url": "https://ipfray.com/doj-challenges-bayers-patent-based-antitrust-defenses-in-corn-seed-licensing-dispute/",
-      "description": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
-      "source": "IP Fray",
-      "sourceId": "ip-fray",
-      "sourceGroup": "ip",
-      "publishedAt": "2026-12-25T15:10:57.000Z",
-      "fetchedAt": "2026-12-28T12:31:35.185Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "regulators"
-      ],
-      "summary": "The DOJ argues that compliance with patent law does not shield licensing restrictions and other potentially exclusionary arrangements from antitrust scrutiny.",
-      "id": "a86"
+      "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
+      "id": "a6"
     }
   ]
 }
