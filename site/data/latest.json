@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T23:01:25.725Z",
+  "generatedAt": "2026-12-29T04:58:50.177Z",
   "date": "2026-12-29",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 3,
+      "articleCount": 4,
       "topHeadline": "NXPI vs QCOM: value and growth compared",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources."
+      "topHeadlineId": "a9",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles). A total of 4 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 13,
-      "topHeadline": "The Cuban drones that the US claimed were a threat",
-      "topHeadlineId": "a2",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (13 articles). A total of 13 articles were aggregated from monitored sources."
+      "articleCount": 52,
+      "topHeadline": "New U.S. Chip Curbs Test Fragile Trade Truce With China - The Tech Buzz",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (49 articles), market-performance (3 articles). A total of 52 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 1,
       "topHeadline": "Qualcomm Owners Should Worry More About Phones Than Apple",
-      "topHeadlineId": "a6",
+      "topHeadlineId": "a24",
       "briefingSummary": "One article today covering Semiconductors. Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that chang"
     }
   },
-  "totalArticles": 17
+  "totalArticles": 57
 }
