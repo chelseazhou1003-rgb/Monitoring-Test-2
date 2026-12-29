@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T04:58:50.175Z",
+  "generatedAt": "2026-12-29T13:59:53.584Z",
   "date": "2026-12-29",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles). A total of 4 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (3 articles). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
         "text": "Semiconductors: Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on ",
         "articleIds": [
-          "a9"
+          "a16"
         ],
         "subCategory": "semiconductors"
       }
@@ -24,7 +24,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T19:13:21.000Z",
-      "fetchedAt": "2026-12-29T04:58:43.836Z",
+      "fetchedAt": "2026-12-29T13:59:47.134Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -32,7 +32,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
-      "id": "a9"
+      "id": "a16"
     },
     {
       "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -42,7 +42,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T14:00:13.000Z",
-      "fetchedAt": "2026-12-29T04:58:43.836Z",
+      "fetchedAt": "2026-12-29T13:59:47.134Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -52,26 +52,7 @@
         "oem"
       ],
       "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "id": "a24"
-    },
-    {
-      "title": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DUEFBc2doVVVSQVZiZzZCODZLRHdFNjJ4RmFRelVldzlHSHJLWjFCRWVyNzU0OTVOY2kwRU5ScU90V2NhOC1NRDkxemlkYzgta0Zpc3Y1blB4VVpER3JhLU5GMTVFR1dsbjRXTF9ibFFtOTVqUC1oNFdvZUJydw?oc=5",
-      "description": "Qualcomm Inc. (QCOM) Financials - The Wall Street Journal WSJ",
-      "source": "Wall Street Journal",
-      "sourceId": "wsj",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-28T09:29:00.000Z",
-      "fetchedAt": "2026-12-29T04:58:48.958Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "WSJ",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "(QCOM) Financials - The Wall Street Journal WSJ",
-      "id": "a35"
+      "id": "a33"
     },
     {
       "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
@@ -81,7 +62,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-27T10:10:54.000Z",
-      "fetchedAt": "2026-12-29T04:58:43.836Z",
+      "fetchedAt": "2026-12-29T13:59:47.134Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -89,7 +70,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysPepsiCo yields 4.",
-      "id": "a54"
+      "id": "a39"
     }
   ]
 }
