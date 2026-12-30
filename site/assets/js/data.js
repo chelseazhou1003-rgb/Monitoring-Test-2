@@ -2,7 +2,7 @@
 
 export const NEWS_DATA = {
   "competitors": {
-    "generatedAt": "2026-12-29T21:36:47.068Z",
+    "generatedAt": "2026-12-30T02:16:41.672Z",
     "date": "2026-12-30",
     "section": "competitors",
     "sectionTitle": "Competitors",
@@ -13,30 +13,48 @@ export const NEWS_DATA = {
     "articles": []
   },
   "core-businesses": {
-    "generatedAt": "2026-12-29T21:36:47.068Z",
+    "generatedAt": "2026-12-30T02:16:41.672Z",
     "date": "2026-12-30",
     "section": "core-businesses",
     "sectionTitle": "Core Businesses",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), IoT & XR (1 article). A total of 5 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Semiconductors: Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone ",
+          "text": "Semiconductors: President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
           "articleIds": [
-            "a8"
+            "a12"
           ],
           "subCategory": "semiconductors"
         },
         {
           "text": "IoT & XR: For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
           "articleIds": [
-            "a22"
+            "a29"
           ],
           "subCategory": "iot-xr"
         }
       ]
     },
     "articles": [
+      {
+        "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
+        "url": "https://www.barchart.com/story/news/9469422/dear-qualcomm-stock-fans-mark-your-calendars-for-january-1?.tsrc=rss",
+        "description": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
+        "source": "Yahoo Finance",
+        "sourceId": "yahoo-finance",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T19:31:45.000Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
+        "fetchStrategy": "rss",
+        "section": "core-businesses",
+        "subCategory": "semiconductors",
+        "subLabel": "Semiconductors",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
+        "id": "a12"
+      },
       {
         "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
         "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8&.tsrc=rss",
@@ -45,7 +63,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T18:50:28.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -53,7 +71,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller’s claims about SoftBank Group’s role in Arm’s revenue added to the pressure.",
-        "id": "a8"
+        "id": "a14"
       },
       {
         "title": "Qualcomm Stock Underperformed. Here’s What Analysts Predict for 2027.",
@@ -63,7 +81,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T12:15:03.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "iot-xr",
@@ -71,7 +89,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
-        "id": "a22"
+        "id": "a29"
       },
       {
         "title": "NXPI vs QCOM: value and growth compared",
@@ -81,7 +99,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-28T19:13:21.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -89,7 +107,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
-        "id": "a41"
+        "id": "a42"
       },
       {
         "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -99,7 +117,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-28T14:00:13.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -109,7 +127,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-        "id": "a44"
+        "id": "a45"
       },
       {
         "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
@@ -119,7 +137,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-27T10:10:54.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -127,12 +145,12 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysPepsiCo yields 4.",
-        "id": "a48"
+        "id": "a49"
       }
     ]
   },
   "growth-areas": {
-    "generatedAt": "2026-12-29T21:36:47.068Z",
+    "generatedAt": "2026-12-30T02:16:41.672Z",
     "date": "2026-12-30",
     "section": "growth-areas",
     "sectionTitle": "Growth Areas",
@@ -143,7 +161,7 @@ export const NEWS_DATA = {
     "articles": []
   },
   "ip-legal": {
-    "generatedAt": "2026-12-29T21:36:47.068Z",
+    "generatedAt": "2026-12-30T02:16:41.672Z",
     "date": "2026-12-30",
     "section": "ip-legal",
     "sectionTitle": "IP & Legal",
@@ -154,15 +172,15 @@ export const NEWS_DATA = {
     "articles": []
   },
   "latest": {
-    "generatedAt": "2026-12-29T21:36:47.070Z",
+    "generatedAt": "2026-12-30T02:16:41.673Z",
     "date": "2026-12-30",
     "sections": {
       "core-businesses": {
         "title": "Core Businesses",
-        "articleCount": 5,
-        "topHeadline": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
-        "topHeadlineId": "a8",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), IoT & XR (1 article). A total of 5 articles were aggregated from monitored sources."
+        "articleCount": 6,
+        "topHeadline": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
+        "topHeadlineId": "a12",
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources."
       },
       "ip-legal": {
         "title": "IP & Legal",
@@ -181,9 +199,9 @@ export const NEWS_DATA = {
       "macro-environment": {
         "title": "Macro",
         "articleCount": 43,
-        "topHeadline": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+        "topHeadline": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report - Times Now",
         "topHeadlineId": "a1",
-        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (3 articles). A total of 43 articles were aggregated from monitored sources."
+        "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (4 articles). A total of 43 articles were aggregated from monitored sources."
       },
       "competitors": {
         "title": "Competitors",
@@ -196,37 +214,116 @@ export const NEWS_DATA = {
         "title": "Key Stakeholders",
         "articleCount": 2,
         "topHeadline": "Apple Stock At $344: What If China Hits Back?",
-        "topHeadlineId": "a21",
+        "topHeadlineId": "a28",
         "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Semiconductors (1 article). A total of 2 articles were aggregated from monitored sources."
       }
     },
-    "totalArticles": 50
+    "totalArticles": 51
   },
   "macro-environment": {
-    "generatedAt": "2026-12-29T21:36:47.068Z",
+    "generatedAt": "2026-12-30T02:16:41.672Z",
     "date": "2026-12-30",
     "section": "macro-environment",
     "sectionTitle": "Macro",
     "briefing": {
-      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (3 articles). A total of 43 articles were aggregated from monitored sources.",
+      "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (4 articles). A total of 43 articles were aggregated from monitored sources.",
       "keyTakeaways": [
         {
-          "text": "Geopolitics & Export Controls: Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+          "text": "Geopolitics & Export Controls: How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report Times Now",
           "articleIds": [
             "a1"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
-          "text": "market-performance: The case for buying Qualcomm stock usually starts with its price. On the surface, Qualcomm trades at about 13 times trailing GAAP profit, well below the S&P 500 median of about 22 times. However, a on",
+          "text": "market-performance: Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
           "articleIds": [
-            "a7"
+            "a2"
           ],
           "subCategory": "market-performance"
         }
       ]
     },
     "articles": [
+      {
+        "title": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report - Times Now",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTEp3SjBNWWxZb1lVRHN1YTNNNXItQWFPNlgySDdMVTJhLTY1WkRuVk85OXA1eUdqTzhORTQyTl95V0lMZlhEM2FzaG1GTkIxS3RwbWs5YzM4V3MtS3ctZ2J0b3RUMG5FcW8yUlNUbEYtZEVqNXpIZm5VVlR5d0ZEdjlIU1Fvd3ZENk9wbmloT0VsR0k5eWJJV1NzdWgtZllEY3czQzMxWFZ1YlI0LW5pcmFUbVk5N2wtMEtsUkFNdXRLQzR6VXUyelpRY2FEcmViOXhaTDh1eHNST0oyTEQ4dGFBT2toampu0gHuAUFVX3lxTE9UcWcxNHlwaXN0c2RCaWFtbVVUZjVHWmR2dmtRaTExbkF4b1pEU3BiQllGVlo2SjZzdE1RMVpaTm5RUUFuSzRSWnFZUktNTU9mY3EySWR2UzhXZzMxbk9xVFY2STB5UmRtQlBZemFyeEFHSl9OZjVFbkhEWDJtMmFPb0hIYnVmdThqMlMtR1dWbm51THppRzJTWTFFZXJSMlAtZ0JzdXVrNzU3QlgxZzV2WkV3WExqcDJfQUhZT21jMVNtZUhvM2dpTGExUUp4TE5SWmtQQnhEUDNXckpiYUR0MUZxN0tSMXFjaW1pQ3c?oc=5",
+        "description": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report Times Now",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-30T00:20:12.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Times Now",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report Times Now",
+        "id": "a1"
+      },
+      {
+        "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+        "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+        "source": "CNBC",
+        "sourceId": "cnbc",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T23:59:49.000Z",
+        "fetchedAt": "2026-12-30T02:16:34.786Z",
+        "fetchStrategy": "rss",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "market-performance",
+        "subLabel": "market-performance",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+        "id": "a2"
+      },
+      {
+        "title": "US Congress talked tough on China but passed few bills - South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZC1TYUhZNEtjd2tyZXNfeDlFZmkzenFFMkphQ0xvS0xET2JtWmlROEJmOEZmN1R1SXJ3NzVWRzh4blFDYThDV1JPY3FTaW9fdmJpVVo1RWo1bE9FSWVMQ1VBTHdwS2kzTFJYWV9kTkZuanNJeUxENUkyNHlPOFZKbXFWWEczUFpLWGJFUDNEVlRDQ3BnaW5fNHF5OTZBMV9yZmc5Sg?oc=5",
+        "description": "US Congress talked tough on China but passed few bills South China Morning Post",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T22:31:21.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "South China Morning Post",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "US Congress talked tough on China but passed few bills South China Morning Post",
+        "id": "a3"
+      },
+      {
+        "title": "‘Muddled middle’: the US AI chip dilemma – stop China or keep selling to it? - South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmpDY1NESFhtVlFPMG5IcWJNZjVORkdIaHVpb1lWd2V5LW1zeTFqSjdXMlFNRnQ0TTF5OTd4RFhLbWVKcWRETHE4S2NvbGh5Tkl5bmtSR3dqcXl4WHZyYzNscXpRemI1cnNKLThUNWpvdnZMNzhfN0JhUWFSenBrNFU5aGJNVHpOdkRkNWhVeWdPUzFEaElPR1R6dFI3VzNTZ3RrM0hGWUMwdDVJeXdSbEJ5a0ZTa0ViVkh0by1HR0h2d9IBwgFBVV95cUxPWFgwTGcxZnhiSXp0elItSHVGUGpuOHF4RXRRQlphLUpIYlQ5Y0E3ZzZLY2R2Z2czZDI5T1gwbW9DNktDUjVjMElURWFMN3Q4d20xZkdBaG9hemEtTTdJTkRoRHcwSlRtNjFIdzhodEItNG4zVnItMFFPVmZPTmZ3V01DazF5R08ySTJULXdqRXFfM2tsYXZobVdYem5TenZmZ1U1M2dkMmVEMTZCWWpIWkpZOVNYVzVLMjBBQmdsNVUtQQ?oc=5",
+        "description": "‘Muddled middle’: the US AI chip dilemma – stop China or keep selling to it? South China Morning Post",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T22:00:22.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "South China Morning Post",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "‘Muddled middle’: the US AI chip dilemma – stop China or keep selling to it? South China Morning Post",
+        "id": "a4"
+      },
       {
         "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
         "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
@@ -235,7 +332,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T21:31:47.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.693Z",
+        "fetchedAt": "2026-12-30T02:16:34.786Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -244,7 +341,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-        "id": "a1"
+        "id": "a5"
       },
       {
         "title": "US BIS export filings fall 62% in 2026 as China holds 71% of AI blacklist - MLQ.ai",
@@ -253,8 +350,8 @@ export const NEWS_DATA = {
         "source": "Geopolitics",
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T20:54:42.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "publishedAt": "2026-12-29T20:55:47.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "MLQ.ai",
         "geopoliticalBypass": true,
@@ -264,7 +361,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "US BIS export filings fall 62% in 2026 as China holds 71% of AI blacklist MLQ.ai",
-        "id": "a2"
+        "id": "a6"
       },
       {
         "title": "Cuba Strikes And China Chip Curbs Rattle Wall Street In Final Trading Days Of 2026: DJIA and Nvidia in Focus - Foreign Policy Journal",
@@ -274,7 +371,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T20:19:00.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Foreign Policy Journal",
         "geopoliticalBypass": true,
@@ -284,7 +381,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Cuba Strikes And China Chip Curbs Rattle Wall Street In Final Trading Days Of 2026: DJIA and Nvidia in Focus Foreign Policy Journal",
-        "id": "a3"
+        "id": "a7"
+      },
+      {
+        "title": "Chip Stocks Pull Nasdaq Lower as China Vows Countermeasures to Export Bill - immigration-analytics.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXNlUTgyLWltbEJqOXVkaHlrT3ZsajR2X1NMSmpsbUFSTkhhQ1dZVmlkM2dJWERCV3h4Y3c0enEzWHNyVkJTdlNpZVUwR0plZ3lMVzFSZUJkQ2M2c2hNTU5DOVlaU0h4Z0NjVW9jcnJSOF8yM01BNThHdXNBQWVJLTNja2RmTmhvMDlIT3pFaFFFbE9LbklhUTdSdGFCYUVkYzdj?oc=5",
+        "description": "Chip Stocks Pull Nasdaq Lower as China Vows Countermeasures to Export Bill immigration-analytics.com",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T20:13:04.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "immigration-analytics.com",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "market-performance",
+        "subLabel": "market-performance",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Chip Stocks Pull Nasdaq Lower as China Vows Countermeasures to Export Bill immigration-analytics.com",
+        "id": "a8"
       },
       {
         "title": "Taiwan Slams Donald Trump Over ‘Wrongful Remarks’ About China - LittleThings.com",
@@ -294,7 +411,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T20:02:39.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "LittleThings.com",
         "geopoliticalBypass": true,
@@ -304,7 +421,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Taiwan Slams Donald Trump Over ‘Wrongful Remarks’ About China LittleThings.com",
-        "id": "a4"
+        "id": "a9"
       },
       {
         "title": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year - 24/7 Wall St.",
@@ -314,7 +431,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T19:57:00.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.030Z",
+        "fetchedAt": "2026-12-30T02:16:41.635Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "24/7 Wall St.",
         "geopoliticalBypass": true,
@@ -324,7 +441,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year 24/7 Wall St.",
-        "id": "a5"
+        "id": "a10"
       },
       {
         "title": "Nvidia lower with export control risk as US law limits chip access to China - Traders Union",
@@ -334,7 +451,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T19:54:37.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.030Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Traders Union",
         "geopoliticalBypass": true,
@@ -344,7 +461,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Nvidia lower with export control risk as US law limits chip access to China Traders Union",
-        "id": "a6"
+        "id": "a11"
       },
       {
         "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
@@ -354,7 +471,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T19:22:35.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -362,7 +479,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The case for buying Qualcomm stock usually starts with its price. On the surface, Qualcomm trades at about 13 times trailing GAAP profit, well below the S&P 500 median of about 22 times. However, a one-off $5.7 billion tax benefit accounts for nearly all of that gap - stripping it out puts the normalized GAAP multiple near 22 times, while Non-GAAP earnings imply a more modest 15.6 times. With operating profit sliding for three straight quarters, buying here is less a deep-value discount and more",
-        "id": "a7"
+        "id": "a13"
       },
       {
         "title": "Russia and China condemn US strikes on Cuba",
@@ -372,7 +489,7 @@ export const NEWS_DATA = {
         "sourceId": "ft",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T18:18:13.000Z",
-        "fetchedAt": "2026-12-29T21:36:42.058Z",
+        "fetchedAt": "2026-12-30T02:16:35.171Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -381,7 +498,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
-        "id": "a9"
+        "id": "a15"
       },
       {
         "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
@@ -391,7 +508,7 @@ export const NEWS_DATA = {
         "sourceId": "ft",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T17:50:04.000Z",
-        "fetchedAt": "2026-12-29T21:36:42.058Z",
+        "fetchedAt": "2026-12-30T02:16:35.171Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -400,7 +517,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
-        "id": "a10"
+        "id": "a16"
+      },
+      {
+        "title": "Trump authorises crackdown on Nvidia chip diversions to China - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjBLYlRfb0RZbExYcHhlUjFvQkdSMW9WdS1aYUlxakw3MnRjTUktR2VNX0M2SlV5eVRYZ1RIR3E2QVRxM0FHeVduaUdwTlcxa0YwQTZyQklCR2NNNm42Nk9FTnBRQTQxMjhkdjY5RmN5clFqTFFlRTA1VGZCbk5kOEZaazhQQ3QwcU4zWk44d1JJQ3BIcFBCSnRUN0hCbmJhdzBmdXpEbHRBMV9mdi1QeWF2QkR0S0poSHM0?oc=5",
+        "description": "Trump authorises crackdown on Nvidia chip diversions to China scanx.trade",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T16:42:45.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "scanx.trade",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Trump authorises crackdown on Nvidia chip diversions to China scanx.trade",
+        "id": "a17"
       },
       {
         "title": "Trump will not sign China AI chip bill but will let it become law - The Edge Malaysia",
@@ -410,7 +547,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T15:29:57.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "The Edge Malaysia",
         "geopoliticalBypass": true,
@@ -420,7 +557,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Trump will not sign China AI chip bill but will let it become law The Edge Malaysia",
-        "id": "a11"
+        "id": "a18"
       },
       {
         "title": "Congress Tightens China AI Chip Controls as Retaliation Looms - BeritaJejaring.co.id",
@@ -430,7 +567,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T15:19:21.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "BeritaJejaring.co.id",
         "geopoliticalBypass": true,
@@ -440,7 +577,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Congress Tightens China AI Chip Controls as Retaliation Looms BeritaJejaring.co.id",
-        "id": "a12"
+        "id": "a19"
       },
       {
         "title": "Congress Tightens AI Chip Controls as China Prepares Retaliation - Peradaban.id",
@@ -450,7 +587,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T15:19:01.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Peradaban.id",
         "geopoliticalBypass": true,
@@ -460,7 +597,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Congress Tightens AI Chip Controls as China Prepares Retaliation Peradaban.id",
-        "id": "a13"
+        "id": "a20"
+      },
+      {
+        "title": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? - CryptoRank",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDlGX3JVX0FzRGdqSWxSQ0NMVmIxSmc0YTUwRnRwcnhvbWpycG1PUXlOWnNIRzR6OFRIRWtKX1NJSjFEemdGdV9QdjVaS01nLVJDMF9wQ2NtazcyUUpfSF9uUVdjWllaSU8tQ0owZ0h3Uy1qcy1Id3ZMTVN5ODFvVmZ4bVQtUWV5UHZpSlFfQTNSWUQ2TFpxcHYxUkk5NFRtZzJUVUpJak02eW02V3c?oc=5",
+        "description": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? CryptoRank",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T15:16:30.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "CryptoRank",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead?",
+        "id": "a21"
       },
       {
         "title": "XPeng Rises 5% on Turing AI Chip Pact That Pushes “Beyond Passenger Vehicles”",
@@ -470,7 +627,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T15:11:47.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -479,7 +636,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Key TakeawaysXPeng rose 5% after its chip arm signed a deal to put its Turing AI chip in self-driving trucks and industrial machines. NIO and Li Auto rose too with no news, so much of the jump looks like a China EV bounce.",
-        "id": "a14"
+        "id": "a22"
       },
       {
         "title": "Trump Will Let Nvidia Blackwell China Chip Ban Become Law; Cloud and Tracking Rules Wait - Tech Times",
@@ -489,7 +646,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T15:00:24.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.030Z",
+        "fetchedAt": "2026-12-30T02:16:41.635Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Tech Times",
         "geopoliticalBypass": true,
@@ -499,7 +656,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Trump Will Let Nvidia Blackwell China Chip Ban Become Law; Cloud and Tracking Rules Wait Tech Times",
-        "id": "a15"
+        "id": "a23"
       },
       {
         "title": "The new U.S. chip law tightens Nvidia sales to China in several ways - qz.com",
@@ -509,7 +666,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T14:59:32.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "qz.com",
         "geopoliticalBypass": true,
@@ -519,7 +676,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "chip law tightens Nvidia sales to China in several ways qz.com",
-        "id": "a16"
+        "id": "a24"
       },
       {
         "title": "Trump Refuses to Sign AI Chip Export Bill, Warns of Damage to US-China Relations - TechStory",
@@ -529,7 +686,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T14:04:08.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "TechStory",
         "geopoliticalBypass": true,
@@ -539,7 +696,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Trump Refuses to Sign AI Chip Export Bill, Warns of Damage to US-China Relations TechStory",
-        "id": "a17"
+        "id": "a25"
       },
       {
         "title": "US Tightens AI Chip Export Controls, Targets China Access - LEADERSHIP Newspapers",
@@ -549,7 +706,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T13:47:24.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "LEADERSHIP Newspapers",
         "geopoliticalBypass": true,
@@ -559,27 +716,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "US Tightens AI Chip Export Controls, Targets China Access LEADERSHIP Newspapers",
-        "id": "a18"
-      },
-      {
-        "title": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcExveGdQalJhYXRMYURLSlRNX0FLSVZLZkgtMmdZM1dyclI1MS1jR3p4Y1JZSUZSX09GTFZBSkhlMEgyaE1rTnBFZHBUNmo0NDBpRkt1NHpQb1pueTJVaGhVUktQdGN5a05FVnYwbDFPdjUybGdieXVJcjJWYlNnbFZiTkRpaHd6OTFuZnVqdXhTWmFOcEVsbFIwLWRNaWhBSXBJVlhNRlBIYUNMdjVfNzVtUDBWTWc3NEZIWmZRTHl5d1lnbC1jeFBlSQ?oc=5",
-        "description": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? TradingView",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T13:17:25.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "TradingView",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead?",
-        "id": "a19"
+        "id": "a26"
       },
       {
         "title": "QUALCOMM Incorporated (QCOM) is Attracting Investor Attention: Here is What You Should Know",
@@ -589,7 +726,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T13:00:06.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "macro-environment",
         "subCategory": "market-performance",
@@ -597,7 +734,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-        "id": "a20"
+        "id": "a27"
       },
       {
         "title": "Apple Stock At $344: What If China Hits Back?",
@@ -607,7 +744,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T12:50:39.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -618,7 +755,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-        "id": "a21"
+        "id": "a28"
       },
       {
         "title": "Trump says he won’t sign chip export control bill but will let it become law - Rural Radio Network",
@@ -628,7 +765,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T11:38:08.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.030Z",
+        "fetchedAt": "2026-12-30T02:16:41.635Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Rural Radio Network",
         "geopoliticalBypass": true,
@@ -638,7 +775,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Trump says he won’t sign chip export control bill but will let it become law Rural Radio Network",
-        "id": "a23"
+        "id": "a30"
       },
       {
         "title": "Global Heartbeat: How much bite does the US’s “toughest-ever” chip export control bill have? - 联合早报",
@@ -648,7 +785,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T11:04:29.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "联合早报",
         "geopoliticalBypass": true,
@@ -658,7 +795,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Global Heartbeat: How much bite does the US’s “toughest-ever” chip export control bill have?",
-        "id": "a24"
+        "id": "a31"
       },
       {
         "title": "U.S. DoD Issues Notice and Removes CXMT Memory Chip Ban Amidst Global DRAM Tensions - Bisinfotech",
@@ -668,7 +805,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T09:30:05.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Bisinfotech",
         "geopoliticalBypass": true,
@@ -678,7 +815,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "DoD Issues Notice and Removes CXMT Memory Chip Ban Amidst Global DRAM Tensions Bisinfotech",
-        "id": "a25"
+        "id": "a32"
+      },
+      {
+        "title": "Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations - Tekedia",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmszbHoxMU5xX3pqTXhDVUVIdmwtWkMxMWhnbHZ5U1JaWDJiV0tBQVRKTTZDRjJaQXFUdU05MlNOdUNVRzlTRW9JcFFIZTg3c2hES2NIR0tfc190NHkzaVNERHVWLTN1djUxNXhRU3duT09vd0FVTi1BZTdFSURWdFlyNU9VVFVQdDlmbzZrTjhnQUE4M2pUTV9Jb19Md3NMR2xhV2hscEVyMEp6aThOck55cTNseVNlMWhWRVFhTVE?oc=5",
+        "description": "Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations Tekedia",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T08:42:11.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Tekedia",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations Tekedia",
+        "id": "a33"
       },
       {
         "title": "Wu Gang: China is ready to take resolute countermeasures against US tech restrictions – INTERVIEW - Latest news from Azerbaijan",
@@ -688,7 +845,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T08:32:58.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Latest news from Azerbaijan",
         "geopoliticalBypass": true,
@@ -698,7 +855,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Wu Gang: China is ready to take resolute countermeasures against US tech restrictions – INTERVIEW Latest news from Azerbaijan",
-        "id": "a26"
+        "id": "a34"
+      },
+      {
+        "title": "KOSPI eyes positive finish ahead of year-end market closure as investors watch US-China tensions - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TFFuR3JNV2dBT2Z3ZjZOZGM2WGQxLUF6UG5HRWtsR19DdktlaFlsUGJQZ2QxVXcxMWZ5SEdkUVdlUVcwVE9BMmwzM3dQRWZFZkh3cXhxQkdzNHE0bVpUVEVadjVzc1hWa3dZTg?oc=5",
+        "description": "KOSPI eyes positive finish ahead of year-end market closure as investors watch US-China tensions 머니투데이",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T07:56:47.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "머니투데이",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "KOSPI eyes positive finish ahead of year-end market closure as investors watch US-China tensions 머니투데이",
+        "id": "a35"
       },
       {
         "title": "New U.S. Chip Curbs Test Fragile Trade Truce With China - The Tech Buzz",
@@ -708,7 +885,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T04:28:00.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "The Tech Buzz",
         "geopoliticalBypass": true,
@@ -718,7 +895,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Chip Curbs Test Fragile Trade Truce With China The Tech Buzz",
-        "id": "a27"
+        "id": "a36"
       },
       {
         "title": "US passes AI chip ban on China; rare earth stocks rally on retaliation fears - scanx.trade",
@@ -728,7 +905,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T04:24:00.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "scanx.trade",
         "geopoliticalBypass": true,
@@ -738,7 +915,27 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "US passes AI chip ban on China; rare earth stocks rally on retaliation fears scanx.trade",
-        "id": "a28"
+        "id": "a37"
+      },
+      {
+        "title": "Trump says he won’t sign chips export control bill but it will become law without him - Marin Independent Journal",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xU1BjZXRIRm9oRkRDQVNZRUg3TGhRYXRlaG1BSU5nT1lkSWIyQjMxRnNQUlVSOVZJOHBZVmVqM3NZY0xfVTVQTUNmSk1SWVdDam9GczhhQUVxZms3cE5CZk96MFJiM3VVS3k2THNVSGtWOXNK?oc=5",
+        "description": "Trump says he won’t sign chips export control bill but it will become law without him Marin Independent Journal",
+        "source": "Geopolitics",
+        "sourceId": "geopolitics",
+        "sourceGroup": "finance",
+        "publishedAt": "2026-12-29T04:03:36.000Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
+        "fetchStrategy": "google-news",
+        "googleNewsSource": "Marin Independent Journal",
+        "geopoliticalBypass": true,
+        "section": "macro-environment",
+        "subCategory": "geopolitics-export-controls",
+        "subLabel": "Geopolitics & Export Controls",
+        "competitors": [],
+        "stakeholders": [],
+        "summary": "Trump says he won’t sign chips export control bill but it will become law without him Marin Independent Journal",
+        "id": "a38"
       },
       {
         "title": "Congress Passes AI Chip Export Controls Bill, Sending It to Trump - immigration-analytics.com",
@@ -748,7 +945,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T03:55:59.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "immigration-analytics.com",
         "geopoliticalBypass": true,
@@ -758,7 +955,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Congress Passes AI Chip Export Controls Bill, Sending It to Trump immigration-analytics.com",
-        "id": "a29"
+        "id": "a39"
       },
       {
         "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
@@ -768,7 +965,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T03:44:43.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.693Z",
+        "fetchedAt": "2026-12-30T02:16:34.786Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -777,27 +974,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. sanctions could shape what happens in 2027.",
-        "id": "a30"
-      },
-      {
-        "title": "China warns US against advancing chip export control bill - Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OeGgwRmRXTWppcWNKUHh5cjVsdnoxSDVJb1JlQ0xXZGZjWmJtNGJqcmgyc1FMYUhORFJB?oc=5",
-        "description": "China warns US against advancing chip export control bill Howl.Link",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T02:51:30.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.030Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Howl.Link",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "China warns US against advancing chip export control bill Howl.Link",
-        "id": "a31"
+        "id": "a40"
       },
       {
         "title": "Pentagon Drops Chinese Chipmaker CXMT From Military List, but Federal Chip Ban Still Names It - Tech Times",
@@ -807,7 +984,7 @@ export const NEWS_DATA = {
         "sourceId": "geopolitics",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T02:24:43.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
+        "fetchedAt": "2026-12-30T02:16:41.636Z",
         "fetchStrategy": "google-news",
         "googleNewsSource": "Tech Times",
         "geopoliticalBypass": true,
@@ -817,167 +994,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Pentagon Drops Chinese Chipmaker CXMT From Military List, but Federal Chip Ban Still Names It Tech Times",
-        "id": "a32"
-      },
-      {
-        "title": "Trump says he won’t sign chips export control bill but it will become law without him - Paradise Post",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBeTA4YzlOZWRSc1psaDE4VGVMQmJhTVZNZmFVWDNwMTdTaENLZVdaWlIxRkFpYV9hMWNJRjBXQUs0WThXSVF5WUQ5TkdvdGYyUHdLUWwyUF9oYU91eWtXVUhuTUZralRPaWZjRXJna0h3cHJGS0VKa1pTRQ?oc=5",
-        "description": "Trump says he won’t sign chips export control bill but it will become law without him Paradise Post",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T02:14:52.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Paradise Post",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump says he won’t sign chips export control bill but it will become law without him Paradise Post",
-        "id": "a33"
-      },
-      {
-        "title": "Trump says he won't sign chip export control bill - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHJSNEZsaDFScDFMWmJWOTBaTG1wVjNIXzRCM2ZXSUZ5enBOd3pKOGtCZXhJZjNWLTJ2ODhwQUkxTksxZ1k3Q0FxaUxnUnkyRVV5NU44Yjl4TDJKbkpGN1dzQjlyX0JWSXl6RTJQbTQzdTg4YTFpQURIY0dlR3NITVZGOWc2M2kwdE5uUHlR?oc=5",
-        "description": "Trump says he won't sign chip export control bill CBS News",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T01:46:00.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.030Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "CBS News",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump says he won't sign chip export control bill CBS News",
-        "id": "a34"
-      },
-      {
-        "title": "Trump's Cuba strikes and US chip ban: what markets are pricing - B2B News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUIzRWlXSmFGNC0zNTdwUVBLck1BbnhxcnZlLWJYR2NEQWFNb25CWHZMZDh6VUV0d2FHREpVRUFkZmF1dU1BWW1WUFE0Z3FOVnIxRWRmSktFczBYMXZ6RlljTFp2OG9rTDZsZU8wdWxlZWdGWUYtTjZrSDlBLVNjbVZKUTVFTGY1bkxseC1WNWlmUQ?oc=5",
-        "description": "Trump's Cuba strikes and US chip ban: what markets are pricing B2B News",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T01:45:16.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "B2B News",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump's Cuba strikes and US chip ban: what markets are pricing B2B News",
-        "id": "a35"
-      },
-      {
-        "title": "Pentagon Removes China's CXMT From 1260H Military Companies List; Micron and SK hynix ADRs Fall - VOCO News",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZHB1Y0ZwX3JZSHdBSFBralcyZEN6NWV0YzBOdThheHZPTHAyZW0yZkFjSzhzTEMzVzRrVWlXRWNVMi1HSk9TN2pBVHRGOVU5UnJoV19SZHlxUWU5dXdlVFl0dXdiOVU2b0tHanZ3NHlPd01NSjBnOEhzZw?oc=5",
-        "description": "Pentagon Removes China's CXMT From 1260H Military Companies List; Micron and SK hynix ADRs Fall VOCO News",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T01:42:38.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "VOCO News",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Pentagon Removes China's CXMT From 1260H Military Companies List; Micron and SK hynix ADRs Fall VOCO News",
-        "id": "a36"
-      },
-      {
-        "title": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide - The Financial Express",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzDSAeIBQVVfeXFMT2dxMWJaOVByZW5FanlvTW4xRTRnNGFFU25oekYxRnRDcVo0ZGhmNkxwM3ZKbWNWN1dUVGYtY2YyRkJUbVEtYUZyYlBoSDZGNC1SRmNfRWpYNzZTREtyWmhiUUpNRkEzSkd6ak9YSUxHZlliSzRENUJpdWNKbFZUNXBqUlNXbm5FNHBDMHctVWxpSTlrODlVSmJmd2VSMURCLTBDTG1yMGFHWnhjNDNEZUsyd2g4cmNTTG9jQUdKVzNvUVZSNkd1N3NvM1UwU3BTRnA0QUVXYl8zZi12bE9TLVJzQQ?oc=5",
-        "description": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide The Financial Express",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T01:23:03.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Financial Express",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "market-performance",
-        "subLabel": "market-performance",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide The Financial Express",
-        "id": "a37"
-      },
-      {
-        "title": "Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 - Seoul Economic Daily",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczhTUEM1WFBKWWZVTTI5WHhsY0NhMUxuM2llRXIxTHNmZWpoYTNCaGY4dUJZNzhaUlhJTGp3eTBmSEljSnltRzRvTmhmNzJQNEVRRm1HbG1BQ2h0bGItc25jUzZ1TExnTWl2aXphejBxUE9LT1lLMm9DbXVETlNJcURJRWdGeE9vUWhYSWRSbXRWQkZlWnYxZk9RZw?oc=5",
-        "description": "Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 Seoul Economic Daily",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-29T01:03:11.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "Seoul Economic Daily",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 Seoul Economic Daily",
-        "id": "a38"
-      },
-      {
-        "title": "Trump lets China AI chip curbs become law - KLSE Screener",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWctcWplSHV0RkdnZVFHVlNzZWJnZEZocVdsU2lyN2RoUC0yT1JoWXoxT0N4M2NWbW5McTF6UTdZMlhUWlpGZmNvRHZsS1g0bklHUVVzRUlERU1KMDBCenZUcmh3TXdSTnlhUzV5ZzR6VVpiVm12NHpEVWdJMk0teFNqek1QWDh5bEFFWFNrYWhHN015NUE?oc=5",
-        "description": "Trump lets China AI chip curbs become law KLSE Screener",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-28T23:51:37.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "KLSE Screener",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump lets China AI chip curbs become law KLSE Screener",
-        "id": "a39"
-      },
-      {
-        "title": "Trump won’t sign chips export control bill but it will become law without him - The Iola Register",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTlNaOFhMYXZSUG13cE1SSU9oSWluN0l5bkF4ejlaUjdrWDJSM1d0ZnpwZFpHRjJ1ZW42ZHVDYkw3RUg2TXpWejFMbXlxdTR3SU50VlNZN0ZlN1NaVVJ0em8zSFJtQ1ZwSUZlVmt5MXBYWVNlaklSZUkzY0VsWElTZlFfelk4Y2RjZmxrazBRMzZKdmpPT1ZRUHI3bVdqVGVOeDVQeGRZU25mdHY5akZ4V1JocW1FMi0yOUE0YmxYbHF2QQ?oc=5",
-        "description": "Trump won’t sign chips export control bill but it will become law without him The Iola Register",
-        "source": "Geopolitics",
-        "sourceId": "geopolitics",
-        "sourceGroup": "finance",
-        "publishedAt": "2026-12-28T22:08:09.000Z",
-        "fetchedAt": "2026-12-29T21:36:47.031Z",
-        "fetchStrategy": "google-news",
-        "googleNewsSource": "The Iola Register",
-        "geopoliticalBypass": true,
-        "section": "macro-environment",
-        "subCategory": "geopolitics-export-controls",
-        "subLabel": "Geopolitics & Export Controls",
-        "competitors": [],
-        "stakeholders": [],
-        "summary": "Trump won’t sign chips export control bill but it will become law without him The Iola Register",
-        "id": "a40"
+        "id": "a41"
       },
       {
         "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -987,7 +1004,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-28T14:33:25.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.693Z",
+        "fetchedAt": "2026-12-30T02:16:34.787Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -996,7 +1013,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-        "id": "a42"
+        "id": "a43"
       },
       {
         "title": "Trump says he will let export control bill become law without his signature",
@@ -1006,7 +1023,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-28T14:21:13.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.693Z",
+        "fetchedAt": "2026-12-30T02:16:34.787Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1015,7 +1032,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-        "id": "a43"
+        "id": "a44"
       },
       {
         "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
@@ -1025,7 +1042,7 @@ export const NEWS_DATA = {
         "sourceId": "cnbc",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-28T13:00:41.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.693Z",
+        "fetchedAt": "2026-12-30T02:16:34.787Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1034,7 +1051,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
-        "id": "a45"
+        "id": "a46"
       },
       {
         "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
@@ -1044,7 +1061,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-28T01:05:26.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1053,7 +1070,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "Washington just locked in tougher long term controls on advanced chip exports to China, and the shockwaves reach far beyond Nvidia or ASML. Supply chains are being redrawn, capital is shifting and some stocks tied to non China AI and high end chip demand could quietly gain ground while others absorb the hit. This article walks through three such opportunities from our screener and why each one deserves a closer look right now. The three stocks below are just a small sample from this theme,...",
-        "id": "a46"
+        "id": "a47"
       },
       {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -1063,7 +1080,7 @@ export const NEWS_DATA = {
         "sourceId": "techcrunch",
         "sourceGroup": "tech",
         "publishedAt": "2026-12-27T22:15:00.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.678Z",
+        "fetchedAt": "2026-12-30T02:16:34.795Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1072,7 +1089,7 @@ export const NEWS_DATA = {
         "competitors": [],
         "stakeholders": [],
         "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-        "id": "a47"
+        "id": "a48"
       }
     ]
   },
@@ -1268,7 +1285,7 @@ export const NEWS_DATA = {
     }
   ],
   "stakeholders": {
-    "generatedAt": "2026-12-29T21:36:47.068Z",
+    "generatedAt": "2026-12-30T02:16:41.672Z",
     "date": "2026-12-30",
     "section": "stakeholders",
     "sectionTitle": "Key Stakeholders",
@@ -1278,14 +1295,14 @@ export const NEWS_DATA = {
         {
           "text": "Geopolitics & Export Controls: If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Ap",
           "articleIds": [
-            "a21"
+            "a28"
           ],
           "subCategory": "geopolitics-export-controls"
         },
         {
           "text": "Semiconductors: Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. I",
           "articleIds": [
-            "a44"
+            "a45"
           ],
           "subCategory": "semiconductors"
         }
@@ -1300,7 +1317,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-29T12:50:39.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "geopoliticalBypass": true,
         "section": "macro-environment",
@@ -1311,7 +1328,7 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-        "id": "a21"
+        "id": "a28"
       },
       {
         "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -1321,7 +1338,7 @@ export const NEWS_DATA = {
         "sourceId": "yahoo-finance",
         "sourceGroup": "finance",
         "publishedAt": "2026-12-28T14:00:13.000Z",
-        "fetchedAt": "2026-12-29T21:36:41.813Z",
+        "fetchedAt": "2026-12-30T02:16:34.875Z",
         "fetchStrategy": "rss",
         "section": "core-businesses",
         "subCategory": "semiconductors",
@@ -1331,903 +1348,9 @@ export const NEWS_DATA = {
           "oem"
         ],
         "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-        "id": "a44"
+        "id": "a45"
       }
     ]
-  },
-  "archive-2026-11-29": {
-    "generatedAt": "2026-11-29T12:40:32.881Z",
-    "date": "2026-11-29",
-    "sections": {
-      "core-businesses": {
-        "generatedAt": "2026-11-29T12:40:32.880Z",
-        "date": "2026-11-29",
-        "section": "core-businesses",
-        "sectionTitle": "Core Businesses",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Semiconductors (2 articles), Mobile Chips (1 article). A total of 3 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Mobile Chips: Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
-              "articleIds": [
-                "a20"
-              ],
-              "subCategory": "mobile-chips"
-            },
-            {
-              "text": "Semiconductors: Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-              "articleIds": [
-                "a33"
-              ],
-              "subCategory": "semiconductors"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
-            "url": "https://247wallst.com/investing/2026/11/28/qualcomm-is-betting-its-stock-can-nearly-triple-its-ceo-gets-paid-if-it-does/?.tsrc=rss",
-            "description": "Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T16:27:08.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "mobile-chips",
-            "subLabel": "Mobile Chips",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm's board just built a five-year scoreboard for its CEO, and every hurdle has a deadline. Hit a price too early or too late and the payout vanishes, while handset sales shrink and debt climbs.",
-            "id": "a20"
-          },
-          {
-            "title": "Does Qualcomm Stock Have A Future?",
-            "url": "https://www.trefis.com/stock/qcom/articles/629363/does-qualcomm-stock-have-a-future/2026-11-27?.tsrc=rss",
-            "description": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T12:45:29.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-            "id": "a33"
-          },
-          {
-            "title": "What Is Qualcomm (QCOM) Worth Watching In Automotive AI Right Now?",
-            "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-worth-watching-automotive-171007378.html?.tsrc=rss",
-            "description": "Qualcomm (NasdaqGS:QCOM) is deepening its role in autonomous driving as carmakers push new AI-powered driver-assistance features into upcoming models. Automakers are signaling a greater willingness to pay premiums for higher performance automotive processors that can run more advanced AI workloads in vehicles. Rival chip and software suppliers are competing for the same driver-assistance design wins, sharpening the contest for future automotive AI contracts. The focus on Qualcomm's evolving...",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-26T17:10:07.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "core-businesses",
-            "subCategory": "semiconductors",
-            "subLabel": "Semiconductors",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm (NasdaqGS:QCOM) is deepening its role in autonomous driving as carmakers push new AI-powered driver-assistance features into upcoming models. Automakers are signaling a greater willingness to pay premiums for higher performance automotive processors that can run more advanced AI workloads in vehicles. Rival chip and software suppliers are competing for the same driver-assistance design wins, sharpening the contest for future automotive AI contracts. The focus on Qualcomm's evolving...",
-            "id": "a37"
-          }
-        ]
-      },
-      "ip-legal": {
-        "generatedAt": "2026-11-29T12:40:32.880Z",
-        "date": "2026-11-29",
-        "section": "ip-legal",
-        "sectionTitle": "IP & Legal",
-        "briefing": {
-          "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
-          "keyTakeaways": []
-        },
-        "articles": []
-      },
-      "growth-areas": {
-        "generatedAt": "2026-11-29T12:40:32.880Z",
-        "date": "2026-11-29",
-        "section": "growth-areas",
-        "sectionTitle": "Growth Areas",
-        "briefing": {
-          "summary": "One article today covering Embodied AI & Robotics. Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first ",
-          "keyTakeaways": [
-            {
-              "text": "Embodied AI & Robotics: Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.",
-              "articleIds": [
-                "a29"
-              ],
-              "subCategory": "embodied-ai-robotics"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO",
-            "url": "https://www.fool.com/investing/2026/11/27/qualcomm-cava-and-dutch-bros-earnings-and-a-robotics-ipo/?.tsrc=rss",
-            "description": "Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T18:06:02.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "growth-areas",
-            "subCategory": "embodied-ai-robotics",
-            "subLabel": "Embodied AI & Robotics",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.",
-            "id": "a29"
-          }
-        ]
-      },
-      "macro-environment": {
-        "generatedAt": "2026-11-29T12:40:32.880Z",
-        "date": "2026-11-29",
-        "section": "macro-environment",
-        "sectionTitle": "Macro",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (26 articles), market-performance (6 articles), Customers & Partners (1 article). A total of 33 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Geopolitics & Export Controls: Nvidia CEO Jensen Huang to Face Congressional Grillings Over China AI Chip Smuggling Allegations Pragativadi",
-              "articleIds": [
-                "a1"
-              ],
-              "subCategory": "geopolitics-export-controls"
-            },
-            {
-              "text": "market-performance: 3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand Yahoo Finance",
-              "articleIds": [
-                "a3"
-              ],
-              "subCategory": "market-performance"
-            },
-            {
-              "text": "Customers & Partners: Handsets are shrinking, the stock just whipsawed double digits, and Wall Street analysts mostly shrug. Yet one fast-growing business, limited by supply instead of demand, may be quietly rewriting Qual",
-              "articleIds": [
-                "a31"
-              ],
-              "subCategory": "customers-partners"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Nvidia CEO Jensen Huang to Face Congressional Grillings Over China AI Chip Smuggling Allegations - Pragativadi",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkVMNDJyeENzQWk0RTFqYXdMbURMdjU2cW1VS1VXYTFEV2hjVU9ONG12WlhiQUlWN1BYOFo2bkZpRWJPVmJWdFJHcGxsOVU3QU8xd0JqX1EwVXYtUGEzQkV4UXBiR213ajlvNVdTQVdrUGJWWF93SDh5Q1hYUlQya204NA?oc=5",
-            "description": "Nvidia CEO Jensen Huang to Face Congressional Grillings Over China AI Chip Smuggling Allegations Pragativadi",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T11:52:58.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Pragativadi",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia CEO Jensen Huang to Face Congressional Grillings Over China AI Chip Smuggling Allegations Pragativadi",
-            "id": "a1"
-          },
-          {
-            "title": "No Evidence China Directed Spying on Nvidia CEO: WSJ - THE ELEC, Korea Electronics Industry Media",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90U0w1dEZGcXo0bzkzUXFNUGN4c3FnbnlWcklIV0R6QnJpLWxLRVNLRndtZjdfUEY0VWhHQk5LNjRJbWJvSFlsOVBTTlVRRUZZU0plWmRoOFpoMlVqLWhNSHBUNUVQbW8?oc=5",
-            "description": "No Evidence China Directed Spying on Nvidia CEO: WSJ THE ELEC, Korea Electronics Industry Media",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T11:38:51.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "THE ELEC, Korea Electronics Industry Media",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "No Evidence China Directed Spying on Nvidia CEO: WSJ THE ELEC, Korea Electronics Industry Media",
-            "id": "a2"
-          },
-          {
-            "title": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdG1QTnM5aVdtVnI2TXQ0ZFpXaENIcGhUZU5jd1lQR25xdzFLNlhMV0tidW5Oajk0WDZPZ1dac0VPb3N0LXB2QnZnTk9hNnVrUlUxT1Uwcy1lZk5MWG8wa0duRUNvRXRybThfeDlEZks4QTZCSVVpanpmd3R6Umw1VmNTUGR1d1kteF9nVnBJRVVUTjFuQ3NVN1NR?oc=5",
-            "description": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand Yahoo Finance",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T11:09:12.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Yahoo Finance",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand Yahoo Finance",
-            "id": "a3"
-          },
-          {
-            "title": "GOP, Trump on course to clash over chip export controls - The Hill",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5",
-            "description": "GOP, Trump on course to clash over chip export controls The Hill",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T11:00:00.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Hill",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "GOP, Trump on course to clash over chip export controls The Hill",
-            "id": "a4"
-          },
-          {
-            "title": "Nvidia’s Jensen Huang faces Congress: Why the AI chip scandal could reshape US-China tech relations - Business Today",
-            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFVvQU1iUUl6eDBBdndUUy12VnFGckRfSThWTFNEXzZoR2s5QzZrd0lQWFRtX1gxUWZEbkVOYUNKUzlHZnJBRDNyUzJOLUM5VElVbGtac19YTUlCVVdtQTN1UjhyOS1QSHhfOHg4MUJPdFZmOWFPZ1lITUdocDFlWTYySmdDbmJOMWs3Rlh0cXQ4UWRDanpEV3JLNUJwT3pkUVA0QjhVYUo3WmpiM3FtNW4zbUVKaG0tTWxudGRINUJmRl9PMWxrQ0VJZER1RWgwU3YtT1U5Q2VEcVRwY1JvWWpDZFg5d0JhdFZ3akhwTDNDQVVjeUVDNHh30gH_AUFVX3lxTE5HVUpOWElfV2lMSW1GdVpSOHhrX3VFbVBicW1YR25sRTl0REk3VUFGdm95ak5VMFNCMW1Wb2VKdnZpRXlXRU1Ba0dIZFgwbFZrOHZTTldPYUlDdGo4TWN6dUpQWUJtMWVGaFJnTkxOeDZ3Sll6eG5nNDh6MTdxaWtzb1RwTWZBd0Y5X0N3OXJEa1diS3hFMWJ2RHdXUmcwclJNRjViSXV5alY5dU5rSkdvbmFLWUZfXzB6ckVaUzBDRmxIcG5zcGR6VzF1VFZhVlF5SHhqeHk0ZnNSc0pDQU92QXAzNEFKUkNnTy1LMDhLZk1BOWdQWEJuMHdzX3FSUQ?oc=5",
-            "description": "Nvidia’s Jensen Huang faces Congress: Why the AI chip scandal could reshape US-China tech relations Business Today",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T10:51:05.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Business Today",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia’s Jensen Huang faces Congress: Why the AI chip scandal could reshape US-China tech relations Business Today",
-            "id": "a5"
-          },
-          {
-            "title": "Huang to Testify on AI Chip Export Controls - Wisevoter",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa0JKVFF1bTB0ellmaFg2MUQ4dEZGZE5ES0pwYXRKTDlfcFRqRVhZbFM2XzJyX2IxeURHdVU0NVhUcHVBS1p3V1h0eDFLSldnLTVVWXNKY0V0UHZCM1pKNVJhTktLQzBJQ0t1bkd3ZXpHZFJxeTdFdlpOUThIQUJ6LWhwTExwdw?oc=5",
-            "description": "Huang to Testify on AI Chip Export Controls Wisevoter",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T10:13:21.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Wisevoter",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Huang to Testify on AI Chip Export Controls Wisevoter",
-            "id": "a6"
-          },
-          {
-            "title": "Nvidia's Jensen Huang to testify before Senate Banking Committee on AI chip export controls - Crypto Briefing",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHlQYTRXbU10aWxDNnFFMGk1ZlNiV0JDMlNqTFBmd2JWTkVwWWtERE50c1lqRzJndThiY1lKT1VGZWVTel93T0doeTNjUVk3bmxkVU11aXhzOF93YXkyTHZ2N1FMVmcxUTdKMjBIY2hkSTh1dzhmRjhSRGdRYVppcHIzMDB4TUVJ?oc=5",
-            "description": "Nvidia's Jensen Huang to testify before Senate Banking Committee on AI chip export controls Crypto Briefing",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T09:39:27.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Crypto Briefing",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia's Jensen Huang to testify before Senate Banking Committee on AI chip export controls Crypto Briefing",
-            "id": "a7"
-          },
-          {
-            "title": "US lawmakers summon Nvidia chief over alleged chip smuggling to China - Newswav",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEVvZjhBU05zWUhXbTZQaEEtTGJVMFFQOWRKUG5wdkpVUUY5ZFhRRDlzMTdQNHNxZ01PbFpnZzRVYzZyWURia2hISkczZUV1RnhVeXJEbGJJNm9DUlgtSTNXdFB6a2FocjFTVDhoRDUtbWdrbkZmVWtSWEl1MUpubzdPc0JGU3NPRXpSY040Qjh4Y2Vmc003MnNhbmlVM21hUk9NdjJtdk50VE1nODIw?oc=5",
-            "description": "US lawmakers summon Nvidia chief over alleged chip smuggling to China Newswav",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T05:44:00.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Newswav",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "US lawmakers summon Nvidia chief over alleged chip smuggling to China Newswav",
-            "id": "a8"
-          },
-          {
-            "title": "How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs - The Star",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNDlVN1pUekR2Yk1KaFJIOWdnZ1M0NTFUb1hZM3RsU3VIODRSRVZwNzVpWUNrbnpDdU1rbmVtWldJTW1KRTZwSWUyN08zSU95b05BRENFaWV5SklYVHA1NUFucjVVZ1dHNnY3ejV2TUhvMlBZVzl1T1RiMzNDS0w4dVlGRTJUNUFCT245d1hUZml2ZU9lZEdsYWVNcFRQX29tSEg3U0ZIODJMWWNPSmRRT2tJb24tVWJSRTNJVmNmaHlob2xqT1JIcGJXNmtxZEFlbTdV?oc=5",
-            "description": "How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs The Star",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T04:11:00.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Star",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs The Star",
-            "id": "a9"
-          },
-          {
-            "title": "Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns - 联合早报",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON29FNFB5bDlTZnBTNGNzOWhGUmUydkd6bU9EOWh3TGtGU3dwakVtZ3JqbXljbG13WTJXUkZBUXMzeVNIU0NWMS1KNkl0b1ZuZ0VzSkZoX1hqSDFXa3VvLVpqUUROSlc2V1FLeE1ZSm5IY3dHZUd0bzBvUFBDRnFobWZ5enR1aTJmT1paeFVvaUdnbXRmcUM3Z0llUEFjVk5McVBpcjBFZjlEaC10ZnBjdF9lTzNLUU9aY2U2M2ZXYVVaQjBRdnhFZ2JiLWw3ME41bFE?oc=5",
-            "description": "Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns 联合早报",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T03:59:11.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "联合早报",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns 联合早报",
-            "id": "a10"
-          },
-          {
-            "title": "Export Controls Could Make China Chip Independent | Reed Albergotti｜MTS - finance.biggo.com",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oLV9zOHBlUmRkbFJBVk1yWG9manZRdXF0OGN1ZlZEYmlWdkJacWEwMUNfZWE4OWpIVWdieHN3Z1N0QllCeDMxcHhqM2pIY0FsUE94WDdLeXF6RDBLRHF3?oc=5",
-            "description": "Export Controls Could Make China Chip Independent | Reed Albergotti｜MTS finance.biggo.com",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T02:15:12.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "finance.biggo.com",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Export Controls Could Make China Chip Independent | Reed Albergotti｜MTS finance.biggo.com",
-            "id": "a11"
-          },
-          {
-            "title": "Congress Questions Nvidia CEO Huang Over China Chip Security - SuaraGarut.ID",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CX2szQ1FiSDFXU3hoU2JYODk4UjQyUzBzbDVQTlh0SFR1eUd1b1hKWnJWTmpYd0tXMko0SFQ0akdNU2EyeTYzUXVpWnBibUQySHVRcXhZM2pmQUljVXUwZE9wYlM4QVFOcEh0YkJzQzRfdkNQ?oc=5",
-            "description": "Congress Questions Nvidia CEO Huang Over China Chip Security SuaraGarut.ID",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T02:03:53.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "SuaraGarut.ID",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Congress Questions Nvidia CEO Huang Over China Chip Security SuaraGarut.ID",
-            "id": "a12"
-          },
-          {
-            "title": "Chips, China, espionage: Nvidia CEO Jensen Huang to face scrutiny from US Congress - The Economic Times",
-            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVjlVLW1lbzRiNExQLTZxNUI3OWNPanBhRU1PaFhEa3FpRmtWcXh0RTR4bzhwR2hpalE2VF9FOWFPYUlpblBqOUxmWTk5b2hySl9VM3U3YWcwV1RXYTFwbXhoYk1nb2F6Wjg5dG9LdC12Y2hQRzFWb004SDNXa0d6dVpvVWFadWJiQmF1ZVQ3bjBGM1prMV8zanh4bWR6dS1DNkpodjdfOUpISm9uQ3BpQnh2MlpPRUhLaEIxdFNuZFdZbHRHWFpwV0VBSU9PU0xtZlh4TWdUTUdqTWVrM01WM295UTJrRUVULVZxelFDemljTVRseHfSAfsBQVVfeXFMTnNDWUZjbktVdGZyLVNfbi1EOFlPUlQyQTBxOUJyeUp6ZjJmcG1DSmJGOEJqbm8wVVJEWUhzX2d2UUVETmdFSzcyLUZJblQ2czRINy1fOXhTYkhhRVUyYzBISzh3YXE4dGlrbVpyeXUyR0xFblNGU2dPLV80cF9wSllXZjBxWXVUOW82WENDcGgxcTFPb0QxS3JGVUVQUWpmMDNRY1FlMFJYaVowZ3ZSMDhMS2FiLTBTX0tweGNpQkctc3dLbXBmQ1ZSR1c2dmo3X29KcW9rTmV4WEMxRkdyOTNmRnN0SkREYU9ja0JVRG1wN3hLTnJjbF9ya3c?oc=5",
-            "description": "Chips, China, espionage: Nvidia CEO Jensen Huang to face scrutiny from US Congress The Economic Times",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T01:39:59.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Economic Times",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Chips, China, espionage: Nvidia CEO Jensen Huang to face scrutiny from US Congress The Economic Times",
-            "id": "a13"
-          },
-          {
-            "title": "China’s green energy trading revolution",
-            "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
-            "description": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
-            "source": "Financial Times",
-            "sourceId": "ft",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-29T01:16:40.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.875Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
-            "id": "a14"
-          },
-          {
-            "title": "82-year-old Chinese billionaire, whose company has been designated as 'national security threat' to the U - The Times of India",
-            "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOX3h1eEdMUGRtWUhvMWQyaHNVelBmTG5nUDNMaHRqbzNKVmtDNzJVTjM3S0hZc0twcGxTb05oQkNEbVJwZm1TUjI1TjVuT0t4ODdvOENpYW1NWVhzdC12RzZ3aFFRR0ctS29ray1SRVJQOHkxN09KT0oxNDQ5ZFFaN2tGeWNGVW85QXQ2Nm5jaFdNR0FsS2swMHRRUTY0RTNzZFpaVzJBeEpuZ21raDJINHdrUTNQZ29Zd3JLejVtTkJ2T01pN3ZaLURJalgySmpsWTU2di1kSnZHMVAyQzZETUcyazFqNDRXSVBwUzNhSF81aVlfWUFYeUVoX0VRZnlpVEUtZG1JWUZuQXk2ZXd2MXcteXJKcjAzcV96c3RHd1p6Y05lZnNna2tiY0MtcHVHeU5PSm5pbTVYcUViZ25hUnQ0SjVKVkZCRnRuTTR6ZV9yalpZc2cydFB4TzFTcU5nUU9RRGg2Qi1lZzhydXhXaTA1ZC1XVlRaTnpCNmVxZ25YcEF0YWRlSmUtUnNkc0REV0HSAZcDQVVfeXFMTjl4ekRPRWF1WTdLeEdjb1BuaG9pWGpfd2ZOWHVpQmZzRUhsUWpYc1ltRVFuaDlmYjNRdXdIZVotcXVhNVRTSXFZbGxjTW1WV0t5eWh0YU15RHJVbEduRDlVeGZiSms2M2d1clZ0OU93d0RKb19tWHlkYWk3ZHNYZFpNWkl3X0lrc1JvcXlJQTBXVkZtLWUtUTZ6SXhCeE0wdGI0Mjg0cXdXYk1RWGx0RTJjTzg1UDJpMldMYzJ6U1R1TTEyWGZoSFcxckwtSFFDeFFPdnV2aE5kUHVSQ3BCcnZ5a0d5LXprWG54V0tIS0RIZjJBc0J6cml5bGR5YVJ5WERCVmVBZVQ2bGtycEhsVE00TE0zQkMtX3kzMlZIVS1Cd0p0NUhLLVd2T1ByWGg1SHVPZ1RGNGlEOTNsb2Q5c3B2RXZOM18tdFg3UENhNFktUk5sSXViSk1rNUZQa3BJZHFxRTg2X3NBLUtnX0NtT0xvSGxVeDB1cERTTGhnYzc3dHBYQjNfNVNyV3VNYWpEcUhVM2FsMDQ?oc=5",
-            "description": "82-year-old Chinese billionaire, whose company has been designated as 'national security threat' to the U The Times of India",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T23:22:00.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Times of India",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "82-year-old Chinese billionaire, whose company has been designated as 'national security threat' to the U The Times of India",
-            "id": "a15"
-          },
-          {
-            "title": "Reed Albergotti: The China Hawks Have Already Won the Chip Fight — and They May Regret It - BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wdmJWX3dLb2ItTkFtRUttSl9RY1ZEOGk1OGZoYWJONHhRdlJlVW5oU1RGUWQzcXUxSlAzdWZlbGxGc2VaX29rT1Rhek5Hd2pQTVhhdklfSVJwNlE?oc=5",
-            "description": "Reed Albergotti: The China Hawks Have Already Won the Chip Fight — and They May Regret It BigGo Finance",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T23:08:00.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "BigGo Finance",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Reed Albergotti: The China Hawks Have Already Won the Chip Fight — and They May Regret It BigGo Finance",
-            "id": "a16"
-          },
-          {
-            "title": "Qualcomm and Nvidia Soar 20% in a Week as Chips Rebound. Qualcomm Just Set CEO Award Hurdles Up to $500",
-            "url": "https://www.tikr.com/blog/qualcomm-and-nvidia-soar-20-in-a-week-as-chips-rebound-qualcomm-just-set-ceo-award-hurdles-up-to-500?ref=yahoofinance&tlnk=yf-261128-4r98xjvr&.tsrc=rss",
-            "description": "Key TakeawaysQualcomm shares jumped 20% in the past week, as did Nvidia, in a chip rebound. New stock awards for Qualcomm’s CEO and CFO pay out only if the shares reach $250 to $500.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T20:38:24.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Key TakeawaysQualcomm shares jumped 20% in the past week, as did Nvidia, in a chip rebound. New stock awards for Qualcomm’s CEO and CFO pay out only if the shares reach $250 to $500.",
-            "id": "a17"
-          },
-          {
-            "title": "China Exploits U.S. Loopholes to Access AI Chips - Wisevoter",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYkM2TmhJNGJlVXlZbzBGUTZZdHhBQm5HSDZRQUVNbU1sRjEta1JPa2lITDhZYjlRTUFobTVMM0tuR1dXYm1EN2tLWWI0b3FHdTUxWXBHVDFBRWlJUHVaVFlBSGtrLTVIWmdSUDlOR1RpZHh5WEJDR1E4WXA4SnVBMw?oc=5",
-            "description": "China Exploits U.S. Loopholes to Access AI Chips Wisevoter",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T19:33:08.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Wisevoter",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Loopholes to Access AI Chips Wisevoter",
-            "id": "a18"
-          },
-          {
-            "title": "Netherlands strongly opposes US semiconductor export control bill - Social News XYZ",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWZqQ00yRWE4cGpxWU5vbVptVVI2RjZ5cWRTOXNsemhpN1FtclZfYzg0N1ZXVkxKMXhjVVhvUWw5SXA4aWgwV29PY3dpemtwZ0w0c2NYbDE0UnM2cGxkblBDVjRfZG1UdnNhbm9BNkV1T1FsOE5YbFFYejFEYUJuSkhfWWNrSDlDOVNXcUtPX0g5OThQMm9jVGFGZUhVa2pxeVg4a2dDd9IBpwFBVV95cUxQNWZqQ00yRWE4cGpxWU5vbVptVVI2RjZ5cWRTOXNsemhpN1FtclZfYzg0N1ZXVkxKMXhjVVhvUWw5SXA4aWgwV29PY3dpemtwZ0w0c2NYbDE0UnM2cGxkblBDVjRfZG1UdnNhbm9BNkV1T1FsOE5YbFFYejFEYUJuSkhfWWNrSDlDOVNXcUtPX0g5OThQMm9jVGFGZUhVa2pxeVg4a2dDdw?oc=5",
-            "description": "Netherlands strongly opposes US semiconductor export control bill Social News XYZ",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T18:39:31.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Social News XYZ",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Netherlands strongly opposes US semiconductor export control bill Social News XYZ",
-            "id": "a19"
-          },
-          {
-            "title": "Was Nvidia's Billionaire CEO Targeted By Chinese Intelligence? The Jensen Huang Affair, The Megaspeed Connection And A Growing US National Security Investigation - Inventiva",
-            "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPeElwNGlFXzJmS2prT3hxdXhFZk96LWV1eDV3WkdycXZZcWJJN0VtVklxUWVPejhwZF9qMHBiQ2d6cFRTWlVsNmw0ZTFaNld4ZFE0TUZVeE9WNW5FLVpYb2Z0VlM1OHpYbFNZVlZOZlFRSE10eHA0YnQwcnBEdm4wT1h2bVA2ZlNFdm9haGh2N3FrWnBnVG1DbGxqMTJBeU83UFlCLWdsem43akotZWhUUDNCbDYzSjE0d2tCeVhHdDItU2d0NURJZUE3emtoWEhXOUVDNmpBYnFUZHpQeHB6QWloMFJiMGtfOERFOFprRHo5VVNkRFRVOFg3clZfODZjYXBURXZTQTVvcklPdFJHOG9FV1JPTVgtb2R4TU9qWQ?oc=5",
-            "description": "Was Nvidia's Billionaire CEO Targeted By Chinese Intelligence? The Jensen Huang Affair, The Megaspeed Connection And A Growing US National Security Investigation Inventiva",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T16:19:46.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Inventiva",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Was Nvidia's Billionaire CEO Targeted By Chinese Intelligence? The Jensen Huang Affair, The Megaspeed Connection And A Growing US National Security Investigation Inventiva",
-            "id": "a21"
-          },
-          {
-            "title": "Fleitz and Chang to Newsmax: China Going Around US Chip Sanctions 'Big Time' - Newsmax",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDRhbW9DVXNNWjhCSFhKYU9sSlNaVl9LUWlCd1NIeWhwNUJrYktTM2NJNGEwV3dZSWZaWVFhRFBMYmxKaUxaX0Y2ZmdYWUc0alpOM1U4OWliaFhjTmZTTDNwaWp1RzhEblE3M2NLMXc4WGdFWklUUXIxalZrckhoT25B?oc=5",
-            "description": "Fleitz and Chang to Newsmax: China Going Around US Chip Sanctions 'Big Time' Newsmax",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T16:10:55.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Newsmax",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Fleitz and Chang to Newsmax: China Going Around US Chip Sanctions 'Big Time' Newsmax",
-            "id": "a22"
-          },
-          {
-            "title": "Virtually no economic growth in UPC contracting member states: meanwhile, strong growth in U.S., China, India, Indonesia, and even UK",
-            "url": "https://ipfray.com/virtually-no-economic-growth-in-upc-contracting-member-states-meanwhile-strong-growth-in-u-s-china-india-indonesia-and-even-uk/",
-            "description": "On balance, the UPC's contracting member are facing economic stagnation. The weighted annualized growth rate is only 0.31%.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-28T14:24:12.000Z",
-            "fetchedAt": "2026-11-29T12:40:31.151Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "On balance, the UPC's contracting member are facing economic stagnation. The weighted annualized growth rate is only 0.31%.",
-            "id": "a23"
-          },
-          {
-            "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-            "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-            "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-            "source": "TechCrunch",
-            "sourceId": "techcrunch",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-28T14:00:00.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.498Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-            "id": "a24"
-          },
-          {
-            "title": "Nvidia CEO Jensen Huang faces Capitol Hill grilling over affairs, China chip sales after reinstatement - New York Post",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlZtX1Z0VXp4M0NDNjN5QU5PdUh6OXVGMUQxWF9xN2l4OFp0NzNnSkI3bHk3eE44VkNLM2I4N3VBMkcwU2tfSTJoUXZaQUNuSVBReWVzM1pxNFNrNnZ3OXZnNjg3eFNzcFQ0SXpmWURzLWk1RnV2LVAzZVozcFFEUEdCLUV1NEFYcGpteVRtWHo4MGc2YlpvZXRBZ29SMmZKWFBtY2xEeDNDMkU0ajNRTjQ0akpKVnNOc2hmdw?oc=5",
-            "description": "Nvidia CEO Jensen Huang faces Capitol Hill grilling over affairs, China chip sales after reinstatement New York Post",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-28T13:56:00.000Z",
-            "fetchedAt": "2026-11-29T12:40:32.849Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "New York Post",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia CEO Jensen Huang faces Capitol Hill grilling over affairs, China chip sales after reinstatement New York Post",
-            "id": "a25"
-          },
-          {
-            "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
-            "url": "https://ipfray.com/samsung-v-zte-produced-another-landmark-ruling-supreme-peoples-court-of-china-denied-intra-chinese-antisuit-injunction/",
-            "description": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-28T09:17:54.000Z",
-            "fetchedAt": "2026-11-29T12:40:31.151Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-            "id": "a26"
-          },
-          {
-            "title": "How Many Shares of Microchip or Qualcomm Pay $1,000 a Month in Dividends?",
-            "url": "https://www.tikr.com/blog/how-many-shares-of-microchip-or-qualcomm-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261127-84mggvf4&.tsrc=rss",
-            "description": "Key TakeawaysAt today’s prices, about 6,594 shares of Microchip Technology, costing about $398,100, or about 3,261 shares of Qualcomm, costing about $584,600, would each pay $1,000 a month in dividends. Microchip’s 3.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T22:35:20.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Key TakeawaysAt today’s prices, about 6,594 shares of Microchip Technology, costing about $398,100, or about 3,261 shares of Qualcomm, costing about $584,600, would each pay $1,000 a month in dividends.",
-            "id": "a27"
-          },
-          {
-            "title": "Qualcomm Stocks Climb 4.18% After Tying CEO Award to $500 Share Price",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stocks-climb-4-18-181911724.html?.tsrc=rss",
-            "description": "Qualcomm granted up to $65 million in performance stock to its top two executives, paying only at price milestones from $250 to $500.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T18:19:11.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Qualcomm granted up to $65 million in performance stock to its top two executives, paying only at price milestones from $250 to $500.",
-            "id": "a28"
-          },
-          {
-            "title": "Qualcomm (QCOM) Stock Is Up 6.9% Today: Chip Stocks Rally With Market",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-6-9-171518673.html?.tsrc=rss",
-            "description": "On Friday, Nov. 27, the shares rose 6.9% as chip stocks rallied with the broader market, without company-specific news.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T17:15:18.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "27, the shares rose 6.9% as chip stocks rallied with the broader market, without company-specific news.",
-            "id": "a30"
-          },
-          {
-            "title": "Qualcomm Is Betting Big on a $5 Billion Opportunity. Here’s What It Could Mean for the Stock",
-            "url": "https://247wallst.com/investing/2026/11/27/qualcomm-is-betting-big-on-a-5-billion-opportunity-heres-what-it-could-mean-for-the-stock/?.tsrc=rss",
-            "description": "Handsets are shrinking, the stock just whipsawed double digits, and Wall Street analysts mostly shrug. Yet one fast-growing business, limited by supply instead of demand, may be quietly rewriting Qualcomm's story. Can it outrun the risks hiding in its customer list?",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T16:33:19.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "customers-partners",
-            "subLabel": "Customers & Partners",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Handsets are shrinking, the stock just whipsawed double digits, and Wall Street analysts mostly shrug. Yet one fast-growing business, limited by supply instead of demand, may be quietly rewriting Qualcomm's story. Can it outrun the risks hiding in its customer list?",
-            "id": "a31"
-          },
-          {
-            "title": "Why Is Qualcomm Stock Rallying Today?",
-            "url": "https://investorshub.advfn.com/market-news/article/40788/why-is-qualcomm-stock-rallying-today?.tsrc=rss",
-            "description": "Shares of Qualcomm (NASDAQ:QCOM) rose 3. 3% to $174.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T11:50:39.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Shares of Qualcomm (NASDAQ:QCOM) rose 3.",
-            "id": "a34"
-          },
-          {
-            "title": "Netherlands, US row escalates over ASML curbs",
-            "url": "https://www.mobileworldlive.com/europe/asml-hits-out-at-proposed-us-curbs/",
-            "description": "The Dutch government widened a row with the US after stepping up opposition to proposed legislation designed to restrict ASML chip equipment sales to China. The post Netherlands, US row escalates over ASML curbs appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-27T11:15:19.000Z",
-            "fetchedAt": "2026-11-29T12:40:30.876Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "The Dutch government widened a row with the US after stepping up opposition to proposed legislation designed to restrict ASML chip equipment sales to China. The post Netherlands, US row escalates over ASML curbs appeared first on Mobile World Live.",
-            "id": "a35"
-          },
-          {
-            "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-            "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-            "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-            "source": "TechCrunch",
-            "sourceId": "techcrunch",
-            "sourceGroup": "tech",
-            "publishedAt": "2026-11-26T20:03:54.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.498Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-            "id": "a36"
-          },
-          {
-            "title": "Nvidia stops exports to four Asian nations",
-            "url": "https://www.mobileworldlive.com/nvidia/nvidia-reportedly-stops-exports-to-four-asian-nations/",
-            "description": "Nvidia’s manufacturing partners have been told by the chip giant to halt supply of servers containing its technology to Malaysia, Singapore, Thailand and Indonesia in the wake of fresh US export controls, Financial Times reported. The post Nvidia stops exports to four Asian nations appeared first on Mobile World Live.",
-            "source": "Mobile World Live",
-            "sourceId": "mobile-world-live",
-            "sourceGroup": "telecom",
-            "publishedAt": "2026-11-26T14:45:15.000Z",
-            "fetchedAt": "2026-11-29T12:40:30.876Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia’s manufacturing partners have been told by the chip giant to halt supply of servers containing its technology to Malaysia, Singapore, Thailand and Indonesia in the wake of fresh US export controls, Financial Times reported. The post Nvidia stops exports to four Asian nations appeared first on Mobile World Live.",
-            "id": "a38"
-          }
-        ]
-      },
-      "competitors": {
-        "generatedAt": "2026-11-29T12:40:32.880Z",
-        "date": "2026-11-29",
-        "section": "competitors",
-        "sectionTitle": "Competitors",
-        "briefing": {
-          "summary": "No Qualcomm coverage in this section today. Check back tomorrow at 07:00 CST.",
-          "keyTakeaways": []
-        },
-        "articles": []
-      },
-      "stakeholders": {
-        "generatedAt": "2026-11-29T12:40:32.880Z",
-        "date": "2026-11-29",
-        "section": "stakeholders",
-        "sectionTitle": "Key Stakeholders",
-        "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Foundries (1 article). A total of 2 articles were aggregated from monitored sources.",
-          "keyTakeaways": [
-            {
-              "text": "Geopolitics & Export Controls: The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZT",
-              "articleIds": [
-                "a26"
-              ],
-              "subCategory": "geopolitics-export-controls"
-            },
-            {
-              "text": "Foundries: Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s bus",
-              "articleIds": [
-                "a32"
-              ],
-              "subCategory": "foundry"
-            }
-          ]
-        },
-        "articles": [
-          {
-            "title": "Samsung v. ZTE produced another landmark ruling: Supreme People’s Court of China denied intra-Chinese antisuit injunction",
-            "url": "https://ipfray.com/samsung-v-zte-produced-another-landmark-ruling-supreme-peoples-court-of-china-denied-intra-chinese-antisuit-injunction/",
-            "description": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-            "source": "IP Fray",
-            "sourceId": "ip-fray",
-            "sourceGroup": "ip",
-            "publishedAt": "2026-11-28T09:17:54.000Z",
-            "fetchedAt": "2026-11-29T12:40:31.151Z",
-            "fetchStrategy": "rss",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [
-              "oem"
-            ],
-            "summary": "The Supreme People's Court of China has published the denial of an intra-Chinese antisuit injunction Samsung sought against ZTE's patent enforcement in Chongqing. It's a landmark ruling and reveals ZTE had won a conditional injunction.",
-            "id": "a26"
-          },
-          {
-            "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple",
-            "url": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple?ref=yahoofinance&tlnk=yf-261127-wff3mmwm&.tsrc=rss",
-            "description": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-            "source": "Yahoo Finance",
-            "sourceId": "yahoo-finance",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-11-27T13:40:36.000Z",
-            "fetchedAt": "2026-11-29T12:40:26.700Z",
-            "fetchStrategy": "rss",
-            "section": "stakeholders",
-            "subCategory": "foundry",
-            "subLabel": "Foundries",
-            "competitors": [],
-            "stakeholders": [
-              "oem",
-              "foundry"
-            ],
-            "summary": "Key TakeawaysWashington proposed tariffs of up to 15% on Taiwan, or up to 25% if talks fail. Taiwan’s notice exempts chips, smartphones, PCs and servers, the core of TSMC’s, Apple’s and Qualcomm’s businesses.",
-            "id": "a32"
-          }
-        ]
-      }
-    },
-    "totalArticles": 39
   },
   "archive-2026-11-30": {
     "generatedAt": "2026-11-30T14:32:21.542Z",
@@ -39222,34 +38345,52 @@ export const NEWS_DATA = {
     "totalArticles": 41
   },
   "archive-2026-12-30": {
-    "generatedAt": "2026-12-29T21:36:47.070Z",
+    "generatedAt": "2026-12-30T02:16:41.673Z",
     "date": "2026-12-30",
     "sections": {
       "core-businesses": {
-        "generatedAt": "2026-12-29T21:36:47.068Z",
+        "generatedAt": "2026-12-30T02:16:41.672Z",
         "date": "2026-12-30",
         "section": "core-businesses",
         "sectionTitle": "Core Businesses",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), IoT & XR (1 article). A total of 5 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "Semiconductors: Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone ",
+              "text": "Semiconductors: President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
               "articleIds": [
-                "a8"
+                "a12"
               ],
               "subCategory": "semiconductors"
             },
             {
               "text": "IoT & XR: For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
               "articleIds": [
-                "a22"
+                "a29"
               ],
               "subCategory": "iot-xr"
             }
           ]
         },
         "articles": [
+          {
+            "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
+            "url": "https://www.barchart.com/story/news/9469422/dear-qualcomm-stock-fans-mark-your-calendars-for-january-1?.tsrc=rss",
+            "description": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
+            "source": "Yahoo Finance",
+            "sourceId": "yahoo-finance",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T19:31:45.000Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
+            "fetchStrategy": "rss",
+            "section": "core-businesses",
+            "subCategory": "semiconductors",
+            "subLabel": "Semiconductors",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
+            "id": "a12"
+          },
           {
             "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
             "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8&.tsrc=rss",
@@ -39258,7 +38399,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T18:50:28.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -39266,7 +38407,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller’s claims about SoftBank Group’s role in Arm’s revenue added to the pressure.",
-            "id": "a8"
+            "id": "a14"
           },
           {
             "title": "Qualcomm Stock Underperformed. Here’s What Analysts Predict for 2027.",
@@ -39276,7 +38417,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T12:15:03.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "iot-xr",
@@ -39284,7 +38425,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
-            "id": "a22"
+            "id": "a29"
           },
           {
             "title": "NXPI vs QCOM: value and growth compared",
@@ -39294,7 +38435,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-28T19:13:21.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -39302,7 +38443,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
-            "id": "a41"
+            "id": "a42"
           },
           {
             "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -39312,7 +38453,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-28T14:00:13.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -39322,7 +38463,7 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-            "id": "a44"
+            "id": "a45"
           },
           {
             "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
@@ -39332,7 +38473,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-27T10:10:54.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -39340,12 +38481,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysPepsiCo yields 4.",
-            "id": "a48"
+            "id": "a49"
           }
         ]
       },
       "ip-legal": {
-        "generatedAt": "2026-12-29T21:36:47.068Z",
+        "generatedAt": "2026-12-30T02:16:41.672Z",
         "date": "2026-12-30",
         "section": "ip-legal",
         "sectionTitle": "IP & Legal",
@@ -39356,7 +38497,7 @@ export const NEWS_DATA = {
         "articles": []
       },
       "growth-areas": {
-        "generatedAt": "2026-12-29T21:36:47.068Z",
+        "generatedAt": "2026-12-30T02:16:41.672Z",
         "date": "2026-12-30",
         "section": "growth-areas",
         "sectionTitle": "Growth Areas",
@@ -39367,30 +38508,109 @@ export const NEWS_DATA = {
         "articles": []
       },
       "macro-environment": {
-        "generatedAt": "2026-12-29T21:36:47.068Z",
+        "generatedAt": "2026-12-30T02:16:41.672Z",
         "date": "2026-12-30",
         "section": "macro-environment",
         "sectionTitle": "Macro",
         "briefing": {
-          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (3 articles). A total of 43 articles were aggregated from monitored sources.",
+          "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (4 articles). A total of 43 articles were aggregated from monitored sources.",
           "keyTakeaways": [
             {
-              "text": "Geopolitics & Export Controls: Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+              "text": "Geopolitics & Export Controls: How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report Times Now",
               "articleIds": [
                 "a1"
               ],
               "subCategory": "geopolitics-export-controls"
             },
             {
-              "text": "market-performance: The case for buying Qualcomm stock usually starts with its price. On the surface, Qualcomm trades at about 13 times trailing GAAP profit, well below the S&P 500 median of about 22 times. However, a on",
+              "text": "market-performance: Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
               "articleIds": [
-                "a7"
+                "a2"
               ],
               "subCategory": "market-performance"
             }
           ]
         },
         "articles": [
+          {
+            "title": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report - Times Now",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTEp3SjBNWWxZb1lVRHN1YTNNNXItQWFPNlgySDdMVTJhLTY1WkRuVk85OXA1eUdqTzhORTQyTl95V0lMZlhEM2FzaG1GTkIxS3RwbWs5YzM4V3MtS3ctZ2J0b3RUMG5FcW8yUlNUbEYtZEVqNXpIZm5VVlR5d0ZEdjlIU1Fvd3ZENk9wbmloT0VsR0k5eWJJV1NzdWgtZllEY3czQzMxWFZ1YlI0LW5pcmFUbVk5N2wtMEtsUkFNdXRLQzR6VXUyelpRY2FEcmViOXhaTDh1eHNST0oyTEQ4dGFBT2toampu0gHuAUFVX3lxTE9UcWcxNHlwaXN0c2RCaWFtbVVUZjVHWmR2dmtRaTExbkF4b1pEU3BiQllGVlo2SjZzdE1RMVpaTm5RUUFuSzRSWnFZUktNTU9mY3EySWR2UzhXZzMxbk9xVFY2STB5UmRtQlBZemFyeEFHSl9OZjVFbkhEWDJtMmFPb0hIYnVmdThqMlMtR1dWbm51THppRzJTWTFFZXJSMlAtZ0JzdXVrNzU3QlgxZzV2WkV3WExqcDJfQUhZT21jMVNtZUhvM2dpTGExUUp4TE5SWmtQQnhEUDNXckpiYUR0MUZxN0tSMXFjaW1pQ3c?oc=5",
+            "description": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report Times Now",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-30T00:20:12.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Times Now",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report Times Now",
+            "id": "a1"
+          },
+          {
+            "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+            "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+            "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+            "source": "CNBC",
+            "sourceId": "cnbc",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T23:59:49.000Z",
+            "fetchedAt": "2026-12-30T02:16:34.786Z",
+            "fetchStrategy": "rss",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+            "id": "a2"
+          },
+          {
+            "title": "US Congress talked tough on China but passed few bills - South China Morning Post",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZC1TYUhZNEtjd2tyZXNfeDlFZmkzenFFMkphQ0xvS0xET2JtWmlROEJmOEZmN1R1SXJ3NzVWRzh4blFDYThDV1JPY3FTaW9fdmJpVVo1RWo1bE9FSWVMQ1VBTHdwS2kzTFJYWV9kTkZuanNJeUxENUkyNHlPOFZKbXFWWEczUFpLWGJFUDNEVlRDQ3BnaW5fNHF5OTZBMV9yZmc5Sg?oc=5",
+            "description": "US Congress talked tough on China but passed few bills South China Morning Post",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T22:31:21.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "South China Morning Post",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "US Congress talked tough on China but passed few bills South China Morning Post",
+            "id": "a3"
+          },
+          {
+            "title": "‘Muddled middle’: the US AI chip dilemma – stop China or keep selling to it? - South China Morning Post",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmpDY1NESFhtVlFPMG5IcWJNZjVORkdIaHVpb1lWd2V5LW1zeTFqSjdXMlFNRnQ0TTF5OTd4RFhLbWVKcWRETHE4S2NvbGh5Tkl5bmtSR3dqcXl4WHZyYzNscXpRemI1cnNKLThUNWpvdnZMNzhfN0JhUWFSenBrNFU5aGJNVHpOdkRkNWhVeWdPUzFEaElPR1R6dFI3VzNTZ3RrM0hGWUMwdDVJeXdSbEJ5a0ZTa0ViVkh0by1HR0h2d9IBwgFBVV95cUxPWFgwTGcxZnhiSXp0elItSHVGUGpuOHF4RXRRQlphLUpIYlQ5Y0E3ZzZLY2R2Z2czZDI5T1gwbW9DNktDUjVjMElURWFMN3Q4d20xZkdBaG9hemEtTTdJTkRoRHcwSlRtNjFIdzhodEItNG4zVnItMFFPVmZPTmZ3V01DazF5R08ySTJULXdqRXFfM2tsYXZobVdYem5TenZmZ1U1M2dkMmVEMTZCWWpIWkpZOVNYVzVLMjBBQmdsNVUtQQ?oc=5",
+            "description": "‘Muddled middle’: the US AI chip dilemma – stop China or keep selling to it? South China Morning Post",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T22:00:22.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "South China Morning Post",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "‘Muddled middle’: the US AI chip dilemma – stop China or keep selling to it? South China Morning Post",
+            "id": "a4"
+          },
           {
             "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
             "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
@@ -39399,7 +38619,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T21:31:47.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.693Z",
+            "fetchedAt": "2026-12-30T02:16:34.786Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -39408,7 +38628,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-            "id": "a1"
+            "id": "a5"
           },
           {
             "title": "US BIS export filings fall 62% in 2026 as China holds 71% of AI blacklist - MLQ.ai",
@@ -39417,8 +38637,8 @@ export const NEWS_DATA = {
             "source": "Geopolitics",
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T20:54:42.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "publishedAt": "2026-12-29T20:55:47.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "MLQ.ai",
             "geopoliticalBypass": true,
@@ -39428,7 +38648,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "US BIS export filings fall 62% in 2026 as China holds 71% of AI blacklist MLQ.ai",
-            "id": "a2"
+            "id": "a6"
           },
           {
             "title": "Cuba Strikes And China Chip Curbs Rattle Wall Street In Final Trading Days Of 2026: DJIA and Nvidia in Focus - Foreign Policy Journal",
@@ -39438,7 +38658,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T20:19:00.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Foreign Policy Journal",
             "geopoliticalBypass": true,
@@ -39448,7 +38668,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Cuba Strikes And China Chip Curbs Rattle Wall Street In Final Trading Days Of 2026: DJIA and Nvidia in Focus Foreign Policy Journal",
-            "id": "a3"
+            "id": "a7"
+          },
+          {
+            "title": "Chip Stocks Pull Nasdaq Lower as China Vows Countermeasures to Export Bill - immigration-analytics.com",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXNlUTgyLWltbEJqOXVkaHlrT3ZsajR2X1NMSmpsbUFSTkhhQ1dZVmlkM2dJWERCV3h4Y3c0enEzWHNyVkJTdlNpZVUwR0plZ3lMVzFSZUJkQ2M2c2hNTU5DOVlaU0h4Z0NjVW9jcnJSOF8yM01BNThHdXNBQWVJLTNja2RmTmhvMDlIT3pFaFFFbE9LbklhUTdSdGFCYUVkYzdj?oc=5",
+            "description": "Chip Stocks Pull Nasdaq Lower as China Vows Countermeasures to Export Bill immigration-analytics.com",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T20:13:04.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "immigration-analytics.com",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "market-performance",
+            "subLabel": "market-performance",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Chip Stocks Pull Nasdaq Lower as China Vows Countermeasures to Export Bill immigration-analytics.com",
+            "id": "a8"
           },
           {
             "title": "Taiwan Slams Donald Trump Over ‘Wrongful Remarks’ About China - LittleThings.com",
@@ -39458,7 +38698,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T20:02:39.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "LittleThings.com",
             "geopoliticalBypass": true,
@@ -39468,7 +38708,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Taiwan Slams Donald Trump Over ‘Wrongful Remarks’ About China LittleThings.com",
-            "id": "a4"
+            "id": "a9"
           },
           {
             "title": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year - 24/7 Wall St.",
@@ -39478,7 +38718,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T19:57:00.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.030Z",
+            "fetchedAt": "2026-12-30T02:16:41.635Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "24/7 Wall St.",
             "geopoliticalBypass": true,
@@ -39488,7 +38728,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year 24/7 Wall St.",
-            "id": "a5"
+            "id": "a10"
           },
           {
             "title": "Nvidia lower with export control risk as US law limits chip access to China - Traders Union",
@@ -39498,7 +38738,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T19:54:37.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.030Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Traders Union",
             "geopoliticalBypass": true,
@@ -39508,7 +38748,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Nvidia lower with export control risk as US law limits chip access to China Traders Union",
-            "id": "a6"
+            "id": "a11"
           },
           {
             "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
@@ -39518,7 +38758,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T19:22:35.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -39526,7 +38766,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The case for buying Qualcomm stock usually starts with its price. On the surface, Qualcomm trades at about 13 times trailing GAAP profit, well below the S&P 500 median of about 22 times. However, a one-off $5.7 billion tax benefit accounts for nearly all of that gap - stripping it out puts the normalized GAAP multiple near 22 times, while Non-GAAP earnings imply a more modest 15.6 times. With operating profit sliding for three straight quarters, buying here is less a deep-value discount and more",
-            "id": "a7"
+            "id": "a13"
           },
           {
             "title": "Russia and China condemn US strikes on Cuba",
@@ -39536,7 +38776,7 @@ export const NEWS_DATA = {
             "sourceId": "ft",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T18:18:13.000Z",
-            "fetchedAt": "2026-12-29T21:36:42.058Z",
+            "fetchedAt": "2026-12-30T02:16:35.171Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -39545,7 +38785,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
-            "id": "a9"
+            "id": "a15"
           },
           {
             "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
@@ -39555,7 +38795,7 @@ export const NEWS_DATA = {
             "sourceId": "ft",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T17:50:04.000Z",
-            "fetchedAt": "2026-12-29T21:36:42.058Z",
+            "fetchedAt": "2026-12-30T02:16:35.171Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -39564,7 +38804,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
-            "id": "a10"
+            "id": "a16"
+          },
+          {
+            "title": "Trump authorises crackdown on Nvidia chip diversions to China - scanx.trade",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjBLYlRfb0RZbExYcHhlUjFvQkdSMW9WdS1aYUlxakw3MnRjTUktR2VNX0M2SlV5eVRYZ1RIR3E2QVRxM0FHeVduaUdwTlcxa0YwQTZyQklCR2NNNm42Nk9FTnBRQTQxMjhkdjY5RmN5clFqTFFlRTA1VGZCbk5kOEZaazhQQ3QwcU4zWk44d1JJQ3BIcFBCSnRUN0hCbmJhdzBmdXpEbHRBMV9mdi1QeWF2QkR0S0poSHM0?oc=5",
+            "description": "Trump authorises crackdown on Nvidia chip diversions to China scanx.trade",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T16:42:45.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "scanx.trade",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Trump authorises crackdown on Nvidia chip diversions to China scanx.trade",
+            "id": "a17"
           },
           {
             "title": "Trump will not sign China AI chip bill but will let it become law - The Edge Malaysia",
@@ -39574,7 +38834,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T15:29:57.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "The Edge Malaysia",
             "geopoliticalBypass": true,
@@ -39584,7 +38844,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Trump will not sign China AI chip bill but will let it become law The Edge Malaysia",
-            "id": "a11"
+            "id": "a18"
           },
           {
             "title": "Congress Tightens China AI Chip Controls as Retaliation Looms - BeritaJejaring.co.id",
@@ -39594,7 +38854,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T15:19:21.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "BeritaJejaring.co.id",
             "geopoliticalBypass": true,
@@ -39604,7 +38864,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Congress Tightens China AI Chip Controls as Retaliation Looms BeritaJejaring.co.id",
-            "id": "a12"
+            "id": "a19"
           },
           {
             "title": "Congress Tightens AI Chip Controls as China Prepares Retaliation - Peradaban.id",
@@ -39614,7 +38874,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T15:19:01.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Peradaban.id",
             "geopoliticalBypass": true,
@@ -39624,7 +38884,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Congress Tightens AI Chip Controls as China Prepares Retaliation Peradaban.id",
-            "id": "a13"
+            "id": "a20"
+          },
+          {
+            "title": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? - CryptoRank",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDlGX3JVX0FzRGdqSWxSQ0NMVmIxSmc0YTUwRnRwcnhvbWpycG1PUXlOWnNIRzR6OFRIRWtKX1NJSjFEemdGdV9QdjVaS01nLVJDMF9wQ2NtazcyUUpfSF9uUVdjWllaSU8tQ0owZ0h3Uy1qcy1Id3ZMTVN5ODFvVmZ4bVQtUWV5UHZpSlFfQTNSWUQ2TFpxcHYxUkk5NFRtZzJUVUpJak02eW02V3c?oc=5",
+            "description": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? CryptoRank",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T15:16:30.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "CryptoRank",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead?",
+            "id": "a21"
           },
           {
             "title": "XPeng Rises 5% on Turing AI Chip Pact That Pushes “Beyond Passenger Vehicles”",
@@ -39634,7 +38914,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T15:11:47.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -39643,7 +38923,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Key TakeawaysXPeng rose 5% after its chip arm signed a deal to put its Turing AI chip in self-driving trucks and industrial machines. NIO and Li Auto rose too with no news, so much of the jump looks like a China EV bounce.",
-            "id": "a14"
+            "id": "a22"
           },
           {
             "title": "Trump Will Let Nvidia Blackwell China Chip Ban Become Law; Cloud and Tracking Rules Wait - Tech Times",
@@ -39653,7 +38933,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T15:00:24.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.030Z",
+            "fetchedAt": "2026-12-30T02:16:41.635Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Tech Times",
             "geopoliticalBypass": true,
@@ -39663,7 +38943,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Trump Will Let Nvidia Blackwell China Chip Ban Become Law; Cloud and Tracking Rules Wait Tech Times",
-            "id": "a15"
+            "id": "a23"
           },
           {
             "title": "The new U.S. chip law tightens Nvidia sales to China in several ways - qz.com",
@@ -39673,7 +38953,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T14:59:32.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "qz.com",
             "geopoliticalBypass": true,
@@ -39683,7 +38963,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "chip law tightens Nvidia sales to China in several ways qz.com",
-            "id": "a16"
+            "id": "a24"
           },
           {
             "title": "Trump Refuses to Sign AI Chip Export Bill, Warns of Damage to US-China Relations - TechStory",
@@ -39693,7 +38973,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T14:04:08.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "TechStory",
             "geopoliticalBypass": true,
@@ -39703,7 +38983,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Trump Refuses to Sign AI Chip Export Bill, Warns of Damage to US-China Relations TechStory",
-            "id": "a17"
+            "id": "a25"
           },
           {
             "title": "US Tightens AI Chip Export Controls, Targets China Access - LEADERSHIP Newspapers",
@@ -39713,7 +38993,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T13:47:24.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "LEADERSHIP Newspapers",
             "geopoliticalBypass": true,
@@ -39723,27 +39003,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "US Tightens AI Chip Export Controls, Targets China Access LEADERSHIP Newspapers",
-            "id": "a18"
-          },
-          {
-            "title": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcExveGdQalJhYXRMYURLSlRNX0FLSVZLZkgtMmdZM1dyclI1MS1jR3p4Y1JZSUZSX09GTFZBSkhlMEgyaE1rTnBFZHBUNmo0NDBpRkt1NHpQb1pueTJVaGhVUktQdGN5a05FVnYwbDFPdjUybGdieXVJcjJWYlNnbFZiTkRpaHd6OTFuZnVqdXhTWmFOcEVsbFIwLWRNaWhBSXBJVlhNRlBIYUNMdjVfNzVtUDBWTWc3NEZIWmZRTHl5d1lnbC1jeFBlSQ?oc=5",
-            "description": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead? TradingView",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T13:17:25.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "TradingView",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead?",
-            "id": "a19"
+            "id": "a26"
           },
           {
             "title": "QUALCOMM Incorporated (QCOM) is Attracting Investor Attention: Here is What You Should Know",
@@ -39753,7 +39013,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T13:00:06.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "macro-environment",
             "subCategory": "market-performance",
@@ -39761,7 +39021,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-            "id": "a20"
+            "id": "a27"
           },
           {
             "title": "Apple Stock At $344: What If China Hits Back?",
@@ -39771,7 +39031,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T12:50:39.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -39782,7 +39042,7 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-            "id": "a21"
+            "id": "a28"
           },
           {
             "title": "Trump says he won’t sign chip export control bill but will let it become law - Rural Radio Network",
@@ -39792,7 +39052,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T11:38:08.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.030Z",
+            "fetchedAt": "2026-12-30T02:16:41.635Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Rural Radio Network",
             "geopoliticalBypass": true,
@@ -39802,7 +39062,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Trump says he won’t sign chip export control bill but will let it become law Rural Radio Network",
-            "id": "a23"
+            "id": "a30"
           },
           {
             "title": "Global Heartbeat: How much bite does the US’s “toughest-ever” chip export control bill have? - 联合早报",
@@ -39812,7 +39072,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T11:04:29.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "联合早报",
             "geopoliticalBypass": true,
@@ -39822,7 +39082,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Global Heartbeat: How much bite does the US’s “toughest-ever” chip export control bill have?",
-            "id": "a24"
+            "id": "a31"
           },
           {
             "title": "U.S. DoD Issues Notice and Removes CXMT Memory Chip Ban Amidst Global DRAM Tensions - Bisinfotech",
@@ -39832,7 +39092,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T09:30:05.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Bisinfotech",
             "geopoliticalBypass": true,
@@ -39842,7 +39102,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "DoD Issues Notice and Removes CXMT Memory Chip Ban Amidst Global DRAM Tensions Bisinfotech",
-            "id": "a25"
+            "id": "a32"
+          },
+          {
+            "title": "Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations - Tekedia",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmszbHoxMU5xX3pqTXhDVUVIdmwtWkMxMWhnbHZ5U1JaWDJiV0tBQVRKTTZDRjJaQXFUdU05MlNOdUNVRzlTRW9JcFFIZTg3c2hES2NIR0tfc190NHkzaVNERHVWLTN1djUxNXhRU3duT09vd0FVTi1BZTdFSURWdFlyNU9VVFVQdDlmbzZrTjhnQUE4M2pUTV9Jb19Md3NMR2xhV2hscEVyMEp6aThOck55cTNseVNlMWhWRVFhTVE?oc=5",
+            "description": "Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations Tekedia",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T08:42:11.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Tekedia",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations Tekedia",
+            "id": "a33"
           },
           {
             "title": "Wu Gang: China is ready to take resolute countermeasures against US tech restrictions – INTERVIEW - Latest news from Azerbaijan",
@@ -39852,7 +39132,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T08:32:58.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Latest news from Azerbaijan",
             "geopoliticalBypass": true,
@@ -39862,7 +39142,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Wu Gang: China is ready to take resolute countermeasures against US tech restrictions – INTERVIEW Latest news from Azerbaijan",
-            "id": "a26"
+            "id": "a34"
+          },
+          {
+            "title": "KOSPI eyes positive finish ahead of year-end market closure as investors watch US-China tensions - 머니투데이",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TFFuR3JNV2dBT2Z3ZjZOZGM2WGQxLUF6UG5HRWtsR19DdktlaFlsUGJQZ2QxVXcxMWZ5SEdkUVdlUVcwVE9BMmwzM3dQRWZFZkh3cXhxQkdzNHE0bVpUVEVadjVzc1hWa3dZTg?oc=5",
+            "description": "KOSPI eyes positive finish ahead of year-end market closure as investors watch US-China tensions 머니투데이",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T07:56:47.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "머니투데이",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "KOSPI eyes positive finish ahead of year-end market closure as investors watch US-China tensions 머니투데이",
+            "id": "a35"
           },
           {
             "title": "New U.S. Chip Curbs Test Fragile Trade Truce With China - The Tech Buzz",
@@ -39872,7 +39172,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T04:28:00.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "The Tech Buzz",
             "geopoliticalBypass": true,
@@ -39882,7 +39182,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Chip Curbs Test Fragile Trade Truce With China The Tech Buzz",
-            "id": "a27"
+            "id": "a36"
           },
           {
             "title": "US passes AI chip ban on China; rare earth stocks rally on retaliation fears - scanx.trade",
@@ -39892,7 +39192,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T04:24:00.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "scanx.trade",
             "geopoliticalBypass": true,
@@ -39902,7 +39202,27 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "US passes AI chip ban on China; rare earth stocks rally on retaliation fears scanx.trade",
-            "id": "a28"
+            "id": "a37"
+          },
+          {
+            "title": "Trump says he won’t sign chips export control bill but it will become law without him - Marin Independent Journal",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xU1BjZXRIRm9oRkRDQVNZRUg3TGhRYXRlaG1BSU5nT1lkSWIyQjMxRnNQUlVSOVZJOHBZVmVqM3NZY0xfVTVQTUNmSk1SWVdDam9GczhhQUVxZms3cE5CZk96MFJiM3VVS3k2THNVSGtWOXNK?oc=5",
+            "description": "Trump says he won’t sign chips export control bill but it will become law without him Marin Independent Journal",
+            "source": "Geopolitics",
+            "sourceId": "geopolitics",
+            "sourceGroup": "finance",
+            "publishedAt": "2026-12-29T04:03:36.000Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
+            "fetchStrategy": "google-news",
+            "googleNewsSource": "Marin Independent Journal",
+            "geopoliticalBypass": true,
+            "section": "macro-environment",
+            "subCategory": "geopolitics-export-controls",
+            "subLabel": "Geopolitics & Export Controls",
+            "competitors": [],
+            "stakeholders": [],
+            "summary": "Trump says he won’t sign chips export control bill but it will become law without him Marin Independent Journal",
+            "id": "a38"
           },
           {
             "title": "Congress Passes AI Chip Export Controls Bill, Sending It to Trump - immigration-analytics.com",
@@ -39912,7 +39232,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T03:55:59.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "immigration-analytics.com",
             "geopoliticalBypass": true,
@@ -39922,7 +39242,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Congress Passes AI Chip Export Controls Bill, Sending It to Trump immigration-analytics.com",
-            "id": "a29"
+            "id": "a39"
           },
           {
             "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
@@ -39932,7 +39252,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T03:44:43.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.693Z",
+            "fetchedAt": "2026-12-30T02:16:34.786Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -39941,27 +39261,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. sanctions could shape what happens in 2027.",
-            "id": "a30"
-          },
-          {
-            "title": "China warns US against advancing chip export control bill - Howl.Link",
-            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OeGgwRmRXTWppcWNKUHh5cjVsdnoxSDVJb1JlQ0xXZGZjWmJtNGJqcmgyc1FMYUhORFJB?oc=5",
-            "description": "China warns US against advancing chip export control bill Howl.Link",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T02:51:30.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.030Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Howl.Link",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "China warns US against advancing chip export control bill Howl.Link",
-            "id": "a31"
+            "id": "a40"
           },
           {
             "title": "Pentagon Drops Chinese Chipmaker CXMT From Military List, but Federal Chip Ban Still Names It - Tech Times",
@@ -39971,7 +39271,7 @@ export const NEWS_DATA = {
             "sourceId": "geopolitics",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T02:24:43.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
+            "fetchedAt": "2026-12-30T02:16:41.636Z",
             "fetchStrategy": "google-news",
             "googleNewsSource": "Tech Times",
             "geopoliticalBypass": true,
@@ -39981,167 +39281,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Pentagon Drops Chinese Chipmaker CXMT From Military List, but Federal Chip Ban Still Names It Tech Times",
-            "id": "a32"
-          },
-          {
-            "title": "Trump says he won’t sign chips export control bill but it will become law without him - Paradise Post",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBeTA4YzlOZWRSc1psaDE4VGVMQmJhTVZNZmFVWDNwMTdTaENLZVdaWlIxRkFpYV9hMWNJRjBXQUs0WThXSVF5WUQ5TkdvdGYyUHdLUWwyUF9oYU91eWtXVUhuTUZralRPaWZjRXJna0h3cHJGS0VKa1pTRQ?oc=5",
-            "description": "Trump says he won’t sign chips export control bill but it will become law without him Paradise Post",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T02:14:52.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Paradise Post",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump says he won’t sign chips export control bill but it will become law without him Paradise Post",
-            "id": "a33"
-          },
-          {
-            "title": "Trump says he won't sign chip export control bill - CBS News",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHJSNEZsaDFScDFMWmJWOTBaTG1wVjNIXzRCM2ZXSUZ5enBOd3pKOGtCZXhJZjNWLTJ2ODhwQUkxTksxZ1k3Q0FxaUxnUnkyRVV5NU44Yjl4TDJKbkpGN1dzQjlyX0JWSXl6RTJQbTQzdTg4YTFpQURIY0dlR3NITVZGOWc2M2kwdE5uUHlR?oc=5",
-            "description": "Trump says he won't sign chip export control bill CBS News",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T01:46:00.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.030Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "CBS News",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump says he won't sign chip export control bill CBS News",
-            "id": "a34"
-          },
-          {
-            "title": "Trump's Cuba strikes and US chip ban: what markets are pricing - B2B News",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUIzRWlXSmFGNC0zNTdwUVBLck1BbnhxcnZlLWJYR2NEQWFNb25CWHZMZDh6VUV0d2FHREpVRUFkZmF1dU1BWW1WUFE0Z3FOVnIxRWRmSktFczBYMXZ6RlljTFp2OG9rTDZsZU8wdWxlZWdGWUYtTjZrSDlBLVNjbVZKUTVFTGY1bkxseC1WNWlmUQ?oc=5",
-            "description": "Trump's Cuba strikes and US chip ban: what markets are pricing B2B News",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T01:45:16.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "B2B News",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump's Cuba strikes and US chip ban: what markets are pricing B2B News",
-            "id": "a35"
-          },
-          {
-            "title": "Pentagon Removes China's CXMT From 1260H Military Companies List; Micron and SK hynix ADRs Fall - VOCO News",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZHB1Y0ZwX3JZSHdBSFBralcyZEN6NWV0YzBOdThheHZPTHAyZW0yZkFjSzhzTEMzVzRrVWlXRWNVMi1HSk9TN2pBVHRGOVU5UnJoV19SZHlxUWU5dXdlVFl0dXdiOVU2b0tHanZ3NHlPd01NSjBnOEhzZw?oc=5",
-            "description": "Pentagon Removes China's CXMT From 1260H Military Companies List; Micron and SK hynix ADRs Fall VOCO News",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T01:42:38.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "VOCO News",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Pentagon Removes China's CXMT From 1260H Military Companies List; Micron and SK hynix ADRs Fall VOCO News",
-            "id": "a36"
-          },
-          {
-            "title": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide - The Financial Express",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzDSAeIBQVVfeXFMT2dxMWJaOVByZW5FanlvTW4xRTRnNGFFU25oekYxRnRDcVo0ZGhmNkxwM3ZKbWNWN1dUVGYtY2YyRkJUbVEtYUZyYlBoSDZGNC1SRmNfRWpYNzZTREtyWmhiUUpNRkEzSkd6ak9YSUxHZlliSzRENUJpdWNKbFZUNXBqUlNXbm5FNHBDMHctVWxpSTlrODlVSmJmd2VSMURCLTBDTG1yMGFHWnhjNDNEZUsyd2g4cmNTTG9jQUdKVzNvUVZSNkd1N3NvM1UwU3BTRnA0QUVXYl8zZi12bE9TLVJzQQ?oc=5",
-            "description": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide The Financial Express",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T01:23:03.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Financial Express",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "market-performance",
-            "subLabel": "market-performance",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide The Financial Express",
-            "id": "a37"
-          },
-          {
-            "title": "Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 - Seoul Economic Daily",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczhTUEM1WFBKWWZVTTI5WHhsY0NhMUxuM2llRXIxTHNmZWpoYTNCaGY4dUJZNzhaUlhJTGp3eTBmSEljSnltRzRvTmhmNzJQNEVRRm1HbG1BQ2h0bGItc25jUzZ1TExnTWl2aXphejBxUE9LT1lLMm9DbXVETlNJcURJRWdGeE9vUWhYSWRSbXRWQkZlWnYxZk9RZw?oc=5",
-            "description": "Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 Seoul Economic Daily",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-29T01:03:11.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "Seoul Economic Daily",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 Seoul Economic Daily",
-            "id": "a38"
-          },
-          {
-            "title": "Trump lets China AI chip curbs become law - KLSE Screener",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWctcWplSHV0RkdnZVFHVlNzZWJnZEZocVdsU2lyN2RoUC0yT1JoWXoxT0N4M2NWbW5McTF6UTdZMlhUWlpGZmNvRHZsS1g0bklHUVVzRUlERU1KMDBCenZUcmh3TXdSTnlhUzV5ZzR6VVpiVm12NHpEVWdJMk0teFNqek1QWDh5bEFFWFNrYWhHN015NUE?oc=5",
-            "description": "Trump lets China AI chip curbs become law KLSE Screener",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-28T23:51:37.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "KLSE Screener",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump lets China AI chip curbs become law KLSE Screener",
-            "id": "a39"
-          },
-          {
-            "title": "Trump won’t sign chips export control bill but it will become law without him - The Iola Register",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTlNaOFhMYXZSUG13cE1SSU9oSWluN0l5bkF4ejlaUjdrWDJSM1d0ZnpwZFpHRjJ1ZW42ZHVDYkw3RUg2TXpWejFMbXlxdTR3SU50VlNZN0ZlN1NaVVJ0em8zSFJtQ1ZwSUZlVmt5MXBYWVNlaklSZUkzY0VsWElTZlFfelk4Y2RjZmxrazBRMzZKdmpPT1ZRUHI3bVdqVGVOeDVQeGRZU25mdHY5akZ4V1JocW1FMi0yOUE0YmxYbHF2QQ?oc=5",
-            "description": "Trump won’t sign chips export control bill but it will become law without him The Iola Register",
-            "source": "Geopolitics",
-            "sourceId": "geopolitics",
-            "sourceGroup": "finance",
-            "publishedAt": "2026-12-28T22:08:09.000Z",
-            "fetchedAt": "2026-12-29T21:36:47.031Z",
-            "fetchStrategy": "google-news",
-            "googleNewsSource": "The Iola Register",
-            "geopoliticalBypass": true,
-            "section": "macro-environment",
-            "subCategory": "geopolitics-export-controls",
-            "subLabel": "Geopolitics & Export Controls",
-            "competitors": [],
-            "stakeholders": [],
-            "summary": "Trump won’t sign chips export control bill but it will become law without him The Iola Register",
-            "id": "a40"
+            "id": "a41"
           },
           {
             "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -40151,7 +39291,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-28T14:33:25.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.693Z",
+            "fetchedAt": "2026-12-30T02:16:34.787Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -40160,7 +39300,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-            "id": "a42"
+            "id": "a43"
           },
           {
             "title": "Trump says he will let export control bill become law without his signature",
@@ -40170,7 +39310,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-28T14:21:13.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.693Z",
+            "fetchedAt": "2026-12-30T02:16:34.787Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -40179,7 +39319,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-            "id": "a43"
+            "id": "a44"
           },
           {
             "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
@@ -40189,7 +39329,7 @@ export const NEWS_DATA = {
             "sourceId": "cnbc",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-28T13:00:41.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.693Z",
+            "fetchedAt": "2026-12-30T02:16:34.787Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -40198,7 +39338,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
-            "id": "a45"
+            "id": "a46"
           },
           {
             "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
@@ -40208,7 +39348,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-28T01:05:26.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -40217,7 +39357,7 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "Washington just locked in tougher long term controls on advanced chip exports to China, and the shockwaves reach far beyond Nvidia or ASML. Supply chains are being redrawn, capital is shifting and some stocks tied to non China AI and high end chip demand could quietly gain ground while others absorb the hit. This article walks through three such opportunities from our screener and why each one deserves a closer look right now. The three stocks below are just a small sample from this theme,...",
-            "id": "a46"
+            "id": "a47"
           },
           {
             "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -40227,7 +39367,7 @@ export const NEWS_DATA = {
             "sourceId": "techcrunch",
             "sourceGroup": "tech",
             "publishedAt": "2026-12-27T22:15:00.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.678Z",
+            "fetchedAt": "2026-12-30T02:16:34.795Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -40236,12 +39376,12 @@ export const NEWS_DATA = {
             "competitors": [],
             "stakeholders": [],
             "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-            "id": "a47"
+            "id": "a48"
           }
         ]
       },
       "competitors": {
-        "generatedAt": "2026-12-29T21:36:47.068Z",
+        "generatedAt": "2026-12-30T02:16:41.672Z",
         "date": "2026-12-30",
         "section": "competitors",
         "sectionTitle": "Competitors",
@@ -40252,7 +39392,7 @@ export const NEWS_DATA = {
         "articles": []
       },
       "stakeholders": {
-        "generatedAt": "2026-12-29T21:36:47.068Z",
+        "generatedAt": "2026-12-30T02:16:41.672Z",
         "date": "2026-12-30",
         "section": "stakeholders",
         "sectionTitle": "Key Stakeholders",
@@ -40262,14 +39402,14 @@ export const NEWS_DATA = {
             {
               "text": "Geopolitics & Export Controls: If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Ap",
               "articleIds": [
-                "a21"
+                "a28"
               ],
               "subCategory": "geopolitics-export-controls"
             },
             {
               "text": "Semiconductors: Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. I",
               "articleIds": [
-                "a44"
+                "a45"
               ],
               "subCategory": "semiconductors"
             }
@@ -40284,7 +39424,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-29T12:50:39.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "geopoliticalBypass": true,
             "section": "macro-environment",
@@ -40295,7 +39435,7 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-            "id": "a21"
+            "id": "a28"
           },
           {
             "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -40305,7 +39445,7 @@ export const NEWS_DATA = {
             "sourceId": "yahoo-finance",
             "sourceGroup": "finance",
             "publishedAt": "2026-12-28T14:00:13.000Z",
-            "fetchedAt": "2026-12-29T21:36:41.813Z",
+            "fetchedAt": "2026-12-30T02:16:34.875Z",
             "fetchStrategy": "rss",
             "section": "core-businesses",
             "subCategory": "semiconductors",
@@ -40315,12 +39455,12 @@ export const NEWS_DATA = {
               "oem"
             ],
             "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-            "id": "a44"
+            "id": "a45"
           }
         ]
       }
     },
-    "totalArticles": 50
+    "totalArticles": 51
   }
 };
 

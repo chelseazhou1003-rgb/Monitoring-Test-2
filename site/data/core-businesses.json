@@ -1,28 +1,46 @@
 {
-  "generatedAt": "2026-12-29T21:36:47.068Z",
+  "generatedAt": "2026-12-30T02:16:41.672Z",
   "date": "2026-12-30",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), IoT & XR (1 article). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone ",
+        "text": "Semiconductors: President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
         "articleIds": [
-          "a8"
+          "a12"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "IoT & XR: For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
         "articleIds": [
-          "a22"
+          "a29"
         ],
         "subCategory": "iot-xr"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
+      "url": "https://www.barchart.com/story/news/9469422/dear-qualcomm-stock-fans-mark-your-calendars-for-january-1?.tsrc=rss",
+      "description": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "sourceGroup": "finance",
+      "publishedAt": "2026-12-29T19:31:45.000Z",
+      "fetchedAt": "2026-12-30T02:16:34.875Z",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "subLabel": "Semiconductors",
+      "competitors": [],
+      "stakeholders": [],
+      "summary": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
+      "id": "a12"
+    },
     {
       "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
       "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8&.tsrc=rss",
@@ -31,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T18:50:28.000Z",
-      "fetchedAt": "2026-12-29T21:36:41.813Z",
+      "fetchedAt": "2026-12-30T02:16:34.875Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller’s claims about SoftBank Group’s role in Arm’s revenue added to the pressure.",
-      "id": "a8"
+      "id": "a14"
     },
     {
       "title": "Qualcomm Stock Underperformed. Here’s What Analysts Predict for 2027.",
@@ -49,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T12:15:03.000Z",
-      "fetchedAt": "2026-12-29T21:36:41.813Z",
+      "fetchedAt": "2026-12-30T02:16:34.875Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -57,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
-      "id": "a22"
+      "id": "a29"
     },
     {
       "title": "NXPI vs QCOM: value and growth compared",
@@ -67,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T19:13:21.000Z",
-      "fetchedAt": "2026-12-29T21:36:41.813Z",
+      "fetchedAt": "2026-12-30T02:16:34.875Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -75,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
-      "id": "a41"
+      "id": "a42"
     },
     {
       "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -85,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T14:00:13.000Z",
-      "fetchedAt": "2026-12-29T21:36:41.813Z",
+      "fetchedAt": "2026-12-30T02:16:34.875Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -95,7 +113,7 @@
         "oem"
       ],
       "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "id": "a44"
+      "id": "a45"
     },
     {
       "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
@@ -105,7 +123,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-27T10:10:54.000Z",
-      "fetchedAt": "2026-12-29T21:36:41.813Z",
+      "fetchedAt": "2026-12-30T02:16:34.875Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -113,7 +131,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysPepsiCo yields 4.",
-      "id": "a48"
+      "id": "a49"
     }
   ]
 }

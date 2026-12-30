@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T21:36:47.070Z",
+  "generatedAt": "2026-12-30T02:16:41.673Z",
   "date": "2026-12-30",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 5,
-      "topHeadline": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
-      "topHeadlineId": "a8",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (4 articles), IoT & XR (1 article). A total of 5 articles were aggregated from monitored sources."
+      "articleCount": 6,
+      "topHeadline": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
+      "topHeadlineId": "a12",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -26,9 +26,9 @@
     "macro-environment": {
       "title": "Macro",
       "articleCount": 43,
-      "topHeadline": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "topHeadline": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report - Times Now",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (3 articles). A total of 43 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (4 articles). A total of 43 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 2,
       "topHeadline": "Apple Stock At $344: What If China Hits Back?",
-      "topHeadlineId": "a21",
+      "topHeadlineId": "a28",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Semiconductors (1 article). A total of 2 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 50
+  "totalArticles": 51
 }
