@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T02:16:41.673Z",
+  "generatedAt": "2026-12-30T09:55:35.265Z",
   "date": "2026-12-30",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
-      "articleCount": 6,
+      "articleCount": 7,
       "topHeadline": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
-      "topHeadlineId": "a12",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (5 articles), IoT & XR (1 article). A total of 6 articles were aggregated from monitored sources."
+      "topHeadlineId": "a16",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), IoT & XR (1 article). A total of 7 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 43,
-      "topHeadline": "How Jensen Huang’s Alleged Affair Helped Build A Billion Dollar China Chip Pipeline : Report - Times Now",
+      "articleCount": 38,
+      "topHeadline": "Dixon Retains Display Business Targets Despite Scrapped China JV",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (39 articles), market-performance (4 articles). A total of 43 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (34 articles), market-performance (4 articles). A total of 38 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,9 +41,9 @@
       "title": "Key Stakeholders",
       "articleCount": 2,
       "topHeadline": "Apple Stock At $344: What If China Hits Back?",
-      "topHeadlineId": "a28",
+      "topHeadlineId": "a32",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Semiconductors (1 article). A total of 2 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 51
+  "totalArticles": 47
 }

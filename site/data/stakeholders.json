@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:16:41.672Z",
+  "generatedAt": "2026-12-30T09:55:35.263Z",
   "date": "2026-12-30",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,14 +9,14 @@
       {
         "text": "Geopolitics & Export Controls: If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Ap",
         "articleIds": [
-          "a28"
+          "a32"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Semiconductors: Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. I",
         "articleIds": [
-          "a45"
+          "a41"
         ],
         "subCategory": "semiconductors"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T12:50:39.000Z",
-      "fetchedAt": "2026-12-30T02:16:34.875Z",
+      "fetchedAt": "2026-12-30T09:55:29.876Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,7 +42,7 @@
         "oem"
       ],
       "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-      "id": "a28"
+      "id": "a32"
     },
     {
       "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -52,7 +52,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T14:00:13.000Z",
-      "fetchedAt": "2026-12-30T02:16:34.875Z",
+      "fetchedAt": "2026-12-30T09:55:29.876Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -62,7 +62,7 @@
         "oem"
       ],
       "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "id": "a45"
+      "id": "a41"
     }
   ]
 }
