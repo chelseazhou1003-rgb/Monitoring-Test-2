@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T15:47:02.856Z",
-  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T22:16:57.927Z",
+  "date": "2027-01-01",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
@@ -9,7 +9,7 @@
       {
         "text": "Geopolitics & Export Controls: Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry",
         "articleIds": [
-          "a12"
+          "a16"
         ],
         "subCategory": "geopolitics-export-controls"
       },
@@ -31,7 +31,7 @@
       "sourceId": "semiconductor-engineering",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-31T08:01:40.000Z",
-      "fetchedAt": "2026-12-31T15:46:58.191Z",
+      "fetchedAt": "2026-12-31T22:16:52.816Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,7 +42,7 @@
         "platform-partner"
       ],
       "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
-      "id": "a12"
+      "id": "a16"
     },
     {
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
@@ -52,7 +52,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-30T15:23:46.000Z",
-      "fetchedAt": "2026-12-31T15:46:57.126Z",
+      "fetchedAt": "2026-12-31T22:16:51.572Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -73,7 +73,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2026-12-31T15:46:56.682Z",
+      "fetchedAt": "2026-12-31T22:16:50.959Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
