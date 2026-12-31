@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:07:10.770Z",
+  "generatedAt": "2026-12-31T07:26:54.199Z",
   "date": "2026-12-31",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,14 +9,14 @@
       {
         "text": "Semiconductors: The latest trading day saw Qualcomm (QCOM) settling at $160.38, representing a -1.66% change from its previous close.",
         "articleIds": [
-          "a5"
+          "a19"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "IoT & XR: For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
         "articleIds": [
-          "a41"
+          "a53"
         ],
         "subCategory": "iot-xr"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T21:45:02.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.487Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The latest trading day saw Qualcomm (QCOM) settling at $160.38, representing a -1.66% change from its previous close.",
-      "id": "a5"
+      "id": "a19"
     },
     {
       "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.487Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -59,7 +59,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-house modems shrink its handset business.",
-      "id": "a13"
+      "id": "a28"
     },
     {
       "title": "How Does Qualcomm Stock Do In A Market Crash?",
@@ -69,7 +69,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:25:23.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.487Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -77,7 +77,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Most people who own Qualcomm see it as a solid company to hold through a crash. It has raised its dividend nine times since early 2017 without a cut. But in the market crashes of 2000 and early 2025, Qualcomm fell further than the market, and today it sits about 35% below its May high. If you plan to retire soon and live on this money, a good stock can still be the wrong place for money you need in the next few years.",
-      "id": "a14"
+      "id": "a29"
     },
     {
       "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
@@ -87,7 +87,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T19:31:45.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.487Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -95,7 +95,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
-      "id": "a35"
+      "id": "a47"
     },
     {
       "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
@@ -105,7 +105,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T18:50:28.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.488Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -113,7 +113,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller’s claims about SoftBank Group’s role in Arm’s revenue added to the pressure.",
-      "id": "a37"
+      "id": "a49"
     },
     {
       "title": "Qualcomm Stock Underperformed. Here’s What Analysts Predict for 2027.",
@@ -123,7 +123,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T12:15:03.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.488Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "iot-xr",
@@ -131,7 +131,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
-      "id": "a41"
+      "id": "a53"
     },
     {
       "title": "NXPI vs QCOM: value and growth compared",
@@ -141,7 +141,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T19:13:21.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.488Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -149,7 +149,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
-      "id": "a42"
+      "id": "a54"
     },
     {
       "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -159,7 +159,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T14:00:13.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.488Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -169,7 +169,7 @@
         "oem"
       ],
       "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "id": "a43"
+      "id": "a55"
     }
   ]
 }

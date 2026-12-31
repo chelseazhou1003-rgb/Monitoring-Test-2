@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:07:10.770Z",
+  "generatedAt": "2026-12-31T07:26:54.199Z",
   "date": "2026-12-31",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,14 +9,14 @@
       {
         "text": "Geopolitics & Export Controls: Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with state",
         "articleIds": [
-          "a11"
+          "a26"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Semiconductors: Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-hou",
         "articleIds": [
-          "a13"
+          "a28"
         ],
         "subCategory": "semiconductors"
       }
@@ -31,7 +31,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-30T15:23:46.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.855Z",
+      "fetchedAt": "2026-12-31T07:26:48.005Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,7 +42,7 @@
         "platform-partner"
       ],
       "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement. The lawsuit accuses Snapchat and other social media platforms, including Meta's Facebook and Instagram, Google's YouTube, and TikTok, of making their platforms \"addictive\" to kids by design. Meta ag … Read the full story at The Verge.",
-      "id": "a11"
+      "id": "a26"
     },
     {
       "title": "Apple (AAPL) Export Control Bill Raises Taiwan Chip Risk For Its Hardware Chain - Simply Wall St",
@@ -52,7 +52,7 @@
       "sourceId": "geopolitics",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T15:12:18.000Z",
-      "fetchedAt": "2026-12-31T00:07:10.736Z",
+      "fetchedAt": "2026-12-31T07:26:54.150Z",
       "fetchStrategy": "google-news",
       "googleNewsSource": "Simply Wall St",
       "geopoliticalBypass": true,
@@ -64,7 +64,7 @@
         "oem"
       ],
       "summary": "Apple (AAPL) Export Control Bill Raises Taiwan Chip Risk For Its Hardware Chain Simply Wall St",
-      "id": "a12"
+      "id": "a27"
     },
     {
       "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
@@ -74,7 +74,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.487Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -84,7 +84,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-house modems shrink its handset business.",
-      "id": "a13"
+      "id": "a28"
     },
     {
       "title": "Apple Stock At $344: What If China Hits Back?",
@@ -94,7 +94,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T12:50:39.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.488Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -105,7 +105,7 @@
         "oem"
       ],
       "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-      "id": "a40"
+      "id": "a52"
     },
     {
       "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
@@ -115,7 +115,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-28T14:00:13.000Z",
-      "fetchedAt": "2026-12-31T00:07:03.488Z",
+      "fetchedAt": "2026-12-31T07:26:47.407Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -125,7 +125,7 @@
         "oem"
       ],
       "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "id": "a43"
+      "id": "a55"
     }
   ]
 }
