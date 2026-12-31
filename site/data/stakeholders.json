@@ -1,28 +1,49 @@
 {
-  "generatedAt": "2026-12-31T07:26:54.199Z",
+  "generatedAt": "2026-12-31T15:47:02.856Z",
   "date": "2026-12-31",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (2 articles). A total of 5 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with state",
+        "text": "Geopolitics & Export Controls: Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry",
         "articleIds": [
-          "a26"
+          "a12"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Semiconductors: Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-hou",
         "articleIds": [
-          "a28"
+          "a33"
         ],
         "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Chip Industry Two Weeks In Review",
+      "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+      "description": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semiconductor-engineering",
+      "sourceGroup": "semiconductor",
+      "publishedAt": "2026-12-31T08:01:40.000Z",
+      "fetchedAt": "2026-12-31T15:46:58.191Z",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "platform-partner"
+      ],
+      "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
+      "id": "a12"
+    },
     {
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
       "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
@@ -31,7 +52,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-30T15:23:46.000Z",
-      "fetchedAt": "2026-12-31T07:26:48.005Z",
+      "fetchedAt": "2026-12-31T15:46:57.126Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,29 +63,7 @@
         "platform-partner"
       ],
       "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement. The lawsuit accuses Snapchat and other social media platforms, including Meta's Facebook and Instagram, Google's YouTube, and TikTok, of making their platforms \"addictive\" to kids by design. Meta ag … Read the full story at The Verge.",
-      "id": "a26"
-    },
-    {
-      "title": "Apple (AAPL) Export Control Bill Raises Taiwan Chip Risk For Its Hardware Chain - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTU9Gal8yQXpiVEJBaWpkazIzaExsNmlUOVIyUGVyZzdwS010Z2doVkpGMEhMN3loREZUQXNOeGpHRnRGQjNlcjk2UUtjVl9tay02NHM4VmxXRFJaUG13RWUxYmpyckFoMGRIUEd0TXFQTzhwd0d3TUpCdlFHUkVvLVlLM2JYTUVQRmhCbTkxSGJDZnd2NDRERno2b1ZSeDdXWUZ5UnNoaENWQ3FXN1Fzd1Nad2ExbVNfczFVZdIBwgFBVV95cUxOQkdqMGZiTU5adHhLdnVucnFoQmJWbDhDRHQwMkVxN05BQzJaY1ZIQWcyYzVqZXVqYkk0dHFSeXB2N0ZsOW44dUFaeXFTY0RNVDgwdDYyV2dEYWZ2WEtzRFM1QkFHTXlBUWtmYzhOODFSaHRpRTFRb2dsWjM0Tzh6OUpJWXA2NUVnbjFfdDg3cmFhV3lYWV9pQm1ESHk4X0JjdnFpMkExd0ZxeVVkeXhyTUduRUlnWFZEQVFOOU9JVmVNUQ?oc=5",
-      "description": "Apple (AAPL) Export Control Bill Raises Taiwan Chip Risk For Its Hardware Chain Simply Wall St",
-      "source": "Geopolitics",
-      "sourceId": "geopolitics",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-30T15:12:18.000Z",
-      "fetchedAt": "2026-12-31T07:26:54.150Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "Simply Wall St",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Apple (AAPL) Export Control Bill Raises Taiwan Chip Risk For Its Hardware Chain Simply Wall St",
-      "id": "a27"
+      "id": "a32"
     },
     {
       "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
@@ -74,7 +73,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2026-12-31T07:26:47.407Z",
+      "fetchedAt": "2026-12-31T15:46:56.682Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -84,48 +83,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-house modems shrink its handset business.",
-      "id": "a28"
-    },
-    {
-      "title": "Apple Stock At $344: What If China Hits Back?",
-      "url": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29?.tsrc=rss",
-      "description": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-29T12:50:39.000Z",
-      "fetchedAt": "2026-12-31T07:26:47.407Z",
-      "fetchStrategy": "rss",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "subLabel": "Geopolitics & Export Controls",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-      "id": "a52"
-    },
-    {
-      "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
-      "url": "https://www.trefis.com/stock/qcom/articles/638985/qualcomm-owners-should-worry-more-about-phones-than-apple/2026-12-28?.tsrc=rss",
-      "description": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "sourceGroup": "finance",
-      "publishedAt": "2026-12-28T14:00:13.000Z",
-      "fetchedAt": "2026-12-31T07:26:47.407Z",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [
-        "oem"
-      ],
-      "summary": "Apple's move away from Qualcomm's modem chips looks like the obvious danger for Qualcomm stock. Yet on its November 4 call, management said that change is fully built into how it plans the business. It also named a second pressure, memory chip prices weighing on the size of the phone market. Phones are still Qualcomm's biggest chip business, so we think a smaller phone market is the larger risk to the stock.",
-      "id": "a55"
+      "id": "a33"
     }
   ]
 }

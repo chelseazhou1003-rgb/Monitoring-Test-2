@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T07:26:54.201Z",
+  "generatedAt": "2026-12-31T15:47:02.858Z",
   "date": "2026-12-31",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 8,
-      "topHeadline": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
-      "topHeadlineId": "a19",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (7 articles), IoT & XR (1 article). A total of 8 articles were aggregated from monitored sources."
+      "topHeadline": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
+      "topHeadlineId": "a1",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (7 articles), Mobile Chips (1 article). A total of 8 articles were aggregated from monitored sources."
     },
     "ip-legal": {
       "title": "IP & Legal",
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 47,
-      "topHeadline": "Analysts say Trump aims to soothe China on US chips law - NST Online",
-      "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (40 articles), market-performance (6 articles), Supply Chain (1 article). A total of 47 articles were aggregated from monitored sources."
+      "articleCount": 38,
+      "topHeadline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "topHeadlineId": "a2",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (30 articles), market-performance (6 articles), Supply Chain (2 articles). A total of 38 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 5,
-      "topHeadline": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "topHeadlineId": "a26",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (3 articles), Semiconductors (2 articles). A total of 5 articles were aggregated from monitored sources."
+      "articleCount": 3,
+      "topHeadline": "Chip Industry Two Weeks In Review",
+      "topHeadlineId": "a12",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 60
+  "totalArticles": 49
 }
