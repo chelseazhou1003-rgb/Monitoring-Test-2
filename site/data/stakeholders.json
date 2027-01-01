@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:17:36.626Z",
+  "generatedAt": "2027-01-01T11:53:03.864Z",
   "date": "2027-01-01",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
@@ -9,14 +9,14 @@
       {
         "text": "Geopolitics & Export Controls: Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry",
         "articleIds": [
-          "a20"
+          "a31"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Semiconductors: Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-hou",
         "articleIds": [
-          "a33"
+          "a38"
         ],
         "subCategory": "semiconductors"
       }
@@ -31,7 +31,7 @@
       "sourceId": "semiconductor-engineering",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-31T08:01:40.000Z",
-      "fetchedAt": "2027-01-01T03:17:31.790Z",
+      "fetchedAt": "2027-01-01T11:52:59.024Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,7 +42,7 @@
         "platform-partner"
       ],
       "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
-      "id": "a20"
+      "id": "a31"
     },
     {
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
@@ -52,7 +52,7 @@
       "sourceId": "the-verge",
       "sourceGroup": "tech",
       "publishedAt": "2026-12-30T15:23:46.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.841Z",
+      "fetchedAt": "2027-01-01T11:52:57.768Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -63,7 +63,7 @@
         "platform-partner"
       ],
       "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement. The lawsuit accuses Snapchat and other social media platforms, including Meta's Facebook and Instagram, Google's YouTube, and TikTok, of making their platforms \"addictive\" to kids by design. Meta ag … Read the full story at The Verge.",
-      "id": "a32"
+      "id": "a37"
     },
     {
       "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
@@ -73,7 +73,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -83,7 +83,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-house modems shrink its handset business.",
-      "id": "a33"
+      "id": "a38"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:17:36.626Z",
+  "generatedAt": "2027-01-01T11:53:03.864Z",
   "date": "2027-01-01",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
@@ -9,14 +9,14 @@
       {
         "text": "Semiconductors: A government-backed bond now out-earns two blue-chip tech dividend payers before inflation even enters the math. But one payout has trailed prices for years, the other leans on a risky pivot, and taxe",
         "articleIds": [
-          "a11"
+          "a21"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds",
         "articleIds": [
-          "a15"
+          "a28"
         ],
         "subCategory": "mobile-chips"
       }
@@ -31,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T15:47:35.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -39,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "A government-backed bond now out-earns two blue-chip tech dividend payers before inflation even enters the math. But one payout has trailed prices for years, the other leans on a risky pivot, and taxes can quietly rewrite the winner.",
-      "id": "a11"
+      "id": "a21"
     },
     {
       "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
@@ -49,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T15:33:01.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -57,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Western Digital's cloud end market accounted for about 89% of net revenue in its latest annual report.",
-      "id": "a12"
+      "id": "a22"
     },
     {
       "title": "Qualcomm vs. Ingredion: Which Dividend Stock Pays You More in 10 Years?",
@@ -67,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T13:08:58.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -75,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm yields 2. 3% and Ingredion yields 3.",
-      "id": "a14"
+      "id": "a26"
     },
     {
       "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
@@ -85,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T12:07:44.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -93,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
-      "id": "a15"
+      "id": "a28"
     },
     {
       "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
@@ -103,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T21:45:02.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -111,7 +111,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The latest trading day saw Qualcomm (QCOM) settling at $160.38, representing a -1.66% change from its previous close.",
-      "id": "a29"
+      "id": "a34"
     },
     {
       "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
@@ -121,7 +121,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -131,7 +131,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-house modems shrink its handset business.",
-      "id": "a33"
+      "id": "a38"
     },
     {
       "title": "How Does Qualcomm Stock Do In A Market Crash?",
@@ -141,7 +141,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:25:23.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -149,7 +149,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Most people who own Qualcomm see it as a solid company to hold through a crash. It has raised its dividend nine times since early 2017 without a cut. But in the market crashes of 2000 and early 2025, Qualcomm fell further than the market, and today it sits about 35% below its May high. If you plan to retire soon and live on this money, a good stock can still be the wrong place for money you need in the next few years.",
-      "id": "a34"
+      "id": "a39"
     },
     {
       "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
@@ -159,7 +159,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-29T19:31:45.000Z",
-      "fetchedAt": "2027-01-01T03:17:30.554Z",
+      "fetchedAt": "2027-01-01T11:52:57.087Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -167,7 +167,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "President Donald Trump says he will let the Export Controls Modernization Act of 2026 become law without his signature. Here’s what that means for Qualcomm stock.",
-      "id": "a40"
+      "id": "a44"
     }
   ]
 }
