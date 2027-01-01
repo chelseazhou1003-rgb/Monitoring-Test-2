@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T22:16:57.929Z",
+  "generatedAt": "2027-01-01T03:17:36.627Z",
   "date": "2027-01-01",
   "sections": {
     "core-businesses": {
-      "generatedAt": "2026-12-31T22:16:57.927Z",
+      "generatedAt": "2027-01-01T03:17:36.626Z",
       "date": "2027-01-01",
       "section": "core-businesses",
       "sectionTitle": "Core Businesses",
@@ -13,14 +13,14 @@
           {
             "text": "Semiconductors: A government-backed bond now out-earns two blue-chip tech dividend payers before inflation even enters the math. But one payout has trailed prices for years, the other leans on a risky pivot, and taxe",
             "articleIds": [
-              "a8"
+              "a11"
             ],
             "subCategory": "semiconductors"
           },
           {
             "text": "Mobile Chips: Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds",
             "articleIds": [
-              "a11"
+              "a15"
             ],
             "subCategory": "mobile-chips"
           }
@@ -35,7 +35,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T15:47:35.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -43,7 +43,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "A government-backed bond now out-earns two blue-chip tech dividend payers before inflation even enters the math. But one payout has trailed prices for years, the other leans on a risky pivot, and taxes can quietly rewrite the winner.",
-          "id": "a8"
+          "id": "a11"
         },
         {
           "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
@@ -53,7 +53,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T15:33:01.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -61,7 +61,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Western Digital's cloud end market accounted for about 89% of net revenue in its latest annual report.",
-          "id": "a9"
+          "id": "a12"
         },
         {
           "title": "Qualcomm vs. Ingredion: Which Dividend Stock Pays You More in 10 Years?",
@@ -71,7 +71,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T13:08:58.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -79,7 +79,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Key TakeawaysQualcomm yields 2. 3% and Ingredion yields 3.",
-          "id": "a10"
+          "id": "a14"
         },
         {
           "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
@@ -89,7 +89,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T12:07:44.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "mobile-chips",
@@ -97,7 +97,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
-          "id": "a11"
+          "id": "a15"
         },
         {
           "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
@@ -107,7 +107,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T21:45:02.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -125,7 +125,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T14:56:16.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -145,7 +145,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T14:25:23.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -163,7 +163,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-29T19:31:45.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",
@@ -176,7 +176,7 @@
       ]
     },
     "ip-legal": {
-      "generatedAt": "2026-12-31T22:16:57.927Z",
+      "generatedAt": "2027-01-01T03:17:36.626Z",
       "date": "2027-01-01",
       "section": "ip-legal",
       "sectionTitle": "IP & Legal",
@@ -187,7 +187,7 @@
       "articles": []
     },
     "growth-areas": {
-      "generatedAt": "2026-12-31T22:16:57.927Z",
+      "generatedAt": "2027-01-01T03:17:36.626Z",
       "date": "2027-01-01",
       "section": "growth-areas",
       "sectionTitle": "Growth Areas",
@@ -198,15 +198,15 @@
       "articles": []
     },
     "macro-environment": {
-      "generatedAt": "2026-12-31T22:16:57.927Z",
+      "generatedAt": "2027-01-01T03:17:36.626Z",
       "date": "2027-01-01",
       "section": "macro-environment",
       "sectionTitle": "Macro",
       "briefing": {
-        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (25 articles), market-performance (6 articles), Supply Chain (2 articles). A total of 33 articles were aggregated from monitored sources.",
+        "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (26 articles), market-performance (5 articles), Supply Chain (2 articles). A total of 33 articles were aggregated from monitored sources.",
         "keyTakeaways": [
           {
-            "text": "Geopolitics & Export Controls: 15% levy on refined metal imports due to take effect from January 1",
+            "text": "Geopolitics & Export Controls: Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
             "articleIds": [
               "a1"
             ],
@@ -215,14 +215,14 @@
           {
             "text": "market-performance: On this episode of Stock Movers: - Tesla (TSLA) shares are headed for their first yearly decline since 2022 as investor excitement fizzles over its artificial intelligence products and scuppered Space",
             "articleIds": [
-              "a7"
+              "a10"
             ],
             "subCategory": "market-performance"
           },
           {
             "text": "Supply Chain: Qualcomm produces more free cash flow for its price than most companies. That is the money left after a business pays to run and equip itself. Qualcomm's came to about 5% of its market value over the ",
             "articleIds": [
-              "a12"
+              "a16"
             ],
             "subCategory": "supply-chain"
           }
@@ -230,14 +230,14 @@
       },
       "articles": [
         {
-          "title": "Copper surges after Trump imposes new tariff",
-          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-          "description": "15% levy on refined metal imports due to take effect from January 1",
+          "title": "Why China is worried about AI’s encryption threat",
+          "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+          "description": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
           "source": "Financial Times",
           "sourceId": "ft",
           "sourceGroup": "finance",
-          "publishedAt": "2026-12-31T20:31:21.000Z",
-          "fetchedAt": "2026-12-31T22:16:51.499Z",
+          "publishedAt": "2027-01-01T01:00:17.000Z",
+          "fetchedAt": "2027-01-01T03:17:30.722Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -245,8 +245,66 @@
           "subLabel": "Geopolitics & Export Controls",
           "competitors": [],
           "stakeholders": [],
-          "summary": "15% levy on refined metal imports due to take effect from January 1",
+          "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
           "id": "a1"
+        },
+        {
+          "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+          "description": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+          "source": "Financial Times",
+          "sourceId": "ft",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-31T23:41:46.000Z",
+          "fetchedAt": "2027-01-01T03:17:30.722Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+          "id": "a2"
+        },
+        {
+          "title": "Trump hikes Canada auto tariffs to 35%",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-31T23:22:08.000Z",
+          "fetchedAt": "2027-01-01T03:17:30.343Z",
+          "fetchStrategy": "rss",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S.",
+          "id": "a3"
+        },
+        {
+          "title": "US Semiconductor Restrictions Take Effect on the 1st... Chinese State Media Declares \"The Blockade Line Is the Starting Line\" for Self-Reliance - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cHM2by01ZExWaW9ma3R3MjNZUDVTeGU2a2xyZXh6ZVhadlF2R2lMV0VDNFJmVW1hUEdobzA1dFRxVU1TcURxZ29jS2pCSng5Y01VVEE3cEpYaFNiczM0ZkhqYUh0eVItaXRjSUl0UlYtMktuYUE?oc=5",
+          "description": "US Semiconductor Restrictions Take Effect on the 1st... Chinese State Media Declares \"The Blockade Line Is the Starting Line\" for Self-Reliance BigGo Finance",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-31T22:25:00.000Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "BigGo Finance",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "US Semiconductor Restrictions Take Effect on the 1st... Chinese State Media Declares \"The Blockade Line Is the Starting Line\" for Self-Reliance BigGo Finance",
+          "id": "a4"
         },
         {
           "title": "The US-China chip war in dates - AFP.com",
@@ -256,7 +314,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T19:33:26.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "AFP.com",
           "geopoliticalBypass": true,
@@ -266,7 +324,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "The US-China chip war in dates AFP.com",
-          "id": "a2"
+          "id": "a5"
         },
         {
           "title": "China Threatens Retaliation As US Tightens AI Chip Export Controls - LEADERSHIP Newspapers",
@@ -276,7 +334,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T19:27:12.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "LEADERSHIP Newspapers",
           "geopoliticalBypass": true,
@@ -286,7 +344,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China Threatens Retaliation As US Tightens AI Chip Export Controls LEADERSHIP Newspapers",
-          "id": "a3"
+          "id": "a6"
         },
         {
           "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
@@ -296,7 +354,7 @@
           "sourceId": "cnbc",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T19:21:31.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.972Z",
+          "fetchedAt": "2027-01-01T03:17:30.343Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -305,7 +363,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. The duty rises to 30% in 2028.",
-          "id": "a4"
+          "id": "a7"
         },
         {
           "title": "Trump says he won’t sign chip export control bill but will let it become law - KVNU News Talk",
@@ -315,7 +373,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T18:41:01.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "KVNU News Talk",
           "geopoliticalBypass": true,
@@ -325,7 +383,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Trump says he won’t sign chip export control bill but will let it become law KVNU News Talk",
-          "id": "a5"
+          "id": "a8"
         },
         {
           "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
@@ -335,7 +393,7 @@
           "sourceId": "cnbc",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T17:03:21.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.972Z",
+          "fetchedAt": "2027-01-01T03:17:30.343Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -344,7 +402,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-          "id": "a6"
+          "id": "a9"
         },
         {
           "title": "Tesla Heads for Yearly Decline; Micron Falls Again | Stock Movers",
@@ -354,7 +412,7 @@
           "sourceId": "bloomberg",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T15:47:37.000Z",
-          "fetchedAt": "2026-12-31T22:16:51.242Z",
+          "fetchedAt": "2027-01-01T03:17:30.521Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -363,7 +421,27 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "On this episode of Stock Movers: - Tesla (TSLA) shares are headed for their first yearly decline since 2022 as investor excitement fizzles over its artificial intelligence products and scuppered SpaceX merger. Shares of the electric-vehicle maker have tumbled some 14% this year, putting Tesla on track for only its third annual decline since its 2010 initial public offering. - Micron (MU) is dropping again, putting the memory chipmaker’s stock on track for a ninth consecutive session of losses, matching a streak not seen since November 2015. Despite the recent weakness the stock is still up about 145% for the year through Wednesday’s close making it the seventh-best performing member of the S&P 500 Index - Freeport-McMoRan (FCX) shares are soaring after President Trump announced new tariffs on refined copper imports. The tariffs could strengthen domestic producers’ competitive position by making imported refined copper more expensive.",
-          "id": "a7"
+          "id": "a10"
+        },
+        {
+          "title": "Trump Signs Act Banning China-Linked Vehicles In US For At Least 15 Years, Beijing Reacts - Forbes Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRnI0TDFFaDN3SVFfeGhUOUNjUm1BVlMwc1J2aHRPZWxtd1lTOTBEM2hOa042bVV2NGVvWkdKR3lOZmpuSEw2eksxc0R6aTRpU3FPajdYenJVOS1waV83MFRIeUw5cUIzQnZOQVB3c1VZVDUxYmlfM1NNS1JjYUN4TmRGMlluRktGcW9ueFJDVEZiTnVlemtEX0h0X241VjZ5Wnc?oc=5",
+          "description": "Trump Signs Act Banning China-Linked Vehicles In US For At Least 15 Years, Beijing Reacts Forbes Middle East",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-31T13:58:23.000Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "Forbes Middle East",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Trump Signs Act Banning China-Linked Vehicles In US For At Least 15 Years, Beijing Reacts Forbes Middle East",
+          "id": "a13"
         },
         {
           "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
@@ -373,7 +451,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T12:00:15.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "supply-chain",
@@ -381,7 +459,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Qualcomm produces more free cash flow for its price than most companies. That is the money left after a business pays to run and equip itself. Qualcomm's came to about 5% of its market value over the past year, against 4.3% for the median S&P 500 company. A yield like that marks either a business on sale or one the market expects to shrink, so which of those is Qualcomm.",
-          "id": "a12"
+          "id": "a16"
         },
         {
           "title": "ByteDance v. Velos: China’s top court weighs in on FRAND conduct at jurisdictional stage of country’s first known global SEP rate case for video streaming",
@@ -391,7 +469,7 @@
           "sourceId": "ip-fray",
           "sourceGroup": "ip",
           "publishedAt": "2026-12-31T11:13:51.000Z",
-          "fetchedAt": "2026-12-31T22:16:56.423Z",
+          "fetchedAt": "2027-01-01T03:17:34.809Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -400,7 +478,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Velos, the Supreme People’s Court upheld Chongqing’s jurisdiction and preliminarily faulted Velos for breaking off talks and suing in the U.S. Where streaming platforms maintain servers and develop transcoding software could influence their choice of forum.",
-          "id": "a13"
+          "id": "a17"
         },
         {
           "title": "US export controls bill hurts others and backfires on Washington itself - Global Times",
@@ -410,7 +488,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T09:42:00.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Global Times",
           "geopoliticalBypass": true,
@@ -420,7 +498,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "US export controls bill hurts others and backfires on Washington itself Global Times",
-          "id": "a14"
+          "id": "a18"
         },
         {
           "title": "Semiconductor Association responds to passage of U.S. export control legislation - ET Datacenters",
@@ -430,7 +508,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T09:21:03.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "ET Datacenters",
           "geopoliticalBypass": true,
@@ -440,7 +518,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Semiconductor Association responds to passage of U.S. export control legislation ET Datacenters",
-          "id": "a15"
+          "id": "a19"
         },
         {
           "title": "Chip Industry Two Weeks In Review",
@@ -450,7 +528,7 @@
           "sourceId": "semiconductor-engineering",
           "sourceGroup": "semiconductor",
           "publishedAt": "2026-12-31T08:01:40.000Z",
-          "fetchedAt": "2026-12-31T22:16:52.816Z",
+          "fetchedAt": "2027-01-01T03:17:31.790Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -461,7 +539,27 @@
             "platform-partner"
           ],
           "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
-          "id": "a16"
+          "id": "a20"
+        },
+        {
+          "title": "Analysts say Trump aims to soothe China on US chips law - NST Online",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmZxb1JaSUlzd3paeEtnU2c3WmREY2Qyckp1aW9YenZWUzdGUFBCLVJfTVljdGFac0JHcTJCMTF5bjlLQTI2MW53cFV1Mm1sU3JVQkdnY2EweDdzYjhJcmJQMXZOVnB0ODRPeWk0ZWVUbmRRNzJaZUFaM1VMYnhZRVZnQXB1MzVzeHBDcFI3cnBId3Nla19UZEFGT1hOeEE3czRYZHZIWTDSAa4BQVVfeXFMUHE5NU9aUGQ0SlJ5SGd3RC1GNVJsOGxQam13TDlkT01xdWk1Q3JBMmxCQXVyM3U1cVAxeE16Um4xUk81UEdBYXZkN1JMdE1ZWDBCVlNfRnR5UXpmbm16X3NZM0lDVmhZY0dqSl9WaFBkcm5ldVg4Q2wyWERKRmNqbDRlOUI1OU85empGb3pJV0k4MXNqbDNDMlcwU3hZelJoSVh0TDhESlRoQUVfUWpR?oc=5",
+          "description": "Analysts say Trump aims to soothe China on US chips law NST Online",
+          "source": "Geopolitics",
+          "sourceId": "geopolitics",
+          "sourceGroup": "finance",
+          "publishedAt": "2026-12-31T06:51:10.000Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
+          "fetchStrategy": "google-news",
+          "googleNewsSource": "NST Online",
+          "geopoliticalBypass": true,
+          "section": "macro-environment",
+          "subCategory": "geopolitics-export-controls",
+          "subLabel": "Geopolitics & Export Controls",
+          "competitors": [],
+          "stakeholders": [],
+          "summary": "Analysts say Trump aims to soothe China on US chips law NST Online",
+          "id": "a21"
         },
         {
           "title": "Congress Passes AI Chip Export Controls Bill, Sending It to Trump - immigration-analytics.com",
@@ -471,7 +569,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T06:34:14.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "immigration-analytics.com",
           "geopoliticalBypass": true,
@@ -481,7 +579,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Congress Passes AI Chip Export Controls Bill, Sending It to Trump immigration-analytics.com",
-          "id": "a17"
+          "id": "a22"
         },
         {
           "title": "Applied Materials Stock And 2 Chip Equipment Names Facing China Export Control Shifts - Simply Wall St",
@@ -491,7 +589,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T05:13:05.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "Simply Wall St",
           "geopoliticalBypass": true,
@@ -501,7 +599,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Applied Materials Stock And 2 Chip Equipment Names Facing China Export Control Shifts Simply Wall St",
-          "id": "a18"
+          "id": "a23"
         },
         {
           "title": "Top 10 China Stories of 2026: One of Nvidia’s Worst Years - NTD News",
@@ -511,7 +609,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T03:49:35.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "NTD News",
           "geopoliticalBypass": true,
@@ -521,7 +619,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Top 10 China Stories of 2026: One of Nvidia’s Worst Years NTD News",
-          "id": "a19"
+          "id": "a24"
         },
         {
           "title": "Sweeping U.S. Export Control Legislation Expected to Become Law - HKTDC Research",
@@ -531,7 +629,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T03:47:16.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "HKTDC Research",
           "geopoliticalBypass": true,
@@ -541,7 +639,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "Export Control Legislation Expected to Become Law HKTDC Research",
-          "id": "a20"
+          "id": "a25"
         },
         {
           "title": "China Likely to Implement Phased Retaliation Against U.S. Semiconductor Export Controls - 재경일보",
@@ -551,7 +649,7 @@
           "sourceId": "geopolitics",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T03:35:03.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
+          "fetchedAt": "2027-01-01T03:17:36.589Z",
           "fetchStrategy": "google-news",
           "googleNewsSource": "재경일보",
           "geopoliticalBypass": true,
@@ -561,7 +659,7 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "China Likely to Implement Phased Retaliation Against U.S. Semiconductor Export Controls 재경일보",
-          "id": "a21"
+          "id": "a26"
         },
         {
           "title": "China's factory activity contracts for a third straight month",
@@ -571,7 +669,7 @@
           "sourceId": "cnbc",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-31T02:42:53.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.972Z",
+          "fetchedAt": "2027-01-01T03:17:30.343Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -580,105 +678,6 @@
           "competitors": [],
           "stakeholders": [],
           "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-          "id": "a22"
-        },
-        {
-          "title": "U.S. Semiconductor Export Controls Become Law in New Year... \"China Expected to Retaliate in Stages\" - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CT3pkRjd0eDhPUDFhNWM0UnpjMUhDSW10aUwxaENIOTg1cmc4MGNHOVFzOU1vWWdqMnZXdHJNdEM2R1FMOFpHQ0FjZjdtSVBzOEl0M3VrQWNETjlCMGRlYi1GQ2k?oc=5",
-          "description": "U.S. Semiconductor Export Controls Become Law in New Year... \"China Expected to Retaliate in Stages\" 아시아경제",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-31T02:12:19.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "아시아경제",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Semiconductor Export Controls Become Law in New Year... \"China Expected to Retaliate in Stages\" 아시아경제",
-          "id": "a23"
-        },
-        {
-          "title": "Trump's new AI chip bill draws China's anger — Why is Beijing weighing rare earth export curbs: What we know - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOUl2WXNxeWtrZnZQTzRrWldrV2ZMS0tWM3Y0VldyaGpxUkpRLW1PYmxjajVIbG5iUTRkakdiN1FmVTdaMmZVZUQ5eVVPSGw0ZUlqenNsUVpCRjdkOWdCMmFDM19kR2NPQTVScUNISEw5cnU4RGxRQ1B1cEtBR1VJY1R0aWtWZlo0LVRKTVhadk9yNHF6bzc1ZC1ybGV6UUk1TUtrN1VYaTJmaEF0dXphX1c1a3pjdjV3anJzSkJoS0hPY0JPczA3TnRmc3p0Y19YX0NmQ195SkJTNkdMRm9FQlBQSUNUUWdwbGZkSnJsYWLSAfYBQVVfeXFMTWZuWnZqVEx6MnlJOUpsQ1BMV09QVGhLU25jMzRPa0xsZE1IamtoUE12OVlTYW5fOWdiSDlXYU1xeVRTUFJtSTRVZXZBWjg3RC02dVY3SW1WV0dJbDE0SmV1NklHZ2FISkxzMnhxS29QZENlX01tMW5OUmFyd2lZRjkwSV9vMXI1ODlkTVVqb0d0MHZYMm9fVjJ4dWR5V2NkNUNoVWJEOElwZXQ1eGtTb0hlOGxxMG5mNXZxeTJWSGVPcEVXUkxWVG9QTmNOYTVXNi00LTVLSlR1d3drV0FDekdKNjNUdW42RlFNalVNN2VUUzdSRWxR?oc=5",
-          "description": "Trump's new AI chip bill draws China's anger — Why is Beijing weighing rare earth export curbs: What we know Livemint",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-31T01:45:52.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "Livemint",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Trump's new AI chip bill draws China's anger — Why is Beijing weighing rare earth export curbs: What we know Livemint",
-          "id": "a24"
-        },
-        {
-          "title": "Sunrise CEO Warns on US-China Critical Minerals Feud",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/sunrise-ceo-warns-on-us-china-critical-minerals-feud-video",
-          "description": "Sunrise Energy Metals CEO Sam Riggall said that any moves by China to restrict critical mineral supplies to the US could have significant implications for both military and civilian manufacturing. He spoke in an interview with Bloomberg TV. (Source: Bloomberg)",
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-31T01:45:45.000Z",
-          "fetchedAt": "2026-12-31T22:16:51.242Z",
-          "fetchStrategy": "rss",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Sunrise Energy Metals CEO Sam Riggall said that any moves by China to restrict critical mineral supplies to the US could have significant implications for both military and civilian manufacturing. He spoke in an interview with Bloomberg TV.",
-          "id": "a25"
-        },
-        {
-          "title": "U.S. semiconductor export controls loom, sending Nvidia and Micron shares lower - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LLVdIamUyRVZXTVRYa1JTb3NqZ2YtQmx2WE5TVlVWdC1MYVR3MVJWN1VxV185QkV2dWlxdXI0djRZRktMVHNKbjI1MVZlMVZBS3AtRzJlclRsVUJyTEZrNVRn?oc=5",
-          "description": "U.S. semiconductor export controls loom, sending Nvidia and Micron shares lower 재경일보",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-31T00:40:02.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "재경일보",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "market-performance",
-          "subLabel": "market-performance",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "semiconductor export controls loom, sending Nvidia and Micron shares lower 재경일보",
-          "id": "a26"
-        },
-        {
-          "title": "Why China is holding back its rare-earth weapon against US chip curbs - 헤럴드경제",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGdXNrRzRsWlZPYUtSU0x0dzZTQUU4YkROcDlqVzNXMExYaTlRWWNTdHE5UnNBYVlyVFR6a1NvN2ppcU96WGlWNjRXMTZyRnBJbmZhQkNJQQ?oc=5",
-          "description": "Why China is holding back its rare-earth weapon against US chip curbs 헤럴드경제",
-          "source": "Geopolitics",
-          "sourceId": "geopolitics",
-          "sourceGroup": "finance",
-          "publishedAt": "2026-12-31T00:21:37.000Z",
-          "fetchedAt": "2026-12-31T22:16:57.889Z",
-          "fetchStrategy": "google-news",
-          "googleNewsSource": "헤럴드경제",
-          "geopoliticalBypass": true,
-          "section": "macro-environment",
-          "subCategory": "geopolitics-export-controls",
-          "subLabel": "Geopolitics & Export Controls",
-          "competitors": [],
-          "stakeholders": [],
-          "summary": "Why China is holding back its rare-earth weapon against US chip curbs 헤럴드경제",
           "id": "a27"
         },
         {
@@ -689,7 +688,7 @@
           "sourceId": "cnbc",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T23:13:14.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.972Z",
+          "fetchedAt": "2027-01-01T03:17:30.343Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -708,7 +707,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T21:36:43.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "supply-chain",
@@ -726,7 +725,7 @@
           "sourceId": "the-verge",
           "sourceGroup": "tech",
           "publishedAt": "2026-12-30T18:25:25.000Z",
-          "fetchedAt": "2026-12-31T22:16:51.572Z",
+          "fetchedAt": "2027-01-01T03:17:30.841Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -745,7 +744,7 @@
           "sourceId": "the-verge",
           "sourceGroup": "tech",
           "publishedAt": "2026-12-30T15:23:46.000Z",
-          "fetchedAt": "2026-12-31T22:16:51.572Z",
+          "fetchedAt": "2027-01-01T03:17:30.841Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -766,7 +765,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T13:10:35.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -784,7 +783,7 @@
           "sourceId": "bloomberg",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T12:00:00.000Z",
-          "fetchedAt": "2026-12-31T22:16:51.242Z",
+          "fetchedAt": "2027-01-01T03:17:30.521Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -803,7 +802,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T11:24:44.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -821,7 +820,7 @@
           "sourceId": "iam",
           "sourceGroup": "ip",
           "publishedAt": "2026-12-30T09:44:42.000Z",
-          "fetchedAt": "2026-12-31T22:16:53.699Z",
+          "fetchedAt": "2027-01-01T03:17:32.747Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -840,7 +839,7 @@
           "sourceId": "cnbc",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T04:51:27.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.972Z",
+          "fetchedAt": "2027-01-01T03:17:30.343Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -859,7 +858,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-29T19:22:35.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "macro-environment",
           "subCategory": "market-performance",
@@ -872,7 +871,7 @@
       ]
     },
     "competitors": {
-      "generatedAt": "2026-12-31T22:16:57.927Z",
+      "generatedAt": "2027-01-01T03:17:36.626Z",
       "date": "2027-01-01",
       "section": "competitors",
       "sectionTitle": "Competitors",
@@ -883,7 +882,7 @@
       "articles": []
     },
     "stakeholders": {
-      "generatedAt": "2026-12-31T22:16:57.927Z",
+      "generatedAt": "2027-01-01T03:17:36.626Z",
       "date": "2027-01-01",
       "section": "stakeholders",
       "sectionTitle": "Key Stakeholders",
@@ -893,7 +892,7 @@
           {
             "text": "Geopolitics & Export Controls: Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry",
             "articleIds": [
-              "a16"
+              "a20"
             ],
             "subCategory": "geopolitics-export-controls"
           },
@@ -915,7 +914,7 @@
           "sourceId": "semiconductor-engineering",
           "sourceGroup": "semiconductor",
           "publishedAt": "2026-12-31T08:01:40.000Z",
-          "fetchedAt": "2026-12-31T22:16:52.816Z",
+          "fetchedAt": "2027-01-01T03:17:31.790Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -926,7 +925,7 @@
             "platform-partner"
           ],
           "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
-          "id": "a16"
+          "id": "a20"
         },
         {
           "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
@@ -936,7 +935,7 @@
           "sourceId": "the-verge",
           "sourceGroup": "tech",
           "publishedAt": "2026-12-30T15:23:46.000Z",
-          "fetchedAt": "2026-12-31T22:16:51.572Z",
+          "fetchedAt": "2027-01-01T03:17:30.841Z",
           "fetchStrategy": "rss",
           "geopoliticalBypass": true,
           "section": "macro-environment",
@@ -957,7 +956,7 @@
           "sourceId": "yahoo-finance",
           "sourceGroup": "finance",
           "publishedAt": "2026-12-30T14:56:16.000Z",
-          "fetchedAt": "2026-12-31T22:16:50.959Z",
+          "fetchedAt": "2027-01-01T03:17:30.554Z",
           "fetchStrategy": "rss",
           "section": "core-businesses",
           "subCategory": "semiconductors",

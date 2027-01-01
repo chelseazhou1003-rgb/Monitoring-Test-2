@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T22:16:57.929Z",
+  "generatedAt": "2027-01-01T03:17:36.627Z",
   "date": "2027-01-01",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 8,
       "topHeadline": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-      "topHeadlineId": "a8",
+      "topHeadlineId": "a11",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (7 articles), Mobile Chips (1 article). A total of 8 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -26,9 +26,9 @@
     "macro-environment": {
       "title": "Macro",
       "articleCount": 33,
-      "topHeadline": "Copper surges after Trump imposes new tariff",
+      "topHeadline": "Why China is worried about AI’s encryption threat",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (25 articles), market-performance (6 articles), Supply Chain (2 articles). A total of 33 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (26 articles), market-performance (5 articles), Supply Chain (2 articles). A total of 33 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -41,7 +41,7 @@
       "title": "Key Stakeholders",
       "articleCount": 3,
       "topHeadline": "Chip Industry Two Weeks In Review",
-      "topHeadlineId": "a16",
+      "topHeadlineId": "a20",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources."
     }
   },
