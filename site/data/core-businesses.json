@@ -1,47 +1,28 @@
 {
-  "generatedAt": "2027-01-01T20:32:30.763Z",
+  "generatedAt": "2027-01-02T01:43:04.066Z",
   "date": "2027-01-02",
   "section": "core-businesses",
   "sectionTitle": "Core Businesses",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (7 articles), Mobile Chips (1 article). A total of 8 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), Mobile Chips (1 article). A total of 7 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Semiconductors: QCOM.MW - Reuters — reported by Reuters.",
+        "text": "Semiconductors: A government-backed bond now out-earns two blue-chip tech dividend payers before inflation even enters the math. But one payout has trailed prices for years, the other leans on a risky pivot, and taxe",
         "articleIds": [
-          "a23"
+          "a29"
         ],
         "subCategory": "semiconductors"
       },
       {
         "text": "Mobile Chips: Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds",
         "articleIds": [
-          "a31"
+          "a32"
         ],
         "subCategory": "mobile-chips"
       }
     ]
   },
   "articles": [
-    {
-      "title": "QCOM.MW - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnUyRjdLSl9oOTZIT3J5cl9LcXo5TFNqYTlXbEtyVFNyYk9sZGxURmR4MHhRblRCT2o3YmI0NjFjMzFJVm44b2x0QmF6V0EyVHBJZ2NKSXR5ekRNQk13cUF1cjhyMzcxamJmMGo1eWtTMEs0VGZSM1hOaFE5RDA0eTR3MFd0dw?oc=5",
-      "description": "QCOM.MW Reuters",
-      "source": "Reuters",
-      "sourceId": "reuters",
-      "sourceGroup": "finance",
-      "publishedAt": "2027-01-01T01:08:32.000Z",
-      "fetchedAt": "2027-01-01T20:32:29.457Z",
-      "fetchStrategy": "google-news",
-      "googleNewsSource": "Reuters",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "subLabel": "Semiconductors",
-      "competitors": [],
-      "stakeholders": [],
-      "summary": "QCOM.MW - Reuters — reported by Reuters.",
-      "id": "a23"
-    },
     {
       "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
       "url": "https://247wallst.com/investing/2026/12/31/inflation-protected-treasuries-now-yield-more-than-ibm-and-qualcomm-before-inflation-is-even-factored-in/?.tsrc=rss",
@@ -50,7 +31,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T15:47:35.000Z",
-      "fetchedAt": "2027-01-01T20:32:24.583Z",
+      "fetchedAt": "2027-01-02T01:42:57.762Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -58,7 +39,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "A government-backed bond now out-earns two blue-chip tech dividend payers before inflation even enters the math. But one payout has trailed prices for years, the other leans on a risky pivot, and taxes can quietly rewrite the winner.",
-      "id": "a28"
+      "id": "a29"
     },
     {
       "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
@@ -68,7 +49,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T15:33:01.000Z",
-      "fetchedAt": "2027-01-01T20:32:24.583Z",
+      "fetchedAt": "2027-01-02T01:42:57.762Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -76,7 +57,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Western Digital's cloud end market accounted for about 89% of net revenue in its latest annual report.",
-      "id": "a29"
+      "id": "a30"
     },
     {
       "title": "Qualcomm vs. Ingredion: Which Dividend Stock Pays You More in 10 Years?",
@@ -86,7 +67,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T13:08:58.000Z",
-      "fetchedAt": "2027-01-01T20:32:24.583Z",
+      "fetchedAt": "2027-01-02T01:42:57.762Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -94,7 +75,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Key TakeawaysQualcomm yields 2. 3% and Ingredion yields 3.",
-      "id": "a30"
+      "id": "a31"
     },
     {
       "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
@@ -104,7 +85,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-31T12:07:44.000Z",
-      "fetchedAt": "2027-01-01T20:32:24.583Z",
+      "fetchedAt": "2027-01-02T01:42:57.762Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
@@ -112,7 +93,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
-      "id": "a31"
+      "id": "a32"
     },
     {
       "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
@@ -122,7 +103,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T21:45:02.000Z",
-      "fetchedAt": "2027-01-01T20:32:24.583Z",
+      "fetchedAt": "2027-01-02T01:42:57.762Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -130,7 +111,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "The latest trading day saw Qualcomm (QCOM) settling at $160.38, representing a -1.66% change from its previous close.",
-      "id": "a37"
+      "id": "a38"
     },
     {
       "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
@@ -140,7 +121,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2027-01-01T20:32:24.583Z",
+      "fetchedAt": "2027-01-02T01:42:57.762Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -150,7 +131,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-house modems shrink its handset business.",
-      "id": "a39"
+      "id": "a40"
     },
     {
       "title": "How Does Qualcomm Stock Do In A Market Crash?",
@@ -160,7 +141,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:25:23.000Z",
-      "fetchedAt": "2027-01-01T20:32:24.583Z",
+      "fetchedAt": "2027-01-02T01:42:57.763Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -168,7 +149,7 @@
       "competitors": [],
       "stakeholders": [],
       "summary": "Most people who own Qualcomm see it as a solid company to hold through a crash. It has raised its dividend nine times since early 2017 without a cut. But in the market crashes of 2000 and early 2025, Qualcomm fell further than the market, and today it sits about 35% below its May high. If you plan to retire soon and live on this money, a good stock can still be the wrong place for money you need in the next few years.",
-      "id": "a40"
+      "id": "a41"
     }
   ]
 }
