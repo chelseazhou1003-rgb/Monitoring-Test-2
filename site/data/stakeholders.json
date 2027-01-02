@@ -1,28 +1,50 @@
 {
-  "generatedAt": "2027-01-02T01:43:04.066Z",
+  "generatedAt": "2027-01-02T08:34:02.804Z",
   "date": "2027-01-02",
   "section": "stakeholders",
   "sectionTitle": "Key Stakeholders",
   "briefing": {
-    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Semiconductors (1 article). A total of 2 articles were aggregated from monitored sources.",
+    "summary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources.",
     "keyTakeaways": [
       {
-        "text": "Geopolitics & Export Controls: Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry",
+        "text": "Geopolitics & Export Controls: Samsung, SK China Plants Face Upgrade Limits Even While Operating; Pressure to Shift Advanced Processes to South Korea, U.S.",
         "articleIds": [
-          "a35"
+          "a8"
         ],
         "subCategory": "geopolitics-export-controls"
       },
       {
         "text": "Semiconductors: Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-hou",
         "articleIds": [
-          "a40"
+          "a38"
         ],
         "subCategory": "semiconductors"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Samsung, SK China Plants Face Upgrade Limits Even While Operating; Pressure to Shift Advanced Processes to South Korea, U.S. [Why&Next] - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwMkR5ZXM5cXRBeF9MUk9SWXJQYjVFXzNFMC02bGxEMWFROGdRaGlsWlBYaGc3OTVNVlMxbHlReWpLWkswSXRsVlF6Q2NidzJrRHZNNFVleTVJSmxQeXdPNmVOMldZYXVP?oc=5",
+      "description": "Samsung, SK China Plants Face Upgrade Limits Even While Operating; Pressure to Shift Advanced Processes to South Korea, U.S. [Why&Next] 아시아경제",
+      "source": "Geopolitics",
+      "sourceId": "geopolitics",
+      "sourceGroup": "finance",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "fetchedAt": "2027-01-02T08:34:02.765Z",
+      "fetchStrategy": "google-news",
+      "googleNewsSource": "아시아경제",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "subLabel": "Geopolitics & Export Controls",
+      "competitors": [],
+      "stakeholders": [
+        "oem"
+      ],
+      "summary": "Samsung, SK China Plants Face Upgrade Limits Even While Operating; Pressure to Shift Advanced Processes to South Korea, U.S.",
+      "id": "a8"
+    },
     {
       "title": "Chip Industry Two Weeks In Review",
       "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
@@ -31,7 +53,7 @@
       "sourceId": "semiconductor-engineering",
       "sourceGroup": "semiconductor",
       "publishedAt": "2026-12-31T08:01:40.000Z",
-      "fetchedAt": "2027-01-02T01:42:59.465Z",
+      "fetchedAt": "2027-01-02T08:33:57.787Z",
       "fetchStrategy": "rss",
       "geopoliticalBypass": true,
       "section": "macro-environment",
@@ -42,7 +64,7 @@
         "platform-partner"
       ],
       "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
-      "id": "a35"
+      "id": "a33"
     },
     {
       "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
@@ -52,7 +74,7 @@
       "sourceId": "yahoo-finance",
       "sourceGroup": "finance",
       "publishedAt": "2026-12-30T14:56:16.000Z",
-      "fetchedAt": "2027-01-02T01:42:57.762Z",
+      "fetchedAt": "2027-01-02T08:33:56.423Z",
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "semiconductors",
@@ -62,7 +84,7 @@
         "oem"
       ],
       "summary": "Key TakeawaysQualcomm stock is down 6% in 2026, and Lattice Semiconductor is up 135% on rising server demand. Qualcomm trades at 17x forward earnings, above its own long-run average, as Apple’s in-house modems shrink its handset business.",
-      "id": "a40"
+      "id": "a38"
     }
   ]
 }

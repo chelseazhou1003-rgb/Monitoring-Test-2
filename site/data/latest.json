@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T01:43:04.068Z",
+  "generatedAt": "2027-01-02T08:34:02.805Z",
   "date": "2027-01-02",
   "sections": {
     "core-businesses": {
       "title": "Core Businesses",
       "articleCount": 7,
       "topHeadline": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-      "topHeadlineId": "a29",
+      "topHeadlineId": "a27",
       "briefingSummary": "Today's Qualcomm coverage in this section spans Semiconductors (6 articles), Mobile Chips (1 article). A total of 7 articles were aggregated from monitored sources."
     },
     "ip-legal": {
@@ -25,10 +25,10 @@
     },
     "macro-environment": {
       "title": "Macro",
-      "articleCount": 38,
-      "topHeadline": "US chip ban may spur China's tech growth - China Daily Global Edition",
+      "articleCount": 35,
+      "topHeadline": "China Tightens Oversight of Mini-App Commerce Platforms",
       "topHeadlineId": "a1",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (31 articles), market-performance (5 articles), Supply Chain (2 articles). A total of 38 articles were aggregated from monitored sources."
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (29 articles), market-performance (4 articles), Supply Chain (2 articles). A total of 35 articles were aggregated from monitored sources."
     },
     "competitors": {
       "title": "Competitors",
@@ -39,11 +39,11 @@
     },
     "stakeholders": {
       "title": "Key Stakeholders",
-      "articleCount": 2,
-      "topHeadline": "Chip Industry Two Weeks In Review",
-      "topHeadlineId": "a35",
-      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (1 article), Semiconductors (1 article). A total of 2 articles were aggregated from monitored sources."
+      "articleCount": 3,
+      "topHeadline": "Samsung, SK China Plants Face Upgrade Limits Even While Operating; Pressure to Shift Advanced Processes to South Korea, U.S. [Why&Next] - 아시아경제",
+      "topHeadlineId": "a8",
+      "briefingSummary": "Today's Qualcomm coverage in this section spans Geopolitics & Export Controls (2 articles), Semiconductors (1 article). A total of 3 articles were aggregated from monitored sources."
     }
   },
-  "totalArticles": 47
+  "totalArticles": 45
 }
